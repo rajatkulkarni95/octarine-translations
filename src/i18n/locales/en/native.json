@@ -915,6 +915,10 @@
     "message": "a project needs at least one open status",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
+  "native.core.tasks.aPropertyNamedAlreadyExists": {
+    "message": "a property named {name} already exists",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
   "native.core.tasks.aSpaceHasNo": {
     "message": "a space has no {key}",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
@@ -1131,6 +1135,14 @@
     "message": "invalid project status: {value1}; use one of {value2}",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
+  "native.core.tasks.invalidPropertyTypeUseOneOf": {
+    "message": "invalid property type {value1}; use one of {value2}",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.invalidPropertyValue": {
+    "message": "{name} needs a {type} value",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
   "native.core.tasks.invalidRecoveryRecordIdentityVersionPreserved": {
     "message": "invalid recovery record identity/version; preserved",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
@@ -1180,7 +1192,7 @@
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
   "native.core.tasks.kindMustBeTaskProjectSpaceViewLabelStatusBucketTypeCycleOrTemplate": {
-    "message": "kind must be 'task', 'project', 'space', 'view', 'label', 'status', 'bucket', 'type', 'cycle' or 'template'",
+    "message": "kind must be 'task', 'project', 'space', 'view', 'label', 'status', 'bucket', 'type', 'property', 'cycle' or 'template'",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
   "native.core.tasks.labelNamesCannotContainCommasOrQuotes": {
@@ -1189,6 +1201,10 @@
   },
   "native.core.tasks.labelsMustBeAListOfLabelNames": {
     "message": "labels must be a list of label names",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.listedIdDoesNotExist": {
+    "message": "{key} lists {id}, which does not exist",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
   "native.core.tasks.malformedConfigYml": {
@@ -1209,6 +1225,10 @@
   },
   "native.core.tasks.mustBeADateInYYYYMMDDFormatWithDetails": {
     "message": "{key} must be a date in YYYY-MM-DD format",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.mustBeAListOfIds": {
+    "message": "{key} must be a list of ids",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
   "native.core.tasks.mustBeAListOfStrings": {
@@ -1253,6 +1273,46 @@
   },
   "native.core.tasks.projectNumbersMustBeAnObject": {
     "message": "project_numbers must be an object",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyDoesNotExist": {
+    "message": "property {id} does not exist",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyHasNoSuchOption": {
+    "message": "{name} has no option {value}",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyNameCannotBeEmpty": {
+    "message": "property name cannot be empty",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyNameIsABuiltInField": {
+    "message": "{name} is already a built-in task field",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyNamesCannotContainCommasQuotesOrColons": {
+    "message": "property names cannot contain commas, quotes or colons",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyOptionIsListedTwice": {
+    "message": "the option {name} is listed twice",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyOptionNameCannotBeEmpty": {
+    "message": "option name cannot be empty",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyOptionsMustBeAList": {
+    "message": "options must be a list of options, each with a name",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propertyTypeCannotChangeWhileTasksHaveValues": {
+    "message": "cannot change a property from {from} to {to} while tasks have values for it",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.propsMustBeAnObject": {
+    "message": "props must be an object of property ids to values",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
   "native.core.tasks.queryIsRequiredAndMustBeAString": {

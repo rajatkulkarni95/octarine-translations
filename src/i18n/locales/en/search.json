@@ -209,6 +209,11 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsRegistry.tsx. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsRegistry.customFields": {
+    "message": "custom fields",
+    "description": "Search synonyms or display labels for src/components/Settings/settingsRegistry.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsRegistry.cycle": {
     "message": "cycle",
     "description": "Search synonyms or display labels for src/components/Settings/settingsRegistry.tsx. Retain useful English search terms alongside translated synonyms.",

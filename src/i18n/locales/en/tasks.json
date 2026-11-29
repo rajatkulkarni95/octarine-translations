@@ -31,6 +31,10 @@
     "message": "created",
     "description": "Complete presentation message. Parameters are literal user or display values; do not translate their contents."
   },
+  "tasks.activity.deletedOption": {
+    "message": "a deleted option",
+    "description": "Task activity timeline: stands in for a select option that no longer exists, e.g. Release set to a deleted option."
+  },
   "tasks.activity.deletedStatus": {
     "message": "a deleted status",
     "description": "Complete presentation message. Parameters are literal user or display values; do not translate their contents."
@@ -57,6 +61,26 @@
   "tasks.activity.projectChanged": {
     "message": "Moved from {from} to {to}",
     "description": "Task activity timeline; from and to are project-name elements."
+  },
+  "tasks.activity.propChanged": {
+    "message": "{name} changed to {value}",
+    "description": "Task activity timeline: a custom property's value changed. name is the property's name, value its new value."
+  },
+  "tasks.activity.propChecked": {
+    "message": "{name} checked",
+    "description": "Task activity timeline: a checkbox property was ticked. name is the property's name."
+  },
+  "tasks.activity.propCleared": {
+    "message": "{name} cleared",
+    "description": "Task activity timeline: a custom property's value was removed. name is the property's name."
+  },
+  "tasks.activity.propSet": {
+    "message": "{name} set to {value}",
+    "description": "Task activity timeline: a custom property got a value. name is the property's name, value its new value (e.g. Release set to v0.60.0)."
+  },
+  "tasks.activity.propUnchecked": {
+    "message": "{name} unchecked",
+    "description": "Task activity timeline: a checkbox property was unticked. name is the property's name."
   },
   "tasks.activity.statusChanged": {
     "message": "Status changed from {from} to {to}",
@@ -326,6 +350,34 @@
     "message": "Could not copy",
     "description": "Clipboard operation failure."
   },
+  "tasks.customProperties.type.checkbox": {
+    "message": "Checkbox",
+    "description": "Custom task property type: checked or not."
+  },
+  "tasks.customProperties.type.date": {
+    "message": "Date",
+    "description": "Custom task property type: a calendar date."
+  },
+  "tasks.customProperties.type.multiSelect": {
+    "message": "Multi-select",
+    "description": "Custom task property type: several options from a list."
+  },
+  "tasks.customProperties.type.number": {
+    "message": "Number",
+    "description": "Custom task property type: a number."
+  },
+  "tasks.customProperties.type.select": {
+    "message": "Select",
+    "description": "Custom task property type: one option from a list."
+  },
+  "tasks.customProperties.type.text": {
+    "message": "Text",
+    "description": "Custom task property type: free text."
+  },
+  "tasks.customProperties.type.url": {
+    "message": "URL",
+    "description": "Custom task property type: a web link."
+  },
   "tasks.cycle.numbered": {
     "message": "Cycle {number}",
     "description": "Tasks presentation. Preserve literal user-supplied names and identifiers in named placeholders."
@@ -397,6 +449,10 @@
   "tasks.display.bucketDraggingHint": {
     "message": "Dragging on the board still changes bucket. Reordering needs manual ordering.",
     "description": "Task display information when the board has bucket lanes and a non-manual sort."
+  },
+  "tasks.display.propertyDraggingHint": {
+    "message": "Dragging on the board still changes {name}. Reordering needs manual ordering.",
+    "description": "Task display information when the board's lanes are a custom property's options and a non-manual sort. name is the property's user-defined name."
   },
   "tasks.display.statusDraggingHint": {
     "message": "Dragging on the board still changes status. Reordering needs manual ordering.",
@@ -1241,8 +1297,16 @@
     "message": "Label name",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
+  "tasks.queryHelp.no": {
+    "message": "Missing, e.g. due, labels, prop:release",
+    "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
+  },
   "tasks.queryHelp.priority": {
     "message": "Urgent, high, medium, low, none",
+    "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
+  },
+  "tasks.queryHelp.prop": {
+    "message": "Property value, e.g. prop:release:v0.60.0",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.space": {
@@ -2854,6 +2918,10 @@
     "message": "Add label",
     "description": "Tasks TaskProperties: aria-label. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskproperties.addProperty": {
+    "message": "Add property",
+    "description": "Task properties panel: button that opens a menu of custom properties to add to this task."
+  },
   "tasks.taskproperties.addResource": {
     "message": "Add resource",
     "description": "Tasks TaskProperties: aria-label. Placeholders are literal display values, not persisted identifiers."
@@ -2881,6 +2949,10 @@
   "tasks.taskproperties.changeProject": {
     "message": "Change project",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskproperties.changeProperty": {
+    "message": "Change {name}",
+    "description": "Task properties panel: accessible name of a custom property's value button. name is the property's name, e.g. Release."
   },
   "tasks.taskproperties.changeSpace": {
     "message": "Change space",
@@ -2910,6 +2982,18 @@
     "message": "Due date",
     "description": "Tasks TaskProperties: aria-label. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskproperties.editProperty": {
+    "message": "Edit {name}",
+    "description": "Task properties panel: accessible name of the button that edits a URL property's link. name is the property's name."
+  },
+  "tasks.taskproperties.empty": {
+    "message": "Empty",
+    "description": "Task properties panel: muted placeholder for a custom property with no value."
+  },
+  "tasks.taskproperties.findProperty": {
+    "message": "Find a property…",
+    "description": "Task properties panel: filter field in the Add property menu."
+  },
   "tasks.taskproperties.inheritedFromParent": {
     "message": "Inherited from parent",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -2925,6 +3009,14 @@
   "tasks.taskproperties.mentionedIn": {
     "message": "Mentioned in",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskproperties.newOption": {
+    "message": "New option",
+    "description": "Task properties panel: last item of a select property's picker; adds an option to the property."
+  },
+  "tasks.taskproperties.newOptionNamed": {
+    "message": "New option “{value}”",
+    "description": "Task properties panel: picker item that adds the typed text as a new option and picks it. value is the typed text."
   },
   "tasks.taskproperties.nextWeek": {
     "message": "Next week",
@@ -2946,6 +3038,10 @@
     "message": "No project",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskproperties.noPropertyValue": {
+    "message": "No {name}",
+    "description": "Task properties panel: first item of a select property's picker, clearing its value. name is the property's name, e.g. Release."
+  },
   "tasks.taskproperties.noSpace": {
     "message": "No space",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -2961,6 +3057,14 @@
   "tasks.taskproperties.notesFilesAndLinksForThisTaskDropFilesHereToAddThem": {
     "message": "Notes, files and links for this task. Drop files here to add them.",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskproperties.openLink": {
+    "message": "Open {url}",
+    "description": "Task properties panel: accessible name of a URL property's link. url is the stored link."
+  },
+  "tasks.taskproperties.options": {
+    "message": "Options",
+    "description": "Task properties panel: accessible name of the option list in a select property's picker."
   },
   "tasks.taskproperties.overdue": {
     "message": "· Overdue",
@@ -2989,6 +3093,14 @@
   "tasks.taskproperties.resources": {
     "message": "Resources",
     "description": "Tasks TaskProperties: title. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskproperties.searchOptions": {
+    "message": "Search options",
+    "description": "Task properties panel: accessible name of the search field in a select property's picker."
+  },
+  "tasks.taskproperties.setProperty": {
+    "message": "Set {name}…",
+    "description": "Task properties panel: placeholder of the search field in a select property's picker. name is the property's name, e.g. Release."
   },
   "tasks.taskproperties.showProperties": {
     "message": "Show properties",
@@ -3041,6 +3153,10 @@
   "tasks.taskproperties.type": {
     "message": "Type",
     "description": "Tasks TaskProperties: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskproperties.typeANameForTheNewOption": {
+    "message": "Type a name for the new option",
+    "description": "Task properties panel: hint shown in a select property's picker after choosing New option with nothing typed."
   },
   "tasks.tasksDashboard.options.later": {
     "message": "Later",
@@ -3124,6 +3240,10 @@
   "tasks.tasksdashboard.changeProjectIcon": {
     "message": "Change project icon",
     "description": "Tasks TasksDashboard: aria-label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdashboard.checked": {
+    "message": "Checked",
+    "description": "Tasks board lane or list group for tasks whose checkbox property is ticked."
   },
   "tasks.tasksdashboard.clearFilters": {
     "message": "Clear filters",
@@ -3238,6 +3358,10 @@
   "tasks.tasksdashboard.noProject": {
     "message": "No project",
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdashboard.noPropertyName": {
+    "message": "No {name}",
+    "description": "Tasks board lane or list group for tasks without a value for a custom property. name is the property's user-defined name, e.g. Release."
   },
   "tasks.tasksdashboard.noType": {
     "message": "No type",
@@ -3369,6 +3493,10 @@
     "message": "Try a different search or filter.",
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.tasksdashboard.unchecked": {
+    "message": "Unchecked",
+    "description": "Tasks board lane or list group for tasks whose checkbox property is not ticked."
+  },
   "tasks.tasksdashboard.undo": {
     "message": "Undo",
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -3379,6 +3507,10 @@
       "other": "Updated {count} tasks"
     },
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdisplaypopover.aToZ": {
+    "message": "A to Z",
+    "description": "Tasks display sort direction for a text property, alphabetical."
   },
   "tasks.tasksdisplaypopover.board": {
     "message": "Board",
@@ -3411,6 +3543,30 @@
   "tasks.tasksdisplaypopover.dueDate": {
     "message": "Due date",
     "description": "Tasks TasksDisplayPopover: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdisplaypopover.fieldCycle": {
+    "message": "Cycle",
+    "description": "Tasks display: toggle chip for showing the task's cycle on cards and rows."
+  },
+  "tasks.tasksdisplaypopover.fieldDue": {
+    "message": "Due",
+    "description": "Tasks display: toggle chip for showing the task's due date on cards and rows."
+  },
+  "tasks.tasksdisplaypopover.fieldId": {
+    "message": "ID",
+    "description": "Tasks display: toggle chip for showing the task identifier (like TAM-12) on cards and rows."
+  },
+  "tasks.tasksdisplaypopover.fieldLabels": {
+    "message": "Labels",
+    "description": "Tasks display: toggle chip for showing the task's labels on cards and rows."
+  },
+  "tasks.tasksdisplaypopover.fieldType": {
+    "message": "Type",
+    "description": "Tasks display: toggle chip for showing the task's type on cards and rows."
+  },
+  "tasks.tasksdisplaypopover.fieldsHint": {
+    "message": "Saved with this view. With ID off, the first text property takes its place.",
+    "description": "Tasks display: footnote under the card and row field chips. ID is the task identifier; a text property is a user-defined field such as Jira key."
   },
   "tasks.tasksdisplaypopover.groupByType": {
     "message": "Type",
@@ -3455,6 +3611,14 @@
   "tasks.tasksdisplaypopover.oldestFirst": {
     "message": "Oldest first",
     "description": "Tasks TasksDisplayPopover: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdisplaypopover.onCards": {
+    "message": "On cards",
+    "description": "Tasks display: heading for the fields a board's cards show."
+  },
+  "tasks.tasksdisplaypopover.onRows": {
+    "message": "On rows",
+    "description": "Tasks display: heading for the fields a list's rows show."
   },
   "tasks.tasksdisplaypopover.ordering": {
     "message": "Ordering",
@@ -3503,6 +3667,10 @@
   "tasks.tasksdisplaypopover.wrapOntoRows": {
     "message": "Wrap onto rows",
     "description": "Tasks TasksDisplayPopover: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdisplaypopover.zToA": {
+    "message": "Z to A",
+    "description": "Tasks display sort direction for a text property, reverse alphabetical."
   },
   "tasks.taskskanban.dropTaskHere": {
     "message": "Drop task here",

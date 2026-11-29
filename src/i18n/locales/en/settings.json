@@ -1307,6 +1307,10 @@
     "message": "Fields",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): title/tooltip."
   },
+  "settings.fields.fieldsYouAddToTasksYourself": {
+    "message": "Fields of your own, like a release or a Jira key, that tasks fill in.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description of the Properties tab."
+  },
   "settings.fields.labels": {
     "message": "Labels",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): label text."
@@ -1314,6 +1318,10 @@
   "settings.fields.lanesYouSortTasksIntoByHandLike": {
     "message": "Lanes you sort tasks into by hand, like Now, Next and Later.",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description text."
+  },
+  "settings.fields.properties": {
+    "message": "Properties",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): tab label for custom task properties."
   },
   "settings.fields.renamingOrDeletingALabelUpdatesEveryTask": {
     "message": "Renaming or deleting a label updates every task that uses it.",
@@ -1338,6 +1346,10 @@
   "settings.fields.theStatusesLabelsTypesAndBucketsYourTasks": {
     "message": "The statuses, labels, types and buckets your tasks use.",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description."
+  },
+  "settings.fields.theStatusesLabelsTypesBucketsAndPropertiesYourTasks": {
+    "message": "The statuses, labels, types, buckets and properties your tasks use.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): page description."
   },
   "settings.fields.types": {
     "message": "Types",
@@ -3358,6 +3370,139 @@
     "message": "Save",
     "description": "Settings tasks.taskLabelsSettings: visible label or message."
   },
+  "settings.tasks.taskPropertiesSettings.addOption": {
+    "message": "Add option",
+    "description": "Settings, task properties: adds an option to a select property."
+  },
+  "settings.tasks.taskPropertiesSettings.addProperty": {
+    "message": "Add property",
+    "description": "Settings, task properties: submit button of the new property row."
+  },
+  "settings.tasks.taskPropertiesSettings.cancel": {
+    "message": "Cancel",
+    "description": "Settings, task properties: cancels creating, renaming or deleting."
+  },
+  "settings.tasks.taskPropertiesSettings.changeType": {
+    "message": "Change type",
+    "description": "Settings, task properties: submenu listing the types a property can change to."
+  },
+  "settings.tasks.taskPropertiesSettings.delete": {
+    "message": "Delete",
+    "description": "Settings, task properties: menu item that deletes a property."
+  },
+  "settings.tasks.taskPropertiesSettings.deleteDescription": {
+    "message": {
+      "one": "{count} task has a value for it. The value stays on the task but is hidden.",
+      "other": "{count} tasks have a value for it. The values stay on the tasks but are hidden."
+    },
+    "description": "Settings, task properties: body of the delete confirmation."
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOption": {
+    "message": "Delete {name}",
+    "description": "Settings, task properties: accessible name of an option's delete button. name is the option's name."
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionConfirm": {
+    "message": "Delete option",
+    "description": "Settings, task properties: confirm button of an option's delete confirmation."
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionDescription": {
+    "message": {
+      "one": "{count} task uses it and will have no value.",
+      "other": "{count} tasks use it and will have no value."
+    },
+    "description": "Settings, task properties: body of an option's delete confirmation."
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionTitle": {
+    "message": "Delete {name}?",
+    "description": "Settings, task properties: title of an option's delete confirmation. name is the option's name."
+  },
+  "settings.tasks.taskPropertiesSettings.deleteProperty": {
+    "message": "Delete property",
+    "description": "Settings, task properties: confirm button of the delete confirmation."
+  },
+  "settings.tasks.taskPropertiesSettings.deleteTitle": {
+    "message": "Delete {name}?",
+    "description": "Settings, task properties: title of the delete confirmation. name is the property's name."
+  },
+  "settings.tasks.taskPropertiesSettings.edit": {
+    "message": "Edit",
+    "description": "Settings, task properties: tooltip of an option's edit button."
+  },
+  "settings.tasks.taskPropertiesSettings.editOption": {
+    "message": "Edit {name}",
+    "description": "Settings, task properties: accessible name of an option's edit button. name is the option's name."
+  },
+  "settings.tasks.taskPropertiesSettings.footnote": {
+    "message": "A property shows on tasks of the types it's added to. Any task can add one from its panel.",
+    "description": "Settings, task properties: note under the list."
+  },
+  "settings.tasks.taskPropertiesSettings.moreFor": {
+    "message": "More for {name}",
+    "description": "Settings, task properties: accessible name of a property's … menu. name is the property's name."
+  },
+  "settings.tasks.taskPropertiesSettings.newProperty": {
+    "message": "New property",
+    "description": "Settings, task properties: button that opens a row to create a property."
+  },
+  "settings.tasks.taskPropertiesSettings.noPropertiesYet": {
+    "message": "No properties yet. Add one for anything your tasks track that the built-in fields don't.",
+    "description": "Settings, task properties: empty state."
+  },
+  "settings.tasks.taskPropertiesSettings.noTasksHaveAValue": {
+    "message": "No tasks have a value for it.",
+    "description": "Settings, task properties: body of the delete confirmation when no task uses the property."
+  },
+  "settings.tasks.taskPropertiesSettings.noTypes": {
+    "message": "No types",
+    "description": "Settings, task properties: shown when a property isn't added to any task type."
+  },
+  "settings.tasks.taskPropertiesSettings.optionColor": {
+    "message": "Change option colour",
+    "description": "Settings, task properties: accessible name of an option's colour button."
+  },
+  "settings.tasks.taskPropertiesSettings.optionName": {
+    "message": "Option name",
+    "description": "Settings, task properties: placeholder of an option's name field."
+  },
+  "settings.tasks.taskPropertiesSettings.options": {
+    "message": "Options",
+    "description": "Settings, task properties: heading over a select property's options."
+  },
+  "settings.tasks.taskPropertiesSettings.propertyName": {
+    "message": "Property name",
+    "description": "Settings, task properties: placeholder of the name field when creating or renaming a property."
+  },
+  "settings.tasks.taskPropertiesSettings.propertyType": {
+    "message": "Property type",
+    "description": "Settings, task properties: accessible name of the type menu when creating a property."
+  },
+  "settings.tasks.taskPropertiesSettings.rename": {
+    "message": "Rename",
+    "description": "Settings, task properties: menu item that renames a property."
+  },
+  "settings.tasks.taskPropertiesSettings.save": {
+    "message": "Save",
+    "description": "Settings, task properties: submit button when renaming a property."
+  },
+  "settings.tasks.taskPropertiesSettings.saving": {
+    "message": "Saving…",
+    "description": "Settings, task properties: submit button while saving."
+  },
+  "settings.tasks.taskPropertiesSettings.showOptions": {
+    "message": "Options for {name}",
+    "description": "Settings, task properties: accessible name of the button that shows or hides a select property's options. name is the property's name."
+  },
+  "settings.tasks.taskPropertiesSettings.taskCount": {
+    "message": {
+      "one": "{count} task",
+      "other": "{count} tasks"
+    },
+    "description": "Settings, task properties: how many tasks have a value for a property or option."
+  },
+  "settings.tasks.taskPropertiesSettings.typesFor": {
+    "message": "Types that show {name}",
+    "description": "Settings, task properties: accessible name of the menu choosing which task types show a property. name is the property's name."
+  },
   "settings.tasks.taskSettingsPage.couldNotLoadTasks": {
     "message": "Could not load tasks: {error}",
     "description": "Settings tasks.taskSettingsPage: visible UI message; named slots retain their inline content."
@@ -3568,6 +3713,10 @@
     "message": "Add labels",
     "description": "Settings UI: tasks / taskTypesSettings. Named placeholders preserve user or inline content; count selects plural form."
   },
+  "settings.tasks.taskTypesSettings.addProperties": {
+    "message": "Add properties",
+    "description": "Settings, task types: prompt of the menu choosing which custom properties a type's tasks show."
+  },
   "settings.tasks.taskTypesSettings.addType": {
     "message": "Add type",
     "description": "Settings tasks.taskTypesSettings: visible label or message."
@@ -3642,6 +3791,10 @@
   "settings.tasks.taskTypesSettings.noTypesYet": {
     "message": "No types yet",
     "description": "Settings tasks.taskTypesSettings: visible label or message."
+  },
+  "settings.tasks.taskTypesSettings.propertiesFor": {
+    "message": "Properties {name} tasks show",
+    "description": "Settings, task types: accessible name of the menu choosing which custom properties a type's tasks show. name is the type's name."
   },
   "settings.tasks.taskTypesSettings.save": {
     "message": "Save",
