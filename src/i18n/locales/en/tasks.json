@@ -1286,7 +1286,7 @@
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.has": {
-    "message": "due, labels, comments, subtasks",
+    "message": "due, labels, comments, a property…",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.is": {
@@ -1298,7 +1298,7 @@
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.no": {
-    "message": "Missing, e.g. due, labels, prop:release",
+    "message": "due, labels, a property…",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.priority": {
@@ -1790,6 +1790,18 @@
   "tasks.taskProjectDialog.rich.firstTaskWillBe": {
     "message": "First task will be {content}",
     "description": "TaskProjectDialog inline presentation sentence. Named slots preserve the existing React elements or literal display values and may be reordered; no HTML in translations."
+  },
+  "tasks.taskPropertyMenu.clearValue": {
+    "message": "Clear value",
+    "description": "Task property menu: removes the custom property's value from the tasks."
+  },
+  "tasks.taskPropertyMenu.properties": {
+    "message": "Properties",
+    "description": "Task right-click menu and bulk selection bar: opens the custom task properties (Release, Estimate…) to set their values."
+  },
+  "tasks.taskPropertyMenu.valuePlaceholder": {
+    "message": "Set {name}, ↵ to save",
+    "description": "Task property menu: placeholder of the field for typing a text, number or link value. name is the property's user-defined name, e.g. Estimate."
   },
   "tasks.taskSubtasks.rich.addSubtask": {
     "message": "{icon} Add subtask",
@@ -3705,20 +3717,20 @@
     "description": "Tasks TasksProLocked: label. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.taskssearch.aBEither": {
-    "message": "a,b either",
-    "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
+    "message": "either",
+    "description": "Tasks search suggestions footer: shown after the , key; separating values with commas matches any of them."
   },
   "tasks.taskssearch.choose": {
-    "message": "↑↓ choose",
-    "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
+    "message": "choose",
+    "description": "Tasks search suggestions footer: shown after the ↑↓ arrow keys, which move between suggestions."
   },
   "tasks.taskssearch.clearSearch": {
     "message": "Clear search",
     "description": "Tasks TasksSearch: aria-label. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.taskssearch.complete": {
-    "message": "⇥ complete",
-    "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
+    "message": "complete",
+    "description": "Tasks search suggestions footer: shown after the Tab key, which completes the chosen suggestion."
   },
   "tasks.taskssearch.excludeMatches": {
     "message": "Exclude matches",
@@ -3728,9 +3740,61 @@
     "message": "Include matches",
     "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskssearch.keyBucket": {
+    "message": "Bucket",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyCompleted": {
+    "message": "Completed",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyCreated": {
+    "message": "Created",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyCycle": {
+    "message": "Cycle",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyDue": {
+    "message": "Due date",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
   "tasks.taskssearch.keyExclude": {
-    "message": "-key: exclude",
-    "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
+    "message": "exclude",
+    "description": "Tasks search suggestions footer: shown after the - key; starting a filter with - excludes its matches."
+  },
+  "tasks.taskssearch.keyHas": {
+    "message": "Has",
+    "description": "Tasks search suggestions: the filter for tasks that have something set (a due date, labels, comments, a property), as in \"task has labels\"."
+  },
+  "tasks.taskssearch.keyIs": {
+    "message": "Is",
+    "description": "Tasks search suggestions: the filter for a task's state (open, closed, overdue, parent, subtask), as in \"task is open\"."
+  },
+  "tasks.taskssearch.keyLabel": {
+    "message": "Label",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyNo": {
+    "message": "Missing",
+    "description": "Tasks search suggestions: the filter for tasks without something set (a due date, labels, a property)."
+  },
+  "tasks.taskssearch.keyPriority": {
+    "message": "Priority",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keySpace": {
+    "message": "Space",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyStatus": {
+    "message": "Status",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyType": {
+    "message": "Type",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
   },
   "tasks.taskssearch.noBucket": {
     "message": "No bucket",
@@ -3748,6 +3812,18 @@
     "message": "not",
     "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskssearch.propertyHintCheckbox": {
+    "message": "yes, no",
+    "description": "Task search suggestions: the values a checkbox custom property filters on."
+  },
+  "tasks.taskssearch.propertyHintDate": {
+    "message": "today, overdue, <7d, none",
+    "description": "Task search suggestions: the values a date custom property filters on. Keep the literal values today, overdue, <7d and none untranslated."
+  },
+  "tasks.taskssearch.propertyHintText": {
+    "message": "Value, or none",
+    "description": "Task search suggestions: a text, number or link custom property filters on a typed value, or none for empty. Keep none untranslated."
+  },
   "tasks.taskssearch.removeSerializetaskfilterfilter": {
     "message": "Remove {serializetaskfilterFilter}",
     "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -3763,6 +3839,18 @@
   "tasks.taskssearch.searchTasks": {
     "message": "Search tasks",
     "description": "Tasks TasksSearch: aria-label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskssearch.sectionDates": {
+    "message": "Dates",
+    "description": "Tasks search suggestions: heading above the date filters (due, created, completed)."
+  },
+  "tasks.taskssearch.sectionMore": {
+    "message": "More",
+    "description": "Tasks search suggestions: heading above the is / has / missing filters."
+  },
+  "tasks.taskssearch.sectionProperties": {
+    "message": "Properties",
+    "description": "Tasks search suggestions: heading above the workspace's custom task properties."
   },
   "tasks.taskstoolbar.allLabels": {
     "message": "All labels",

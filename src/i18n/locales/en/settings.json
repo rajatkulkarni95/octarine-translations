@@ -487,6 +487,22 @@
     "message": "Connection",
     "description": "Settings assistant.cliAccount: visible label or message."
   },
+  "settings.assistant.cliAccount.disable": {
+    "message": "Disable",
+    "description": "Settings assistant.cliAccount: button that stops Octarine from using a locally installed AI CLI account."
+  },
+  "settings.assistant.cliAccount.disabledError": {
+    "message": "{name} is disabled. Enable it in Settings → AI → Accounts to use it.",
+    "description": "Error shown when a request tries to use a CLI account the user has disabled. {name} is the CLI name."
+  },
+  "settings.assistant.cliAccount.disabledNotice": {
+    "message": "{name} is off. Octarine won't look for the {name} CLI or send anything to it until you enable it here.",
+    "description": "Settings assistant.cliAccount: shown while a CLI account is disabled. {name} is the CLI name."
+  },
+  "settings.assistant.cliAccount.enable": {
+    "message": "Enable {name}",
+    "description": "Settings assistant.cliAccount: button that opts in to using a locally installed AI CLI account. {name} is the CLI name (Codex, Claude Code, OpenCode)."
+  },
   "settings.assistant.cliAccount.openLogin": {
     "message": "Open {name} login",
     "description": "Settings assistant.cliAccount: visible UI message; named slots retain their inline content."
