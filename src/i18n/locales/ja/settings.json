@@ -1311,33 +1311,9 @@
     "message": "ラベル",
     "sourceHash": "42852f2898b0a67599c781b6b440e4766bb8fbd7f451b455f569f5a56cdfcb0e"
   },
-  "settings.fields.lanesYouSortTasksIntoByHandLike": {
-    "message": "「Now」「Next」「Later」のように、タスクを手動で振り分けるレーンです。",
-    "sourceHash": "86c77fcee05a1bb10c514e424b026d40d4b1dcd4e65a9b914281d119678926e4"
-  },
-  "settings.fields.renamingOrDeletingALabelUpdatesEveryTask": {
-    "message": "ラベルの名前を変更または削除すると、そのラベルを使用するすべてのタスクが更新されます。",
-    "sourceHash": "49a4a534799df9e47801d74a0e36599435a744875b0cf0b03fae4b651d1947cd"
-  },
   "settings.fields.statuses": {
     "message": "ステータス",
     "sourceHash": "b2948184d9964654fdc98cb859715d3ab42ce97abbd0878c721ee4fbc78adfff"
-  },
-  "settings.fields.taskFields": {
-    "message": "タスクのフィールド",
-    "sourceHash": "9adc5d426f38b60b5b6a27f45ae9f845c9fe543a792c7b2eef370b9fbbdd062c"
-  },
-  "settings.fields.theCategoryDecidesWhetherAStatusCountsAs": {
-    "message": "カテゴリによって、ステータスを未完了、完了、キャンセルのどれとして扱うかが決まります。",
-    "sourceHash": "adf44dcce7a7a75705602258cd56b80bb0096873f2aa65a4a119af294ac8f430"
-  },
-  "settings.fields.theKindOfWorkATaskIsA": {
-    "message": "タスクの作業の種類です。タイプを設定すると、ラベルを追加したり優先度を自動で設定したりできます。",
-    "sourceHash": "41054ac8ca155afaebbf6022ccb1b435815e5586a10a4bb87efcbbf67887751b"
-  },
-  "settings.fields.theStatusesLabelsTypesAndBucketsYourTasks": {
-    "message": "タスクで使用するステータス、ラベル、タイプ、レーンです。",
-    "sourceHash": "274ec80bf9f09677ab1b3c6dfd6f7e6ec5f681fba33f0ae81a17053efa34ea7a"
   },
   "settings.fields.types": {
     "message": "タイプ",

@@ -1311,33 +1311,9 @@
     "message": "Labels",
     "sourceHash": "42852f2898b0a67599c781b6b440e4766bb8fbd7f451b455f569f5a56cdfcb0e"
   },
-  "settings.fields.lanesYouSortTasksIntoByHandLike": {
-    "message": "Spalten, in die du Aufgaben von Hand einordnest, z. B. Jetzt, Als Nächstes und Später.",
-    "sourceHash": "86c77fcee05a1bb10c514e424b026d40d4b1dcd4e65a9b914281d119678926e4"
-  },
-  "settings.fields.renamingOrDeletingALabelUpdatesEveryTask": {
-    "message": "Beim Umbenennen oder Löschen eines Labels werden alle Aufgaben aktualisiert, die es verwenden.",
-    "sourceHash": "49a4a534799df9e47801d74a0e36599435a744875b0cf0b03fae4b651d1947cd"
-  },
   "settings.fields.statuses": {
     "message": "Status",
     "sourceHash": "b2948184d9964654fdc98cb859715d3ab42ce97abbd0878c721ee4fbc78adfff"
-  },
-  "settings.fields.taskFields": {
-    "message": "Aufgabenfelder",
-    "sourceHash": "9adc5d426f38b60b5b6a27f45ae9f845c9fe543a792c7b2eef370b9fbbdd062c"
-  },
-  "settings.fields.theCategoryDecidesWhetherAStatusCountsAs": {
-    "message": "Die Kategorie legt fest, ob ein Status als offen, erledigt oder abgebrochen zählt.",
-    "sourceHash": "adf44dcce7a7a75705602258cd56b80bb0096873f2aa65a4a119af294ac8f430"
-  },
-  "settings.fields.theKindOfWorkATaskIsA": {
-    "message": "Die Art der Arbeit, die eine Aufgabe ist. Ein Typ kann Labels hinzufügen und eine Priorität für dich festlegen.",
-    "sourceHash": "41054ac8ca155afaebbf6022ccb1b435815e5586a10a4bb87efcbbf67887751b"
-  },
-  "settings.fields.theStatusesLabelsTypesAndBucketsYourTasks": {
-    "message": "Die Status, Labels, Typen und Spalten, die deine Aufgaben verwenden.",
-    "sourceHash": "274ec80bf9f09677ab1b3c6dfd6f7e6ec5f681fba33f0ae81a17053efa34ea7a"
   },
   "settings.fields.types": {
     "message": "Typen",

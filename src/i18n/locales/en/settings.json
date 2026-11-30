@@ -1319,49 +1319,75 @@
     "message": "Buckets",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): label text."
   },
+  "settings.fields.bucketsHint": {
+    "message": "Lanes you sort tasks into by hand. Click one to edit it, or drag it to reorder.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Hint above the row of bucket chips."
+  },
+  "settings.fields.category.backlog": {
+    "message": "Not started, and not planned yet.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Under the Backlog status category row: what statuses in this category mean."
+  },
+  "settings.fields.category.cancelled": {
+    "message": "Closed without doing it. Left out of progress.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Under the Cancelled status category row: what statuses in this category mean."
+  },
+  "settings.fields.category.completed": {
+    "message": "Closed as finished. Counts toward progress.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Under the Done status category row: what statuses in this category mean."
+  },
+  "settings.fields.category.review": {
+    "message": "Finished, waiting for a second look.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Under the In review status category row: what statuses in this category mean."
+  },
+  "settings.fields.category.started": {
+    "message": "Someone is working on it.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Under the In progress status category row: what statuses in this category mean."
+  },
+  "settings.fields.category.unstarted": {
+    "message": "Planned, but nobody has started.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Under the To do status category row: what statuses in this category mean."
+  },
   "settings.fields.fields": {
     "message": "Fields",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): title/tooltip."
-  },
-  "settings.fields.fieldsYouAddToTasksYourself": {
-    "message": "Fields of your own, like a release or a Jira key, that tasks fill in.",
-    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description of the Properties tab."
   },
   "settings.fields.labels": {
     "message": "Labels",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): label text."
   },
-  "settings.fields.lanesYouSortTasksIntoByHandLike": {
-    "message": "Lanes you sort tasks into by hand, like Now, Next and Later.",
-    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description text."
+  "settings.fields.labelsHint": {
+    "message": "Click a label to rename or recolour it. Every task using it follows.",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Hint above the row of label chips."
+  },
+  "settings.fields.none": {
+    "message": "None",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Muted text in a type's rule chip (priority, labels or properties) when the rule isn't set."
+  },
+  "settings.fields.optionCount": {
+    "message": {
+      "one": "{count} option",
+      "other": "{count} options"
+    },
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Part of a select property's summary line: how many options it has."
   },
   "settings.fields.properties": {
     "message": "Properties",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): tab label for custom task properties."
   },
-  "settings.fields.renamingOrDeletingALabelUpdatesEveryTask": {
-    "message": "Renaming or deleting a label updates every task that uses it.",
-    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description text."
+  "settings.fields.rename": {
+    "message": "Rename…",
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Menu item on a type row: opens the editor for its name and colour."
+  },
+  "settings.fields.setOnOpenTasks": {
+    "message": {
+      "one": "Set on {count} open task",
+      "other": "Set on {count} open tasks"
+    },
+    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): Part of a property's summary line: how many open tasks have a value for it."
   },
   "settings.fields.statuses": {
     "message": "Statuses",
     "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): label text."
-  },
-  "settings.fields.taskFields": {
-    "message": "Task fields",
-    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): accessible name."
-  },
-  "settings.fields.theCategoryDecidesWhetherAStatusCountsAs": {
-    "message": "The category decides whether a status counts as open, done or cancelled.",
-    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description text."
-  },
-  "settings.fields.theKindOfWorkATaskIsA": {
-    "message": "The kind of work a task is. A type can add labels and set a priority for you.",
-    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description text."
-  },
-  "settings.fields.theStatusesLabelsTypesAndBucketsYourTasks": {
-    "message": "The statuses, labels, types and buckets your tasks use.",
-    "description": "fields (pages/workspace/[uuid]/settings/tasks/fields.tsx): description."
   },
   "settings.fields.theStatusesLabelsTypesBucketsAndPropertiesYourTasks": {
     "message": "The statuses, labels, types, buckets and properties your tasks use.",
