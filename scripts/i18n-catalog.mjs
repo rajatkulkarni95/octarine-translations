@@ -117,7 +117,9 @@ export async function unformattedFiles(root, locale) {
   const stale = [];
   for (const file of await localeFiles(root, locale)) {
     const name = file.pathname.split("/").pop();
-    if ((await readFile(file, "utf8")) !== files[name]) stale.push(`${locale}/${name}`);
+    // Windows checkouts may convert line endings to CRLF; compare content only.
+    const text = (await readFile(file, "utf8")).replace(/\r\n/g, "\n");
+    if (text !== files[name]) stale.push(`${locale}/${name}`);
   }
   return stale;
 }
