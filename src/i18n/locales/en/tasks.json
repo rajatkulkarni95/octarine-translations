@@ -1337,6 +1337,10 @@
     "message": "Space name, or none",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
+  "tasks.queryHelp.start": {
+    "message": "started, today, future, <7d",
+    "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
+  },
   "tasks.queryHelp.status": {
     "message": "Backlog, todo, in progress…",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
@@ -1356,6 +1360,10 @@
   "tasks.quickcreatetask.taskCreated": {
     "message": "Task created",
     "description": "Tasks QuickCreateTask: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.resources.addNoteFileOrLink": {
+    "message": "Add note, file or link",
+    "description": "Tasks resources: last row of a Resources card (task, project or space); opens the picker to add a note, file or link."
   },
   "tasks.resources.addResource": {
     "message": "Add resource",
@@ -1701,6 +1709,14 @@
   "tasks.spacesettings.spaceName": {
     "message": "Space name",
     "description": "Tasks SpaceSettings: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.start.starts": {
+    "message": "Starts {date}",
+    "description": "Task card: a start date still ahead, e.g. \"Starts Tomorrow\" or \"Starts 16 Nov\". {date} is a short relative or calendar date."
+  },
+  "tasks.start.tooltip": {
+    "message": "Starts {date}",
+    "description": "Task card: tooltip on an upcoming start date. {date} is a medium-length calendar date."
   },
   "tasks.status.backlog": {
     "message": "Backlog",
@@ -3010,6 +3026,10 @@
     "message": "Cycle",
     "description": "Tasks TaskProperties: label. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskproperties.dates": {
+    "message": "Dates",
+    "description": "Tasks TaskProperties: label of the sidebar row holding a task's start and due dates, shown as start → due."
+  },
   "tasks.taskproperties.dropToAddToResources": {
     "message": "Drop to add to resources",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -3082,6 +3102,10 @@
     "message": "No space",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskproperties.noStartDate": {
+    "message": "No start date",
+    "description": "Task panel: start date button text when the task has no start date."
+  },
   "tasks.taskproperties.noType": {
     "message": "No type",
     "description": "Tasks TaskProperties: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -3146,6 +3170,10 @@
     "message": "Space",
     "description": "Tasks TaskProperties: label. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskproperties.startDate": {
+    "message": "Start date",
+    "description": "Task panel: label and accessible name for the date work on the task is planned to begin."
+  },
   "tasks.taskproperties.status": {
     "message": "Status",
     "description": "Tasks TaskProperties: label. Placeholders are literal display values, not persisted identifiers."
@@ -3177,6 +3205,10 @@
   "tasks.taskproperties.taskType": {
     "message": "Task type",
     "description": "Tasks TaskProperties: aria-label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskproperties.thisTask": {
+    "message": "this task",
+    "description": "Tasks TaskProperties: stands in for the link to the open task inside a quoted line under Mentioned in, e.g. 'Moved the retry cap into this task'. Lowercase, mid-sentence."
   },
   "tasks.taskproperties.today": {
     "message": "Today",
@@ -3596,6 +3628,10 @@
     "message": "Labels",
     "description": "Tasks display: toggle chip for showing the task's labels on cards and rows."
   },
+  "tasks.tasksdisplaypopover.fieldStart": {
+    "message": "Start",
+    "description": "Tasks display: toggle chip for showing the task's start date on cards and rows."
+  },
   "tasks.tasksdisplaypopover.fieldType": {
     "message": "Type",
     "description": "Tasks display: toggle chip for showing the task's type on cards and rows."
@@ -3687,6 +3723,10 @@
   "tasks.tasksdisplaypopover.sortByType": {
     "message": "Type",
     "description": "Task display sorting option for task types; stored value stays type."
+  },
+  "tasks.tasksdisplaypopover.startDate": {
+    "message": "Start date",
+    "description": "Tasks TasksDisplayPopover: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.tasksdisplaypopover.status": {
     "message": "Status",
@@ -3810,6 +3850,10 @@
   },
   "tasks.taskssearch.keySpace": {
     "message": "Space",
+    "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
+  },
+  "tasks.taskssearch.keyStart": {
+    "message": "Start date",
     "description": "Tasks search suggestions: the name of a filter field, shown in the list of filters to add."
   },
   "tasks.taskssearch.keyStatus": {

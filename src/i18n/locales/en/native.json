@@ -1075,6 +1075,10 @@
     "message": "document does not exist",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
+  "native.core.tasks.dueDateMustNotBeBeforeTheStartDate": {
+    "message": "due date must not be before the start date",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
   "native.core.tasks.dueMustBeAnISODateStringOrNull": {
     "message": "due must be an ISO date string or null",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
