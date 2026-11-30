@@ -1017,6 +1017,22 @@
     "message": "Danger zone",
     "description": "Tasks ProjectSettings: title. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.projectsettings.defaultPriority": {
+    "message": "Default priority",
+    "description": "Tasks ProjectSettings: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.projectsettings.defaultPriorityDescription": {
+    "message": "New tasks in this project start with it, unless they're given one.",
+    "description": "Tasks ProjectSettings: description. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.projectsettings.defaultStatus": {
+    "message": "Default status",
+    "description": "Tasks ProjectSettings: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.projectsettings.defaultStatusDescription": {
+    "message": "New tasks in this project start in it, unless where they're created sets one, like a board column.",
+    "description": "Tasks ProjectSettings: description. Placeholders are literal display values, not persisted identifiers."
+  },
   "tasks.projectsettings.defaultTemplate": {
     "message": "Default template",
     "description": "Tasks ProjectSettings: label. Placeholders are literal display values, not persisted identifiers."
@@ -1100,6 +1116,10 @@
     "message": "None",
     "description": "Tasks ProjectSettings: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.projectsettings.priorityForNewTasks": {
+    "message": "Priority for new tasks",
+    "description": "Tasks ProjectSettings: accessible name of the default priority picker. Placeholders are literal display values, not persisted identifiers."
+  },
   "tasks.projectsettings.projectKey": {
     "message": "Project key",
     "description": "Tasks ProjectSettings: label. Placeholders are literal display values, not persisted identifiers."
@@ -1127,6 +1147,10 @@
   "tasks.projectsettings.space": {
     "message": "Space",
     "description": "Tasks ProjectSettings: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.projectsettings.statusForNewTasks": {
+    "message": "Status for new tasks",
+    "description": "Tasks ProjectSettings: accessible name of the default status picker. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.projectsettings.statuses": {
     "message": "Statuses",
