@@ -1,0 +1,15 @@
+{
+  "merge.destination": {
+    "message": "Scalono z {title}. Oryginalne notatki zostały zachowane.",
+    "sourceHash": "6fad84fe67fefd913dd873b9a3cd99d15a448efd90061764540294cd39c80b6c"
+  },
+  "merge.trashed": {
+    "message": {
+      "few": "{count} scalone notatki przeniesione do Kosza",
+      "many": "{count} scalonych notatek przeniesionych do Kosza",
+      "one": "{count} scalona notatka przeniesiona do Kosza",
+      "other": "{count} scalonej notatki przeniesionej do Kosza"
+    },
+    "sourceHash": "ac1843b19d4b4635e59f80bf470d966ae6ed0c15ebd310e6d4d57e68bcacc234"
+  }
+}
