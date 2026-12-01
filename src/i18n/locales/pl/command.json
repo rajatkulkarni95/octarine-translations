@@ -12,7 +12,7 @@
     "sourceHash": "8d510aae39468b124e8c2ea8c8e9d7153fa87fac38e7b87d7f21656d609ed0bb"
   },
   "command.section.askOctarine": {
-    "message": "Zapytaj Octarine",
+    "message": "Ask Octarine",
     "sourceHash": "b4d9956d29086476f7d2b6bff24342388c77f19b391ccda7ee46003484db29ea"
   },
   "command.section.create": {

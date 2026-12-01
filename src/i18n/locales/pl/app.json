@@ -1045,7 +1045,7 @@
     "sourceHash": "92c52880d564507cb1c70c0a014ed89da482d80fa465dcc64a5ef6d902866e04"
   },
   "app.askOctarine.promptBox.askOctarine": {
-    "message": "Zapytaj Octarine...",
+    "message": "Ask Octarine...",
     "sourceHash": "b1f013a2c2b913e2fb1597b2d91fc7628e7d39cf6776fb4efc7edfa1754c72bb"
   },
   "app.askOctarine.promptBox.attachImages": {
@@ -2733,11 +2733,11 @@
     "sourceHash": "7e510fe13076ac20fbc2ab3aa5adbb8df34c1531bc76eb7dfb0aeb89247d2011"
   },
   "app.common.buttons.askAssistant.askOctarine": {
-    "message": "Zapytaj Octarine {value}",
+    "message": "Ask Octarine {value}",
     "sourceHash": "05e296d75571069303514b5e9aeafac9cbc1e5650ee7bfcb637493239ffc2ac0"
   },
   "app.common.buttons.askAssistant.askOctarineNeedsAttention": {
-    "message": "Zapytaj Octarine — wymaga uwagi",
+    "message": "Ask Octarine — wymaga uwagi",
     "sourceHash": "d14970416d65fb37b14b46ccfa31717c164a561ae63a2fdaab9aa9aed1be40cf"
   },
   "app.common.buttons.metaSidebar.hide": {
