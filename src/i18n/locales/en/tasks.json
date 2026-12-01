@@ -2210,6 +2210,10 @@
     "message": "No project",
     "description": "Tasks TaskContextMenu: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskcontextmenu.noSpace": {
+    "message": "No space",
+    "description": "Tasks TaskContextMenu: option that removes a projectless task from its space."
+  },
   "tasks.taskcontextmenu.noType": {
     "message": "No type",
     "description": "Tasks TaskContextMenu: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -2256,6 +2260,10 @@
   "tasks.taskcontextmenu.searchTasks": {
     "message": "Search tasks...",
     "description": "TaskContextMenu (components/Tasks/TaskContextMenu.tsx): input placeholder."
+  },
+  "tasks.taskcontextmenu.space": {
+    "message": "Space",
+    "description": "Tasks TaskContextMenu: submenu label for moving a task that has no project into a space."
   },
   "tasks.taskcontextmenu.status": {
     "message": "Status",
