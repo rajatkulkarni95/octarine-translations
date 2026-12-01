@@ -1,0 +1,219 @@
+{
+  "locale": "pl",
+  "language": "Polish",
+  "status": "pilot",
+  "reviewedBy": null,
+  "reviewers": [],
+  "style": [
+    "Address the user formally but neutrally, as Polish system software does: prefer impersonal or infinitive phrasing over “Pan/Pani”, and never use the informal “ty”.",
+    "Buttons and menu items use the imperative in sentence case, as Polish macOS and Windows do, without a final full stop (e.g. “Utwórz notatkę”, “Otwórz ustawienia”).",
+    "Polish declines nouns, but a placeholder's value can't be declined. Phrase sentences so a placeholder stays in the nominative (e.g. “Usunięto notatkę: {title}” or “Notatka {title} została usunięta”).",
+    "Counts need the plural forms one, few, many and other; use the correct form for each (1 notatka, 2 notatki, 5 notatek, 1,5 notatki).",
+    "Use „ ” quotation marks.",
+    "Keep placeholders such as {count} or {title} exactly as written, and reorder them freely to fit the target language's word order.",
+    "Keep keyboard symbols and key names (⌘ ⌥ ⇧ ⌃ ↵ Esc Tab Enter Space) and shortcut letters unchanged.",
+    "Keep the source's ellipsis “…” and the middle dot “·” as they are.",
+    "Translate meaning, not words; prefer the wording established apps on this platform use (Finder, Notes, Obsidian, Notion, Linear)."
+  ],
+  "keep": [
+    "Octarine",
+    "Octarine Pro",
+    "Ask Octarine",
+    "Pro",
+    "Markdown",
+    "Git",
+    "GitHub",
+    "Linear",
+    "Notion",
+    "Ollama",
+    "OpenAI",
+    "Claude",
+    "macOS",
+    "Windows",
+    "Linux",
+    "PDF",
+    "CSV",
+    "URL",
+    "API",
+    "AI",
+    "MCP",
+    "ID",
+    "Wikilink"
+  ],
+  "terms": [
+    {
+      "source": "note",
+      "target": "notatka"
+    },
+    {
+      "source": "daily note",
+      "target": "notatka dzienna"
+    },
+    {
+      "source": "weekly note",
+      "target": "notatka tygodniowa"
+    },
+    {
+      "source": "workspace",
+      "target": "przestrzeń robocza"
+    },
+    {
+      "source": "folder",
+      "target": "folder"
+    },
+    {
+      "source": "template",
+      "target": "szablon"
+    },
+    {
+      "source": "property",
+      "target": "właściwość"
+    },
+    {
+      "source": "note type",
+      "target": "typ notatki"
+    },
+    {
+      "source": "tag",
+      "target": "tag",
+      "note": "Note tags (#tag)."
+    },
+    {
+      "source": "label",
+      "target": "etykieta",
+      "note": "Task labels; “tag” is taken by note tags, so labels are “etykieta”."
+    },
+    {
+      "source": "backlink",
+      "target": "link zwrotny"
+    },
+    {
+      "source": "view",
+      "target": "widok"
+    },
+    {
+      "source": "filter",
+      "target": "filtr"
+    },
+    {
+      "source": "task",
+      "target": "zadanie"
+    },
+    {
+      "source": "subtask",
+      "target": "podzadanie"
+    },
+    {
+      "source": "project",
+      "target": "projekt"
+    },
+    {
+      "source": "space",
+      "target": "obszar",
+      "note": "Tasks spaces: ongoing areas you keep up rather than finish."
+    },
+    {
+      "source": "status",
+      "target": "status"
+    },
+    {
+      "source": "priority",
+      "target": "priorytet"
+    },
+    {
+      "source": "bucket",
+      "target": "kolumna",
+      "note": "Lanes like Now, Next, Later."
+    },
+    {
+      "source": "cycle",
+      "target": "cykl"
+    },
+    {
+      "source": "due date",
+      "target": "termin"
+    },
+    {
+      "source": "Inbox",
+      "target": "Skrzynka odbiorcza"
+    },
+    {
+      "source": "capture",
+      "target": "wpis",
+      "note": "An item captured into the Inbox (noun); as a verb, zapisać."
+    },
+    {
+      "source": "Quick Capture",
+      "target": "Szybki wpis"
+    },
+    {
+      "source": "snooze",
+      "target": "odłóż"
+    },
+    {
+      "source": "Someday",
+      "target": "Kiedyś"
+    },
+    {
+      "source": "Active",
+      "target": "Do decyzji",
+      "note": "Inbox bucket and tray section for captures still to decide on."
+    },
+    {
+      "source": "File (Inbox action)",
+      "target": "Przenieś",
+      "note": "Move a capture into a note or folder; distinct from Archive."
+    },
+    {
+      "source": "Archive",
+      "target": "Archiwizuj"
+    },
+    {
+      "source": "Daily Desk",
+      "target": "Pulpit dnia",
+      "note": "Feature name: the daily page with today's note and tasks."
+    },
+    {
+      "source": "Writing Assistant",
+      "target": "Asystent pisania"
+    },
+    {
+      "source": "skill",
+      "target": "umiejętność"
+    },
+    {
+      "source": "Trash",
+      "target": "Kosz"
+    },
+    {
+      "source": "Settings",
+      "target": "Ustawienia"
+    },
+    {
+      "source": "license",
+      "target": "licencja"
+    },
+    {
+      "source": "seat",
+      "target": "stanowisko",
+      "note": "A paid licence seat for one person."
+    },
+    {
+      "source": "split pane",
+      "target": "widok podzielony"
+    },
+    {
+      "source": "tab",
+      "target": "karta",
+      "note": "An editor tab, as browsers call it in Polish."
+    },
+    {
+      "source": "sidebar",
+      "target": "pasek boczny"
+    },
+    {
+      "source": "command bar",
+      "target": "pasek poleceń"
+    }
+  ]
+}

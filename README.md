@@ -16,6 +16,7 @@ Claude drafts each language from the English source, and the people who use Octa
 | German | `de` | Pilot | Wanted |
 | Italian | `it` | Pilot | Wanted |
 | Japanese | `ja` | Pilot | Wanted |
+| Polish | `pl` | Pilot | Wanted |
 | Portuguese (Brazil) | `pt-BR` | Pilot | Wanted |
 | Spanish | `es` | Pilot | Wanted |
 | Turkish | `tr` | Pilot | Wanted |
