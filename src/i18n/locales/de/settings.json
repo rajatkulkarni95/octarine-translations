@@ -487,6 +487,22 @@
     "message": "Verbindung",
     "sourceHash": "1a7cacafb0da4c44fabb3f3c23a7e482ea761a9a8e967573d70661fea2a03fb2"
   },
+  "settings.assistant.cliAccount.disable": {
+    "message": "Deaktivieren",
+    "sourceHash": "a98b46d0ed83f03683be8048ebc7ce09fbfe2d07eca8b5b3e94cf967874fc7d1"
+  },
+  "settings.assistant.cliAccount.disabledError": {
+    "message": "{name} ist deaktiviert. Aktiviere es unter Einstellungen → AI → Konten, um es zu verwenden.",
+    "sourceHash": "b7db19f87294fe276122fceedfc682196da4d904aa0f674bc2fe02578b542197"
+  },
+  "settings.assistant.cliAccount.disabledNotice": {
+    "message": "{name} ist ausgeschaltet. Octarine sucht die {name}-CLI nicht und sendet nichts an sie, bis du sie hier aktivierst.",
+    "sourceHash": "be1c7c83f0b3e64e2ba0be8c7b0936a8ab08d5a39b1a51fc058658e57709ffa1"
+  },
+  "settings.assistant.cliAccount.enable": {
+    "message": "{name} aktivieren",
+    "sourceHash": "ed910a0761b4f62d51e73806a60f3ea4d03df8980a6fb0d23f294f5019a83d87"
+  },
   "settings.assistant.cliAccount.openLogin": {
     "message": "{name}-Anmeldung öffnen",
     "sourceHash": "13ce8ab16e38c9236e8fed540e814c4b35f18850cb2d704b85692971e41e11f0"
@@ -1303,6 +1319,34 @@
     "message": "Spalten",
     "sourceHash": "0800f0793b72fd2e23df27f157e5f4ebb1380e2c063bc8479f26c5a91826e461"
   },
+  "settings.fields.bucketsHint": {
+    "message": "Spalten, in die du Aufgaben von Hand einordnest. Klicke eine an, um sie zu bearbeiten, oder ziehe sie, um die Reihenfolge zu ändern.",
+    "sourceHash": "5ad123026122834ae959beeaa043e8c95d953a200389b1703e573dcd8567a2b6"
+  },
+  "settings.fields.category.backlog": {
+    "message": "Noch nicht begonnen und noch nicht geplant.",
+    "sourceHash": "63b0746477ca2e2affe79d98d11e225e10a1c41692492ff013ca2209eba09737"
+  },
+  "settings.fields.category.cancelled": {
+    "message": "Ohne Umsetzung geschlossen. Fließt nicht in den Fortschritt ein.",
+    "sourceHash": "660d6acb97b05ee3a8a9a7f71d815543a7dfaa94f4f5f8eec666615054b3ada6"
+  },
+  "settings.fields.category.completed": {
+    "message": "Als erledigt geschlossen. Zählt zum Fortschritt.",
+    "sourceHash": "dd2f9c083800853ab1467ac1f0875e51ab5660c0441e9f6d51e837ec362de729"
+  },
+  "settings.fields.category.review": {
+    "message": "Fertig, wartet auf einen zweiten Blick.",
+    "sourceHash": "a173fa3b351d2b55b33a97f2c0e8a18abc4cecc8e03efec160d98ad951287bca"
+  },
+  "settings.fields.category.started": {
+    "message": "Jemand arbeitet daran.",
+    "sourceHash": "b3fb843c92ec1558b9fcc8d13e6627f1e1be6a32466a61deb58d64973c758dba"
+  },
+  "settings.fields.category.unstarted": {
+    "message": "Geplant, aber noch niemand hat begonnen.",
+    "sourceHash": "e17e0057b0c358a504f1ae40d5ccb3547c4d39fe388d9f014fa4744f742d892c"
+  },
   "settings.fields.fields": {
     "message": "Felder",
     "sourceHash": "d9060a049d9acb353e9fc28f91e1112bb58cdc5fa0d71a04b24ee2a6b62d1f88"
@@ -1311,9 +1355,43 @@
     "message": "Labels",
     "sourceHash": "42852f2898b0a67599c781b6b440e4766bb8fbd7f451b455f569f5a56cdfcb0e"
   },
+  "settings.fields.labelsHint": {
+    "message": "Klicke ein Label an, um es umzubenennen oder seine Farbe zu ändern. Alle Aufgaben, die es verwenden, werden angepasst.",
+    "sourceHash": "782cbec26ed7b2de515a637b1cd2b2b0e2c0b9e27204fc3eb7c72a7d1f339007"
+  },
+  "settings.fields.none": {
+    "message": "Keine",
+    "sourceHash": "4ef311d25abb547813d952dfcad4d9dca6363196135cf9693582feb3d45a2f41"
+  },
+  "settings.fields.optionCount": {
+    "message": {
+      "one": "{count} Option",
+      "other": "{count} Optionen"
+    },
+    "sourceHash": "344e9dd8f5f56c0585b51ef44b6fc924e03a15d46c6b615be6185183275541a6"
+  },
+  "settings.fields.properties": {
+    "message": "Eigenschaften",
+    "sourceHash": "457bdfeedd2967e8321f3daf602fc853fa949304f79e07525c9a2aea4c73dbf2"
+  },
+  "settings.fields.rename": {
+    "message": "Umbenennen…",
+    "sourceHash": "877a22381f7756596541d71c2ef5803b0213ed53480d9eb36d54b257dcff7b30"
+  },
+  "settings.fields.setOnOpenTasks": {
+    "message": {
+      "one": "Bei {count} offener Aufgabe gesetzt",
+      "other": "Bei {count} offenen Aufgaben gesetzt"
+    },
+    "sourceHash": "583b12196621b55e7c85297a4f591bb1e1706f9e917585a0787a544222855815"
+  },
   "settings.fields.statuses": {
     "message": "Status",
     "sourceHash": "b2948184d9964654fdc98cb859715d3ab42ce97abbd0878c721ee4fbc78adfff"
+  },
+  "settings.fields.theStatusesLabelsTypesBucketsAndPropertiesYourTasks": {
+    "message": "Die Status, Labels, Typen, Spalten und Eigenschaften, die deine Aufgaben verwenden.",
+    "sourceHash": "b20d18ba21c1fae3acd470ec49a2ef71b4d1a1f267e618ece77438838a3be065"
   },
   "settings.fields.types": {
     "message": "Typen",
@@ -3329,6 +3407,139 @@
     "message": "Speichern",
     "sourceHash": "f3807eba6c85eddee750cc568188d191b94cb0e223cc5f4a0944e189535998cc"
   },
+  "settings.tasks.taskPropertiesSettings.addOption": {
+    "message": "Option hinzufügen",
+    "sourceHash": "7da0c74c9723dcfdf93a18a72b830e5a3e1482cb9cd78a98f86136bdfea98067"
+  },
+  "settings.tasks.taskPropertiesSettings.addProperty": {
+    "message": "Eigenschaft hinzufügen",
+    "sourceHash": "bfc07f086f10c142bc2426a7cf3e252d4d572217666001b38413eb9a4299d8aa"
+  },
+  "settings.tasks.taskPropertiesSettings.cancel": {
+    "message": "Abbrechen",
+    "sourceHash": "df55fde7d3e5b1485029ee1476a654a8699221f53155674c84a306c485627b52"
+  },
+  "settings.tasks.taskPropertiesSettings.changeType": {
+    "message": "Typ ändern",
+    "sourceHash": "57a4ad287b8284b469b951cd2790b53bd525d7961142d839836e8a59f85d9004"
+  },
+  "settings.tasks.taskPropertiesSettings.delete": {
+    "message": "Löschen",
+    "sourceHash": "fc1f18a1f7f33a498924ad61a1494bb3e91fba60c750b8c3f01502fc1cb139a7"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteDescription": {
+    "message": {
+      "one": "{count} Aufgabe hat einen Wert dafür. Der Wert bleibt an der Aufgabe erhalten, ist aber ausgeblendet.",
+      "other": "{count} Aufgaben haben einen Wert dafür. Die Werte bleiben an den Aufgaben erhalten, sind aber ausgeblendet."
+    },
+    "sourceHash": "ea961246fcd6d560d64816411a7876fe8e5d80484bf5b7cbd341ff4cf472ebc3"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOption": {
+    "message": "{name} löschen",
+    "sourceHash": "f639275b252e98a8f1c027f5787796b5290c2aecd104408d49265ebd9bf3f242"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionConfirm": {
+    "message": "Option löschen",
+    "sourceHash": "72b74164115bb5cd7c4751e6e0856d5f2ad57a6ab2015ec231c02c7be1437494"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionDescription": {
+    "message": {
+      "one": "{count} Aufgabe verwendet sie und hat dann keinen Wert.",
+      "other": "{count} Aufgaben verwenden sie und haben dann keinen Wert."
+    },
+    "sourceHash": "1b9c39947e571b0f48b05af661d81acffbc0e9a1e4d159cc5c8b8498d205759c"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionTitle": {
+    "message": "{name} löschen?",
+    "sourceHash": "695a63d548dfd229392eb12a5cc95c6f7e1f1a28c2aea88c00be6e3f78aa5a59"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteProperty": {
+    "message": "Eigenschaft löschen",
+    "sourceHash": "74cc0d68ee15cedc4ad5aae8addab0f2201a0366385ccad8d0cfd74d7947dfde"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteTitle": {
+    "message": "{name} löschen?",
+    "sourceHash": "ee88b7c0f9eb634b92ca2522b37436970b226e67d16d339ef4ac3e5e6061c6be"
+  },
+  "settings.tasks.taskPropertiesSettings.edit": {
+    "message": "Bearbeiten",
+    "sourceHash": "d3b5fb60ac5af51c77a0c2aa1942d7aa7668337f568abd33f54e4c5e59adbb23"
+  },
+  "settings.tasks.taskPropertiesSettings.editOption": {
+    "message": "{name} bearbeiten",
+    "sourceHash": "a635be2ce9dbc73530d7ceaeaaff23f43b10acddb51915e7d5a393d75dfbe776"
+  },
+  "settings.tasks.taskPropertiesSettings.footnote": {
+    "message": "Eine Eigenschaft wird bei Aufgaben der Typen angezeigt, denen sie hinzugefügt wurde. Jede Aufgabe kann im Panel eine hinzufügen.",
+    "sourceHash": "b8723ef1b09c87ece89bd1e1fd3bdc6b34d2233c507ea2b7ce7b5eb082d22850"
+  },
+  "settings.tasks.taskPropertiesSettings.moreFor": {
+    "message": "Weitere Optionen für {name}",
+    "sourceHash": "c7ef915ab17c66814affe85ae35d553859dc6d1b55af8955248ca1d67351ba22"
+  },
+  "settings.tasks.taskPropertiesSettings.newProperty": {
+    "message": "Neue Eigenschaft",
+    "sourceHash": "721f1d2b8d4cadc4000c82023febc7e2b7b600399a84b9861306fd1822f24a42"
+  },
+  "settings.tasks.taskPropertiesSettings.noPropertiesYet": {
+    "message": "Noch keine Eigenschaften. Füge eine für alles hinzu, was deine Aufgaben nachverfolgen und die integrierten Felder nicht abdecken.",
+    "sourceHash": "81b632a84902dbd3b8ba83b7e7a4254bcf068b27be52a8b6eb2a8675fe7d5911"
+  },
+  "settings.tasks.taskPropertiesSettings.noTasksHaveAValue": {
+    "message": "Keine Aufgabe hat dafür einen Wert.",
+    "sourceHash": "9b8f743ea3e1880affd6469a337b4f8d493bac415a5b89bed512881721cc5ea7"
+  },
+  "settings.tasks.taskPropertiesSettings.noTypes": {
+    "message": "Keine Typen",
+    "sourceHash": "ae31d719e9230e533f4eda68859fb90f9c752716a0a19497a323766e90b1e91b"
+  },
+  "settings.tasks.taskPropertiesSettings.optionColor": {
+    "message": "Farbe der Option ändern",
+    "sourceHash": "c4d1c6ba79e3853a25482905b4c178b738c4fb0578118247255462a957a5d703"
+  },
+  "settings.tasks.taskPropertiesSettings.optionName": {
+    "message": "Name der Option",
+    "sourceHash": "7fface4998dc9314758c965da31cbace7d8bbf9a925ff2d3d596302133f7a01d"
+  },
+  "settings.tasks.taskPropertiesSettings.options": {
+    "message": "Optionen",
+    "sourceHash": "a4a38961e8d5db227624861772d88ee9e589a62146a60c76b026134708611765"
+  },
+  "settings.tasks.taskPropertiesSettings.propertyName": {
+    "message": "Name der Eigenschaft",
+    "sourceHash": "710e5c92af823ec03f8deb6b0fbaf1844fccb80f768048b8b60730caea5aa3f8"
+  },
+  "settings.tasks.taskPropertiesSettings.propertyType": {
+    "message": "Typ der Eigenschaft",
+    "sourceHash": "1a3e6e5f1c95b2a22be02d8928b320f6d5da8b1847e53723c2cf2dd79e7bdfad"
+  },
+  "settings.tasks.taskPropertiesSettings.rename": {
+    "message": "Umbenennen",
+    "sourceHash": "3c19cf0be3b3995e424db4534234a88632a455a7382fd0101de2035b4812eb45"
+  },
+  "settings.tasks.taskPropertiesSettings.save": {
+    "message": "Speichern",
+    "sourceHash": "2211ce5bba5f09fa65ff2a95044acdfe42c335b5129bd4ccd8a481bb1ba1f68c"
+  },
+  "settings.tasks.taskPropertiesSettings.saving": {
+    "message": "Wird gespeichert…",
+    "sourceHash": "daa83ae5933985c3f0e3c54b353d4b3ae56cae01dbd7c41e84ab913de8af2317"
+  },
+  "settings.tasks.taskPropertiesSettings.showOptions": {
+    "message": "Optionen für {name}",
+    "sourceHash": "136f68e7794c069cde9d3cfdac9a9456d9786bf1d0c5b0cc73c4653558618f78"
+  },
+  "settings.tasks.taskPropertiesSettings.taskCount": {
+    "message": {
+      "one": "{count} Aufgabe",
+      "other": "{count} Aufgaben"
+    },
+    "sourceHash": "6cf186b00c73f999df17fcf603e7e6d45409b83fe2e8e9b1a687f6cfcd2c6ebc"
+  },
+  "settings.tasks.taskPropertiesSettings.typesFor": {
+    "message": "Typen, die {name} anzeigen",
+    "sourceHash": "561d33cd9fdce5ec7c59649dfa187fd0ce98239d2f9a2fac379e8551f54af3c6"
+  },
   "settings.tasks.taskSettingsPage.couldNotLoadTasks": {
     "message": "Aufgaben konnten nicht geladen werden: {error}",
     "sourceHash": "35103389dcfad0c7b3b107d9eb55e0b847c23439cdaae5c462eeba4b65925158"
@@ -3539,6 +3750,10 @@
     "message": "Labels hinzufügen",
     "sourceHash": "e90d827f355e528be67329db43ea903670e4838e730df68b25c89cce086dfd31"
   },
+  "settings.tasks.taskTypesSettings.addProperties": {
+    "message": "Eigenschaften hinzufügen",
+    "sourceHash": "60b70eafdc7b39a30974c5359b485bdec98cdd9149e06e4520f4ee5fd63fc254"
+  },
   "settings.tasks.taskTypesSettings.addType": {
     "message": "Typ hinzufügen",
     "sourceHash": "909c0da6342b8088b765f053794f2c1f11fc396a47a7716bf76cdc9878be3a8e"
@@ -3613,6 +3828,10 @@
   "settings.tasks.taskTypesSettings.noTypesYet": {
     "message": "Noch keine Typen",
     "sourceHash": "55cc8185fa5999d30a418a8171d780ac39f58d6a1bc1576f14b2442c329207ed"
+  },
+  "settings.tasks.taskTypesSettings.propertiesFor": {
+    "message": "Eigenschaften, die Aufgaben von {name} anzeigen",
+    "sourceHash": "8939bafb153122ef7c91d868799faa6f3b9f04b83259fefbe0b6d8ca6cc803d4"
   },
   "settings.tasks.taskTypesSettings.save": {
     "message": "Speichern",

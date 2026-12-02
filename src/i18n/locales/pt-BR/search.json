@@ -167,6 +167,10 @@
     "message": "personalizado, personalizar, próprio, sob medida",
     "sourceHash": "e273dcc92648b78e3bf825cf9d02dd1e4cc830e57f30ac13b60ddec5c6d3c22b"
   },
+  "search.components.Settings.settingsRegistry.customFields": {
+    "message": "campos personalizados, propriedades, campos extras, atributos",
+    "sourceHash": "dca241a0e69343598df4e60996146dfb0ab5d0548cb5c433ebd3c466718750bd"
+  },
   "search.components.Settings.settingsRegistry.cycle": {
     "message": "ciclo, sprint, período, ritmo",
     "sourceHash": "3673532d58b9b3f50f082c4b2791f001e5041b5eee2cdd94a2c370398e16d4fb"

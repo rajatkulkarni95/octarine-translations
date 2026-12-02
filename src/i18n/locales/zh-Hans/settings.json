@@ -487,6 +487,22 @@
     "message": "连接",
     "sourceHash": "1a7cacafb0da4c44fabb3f3c23a7e482ea761a9a8e967573d70661fea2a03fb2"
   },
+  "settings.assistant.cliAccount.disable": {
+    "message": "停用",
+    "sourceHash": "a98b46d0ed83f03683be8048ebc7ce09fbfe2d07eca8b5b3e94cf967874fc7d1"
+  },
+  "settings.assistant.cliAccount.disabledError": {
+    "message": "{name} 已停用。请在 设置 → AI → 账户 中启用后再使用。",
+    "sourceHash": "b7db19f87294fe276122fceedfc682196da4d904aa0f674bc2fe02578b542197"
+  },
+  "settings.assistant.cliAccount.disabledNotice": {
+    "message": "{name} 已关闭。启用前，Octarine 不会查找 {name} CLI，也不会向其发送任何内容。",
+    "sourceHash": "be1c7c83f0b3e64e2ba0be8c7b0936a8ab08d5a39b1a51fc058658e57709ffa1"
+  },
+  "settings.assistant.cliAccount.enable": {
+    "message": "启用 {name}",
+    "sourceHash": "ed910a0761b4f62d51e73806a60f3ea4d03df8980a6fb0d23f294f5019a83d87"
+  },
   "settings.assistant.cliAccount.openLogin": {
     "message": "打开 {name} 登录",
     "sourceHash": "13ce8ab16e38c9236e8fed540e814c4b35f18850cb2d704b85692971e41e11f0"
@@ -1303,6 +1319,34 @@
     "message": "分栏",
     "sourceHash": "0800f0793b72fd2e23df27f157e5f4ebb1380e2c063bc8479f26c5a91826e461"
   },
+  "settings.fields.bucketsHint": {
+    "message": "用于手动整理任务的分栏。点击可编辑，拖动可调整顺序。",
+    "sourceHash": "5ad123026122834ae959beeaa043e8c95d953a200389b1703e573dcd8567a2b6"
+  },
+  "settings.fields.category.backlog": {
+    "message": "尚未开始，也尚未计划。",
+    "sourceHash": "63b0746477ca2e2affe79d98d11e225e10a1c41692492ff013ca2209eba09737"
+  },
+  "settings.fields.category.cancelled": {
+    "message": "已关闭，未实际执行。不计入进度。",
+    "sourceHash": "660d6acb97b05ee3a8a9a7f71d815543a7dfaa94f4f5f8eec666615054b3ada6"
+  },
+  "settings.fields.category.completed": {
+    "message": "已作为完成关闭。计入进度。",
+    "sourceHash": "dd2f9c083800853ab1467ac1f0875e51ab5660c0441e9f6d51e837ec362de729"
+  },
+  "settings.fields.category.review": {
+    "message": "已完成，等待再次检查。",
+    "sourceHash": "a173fa3b351d2b55b33a97f2c0e8a18abc4cecc8e03efec160d98ad951287bca"
+  },
+  "settings.fields.category.started": {
+    "message": "有人正在处理。",
+    "sourceHash": "b3fb843c92ec1558b9fcc8d13e6627f1e1be6a32466a61deb58d64973c758dba"
+  },
+  "settings.fields.category.unstarted": {
+    "message": "已计划，但尚无人开始。",
+    "sourceHash": "e17e0057b0c358a504f1ae40d5ccb3547c4d39fe388d9f014fa4744f742d892c"
+  },
   "settings.fields.fields": {
     "message": "字段",
     "sourceHash": "d9060a049d9acb353e9fc28f91e1112bb58cdc5fa0d71a04b24ee2a6b62d1f88"
@@ -1311,9 +1355,41 @@
     "message": "标记",
     "sourceHash": "42852f2898b0a67599c781b6b440e4766bb8fbd7f451b455f569f5a56cdfcb0e"
   },
+  "settings.fields.labelsHint": {
+    "message": "点击标记可重命名或更改颜色。所有使用它的任务都会同步更新。",
+    "sourceHash": "782cbec26ed7b2de515a637b1cd2b2b0e2c0b9e27204fc3eb7c72a7d1f339007"
+  },
+  "settings.fields.none": {
+    "message": "无",
+    "sourceHash": "4ef311d25abb547813d952dfcad4d9dca6363196135cf9693582feb3d45a2f41"
+  },
+  "settings.fields.optionCount": {
+    "message": {
+      "other": "{count} 个选项"
+    },
+    "sourceHash": "344e9dd8f5f56c0585b51ef44b6fc924e03a15d46c6b615be6185183275541a6"
+  },
+  "settings.fields.properties": {
+    "message": "属性",
+    "sourceHash": "457bdfeedd2967e8321f3daf602fc853fa949304f79e07525c9a2aea4c73dbf2"
+  },
+  "settings.fields.rename": {
+    "message": "重命名…",
+    "sourceHash": "877a22381f7756596541d71c2ef5803b0213ed53480d9eb36d54b257dcff7b30"
+  },
+  "settings.fields.setOnOpenTasks": {
+    "message": {
+      "other": "已在 {count} 个未完成任务上设置"
+    },
+    "sourceHash": "583b12196621b55e7c85297a4f591bb1e1706f9e917585a0787a544222855815"
+  },
   "settings.fields.statuses": {
     "message": "状态",
     "sourceHash": "b2948184d9964654fdc98cb859715d3ab42ce97abbd0878c721ee4fbc78adfff"
+  },
+  "settings.fields.theStatusesLabelsTypesBucketsAndPropertiesYourTasks": {
+    "message": "任务使用的状态、标记、类型、分栏和属性。",
+    "sourceHash": "b20d18ba21c1fae3acd470ec49a2ef71b4d1a1f267e618ece77438838a3be065"
   },
   "settings.fields.types": {
     "message": "类型",
@@ -3323,6 +3399,136 @@
     "message": "保存",
     "sourceHash": "f3807eba6c85eddee750cc568188d191b94cb0e223cc5f4a0944e189535998cc"
   },
+  "settings.tasks.taskPropertiesSettings.addOption": {
+    "message": "添加选项",
+    "sourceHash": "7da0c74c9723dcfdf93a18a72b830e5a3e1482cb9cd78a98f86136bdfea98067"
+  },
+  "settings.tasks.taskPropertiesSettings.addProperty": {
+    "message": "添加属性",
+    "sourceHash": "bfc07f086f10c142bc2426a7cf3e252d4d572217666001b38413eb9a4299d8aa"
+  },
+  "settings.tasks.taskPropertiesSettings.cancel": {
+    "message": "取消",
+    "sourceHash": "df55fde7d3e5b1485029ee1476a654a8699221f53155674c84a306c485627b52"
+  },
+  "settings.tasks.taskPropertiesSettings.changeType": {
+    "message": "更改类型",
+    "sourceHash": "57a4ad287b8284b469b951cd2790b53bd525d7961142d839836e8a59f85d9004"
+  },
+  "settings.tasks.taskPropertiesSettings.delete": {
+    "message": "删除",
+    "sourceHash": "fc1f18a1f7f33a498924ad61a1494bb3e91fba60c750b8c3f01502fc1cb139a7"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteDescription": {
+    "message": {
+      "other": "{count} 个任务有该属性的值。这些值会保留在任务上，但会被隐藏。"
+    },
+    "sourceHash": "ea961246fcd6d560d64816411a7876fe8e5d80484bf5b7cbd341ff4cf472ebc3"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOption": {
+    "message": "删除 {name}",
+    "sourceHash": "f639275b252e98a8f1c027f5787796b5290c2aecd104408d49265ebd9bf3f242"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionConfirm": {
+    "message": "删除选项",
+    "sourceHash": "72b74164115bb5cd7c4751e6e0856d5f2ad57a6ab2015ec231c02c7be1437494"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionDescription": {
+    "message": {
+      "other": "{count} 个任务正在使用该选项，删除后这些任务将没有值。"
+    },
+    "sourceHash": "1b9c39947e571b0f48b05af661d81acffbc0e9a1e4d159cc5c8b8498d205759c"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionTitle": {
+    "message": "删除 {name}？",
+    "sourceHash": "695a63d548dfd229392eb12a5cc95c6f7e1f1a28c2aea88c00be6e3f78aa5a59"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteProperty": {
+    "message": "删除属性",
+    "sourceHash": "74cc0d68ee15cedc4ad5aae8addab0f2201a0366385ccad8d0cfd74d7947dfde"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteTitle": {
+    "message": "删除 {name}？",
+    "sourceHash": "ee88b7c0f9eb634b92ca2522b37436970b226e67d16d339ef4ac3e5e6061c6be"
+  },
+  "settings.tasks.taskPropertiesSettings.edit": {
+    "message": "编辑",
+    "sourceHash": "d3b5fb60ac5af51c77a0c2aa1942d7aa7668337f568abd33f54e4c5e59adbb23"
+  },
+  "settings.tasks.taskPropertiesSettings.editOption": {
+    "message": "编辑 {name}",
+    "sourceHash": "a635be2ce9dbc73530d7ceaeaaff23f43b10acddb51915e7d5a393d75dfbe776"
+  },
+  "settings.tasks.taskPropertiesSettings.footnote": {
+    "message": "属性会显示在添加了它的任务类型中。任何任务都可以在其面板中添加属性。",
+    "sourceHash": "b8723ef1b09c87ece89bd1e1fd3bdc6b34d2233c507ea2b7ce7b5eb082d22850"
+  },
+  "settings.tasks.taskPropertiesSettings.moreFor": {
+    "message": "{name} 的更多操作",
+    "sourceHash": "c7ef915ab17c66814affe85ae35d553859dc6d1b55af8955248ca1d67351ba22"
+  },
+  "settings.tasks.taskPropertiesSettings.newProperty": {
+    "message": "新建属性",
+    "sourceHash": "721f1d2b8d4cadc4000c82023febc7e2b7b600399a84b9861306fd1822f24a42"
+  },
+  "settings.tasks.taskPropertiesSettings.noPropertiesYet": {
+    "message": "还没有属性。为任务添加内置字段未涵盖的追踪内容吧。",
+    "sourceHash": "81b632a84902dbd3b8ba83b7e7a4254bcf068b27be52a8b6eb2a8675fe7d5911"
+  },
+  "settings.tasks.taskPropertiesSettings.noTasksHaveAValue": {
+    "message": "没有任务有该属性的值。",
+    "sourceHash": "9b8f743ea3e1880affd6469a337b4f8d493bac415a5b89bed512881721cc5ea7"
+  },
+  "settings.tasks.taskPropertiesSettings.noTypes": {
+    "message": "无类型",
+    "sourceHash": "ae31d719e9230e533f4eda68859fb90f9c752716a0a19497a323766e90b1e91b"
+  },
+  "settings.tasks.taskPropertiesSettings.optionColor": {
+    "message": "更改选项颜色",
+    "sourceHash": "c4d1c6ba79e3853a25482905b4c178b738c4fb0578118247255462a957a5d703"
+  },
+  "settings.tasks.taskPropertiesSettings.optionName": {
+    "message": "选项名称",
+    "sourceHash": "7fface4998dc9314758c965da31cbace7d8bbf9a925ff2d3d596302133f7a01d"
+  },
+  "settings.tasks.taskPropertiesSettings.options": {
+    "message": "选项",
+    "sourceHash": "a4a38961e8d5db227624861772d88ee9e589a62146a60c76b026134708611765"
+  },
+  "settings.tasks.taskPropertiesSettings.propertyName": {
+    "message": "属性名称",
+    "sourceHash": "710e5c92af823ec03f8deb6b0fbaf1844fccb80f768048b8b60730caea5aa3f8"
+  },
+  "settings.tasks.taskPropertiesSettings.propertyType": {
+    "message": "属性类型",
+    "sourceHash": "1a3e6e5f1c95b2a22be02d8928b320f6d5da8b1847e53723c2cf2dd79e7bdfad"
+  },
+  "settings.tasks.taskPropertiesSettings.rename": {
+    "message": "重命名",
+    "sourceHash": "3c19cf0be3b3995e424db4534234a88632a455a7382fd0101de2035b4812eb45"
+  },
+  "settings.tasks.taskPropertiesSettings.save": {
+    "message": "保存",
+    "sourceHash": "2211ce5bba5f09fa65ff2a95044acdfe42c335b5129bd4ccd8a481bb1ba1f68c"
+  },
+  "settings.tasks.taskPropertiesSettings.saving": {
+    "message": "保存中…",
+    "sourceHash": "daa83ae5933985c3f0e3c54b353d4b3ae56cae01dbd7c41e84ab913de8af2317"
+  },
+  "settings.tasks.taskPropertiesSettings.showOptions": {
+    "message": "{name} 的选项",
+    "sourceHash": "136f68e7794c069cde9d3cfdac9a9456d9786bf1d0c5b0cc73c4653558618f78"
+  },
+  "settings.tasks.taskPropertiesSettings.taskCount": {
+    "message": {
+      "other": "{count} 个任务"
+    },
+    "sourceHash": "6cf186b00c73f999df17fcf603e7e6d45409b83fe2e8e9b1a687f6cfcd2c6ebc"
+  },
+  "settings.tasks.taskPropertiesSettings.typesFor": {
+    "message": "显示 {name} 的类型",
+    "sourceHash": "561d33cd9fdce5ec7c59649dfa187fd0ce98239d2f9a2fac379e8551f54af3c6"
+  },
   "settings.tasks.taskSettingsPage.couldNotLoadTasks": {
     "message": "无法加载任务：{error}",
     "sourceHash": "35103389dcfad0c7b3b107d9eb55e0b847c23439cdaae5c462eeba4b65925158"
@@ -3531,6 +3737,10 @@
     "message": "添加标记",
     "sourceHash": "e90d827f355e528be67329db43ea903670e4838e730df68b25c89cce086dfd31"
   },
+  "settings.tasks.taskTypesSettings.addProperties": {
+    "message": "添加属性",
+    "sourceHash": "60b70eafdc7b39a30974c5359b485bdec98cdd9149e06e4520f4ee5fd63fc254"
+  },
   "settings.tasks.taskTypesSettings.addType": {
     "message": "添加类型",
     "sourceHash": "909c0da6342b8088b765f053794f2c1f11fc396a47a7716bf76cdc9878be3a8e"
@@ -3604,6 +3814,10 @@
   "settings.tasks.taskTypesSettings.noTypesYet": {
     "message": "暂无类型",
     "sourceHash": "55cc8185fa5999d30a418a8171d780ac39f58d6a1bc1576f14b2442c329207ed"
+  },
+  "settings.tasks.taskTypesSettings.propertiesFor": {
+    "message": "{name} 任务显示的属性",
+    "sourceHash": "8939bafb153122ef7c91d868799faa6f3b9f04b83259fefbe0b6d8ca6cc803d4"
   },
   "settings.tasks.taskTypesSettings.save": {
     "message": "保存",

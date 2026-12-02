@@ -915,6 +915,10 @@
     "message": "projekt potřebuje alespoň jeden otevřený stav",
     "sourceHash": "12c9f9dda68bc731813a275c0db8d7b99b0e1d4e7435b65ae7332bee39593d7d"
   },
+  "native.core.tasks.aPropertyNamedAlreadyExists": {
+    "message": "vlastnost s názvem {name} už existuje",
+    "sourceHash": "1df7625b4768a2a72eb8f23f598eadab3c779a8866fb789173d3b366ac00cbf2"
+  },
   "native.core.tasks.aSpaceHasNo": {
     "message": "oblast nemá {key}",
     "sourceHash": "026bc923db35d4b5897aec3dd02ad76eb7914a0c12b1b25a72c9400172871e52"
@@ -1071,6 +1075,10 @@
     "message": "dokument neexistuje",
     "sourceHash": "d5fd1133134a08af2044ce2fe96c8128959af21a55890b0722b4fd15a56e6a89"
   },
+  "native.core.tasks.dueDateMustNotBeBeforeTheStartDate": {
+    "message": "termín nesmí být před datem zahájení",
+    "sourceHash": "17d5b3db116903ccef044def55423aa06a36f73e06612323014130801a9b17eb"
+  },
   "native.core.tasks.dueMustBeAnISODateStringOrNull": {
     "message": "termín musí být datum ve formátu ISO nebo null",
     "sourceHash": "70951551cce79a8b4f04127d618127e0a1d50fc38dd44f59dc7c4e35691fe274"
@@ -1131,6 +1139,14 @@
     "message": "neplatný stav projektu: {value1}; použijte jeden z: {value2}",
     "sourceHash": "08b51be5e85acf6bb752197a3d64d5407b20bfb2249fde63313cac7c262dcab2"
   },
+  "native.core.tasks.invalidPropertyTypeUseOneOf": {
+    "message": "neplatný typ vlastnosti {value1}; použijte jeden z těchto: {value2}",
+    "sourceHash": "76880aca75a229e0c42453f8054399f3e192cb1fa3d68806454531c46f8ee7d3"
+  },
+  "native.core.tasks.invalidPropertyValue": {
+    "message": "{name} potřebuje hodnotu typu {type}",
+    "sourceHash": "90a251e28d3761a52f48083ecdb98d190ea38dc07efd23f4d7ceb1887ce30659"
+  },
   "native.core.tasks.invalidRecoveryRecordIdentityVersionPreserved": {
     "message": "neplatná identita nebo verze záznamu obnovy; zachováno",
     "sourceHash": "d12e941e0f4902f8452c6fac1e5c90be5450ecede7545a9a04e2754c17c8530c"
@@ -1180,8 +1196,8 @@
     "sourceHash": "f99d1a8027d4e59a857ad0771197d995f1709aecec8651a37c3b78f139a1522e"
   },
   "native.core.tasks.kindMustBeTaskProjectSpaceViewLabelStatusBucketTypeCycleOrTemplate": {
-    "message": "hodnota kind musí být 'task', 'project', 'space', 'view', 'label', 'status', 'bucket', 'type', 'cycle' nebo 'template'",
-    "sourceHash": "7f4b60637580e0cf204d902d98222db4562e96058669d6b416701ca685138a9b"
+    "message": "hodnota kind musí být 'task', 'project', 'space', 'view', 'label', 'status', 'bucket', 'type', 'property', 'cycle' nebo 'template'",
+    "sourceHash": "9f590dc42049bd4969573378ba8c85f0f6961645c7e95d1da4d749aa4280b518"
   },
   "native.core.tasks.labelNamesCannotContainCommasOrQuotes": {
     "message": "názvy označení nemohou obsahovat čárky ani uvozovky",
@@ -1190,6 +1206,10 @@
   "native.core.tasks.labelsMustBeAListOfLabelNames": {
     "message": "označení musí být seznam názvů označení",
     "sourceHash": "d60727ecce27b0e0ff9d815d813bb92e7657b94c54bf6dfb4cf2d7b1b95d73f6"
+  },
+  "native.core.tasks.listedIdDoesNotExist": {
+    "message": "{key} obsahuje {id}, který neexistuje",
+    "sourceHash": "d35410fed6468e4c57581a16e27a08d99125ff64719b1d069482d5b3961f4471"
   },
   "native.core.tasks.malformedConfigYml": {
     "message": "neplatný config.yml: {e}",
@@ -1210,6 +1230,10 @@
   "native.core.tasks.mustBeADateInYYYYMMDDFormatWithDetails": {
     "message": "{key} musí být datum ve formátu RRRR-MM-DD",
     "sourceHash": "dee9643198fe4f9611f6f7b6e3e53b1d1cf96b7b6cb587b2ca6f23ce71888408"
+  },
+  "native.core.tasks.mustBeAListOfIds": {
+    "message": "{key} musí být seznam ID",
+    "sourceHash": "a79f5bfce28006c3d34bfb46ddeace84bb0b5ad26c2a32a870d27d17311b670a"
   },
   "native.core.tasks.mustBeAListOfStrings": {
     "message": "{key} musí být seznam řetězců",
@@ -1254,6 +1278,46 @@
   "native.core.tasks.projectNumbersMustBeAnObject": {
     "message": "project_numbers musí být objekt",
     "sourceHash": "b43542cd78b72ba8664be688302a5c1ae7279cfc2e2ed0a2e4fc0f318368d0d1"
+  },
+  "native.core.tasks.propertyDoesNotExist": {
+    "message": "vlastnost {id} neexistuje",
+    "sourceHash": "52691e1b0954c30711ed3fbfc021fd44ab42fdf41de76d35450a4a6195210aab"
+  },
+  "native.core.tasks.propertyHasNoSuchOption": {
+    "message": "{name} nemá možnost {value}",
+    "sourceHash": "64ac6e63311cdc54ef0c0d1d0c3a7e1f6a8dc5077a8e7df1515f6e033c076a83"
+  },
+  "native.core.tasks.propertyNameCannotBeEmpty": {
+    "message": "název vlastnosti nemůže být prázdný",
+    "sourceHash": "3b9789ca548cb27561aab11d4412ab69eb36d13cb581e402a38e8a1010e2d26d"
+  },
+  "native.core.tasks.propertyNameIsABuiltInField": {
+    "message": "{name} je už vestavěné pole úkolu",
+    "sourceHash": "81a6b395c0ac2a81f140adfc82e159490553d1321de41fb3f2dfd7c2f38e9929"
+  },
+  "native.core.tasks.propertyNamesCannotContainCommasQuotesOrColons": {
+    "message": "názvy vlastností nemohou obsahovat čárky, uvozovky ani dvojtečky",
+    "sourceHash": "886181f45d005452ab095c7f6aa440b012e10df654bdc36cd84b25275a0c0167"
+  },
+  "native.core.tasks.propertyOptionIsListedTwice": {
+    "message": "možnost {name} je uvedena dvakrát",
+    "sourceHash": "df05e361bd838c807b5d505d078da0843e879afb3deb57655947783cc8c66b2a"
+  },
+  "native.core.tasks.propertyOptionNameCannotBeEmpty": {
+    "message": "název možnosti nemůže být prázdný",
+    "sourceHash": "2a800d4e4af4f74c0f24bfc77abec662f87aa11c19edc19cfe49823bba3aa0e9"
+  },
+  "native.core.tasks.propertyOptionsMustBeAList": {
+    "message": "možnosti musí být seznam, kde každá má název",
+    "sourceHash": "58845ee1c42e8f6b8f9ad7c4fb4081c7ad85e20aea72685ca04e72f9462fa432"
+  },
+  "native.core.tasks.propertyTypeCannotChangeWhileTasksHaveValues": {
+    "message": "typ vlastnosti nelze změnit z {from} na {to}, dokud úkoly mají pro ni hodnoty",
+    "sourceHash": "a8bef54492eeab71d9e536834888d36102e04da8de6c29d395c6c531b6c2e6ef"
+  },
+  "native.core.tasks.propsMustBeAnObject": {
+    "message": "props musí být objekt s ID vlastností jako klíči a hodnotami",
+    "sourceHash": "8193f4b79bed339478ddd887db36175479e13ce0dfac2b9f537311430cff1959"
   },
   "native.core.tasks.queryIsRequiredAndMustBeAString": {
     "message": "query je povinné a musí být řetězec",

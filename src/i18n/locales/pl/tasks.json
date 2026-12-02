@@ -2321,6 +2321,10 @@
     "message": "Brak projektu",
     "sourceHash": "9fec7ba7ba5d3a6d71507880bae8f73ac48c1526b65adc507f1a835cdab05f48"
   },
+  "tasks.taskcontextmenu.noSpace": {
+    "message": "Brak obszaru",
+    "sourceHash": "5251b1fbf30c82d4d861b6a1627f9c8952dc063c3097c9fb39de45d18cc52274"
+  },
   "tasks.taskcontextmenu.noType": {
     "message": "Brak typu",
     "sourceHash": "10dcd4ed46246f141cdbb2f12045d1ae4922755b754fe302bbbcd0c754fcc0b9"
@@ -2369,6 +2373,10 @@
   "tasks.taskcontextmenu.searchTasks": {
     "message": "Szukaj zadań...",
     "sourceHash": "3163f9252d9da89fad1da5a88e47ff674ae0d6a3ba8be198a7ee4e20acbb0118"
+  },
+  "tasks.taskcontextmenu.space": {
+    "message": "Obszar",
+    "sourceHash": "29cf5c642c1411ca0f9c68a21b85f08dce550bafbf6b253c3f372026688b11ad"
   },
   "tasks.taskcontextmenu.status": {
     "message": "Status",
