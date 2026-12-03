@@ -38,7 +38,11 @@
     "AI",
     "MCP",
     "ID",
-    "Wikilink"
+    "Wikilink",
+    "!urgent",
+    "!high",
+    "!medium",
+    "!low"
   ],
   "terms": [
     {
