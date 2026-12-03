@@ -6479,6 +6479,14 @@
     "message": "Anexado a {note}",
     "sourceHash": "dce10cfd6d3ac9af45be39ea180a9c9f96b9f24e23a957103ff18644ad380834"
   },
+  "app.popout.quickCapturePopoutPage.capture": {
+    "message": "Capturar",
+    "sourceHash": "7a55b6f971feb03ffcd1df1e79ce3511419aca5e4187ef11ab7778010b8b7a50"
+  },
+  "app.popout.quickCapturePopoutPage.capturePlaceholder": {
+    "message": "Capture qualquer coisa…",
+    "sourceHash": "d919083a00a66b2245d94a5fdfde10138dd5bffb0e880b61d6e2f3f46009f570"
+  },
   "app.popout.quickCapturePopoutPage.close": {
     "message": "Fechar",
     "sourceHash": "29ec3681bb86b5b2f4db4c4c43c1af7d5ead68af56a9911fa184a25176518f31"
@@ -6499,6 +6507,10 @@
     "message": "Criar etiqueta “{query}”",
     "sourceHash": "5ee308840b67702a67019d52628fba55d8f903ff7d6dbc2eb199a9b208f20b16"
   },
+  "app.popout.quickCapturePopoutPage.createTask": {
+    "message": "Criar tarefa",
+    "sourceHash": "ac6c1f55ad229977b743213f718eb289d42d17b3b0f20e88fffb046a802b7ff6"
+  },
   "app.popout.quickCapturePopoutPage.created": {
     "message": "Criado {identifier}",
     "sourceHash": "c43991337c2d344e4964937ccb6c5ea2645e34b02ef84f475fbe396770999a5f"
@@ -6510,6 +6522,22 @@
   "app.popout.quickCapturePopoutPage.destination": {
     "message": "Destino",
     "sourceHash": "30ee493a601e03ba59d957570cdfd56c13064bd322eca31666449891600972a6"
+  },
+  "app.popout.quickCapturePopoutPage.dueDateChip": {
+    "message": "Prazo",
+    "sourceHash": "7531023813d712186aab6ca14bd946a6948831594b4404f87252593ce3780545"
+  },
+  "app.popout.quickCapturePopoutPage.dueNextWeek": {
+    "message": "Próxima semana",
+    "sourceHash": "7b8cede4acaf62682c4227c95ebe51814dcb5c17a52c9571f5ce47d69060fff8"
+  },
+  "app.popout.quickCapturePopoutPage.dueToday": {
+    "message": "Hoje",
+    "sourceHash": "64252da28ed4eae23b03518d4da4538a9ba675f2258516d8217cdd8f8a83d7b0"
+  },
+  "app.popout.quickCapturePopoutPage.dueTomorrow": {
+    "message": "Amanhã",
+    "sourceHash": "8658c6e9c51c51bb44aad934570b3cc215f7ccda617be7a370dfded09bb043c7"
   },
   "app.popout.quickCapturePopoutPage.dueTryFriOrDec3": {
     "message": "Prazo… tente sex ou 3 dez",
@@ -6530,6 +6558,10 @@
   "app.popout.quickCapturePopoutPage.quickCaptureNeedsAnActiveProOrTrial": {
     "message": "A Captura rápida precisa de uma licença Pro ativa ou de teste.",
     "sourceHash": "134ca7bdf8073edada22651cddd4a4da1ab464bb04b7a5b1c74290208be0ee7c"
+  },
+  "app.popout.quickCapturePopoutPage.quotePlaceholder": {
+    "message": "Por que isso importa?",
+    "sourceHash": "cef862f9991f8659404dcadf34821b8b521d3299df09fea8b0bfaa8c249c6879"
   },
   "app.popout.quickCapturePopoutPage.save": {
     "message": "salvar {count}",
@@ -6594,6 +6626,34 @@
   "app.popout.quickCapturePopoutPage.tags2": {
     "message": "Tags",
     "sourceHash": "48b873ca9e513117b5b09de2f243a97e35080dd92f5f246db0839c9b2a66bd22"
+  },
+  "app.popout.quickCapturePopoutPage.tagsChip": {
+    "message": "Tags",
+    "sourceHash": "4e13d0a9ffa3d220451d3c8df32942a45e5526afa0900376e19da5edd4ba3170"
+  },
+  "app.popout.quickCapturePopoutPage.targetDaily": {
+    "message": "Hoje",
+    "sourceHash": "5db9ef2d25a223ca062c9f0926e0a689d70e297403322dbc3eb3b6c05fd125d9"
+  },
+  "app.popout.quickCapturePopoutPage.targetInbox": {
+    "message": "Caixa de entrada",
+    "sourceHash": "f64473c9f051b9114fb991fd5a7fd324f3b10efce829ac2d7b7d2d79520b7aca"
+  },
+  "app.popout.quickCapturePopoutPage.targetTask": {
+    "message": "Tarefa",
+    "sourceHash": "ab9149c3ea19f6b1b1092f90b1905415b0c23fd707b90b565b6a909b8aad3d51"
+  },
+  "app.popout.quickCapturePopoutPage.taskLabelsChip": {
+    "message": "Etiquetas da tarefa",
+    "sourceHash": "4b79ced1206c5b9dc754ef6c7affbdae766ae46693084bbcd209a3a004d167a5"
+  },
+  "app.popout.quickCapturePopoutPage.taskPlaceholder": {
+    "message": "Nova tarefa… teste sex, #etiqueta ou !alta",
+    "sourceHash": "42dafcb4b5cefb293b01db70f26067b0b5bd2007c6e3eb92a94497a32b6a376f"
+  },
+  "app.popout.quickCapturePopoutPage.taskPriorityChip": {
+    "message": "Prioridade da tarefa",
+    "sourceHash": "64112f8ab87d0e78cd86c05990bb66d9d13e65fc2510e0b28c75b468294c3092"
   },
   "app.popout.quickCapturePopoutPage.undone": {
     "message": "Desfeito",

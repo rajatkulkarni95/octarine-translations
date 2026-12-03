@@ -1927,6 +1927,18 @@
     },
     "sourceHash": "fcc3abf9180e623614631a67e9da15becdcb26eb2205bb4b39b73c3a09a2092f"
   },
+  "tasks.taskbreakdown.dueToday": {
+    "message": "Aujourd’hui",
+    "sourceHash": "e99b7dd89df0cd544821ac37cf94ed0384ba1d7a2f2845a02ba179215c16adc2"
+  },
+  "tasks.taskbreakdown.dueTomorrow": {
+    "message": "Demain",
+    "sourceHash": "0e3baf4e5defbcc628379fca478b89673b1522a5c6a901158d2a77642d1ab8cb"
+  },
+  "tasks.taskbreakdown.dueYesterday": {
+    "message": "Hier",
+    "sourceHash": "bbdff2459de49ff4af9ad53746ce1388f2a64aef7047e9ac078b279c060e4aeb"
+  },
   "tasks.taskbreakdown.everyTaskIsCancelled": {
     "message": "Toutes les tâches sont annulées",
     "sourceHash": "4e087479cb6f71039dda6a3a0b55c203deeec08bca140f57e92b932bc528c6f0"
@@ -2366,6 +2378,18 @@
   "tasks.taskcreatedialog.dueDate": {
     "message": "Échéance",
     "sourceHash": "e40a21f9375e9213d396d02ad7adade91e64420fa021dc4b53d178b336289644"
+  },
+  "tasks.taskcreatedialog.dueNextWeek": {
+    "message": "Semaine prochaine",
+    "sourceHash": "42fedcf58d5bb787a3d8087fe6b7df59911dd8862b796fb99d02ebecffecbdb9"
+  },
+  "tasks.taskcreatedialog.dueToday": {
+    "message": "Aujourd’hui",
+    "sourceHash": "b866b3c0f1382245fb80217b96c40084c44f7f9446fd03d5b4f19a58e2122206"
+  },
+  "tasks.taskcreatedialog.dueTomorrow": {
+    "message": "Demain",
+    "sourceHash": "9ed84d293a33d21e099b43a138d155bab5030f8c8ea2e80f3d1ef1dfa8a6907c"
   },
   "tasks.taskcreatedialog.fri": {
     "message": "ven",
