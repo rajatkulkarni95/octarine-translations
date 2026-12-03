@@ -3919,14 +3919,6 @@
     "message": "Retour aux types de notes",
     "sourceHash": "47090a2668bad851cefaee7c428180714767e1009db1762ac37a6a9762eb027e"
   },
-  "settings.types.noteTypeEditor.backToTypes": {
-    "message": "Retour aux types",
-    "sourceHash": "fb953e6bca302e10eb91fef15eec280754f269d83b1172732d30a01a9dfa3668"
-  },
-  "settings.types.noteTypeEditor.delete": {
-    "message": "Supprimer",
-    "sourceHash": "adc34cdd615dea79a595e0878adf43b3866728b2430e16edd84c2542604ec02a"
-  },
   "settings.types.noteTypeEditor.description": {
     "message": "Description",
     "sourceHash": "e3ef9f46bb16995880e8bd7fa92f3dc48cf38a0e4f01b1475fffe0544f11380f"
@@ -3935,14 +3927,6 @@
     "message": "Chaque nom de propriété doit être unique dans ce type.",
     "sourceHash": "9ca03c580ec647d264681e45d628e657bc79b16b68ac74d439f48dbeee940163"
   },
-  "settings.types.noteTypeEditor.movePropertyDown": {
-    "message": "Descendre la propriété",
-    "sourceHash": "b129e026c844225aba36ad3b772413699a60c48f4bbc9547151527d94f4a31be"
-  },
-  "settings.types.noteTypeEditor.movePropertyUp": {
-    "message": "Monter la propriété",
-    "sourceHash": "42d573421f5c366478b7f35359a94726a9c11767f82c65c7d8f370b53fd96611"
-  },
   "settings.types.noteTypeEditor.name": {
     "message": "Nom",
     "sourceHash": "b496e82cd0c1ea7e839a8db8c55d0baea7396b25c348cd1c2b91d7f302703949"
@@ -3950,10 +3934,6 @@
   "settings.types.noteTypeEditor.noPropertiesYetAddAPropertyToDefineWhat": {
     "message": "Aucune propriété pour le moment. Ajoutez une propriété pour définir ce que ce type doit collecter.",
     "sourceHash": "ecc3ad793920d63a3c1912ef5aad6700b3012248008f629b97035f16da4f8333"
-  },
-  "settings.types.noteTypeEditor.oneLineDescriptionForAI": {
-    "message": "Description en une ligne pour l’IA",
-    "sourceHash": "73965f92f18ca28135abad39b3dfb858720f7f22c37b4d25da9b2468bf30a63a"
   },
   "settings.types.noteTypeEditor.properties": {
     "message": "Propriétés",
@@ -3967,29 +3947,13 @@
     "message": "Supprimer la propriété",
     "sourceHash": "99c4092a2d1be5c3fc37a01c2023d8b3298b1e3aeb56a9a140ea3084c54ec565"
   },
-  "settings.types.noteTypeEditor.theseFieldsAreAddedToNotesOfThisType": {
-    "message": "Ces champs sont ajoutés aux notes de ce type. Ajoutez de courtes descriptions pour aider l’IA à générer des valeurs utiles.",
-    "sourceHash": "ce48c684bca3367fd78ca6d4e3d632bca463d865231927b3947477cfbee86b9c"
-  },
   "settings.types.noteTypeEditor.type": {
     "message": "Type",
     "sourceHash": "1a8376c13d0ad6295735caebe224fa8deaa514f3f5dcb10b9c4e23076fd672aa"
   },
-  "settings.types.noteTypesList.created": {
-    "message": "Créé",
-    "sourceHash": "17b6e7c6f75d241390213ac7eddefa99abb25d142c4c0b3d7d46bfd44b8e60fd"
-  },
-  "settings.types.noteTypesList.delete": {
-    "message": "Supprimer",
-    "sourceHash": "ada0939e0c9ae303a943038059461b3e6497c0a298cdf0fd602c90d1acbd7ecb"
-  },
   "settings.types.noteTypesList.deleteNoteType": {
     "message": "Supprimer le type de note",
     "sourceHash": "44a017b2482dbf824ee1405231d2cd0cef9775ca2f0a0f3d5a08f632f7bf10ed"
-  },
-  "settings.types.noteTypesList.name": {
-    "message": "Nom",
-    "sourceHash": "971e74002f2d2e18241c6ae9d8302f02f68afeb75412cfb18ab60687fa1a8fb6"
   },
   "settings.types.noteTypesList.newType": {
     "message": "Nouveau type",
@@ -3999,25 +3963,13 @@
     "message": "Aucun type de note créé pour le moment",
     "sourceHash": "6b74a20a2944a7a733f17b67cc60c858c5135c447f219f405f2c8025ae7025f6"
   },
-  "settings.types.noteTypesList.noProperties": {
-    "message": "Aucune propriété",
-    "sourceHash": "49328829fa7a657cdeb89dc8054c1f345f612c94f87e647ac19f8875569d8b8b"
-  },
   "settings.types.noteTypesList.noteTypes": {
     "message": "Types de notes",
     "sourceHash": "9dca3a770550d17bb13814875c28ab17dd0c199128aa02cc1402f72fb1c0fa8a"
   },
-  "settings.types.noteTypesList.properties": {
-    "message": "Propriétés",
-    "sourceHash": "6dc4aef27d35b0999a1ebfc0054d25340513908c12e4070a06d24072ef48bebb"
-  },
   "settings.types.noteTypesList.typesAddStructuredPropertiesToYourNotes": {
     "message": "Les types ajoutent des propriétés structurées à vos notes.",
     "sourceHash": "06159664663835f8551328642ec116494ab23ab9cd03f2342f2ad365f8bb2bad"
-  },
-  "settings.types.noteTypesList.unknown": {
-    "message": "Inconnu",
-    "sourceHash": "929978a96853f00615099a7bf43515aa20d18a77f05d93fcb2afad03880cc3a4"
   },
   "settings.types.noteTypesProLocked.noteTypes": {
     "message": "Types de notes",

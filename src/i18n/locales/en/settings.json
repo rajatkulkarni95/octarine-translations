@@ -4125,6 +4125,10 @@
     "message": "New Type",
     "description": "Settings UI: types / index. Named placeholders preserve user or inline content; count selects plural form."
   },
+  "settings.types.noteTypeEditor.addADescriptionSoAICanFillThisIn": {
+    "message": "Add a description so AI can fill this in",
+    "description": "Settings, note type editor: placeholder for a property's description."
+  },
   "settings.types.noteTypeEditor.addProperty": {
     "message": "Add Property",
     "description": "Settings types.noteTypeEditor: visible label or message."
@@ -4133,41 +4137,48 @@
     "message": "Back to note types",
     "description": "Settings types.noteTypeEditor: visible label or message."
   },
-  "settings.types.noteTypeEditor.backToTypes": {
-    "message": "Back to types",
-    "description": "Settings types.noteTypeEditor: visible label or message."
-  },
-  "settings.types.noteTypeEditor.delete": {
-    "message": "Delete",
-    "description": "Settings types.noteTypeEditor: visible label or message."
+  "settings.types.noteTypeEditor.createdOn": {
+    "message": "Created {date}",
+    "description": "Settings, note type editor: when the type was made, under the title after how many notes use it. date is a date like \"7 May 2026\"."
   },
   "settings.types.noteTypeEditor.description": {
     "message": "Description",
     "description": "Settings types.noteTypeEditor: visible label or message."
   },
+  "settings.types.noteTypeEditor.dragAPropertyToReorderIt": {
+    "message": "Drag a property by its handle to reorder it. Descriptions tell AI what to put in each property when it fills them in.",
+    "description": "Settings, note type editor: note under the properties card."
+  },
+  "settings.types.noteTypeEditor.dragToReorder": {
+    "message": "Drag to reorder",
+    "description": "Settings, note type editor: accessible name of a property row's drag handle."
+  },
   "settings.types.noteTypeEditor.eachPropertyNameMustBeUniqueWithinThisType": {
     "message": "Each property name must be unique within this type.",
-    "description": "Settings types.noteTypeEditor: visible label or message."
-  },
-  "settings.types.noteTypeEditor.movePropertyDown": {
-    "message": "Move property down",
-    "description": "Settings types.noteTypeEditor: visible label or message."
-  },
-  "settings.types.noteTypeEditor.movePropertyUp": {
-    "message": "Move property up",
     "description": "Settings types.noteTypeEditor: visible label or message."
   },
   "settings.types.noteTypeEditor.name": {
     "message": "Name",
     "description": "Settings types.noteTypeEditor: visible label or message."
   },
+  "settings.types.noteTypeEditor.nameAndIcon": {
+    "message": "Name and icon",
+    "description": "Settings, note type editor: title of the row that sets the type's name and icon."
+  },
   "settings.types.noteTypeEditor.noPropertiesYetAddAPropertyToDefineWhat": {
     "message": "No properties yet. Add a property to define what this type should collect.",
     "description": "Settings types.noteTypeEditor: visible label or message."
   },
-  "settings.types.noteTypeEditor.oneLineDescriptionForAI": {
-    "message": "One-line description for AI",
-    "description": "Settings types.noteTypeEditor: visible label or message."
+  "settings.types.noteTypeEditor.notOnAnyNotesYet": {
+    "message": "Not on any notes yet",
+    "description": "Settings, note type editor: in the summary under the title when no note uses this type."
+  },
+  "settings.types.noteTypeEditor.onNotes": {
+    "message": {
+      "one": "On {count} note",
+      "other": "On {count} notes"
+    },
+    "description": "Settings, note type editor: how many notes use this type, in the summary under the title. count is the number of notes."
   },
   "settings.types.noteTypeEditor.properties": {
     "message": "Properties",
@@ -4181,28 +4192,20 @@
     "message": "Remove property",
     "description": "Settings types.noteTypeEditor: visible label or message."
   },
-  "settings.types.noteTypeEditor.theseFieldsAreAddedToNotesOfThisType": {
-    "message": "These fields are added to notes of this type. Add brief descriptions to help AI generate useful values.",
-    "description": "Settings types.noteTypeEditor: description or explanatory message."
+  "settings.types.noteTypeEditor.shownInTheTypePicker": {
+    "message": "Shown in the type picker and at the top of each note.",
+    "description": "Settings, note type editor: subline of the name and icon row."
   },
   "settings.types.noteTypeEditor.type": {
     "message": "Type",
     "description": "Settings types.noteTypeEditor: visible label or message."
   },
-  "settings.types.noteTypesList.created": {
-    "message": "Created",
-    "description": "Settings types.noteTypesList: visible label or message."
-  },
-  "settings.types.noteTypesList.delete": {
-    "message": "Delete",
-    "description": "Settings types.noteTypesList: visible label or message."
+  "settings.types.noteTypeEditor.untitledType": {
+    "message": "Untitled type",
+    "description": "Settings, note type editor: title of a type whose name is empty."
   },
   "settings.types.noteTypesList.deleteNoteType": {
     "message": "Delete note type",
-    "description": "Settings types.noteTypesList: visible label or message."
-  },
-  "settings.types.noteTypesList.name": {
-    "message": "Name",
     "description": "Settings types.noteTypesList: visible label or message."
   },
   "settings.types.noteTypesList.newType": {
@@ -4213,25 +4216,28 @@
     "message": "No note types created yet",
     "description": "Settings types.noteTypesList: visible label or message."
   },
-  "settings.types.noteTypesList.noProperties": {
-    "message": "No properties",
-    "description": "Settings types.noteTypesList: visible label or message."
+  "settings.types.noteTypesList.noPropertiesYet": {
+    "message": "No properties yet",
+    "description": "Settings, note types list: subline of a type row when the type adds no properties."
+  },
+  "settings.types.noteTypesList.notUsed": {
+    "message": "Not used",
+    "description": "Settings, note types list: right of a type row when no note uses the type."
+  },
+  "settings.types.noteTypesList.noteCount": {
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    },
+    "description": "Settings, note types list: how many notes use the type, right of its row. count is the number of notes."
   },
   "settings.types.noteTypesList.noteTypes": {
     "message": "Note types",
     "description": "Settings types.noteTypesList: visible label or message."
   },
-  "settings.types.noteTypesList.properties": {
-    "message": "Properties",
-    "description": "Settings types.noteTypesList: visible label or message."
-  },
   "settings.types.noteTypesList.typesAddStructuredPropertiesToYourNotes": {
     "message": "Types add structured properties to your notes.",
     "description": "Settings types.noteTypesList: visible label or message."
-  },
-  "settings.types.noteTypesList.unknown": {
-    "message": "Unknown",
-    "description": "Settings UI: types / noteTypesList. Named placeholders preserve user or inline content; count selects plural form."
   },
   "settings.types.noteTypesProLocked.noteTypes": {
     "message": "Note types",
