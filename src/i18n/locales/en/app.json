@@ -6474,6 +6474,14 @@
     "message": "Appended to {note}",
     "description": "Quick Capture receipt after appending to a note; {note} is the note title, shown highlighted."
   },
+  "app.popout.quickCapturePopoutPage.capture": {
+    "message": "Capture",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): save action when capturing to the Inbox, shown beside its shortcut (lowercased there)."
+  },
+  "app.popout.quickCapturePopoutPage.capturePlaceholder": {
+    "message": "Capture anything…",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): placeholder of the empty capture field."
+  },
   "app.popout.quickCapturePopoutPage.close": {
     "message": "Close",
     "description": "QuickCapturePopoutPage (pages/popout/QuickCapturePopoutPage.tsx): accessible name."
@@ -6494,6 +6502,10 @@
     "message": "Create label \"{query}\"",
     "description": "QuickCapturePopoutPage (pages/popout/QuickCapturePopoutPage.tsx): label text. Placeholders {query} are display values."
   },
+  "app.popout.quickCapturePopoutPage.createTask": {
+    "message": "Create task",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): save action when capturing a task, shown beside its shortcut (lowercased there, as in \"⌘ ↵ create task\")."
+  },
   "app.popout.quickCapturePopoutPage.created": {
     "message": "Created {identifier}",
     "description": "Quick Capture receipt after creating a task; {identifier} is the task ID like OCT-12, shown highlighted."
@@ -6505,6 +6517,22 @@
   "app.popout.quickCapturePopoutPage.destination": {
     "message": "Destination",
     "description": "QuickCapturePopoutPage (pages/popout/QuickCapturePopoutPage.tsx): visible text."
+  },
+  "app.popout.quickCapturePopoutPage.dueDateChip": {
+    "message": "Due date",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): accessible name of the button that shows and changes the new task's due date."
+  },
+  "app.popout.quickCapturePopoutPage.dueNextWeek": {
+    "message": "Next week",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): due-date picker preset that sets the task due a week from today; shown before the date, as in \"Next week · Wed 9 Dec\"."
+  },
+  "app.popout.quickCapturePopoutPage.dueToday": {
+    "message": "Today",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): due-date picker preset that sets the task due today; shown before the date, as in \"Today · Wed 2 Dec\"."
+  },
+  "app.popout.quickCapturePopoutPage.dueTomorrow": {
+    "message": "Tomorrow",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): due-date picker preset that sets the task due tomorrow; shown before the date, as in \"Tomorrow · Thu 3 Dec\"."
   },
   "app.popout.quickCapturePopoutPage.dueTryFriOrDec3": {
     "message": "Due… try fri or dec 3",
@@ -6525,6 +6553,10 @@
   "app.popout.quickCapturePopoutPage.quickCaptureNeedsAnActiveProOrTrial": {
     "message": "Quick Capture needs an active Pro or trial license.",
     "description": "popout / quickCapturePopoutPage: application-owned label or notification."
+  },
+  "app.popout.quickCapturePopoutPage.quotePlaceholder": {
+    "message": "Why does this matter?",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): placeholder of the field under a quoted selection, asking why the quote is worth keeping."
   },
   "app.popout.quickCapturePopoutPage.save": {
     "message": "save {count}",
@@ -6579,6 +6611,34 @@
   "app.popout.quickCapturePopoutPage.tags2": {
     "message": "Tags",
     "description": "QuickCapturePopoutPage (pages/popout/QuickCapturePopoutPage.tsx): visible text."
+  },
+  "app.popout.quickCapturePopoutPage.tagsChip": {
+    "message": "Tags",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): accessible name of the button that shows and changes the Inbox item's tags."
+  },
+  "app.popout.quickCapturePopoutPage.targetDaily": {
+    "message": "Today",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): destination button: the capture is added to today's daily note."
+  },
+  "app.popout.quickCapturePopoutPage.targetInbox": {
+    "message": "Inbox",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): destination button: the capture goes to the Inbox."
+  },
+  "app.popout.quickCapturePopoutPage.targetTask": {
+    "message": "Task",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): destination button: the capture becomes a task with no project."
+  },
+  "app.popout.quickCapturePopoutPage.taskLabelsChip": {
+    "message": "Task labels",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): accessible name of the button that shows and changes the new task's labels."
+  },
+  "app.popout.quickCapturePopoutPage.taskPlaceholder": {
+    "message": "New task… try fri, #label or !high",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): placeholder of the title field when capturing a task. Keep \"#label\" and \"!high\" exactly as written: they are syntax the field understands. \"fri\" is an example due date and may be a weekday abbreviation in your language."
+  },
+  "app.popout.quickCapturePopoutPage.taskPriorityChip": {
+    "message": "Task priority",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): accessible name of the button that shows and changes the new task's priority."
   },
   "app.popout.quickCapturePopoutPage.undone": {
     "message": "Undone",

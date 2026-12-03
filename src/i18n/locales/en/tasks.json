@@ -1876,6 +1876,18 @@
     },
     "description": "Progress breakdown: count of open tasks due in the next seven days."
   },
+  "tasks.taskbreakdown.dueToday": {
+    "message": "Today",
+    "description": "TaskBreakdown (components/Tasks/TaskBreakdown.tsx): short due date of a task in the hover list of tasks due soon or overdue, when it is due today."
+  },
+  "tasks.taskbreakdown.dueTomorrow": {
+    "message": "Tomorrow",
+    "description": "TaskBreakdown (components/Tasks/TaskBreakdown.tsx): short due date of a task in the hover list of tasks due soon or overdue, when it is due tomorrow."
+  },
+  "tasks.taskbreakdown.dueYesterday": {
+    "message": "Yesterday",
+    "description": "TaskBreakdown (components/Tasks/TaskBreakdown.tsx): short due date of a task in the hover list of tasks due soon or overdue, when it is due yesterday."
+  },
   "tasks.taskbreakdown.everyTaskIsCancelled": {
     "message": "Every task is cancelled",
     "description": "TaskBreakdown (components/Tasks/TaskBreakdown.tsx): text."
@@ -2308,6 +2320,18 @@
   "tasks.taskcreatedialog.dueDate": {
     "message": "Due date",
     "description": "TaskCreateDialog (components/Tasks/TaskCreateDialog.tsx): accessible name."
+  },
+  "tasks.taskcreatedialog.dueNextWeek": {
+    "message": "Next week",
+    "description": "TaskCreateDialog (components/Tasks/TaskCreateDialog.tsx): due-date popover shortcut button that sets the due date to a week from today."
+  },
+  "tasks.taskcreatedialog.dueToday": {
+    "message": "Today",
+    "description": "TaskCreateDialog (components/Tasks/TaskCreateDialog.tsx): due-date popover shortcut button that sets the due date to today."
+  },
+  "tasks.taskcreatedialog.dueTomorrow": {
+    "message": "Tomorrow",
+    "description": "TaskCreateDialog (components/Tasks/TaskCreateDialog.tsx): due-date popover shortcut button that sets the due date to tomorrow."
   },
   "tasks.taskcreatedialog.fri": {
     "message": "fri",
