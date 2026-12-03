@@ -1819,7 +1819,7 @@
     "sourceHash": "f769e80468e61df884bcdda54a70bcbaaeeb601da7b4bdf3b5689ea7afa4665a"
   },
   "app.breadcrumb.unified.unpinNote": {
-    "message": "Anheftung aufheben",
+    "message": "Notiz lösen",
     "sourceHash": "d314861538252ddda1933449bf487747b9d8f4b8d51c6b54062c85ea2ba4240d"
   },
   "app.bulkNoteTypes.noteTypeNotFound": {
@@ -2315,7 +2315,7 @@
     "sourceHash": "743ce4d9b6cc98402fd6bcfa851a7691ad7783d09c63a3605c647eda62bde44b"
   },
   "app.commands.useNoteActions.unpin": {
-    "message": "Anheftung aufheben",
+    "message": "Lösen",
     "sourceHash": "b7f0488d3537cf161337d424e035251a61b2fc94976e52aae70c917c1444de99"
   },
   "app.commands.useNoteActions.unpublishNote": {
