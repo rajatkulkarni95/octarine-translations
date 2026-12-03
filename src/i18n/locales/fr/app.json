@@ -9084,7 +9084,7 @@
     "sourceHash": "a801cdb9f29827151245a11be1b94b966deebb20451a3ef8dc4381b1365cbea1"
   },
   "app.startup.featureAnnouncementDialog.openItFromAnyAppToDropA": {
-    "message": "Ouvrez-la depuis n’importe quelle app pour déposer une idée dans votre Boîte de réception, avec le texte sélectionné. Tab en fait une tâche : saisissez ven, #étiquette ou !haute.",
+    "message": "Ouvrez-la depuis n’importe quelle app pour déposer une idée dans votre Boîte de réception, avec le texte sélectionné. Tab en fait une tâche : saisissez ven, #étiquette ou !high.",
     "sourceHash": "cf11da861681c501e63ab56210ce97dd95dad6494c4f7ef26e07ab9ad8b68167"
   },
   "app.startup.featureAnnouncementDialog.openTasks": {

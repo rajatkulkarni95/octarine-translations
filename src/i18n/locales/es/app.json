@@ -9084,7 +9084,7 @@
     "sourceHash": "a801cdb9f29827151245a11be1b94b966deebb20451a3ef8dc4381b1365cbea1"
   },
   "app.startup.featureAnnouncementDialog.openItFromAnyAppToDropA": {
-    "message": "Ábrela desde cualquier aplicación para dejar una idea en tu Bandeja de entrada, con el texto que hayas seleccionado. Tab la convierte en tarea: escribe fri, #categoría o !alta.",
+    "message": "Ábrela desde cualquier aplicación para dejar una idea en tu Bandeja de entrada, con el texto que hayas seleccionado. Tab la convierte en tarea: escribe fri, #categoría o !high.",
     "sourceHash": "cf11da861681c501e63ab56210ce97dd95dad6494c4f7ef26e07ab9ad8b68167"
   },
   "app.startup.featureAnnouncementDialog.openTasks": {
