@@ -2608,7 +2608,7 @@
     "sourceHash": "942ade463382aa22eac46516b1d544b146cd13ca30321787aa6f9270610e5493"
   },
   "app.commands.useWorkspaceActions.goToQuickCaptureSettings": {
-    "message": "Vai a Impostazioni Appunto rapido",
+    "message": "Vai a Impostazioni Cattura rapida",
     "sourceHash": "c72bc6c3a9a81689a275c3acd6c20522212f166862e9d89a89bdb3da1eda19d4"
   },
   "app.commands.useWorkspaceActions.goToSharingSettings": {
@@ -4648,7 +4648,7 @@
     "sourceHash": "b04dd75ab2cb5e58bdd9e379ac59ac872d499aab945fcf17d02323c7ddf3fd70"
   },
   "app.helpers.quickCaptureShortcut.isOctarineSShortcutForInsideOctarineIt": {
-    "message": "{label} è la scorciatoia di Octarine per {ours}. In Octarine aprirà invece Appunto rapido.",
+    "message": "{label} è la scorciatoia di Octarine per {ours}. In Octarine aprirà invece la Cattura rapida.",
     "sourceHash": "48ef6a42d26e8b0f3c92a54097181fdef050635784105b496c4862c0d5f37df3"
   },
   "app.helpers.quickCaptureShortcut.osUse.locksTheScreen": {
@@ -6528,7 +6528,7 @@
     "sourceHash": "089ec45aaf9108f3c883f82d95088a09a26eac2e7376445db7720aaa0dc0d58f"
   },
   "app.popout.quickCapturePopoutPage.quickCaptureNeedsAnActiveProOrTrial": {
-    "message": "Appunto rapido richiede una licenza Pro attiva o di prova.",
+    "message": "Cattura rapida richiede una licenza Pro attiva o di prova.",
     "sourceHash": "134ca7bdf8073edada22651cddd4a4da1ab464bb04b7a5b1c74290208be0ee7c"
   },
   "app.popout.quickCapturePopoutPage.save": {
@@ -7156,11 +7156,11 @@
     "sourceHash": "0d471850258e6c5ba9f94b52d788c9ac23147e033fd63ae8717479bc16f03f56"
   },
   "app.quickCaptureNotification.quickCapture": {
-    "message": "Appunto rapido",
+    "message": "Cattura rapida",
     "sourceHash": "0896b598a32581b41f962af4cf3933e2e98b67d0c2d9d6bb0d891d15c725f321"
   },
   "app.quickCaptureNotification.quickCaptureFailed": {
-    "message": "Appunto rapido non riuscito",
+    "message": "Cattura rapida non riuscita",
     "sourceHash": "92f146e71dc042e10b8932ba401e23a0659e2244c0f74d28153afccbc6520760"
   },
   "app.render.projectSuggestionItems.spaces": {
@@ -8156,7 +8156,7 @@
     "sourceHash": "91c60d3956fc7673f9dd733f9df2d8472be7c264eb856c31dcf5f846c59bb3bc"
   },
   "app.shortcuts.quickCapture": {
-    "message": "Appunto rapido",
+    "message": "Cattura rapida",
     "sourceHash": "1a50142f68fd0e87d61c1e7e95205d0fe3d70ec4c12c524460a7eb6925353f7f"
   },
   "app.shortcuts.quickOpenGoToNote": {
@@ -9036,7 +9036,7 @@
     "sourceHash": "aa69eaf265237c399ed5edadc3e67aa02edff42edb7b9bf15220bbdd36c88baf"
   },
   "app.startup.featureAnnouncementDialog.quickCaptureRedesigned": {
-    "message": "Appunto rapido, nuovo design",
+    "message": "Cattura rapida, nuovo design",
     "sourceHash": "51b1df259aadca07080d41866fe9fad2c999802bc71d900eab8ee5ef1a78270c"
   },
   "app.startup.featureAnnouncementDialog.saveArticlesSelectionsAndOpenTabsAsNotes": {
