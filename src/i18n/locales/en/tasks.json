@@ -4707,5 +4707,13 @@
   "tasks.usetaskcommandbar.unarchiveTask": {
     "message": "Unarchive Task",
     "description": "Tasks useTaskCommandBar: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.viewActions.pinFilter": {
+    "message": "Pin filter",
+    "description": "Saved task filter menu item (sidebar row and the filter page menu): adds the filter to the sidebar Pinned section."
+  },
+  "tasks.viewActions.unpinFilter": {
+    "message": "Unpin filter",
+    "description": "Saved task filter menu item (sidebar row and the filter page menu): removes the filter from the sidebar Pinned section."
   }
 }

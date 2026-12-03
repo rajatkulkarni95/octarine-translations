@@ -8770,13 +8770,33 @@
     "message": "Pinned",
     "description": "sidebar / pinned: application-owned label or notification."
   },
-  "app.sidebar.pinnedTree.noPinnedNotesFoldersViewsSpacesOrProjects": {
-    "message": "No pinned notes, folders, views, spaces, or projects yet.",
-    "description": "PinnedTree (components/Sidebar/PinnedTree.tsx): visible text."
+  "app.sidebar.pinnedTree.kindFilter": {
+    "message": "Filter",
+    "description": "PinnedTree: accessible name of the small icon at the end of a pinned sidebar row, saying the item is a saved task filter."
+  },
+  "app.sidebar.pinnedTree.kindProject": {
+    "message": "Project",
+    "description": "PinnedTree: accessible name of the small icon at the end of a pinned sidebar row, saying the item is a task project."
+  },
+  "app.sidebar.pinnedTree.kindSpace": {
+    "message": "Space",
+    "description": "PinnedTree: accessible name of the small icon at the end of a pinned sidebar row, saying the item is a task space."
+  },
+  "app.sidebar.pinnedTree.kindView": {
+    "message": "View",
+    "description": "PinnedTree: accessible name of the small icon at the end of a pinned sidebar row, saying the item is a saved View (database view of notes)."
+  },
+  "app.sidebar.pinnedTree.nothingPinnedYet": {
+    "message": "Nothing pinned yet.",
+    "description": "PinnedTree (components/Sidebar/PinnedTree.tsx): empty state of the sidebar Pinned section, which can hold notes, folders, views, filters, spaces and projects."
   },
   "app.sidebar.pinnedTree.openInNewTab": {
     "message": "Open in new tab",
     "description": "sidebar / pinnedTree: application-owned label or notification."
+  },
+  "app.sidebar.pinnedTree.unpinFilter": {
+    "message": "Unpin filter",
+    "description": "PinnedTree: context menu item on a pinned saved task filter."
   },
   "app.sidebar.pinnedTree.unpinProject": {
     "message": "Unpin project",
@@ -10225,10 +10245,6 @@
     "message": "Failed to handle email",
     "description": "workspace / chat: application-owned label or notification."
   },
-  "app.workspace.chat.forAFocusedDiscussionConsiderStartingANew": {
-    "message": "For a focused discussion, consider starting a new chat.",
-    "description": "workspace / chat: application-owned label or notification."
-  },
   "app.workspace.chat.memoizedChatMessage": {
     "message": "MemoizedChatMessage",
     "description": "workspace / chat: application-owned label or notification."
@@ -10263,10 +10279,6 @@
   },
   "app.workspace.chat.saveEntireThreadToNote": {
     "message": "Save entire thread to note",
-    "description": "workspace / chat: application-owned label or notification."
-  },
-  "app.workspace.chat.startNewChat": {
-    "message": "Start new chat",
     "description": "workspace / chat: application-owned label or notification."
   },
   "app.workspace.chat.templateCreated": {

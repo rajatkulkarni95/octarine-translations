@@ -8783,10 +8783,6 @@
     "message": "Épinglés",
     "sourceHash": "72efbff9625ab1550f470f1dec7c250d89b273cc6940f5abe0514886ed09a5f2"
   },
-  "app.sidebar.pinnedTree.noPinnedNotesFoldersViewsSpacesOrProjects": {
-    "message": "Aucune note, aucun dossier, aucune vue, aucun espace ni aucun projet épinglé pour l'instant.",
-    "sourceHash": "5c21d16d60629a3a3876015a39f7266758c63b092db39a0d585417ae27371f6f"
-  },
   "app.sidebar.pinnedTree.openInNewTab": {
     "message": "Ouvrir dans un nouvel onglet",
     "sourceHash": "e4ee4f08e6ed15ba94404e148129377b287eaa571387d6acc01d7379ee1dfa15"
@@ -10239,10 +10235,6 @@
     "message": "Échec du traitement de l’e-mail",
     "sourceHash": "651d6914485b9625f7876701298f103364480b803dcc84131692a22896691eb5"
   },
-  "app.workspace.chat.forAFocusedDiscussionConsiderStartingANew": {
-    "message": "Pour une discussion plus ciblée, pensez à démarrer un nouveau chat.",
-    "sourceHash": "864e36b489b374a804c4c9e9f729f4185884d3a3ccfb3f5cac38a070c448d439"
-  },
   "app.workspace.chat.memoizedChatMessage": {
     "message": "Message de chat mémorisé",
     "sourceHash": "95f6d933740f4f0e43be1119c3f82478febca15f8fb5b6e1e3dd98732df09049"
@@ -10278,10 +10270,6 @@
   "app.workspace.chat.saveEntireThreadToNote": {
     "message": "Enregistrer toute la conversation dans une note",
     "sourceHash": "3547e8a44acc730185a1dcacf4defc03f950de91a441e70fea21a28be9733911"
-  },
-  "app.workspace.chat.startNewChat": {
-    "message": "Démarrer un nouveau chat",
-    "sourceHash": "fe11b0d71811c76c723f2ce0eca2d1bfb68323dbcdd567fd7e50ad24573f09e8"
   },
   "app.workspace.chat.templateCreated": {
     "message": "Modèle créé",
