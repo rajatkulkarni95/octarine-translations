@@ -6,8 +6,10 @@ import {
   LOCALE_PATTERN,
   SOURCE_LOCALE,
   listLocales,
+  missingTranslations,
   readLocale,
   sourceHash,
+  translationsRoot,
   unformattedFiles,
   writeLocale,
 } from "./i18n-catalog.mjs";
@@ -165,11 +167,18 @@ export function translationProblem(locale, sourceEntry, message) {
  * since) are reported, not fatal: English edits must not break every build
  * while the translation PR catches up. They keep showing if they still fit
  * the new English, and fall back to English if they don't (see runtimeCatalog).
+ * Translations of messages English deleted are reported too: the app reads a
+ * pinned checkout it can't prune, and they never ship. The translations
+ * repository prunes them on the next English sync.
  */
 function checkTranslation(locale, source, catalog) {
   const stale = [];
+  const deleted = [];
   for (const [key, entry] of Object.entries(catalog)) {
-    if (!source[key]) throw new Error(`${locale}: unknown message ${key}`);
+    if (!source[key]) {
+      deleted.push(key);
+      continue;
+    }
     if (entry.sourceHash !== sourceHash(source[key])) {
       stale.push(key);
       continue;
@@ -177,7 +186,7 @@ function checkTranslation(locale, source, catalog) {
     const problem = translationProblem(locale, source[key], entry.message);
     if (problem) throw new Error(`${locale}: ${key}: ${problem}`);
   }
-  return stale;
+  return { stale, deleted };
 }
 
 /** What ships for a locale: every translation that fits the current English. */
@@ -221,9 +230,10 @@ export function stampEntries(source, catalog, base = {}) {
   return stamped;
 }
 
+// Translations have their own history: in the app, the checkout's.
 const git = (args) =>
   execFileSync("git", args, {
-    cwd: fileURLToPath(root),
+    cwd: fileURLToPath(translationsRoot(root)),
     encoding: "utf8",
     stdio: ["ignore", "pipe", "pipe"],
     maxBuffer: 256 * 1024 * 1024,
@@ -243,6 +253,11 @@ function readLocaleAt(commit, locale) {
     Object.assign(catalog, JSON.parse(git(["show", `${commit}:${path}`])));
   return catalog;
 }
+
+const requireTranslations = () => {
+  const missing = missingTranslations(root);
+  if (missing) throw new Error(missing);
+};
 
 export async function run(command, locale, options = {}) {
   if (command === "format") {
@@ -312,6 +327,7 @@ export async function run(command, locale, options = {}) {
     // Release gate for every language at once: each must be valid (the
     // ordinary check), and complete and current. Unlike `check <locale>`, it
     // reports every language before failing, so one run shows all the gaps.
+    requireTranslations();
     await run("check");
     const gaps = [];
     for (const name of (await listLocales(root)).filter((n) => n !== SOURCE_LOCALE)) {
@@ -330,7 +346,7 @@ export async function run(command, locale, options = {}) {
         ...gaps.map(
           ({ name, missing, stale }) => `  ${name}: ${missing} missing, ${stale} stale`
         ),
-        "Run pnpm i18n:update to import the latest translations, or draft the gaps with pnpm i18n:translate <locale>.",
+        "Move the pin to the latest translations with pnpm i18n:pin. If they're still missing, draft them with pnpm i18n:update and pin again once that pull request merges.",
       ].join("\n")
     );
   }
@@ -340,6 +356,7 @@ export async function run(command, locale, options = {}) {
       "Usage: node scripts/i18n.mjs types|check|complete|format|pending|stamp|prune [locale] [--base ref]"
     );
 
+  requireTranslations();
   const locales = await listLocales(root);
   const unformatted = (
     await Promise.all(locales.map((name) => unformattedFiles(root, name)))
@@ -351,7 +368,9 @@ export async function run(command, locale, options = {}) {
   const notes = [];
   for (const name of locales.filter((name) => name !== SOURCE_LOCALE)) {
     const catalog = await readLocale(root, name, { missingOk: true });
-    const stale = checkTranslation(name, source, catalog);
+    const { stale, deleted } = checkTranslation(name, source, catalog);
+    if (deleted.length)
+      notes.push(`${name}: ${deleted.length} translation(s) of deleted messages, ignored`);
     if (locale === name) {
       // Release gate for a locale: complete and current.
       if (Object.keys(source).some((key) => !catalog[key]))

@@ -15,7 +15,7 @@ import { execFileSync } from "node:child_process";
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { LOCALE_PATTERN, readLocale, writeLocale } from "./i18n-catalog.mjs";
+import { LOCALE_PATTERN, readLocale, translationsRoot, writeLocale } from "./i18n-catalog.mjs";
 import {
   pendingEntries,
   placeholders,
@@ -24,6 +24,9 @@ import {
 } from "./i18n.mjs";
 
 const root = new URL("../", import.meta.url);
+// Glossaries and provenance sit beside the translated catalogs: in the app,
+// in the translations checkout (see i18n-catalog.mjs).
+const glossaries = () => new URL("src/i18n/glossary/", translationsRoot(root));
 const DEFAULTS = {
   // The zh-Hans pilot (300 strings) passed review-level checks on Haiku for ~1¢.
   model: "claude-haiku-5-5",
@@ -288,13 +291,13 @@ const gitCommit = () => {
 
 export async function run(argv, { client: injectedClient, log = console } = {}) {
   const options = parseArgs(argv);
-  const glossaryUrl = new URL(`src/i18n/glossary/${options.locale}.json`, root);
+  const glossaryUrl = new URL(`${options.locale}.json`, glossaries());
   let glossaryText;
   try {
     glossaryText = await readFile(glossaryUrl, "utf8");
   } catch (error) {
     if (error.code === "ENOENT")
-      throw new Error(`No glossary at src/i18n/glossary/${options.locale}.json. Write one before translating.`);
+      throw new Error(`No glossary at ${fileURLToPath(glossaryUrl)}. Write one before translating.`);
     throw error;
   }
   const glossary = JSON.parse(glossaryText);
@@ -377,7 +380,7 @@ export async function run(argv, { client: injectedClient, log = console } = {}) 
   await writing;
 
   // Provenance stays beside the catalog, never inside shipped messages.
-  const provenanceUrl = new URL(`src/i18n/provenance/${options.locale}.json`, root);
+  const provenanceUrl = new URL(`src/i18n/provenance/${options.locale}.json`, translationsRoot(root));
   let runs = [];
   try {
     runs = JSON.parse(await readFile(provenanceUrl, "utf8"));
@@ -414,7 +417,7 @@ if (
   // one language still leaves the others drafted.
   const locales =
     target === "all"
-      ? (await readdir(new URL("src/i18n/glossary/", root)))
+      ? (await readdir(glossaries()))
           .filter((name) => name.endsWith(".json"))
           .map((name) => name.slice(0, -5))
           .sort()

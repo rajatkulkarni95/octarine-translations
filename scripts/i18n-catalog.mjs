@@ -4,10 +4,20 @@
 //   src/i18n/locales/en/<namespace>.json        { key: { message, description } }
 //   src/i18n/locales/<locale>/<namespace>.json  { key: { message, sourceHash } }
 //
+// The app repository holds English only. Every other locale, the glossaries
+// and the provenance live in the public translations repository, which the
+// app pins as a submodule at vendor/octarine-translations (same layout inside).
+// OCTARINE_TRANSLATIONS_DIR points at another checkout instead, e.g. a clone
+// with unmerged drafts. In the translations repository itself there is no
+// submodule, so everything resolves to its own src/i18n.
+//
 // A key lives in the file named after its first dot segment, and keys are kept
 // sorted, so parallel branches adding copy touch different lines/files.
 import { createHash } from "node:crypto";
+import { existsSync, readFileSync } from "node:fs";
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 export const SOURCE_LOCALE = "en";
 export const LOCALE_PATTERN = /^[a-z]{2,3}(?:-[A-Za-z0-9]+)*$/;
@@ -26,20 +36,64 @@ export const sourceHash = (entry) =>
     )
     .digest("hex");
 
-export const localesDir = (root) => new URL("src/i18n/locales/", root);
-const localeDir = (root, locale) => new URL(`${locale}/`, localesDir(root));
+export const TRANSLATIONS_SUBMODULE = "vendor/octarine-translations";
 
-export async function listLocales(root) {
+/** True in the app, where translations come from a checkout; false in the translations repository. */
+export function usesCheckout(root) {
+  if (process.env.OCTARINE_TRANSLATIONS_DIR) return true;
   try {
-    const entries = await readdir(localesDir(root), { withFileTypes: true });
+    return readFileSync(new URL(".gitmodules", root), "utf8").includes(TRANSLATIONS_SUBMODULE);
+  } catch {
+    return false;
+  }
+}
+
+/** The repository root that holds every locale but English, its glossaries and provenance. */
+export function translationsRoot(root) {
+  const override = process.env.OCTARINE_TRANSLATIONS_DIR;
+  if (override) {
+    const dir = resolve(fileURLToPath(root), override);
+    return pathToFileURL(dir.endsWith("/") ? dir : `${dir}/`);
+  }
+  return usesCheckout(root) ? new URL(`${TRANSLATIONS_SUBMODULE}/`, root) : root;
+}
+
+/** Why the non-English locales can't be read, or null when they can. */
+export function missingTranslations(root) {
+  if (!usesCheckout(root)) return null;
+  const dir = translationsRoot(root);
+  if (existsSync(new URL("src/i18n/locales/", dir))) return null;
+  return process.env.OCTARINE_TRANSLATIONS_DIR
+    ? `OCTARINE_TRANSLATIONS_DIR (${fileURLToPath(dir)}) has no src/i18n/locales`
+    : `The translations checkout (${TRANSLATIONS_SUBMODULE}) is missing. Run: git submodule update --init`;
+}
+
+/** The directory holding English. */
+export const localesDir = (root) => new URL("src/i18n/locales/", root);
+/** The directory holding every other locale. */
+export const translatedLocalesDir = (root) => new URL("src/i18n/locales/", translationsRoot(root));
+const localeDir = (root, locale) =>
+  new URL(`${locale}/`, locale === SOURCE_LOCALE ? localesDir(root) : translatedLocalesDir(root));
+
+async function localeNames(dir) {
+  try {
+    const entries = await readdir(dir, { withFileTypes: true });
     return entries
       .filter((entry) => entry.isDirectory() && LOCALE_PATTERN.test(entry.name))
-      .map((entry) => entry.name)
-      .sort();
+      .map((entry) => entry.name);
   } catch (error) {
     if (error.code === "ENOENT") return [];
     throw error;
   }
+}
+
+/** English (when present) plus every locale in the translations checkout. */
+export async function listLocales(root) {
+  const english = (await localeNames(localesDir(root))).filter((name) => name === SOURCE_LOCALE);
+  const translated = (await localeNames(translatedLocalesDir(root))).filter(
+    (name) => name !== SOURCE_LOCALE
+  );
+  return [...english, ...translated].sort();
 }
 
 /** Every file that makes up a locale, for watchers and build invalidation. */
@@ -62,7 +116,7 @@ export async function localeFiles(root, locale) {
 export async function readLocale(root, locale, { missingOk = false } = {}) {
   const files = await localeFiles(root, locale);
   if (!files.length && !missingOk && locale === SOURCE_LOCALE)
-    throw new Error(`No ${locale} catalog files in src/i18n/locales/${locale}/`);
+    throw new Error(`No ${locale} catalog files in ${fileURLToPath(localeDir(root, locale))}`);
   const catalog = {};
   for (const file of files) {
     const name = file.pathname.split("/").pop();
