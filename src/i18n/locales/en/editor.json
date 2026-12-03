@@ -1199,12 +1199,16 @@
     "description": "Editor interface: linkcontainer click"
   },
   "editor.linkcontainer.copyAsMarkdown": {
-    "message": "Copy as markdown",
+    "message": "Copy as Markdown",
     "description": "Editor components/Editor/LinkContainer.tsx: Copy as markdown"
   },
   "editor.linkcontainer.copyLink": {
     "message": "Copy link",
     "description": "Editor components/Editor/LinkContainer.tsx: Copy link"
+  },
+  "editor.linkcontainer.edit": {
+    "message": "Edit",
+    "description": "Editor components/Editor/LinkContainer.tsx: toolbar button that opens the link's Link and Text fields"
   },
   "editor.linkcontainer.embedHint": {
     "message": "Embed link {shortcut}",
@@ -1226,17 +1230,61 @@
     "message": "Link copied to clipboard",
     "description": "Editor components/Editor/LinkContainer.tsx: Link copied to clipboard"
   },
+  "editor.linkcontainer.linkField": {
+    "message": "Link",
+    "description": "Editor components/Editor/LinkContainer.tsx: label above the URL field when editing a link"
+  },
   "editor.linkcontainer.markdownLinkCopiedToClipboard": {
     "message": "Markdown link copied to clipboard",
     "description": "Editor components/Editor/LinkContainer.tsx: Markdown link copied to clipboard"
+  },
+  "editor.linkcontainer.moreOptions": {
+    "message": "More options",
+    "description": "Editor components/Editor/LinkContainer.tsx: tooltip of the link toolbar's ··· menu"
+  },
+  "editor.linkcontainer.openLink": {
+    "message": "Open link",
+    "description": "Editor components/Editor/LinkContainer.tsx: toolbar button tooltip; opens the link in the browser"
   },
   "editor.linkcontainer.removeLink": {
     "message": "Remove link",
     "description": "Editor components/Editor/LinkContainer.tsx: Remove link"
   },
+  "editor.linkcontainer.saveHint": {
+    "message": "↵ to save · esc to cancel",
+    "description": "Editor components/Editor/LinkContainer.tsx: keyboard hint at the bottom of the link editor; ↵ is the Return key"
+  },
   "editor.linkcontainer.setAUrlToFollowLink": {
     "message": "Set a URL to follow link",
     "description": "Editor components/Editor/LinkContainer.tsx: Set a URL to follow link"
+  },
+  "editor.linkcontainer.textField": {
+    "message": "Text",
+    "description": "Editor components/Editor/LinkContainer.tsx: label above the field for the link's visible text"
+  },
+  "editor.linkcontainer.usePageTitle": {
+    "message": "Use page title",
+    "description": "Editor components/Editor/LinkContainer.tsx: button that fills the link text with the linked page's title"
+  },
+  "editor.linkhovercard.showAsBookmark": {
+    "message": "Show as bookmark",
+    "description": "Editor components/Editor/LinkHoverCard.tsx: tooltip; turns the hovered text link into a bookmark card"
+  },
+  "editor.linkshowas.bookmark": {
+    "message": "Bookmark",
+    "description": "Editor components/Editor/linkShowAs.ts: Show as option; a compact card with the site, title and a small thumbnail"
+  },
+  "editor.linkshowas.heading": {
+    "message": "Show as",
+    "description": "Editor components/Editor/linkShowAs.ts: menu section heading; the options choose how a link is displayed in the note"
+  },
+  "editor.linkshowas.plainLink": {
+    "message": "Plain link",
+    "description": "Editor components/Editor/linkShowAs.ts: Show as option; an ordinary underlined text link"
+  },
+  "editor.linkshowas.preview": {
+    "message": "Preview",
+    "description": "Editor components/Editor/linkShowAs.ts: Show as option; a card with the page's image on top"
   },
   "editor.media.deleted": {
     "message": "{name} seems to have been deleted.",

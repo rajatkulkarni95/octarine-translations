@@ -1079,6 +1079,14 @@
     "message": "Left aligned",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.linkHoverPreviews": {
+    "message": "Link previews on hover",
+    "description": "Settings > Editor: switch label; shows a card previewing a web page when the pointer rests on a link in a note"
+  },
+  "settings.editor.linkHoverPreviewsDescription": {
+    "message": "Show the page's image, title and summary after resting the pointer on a web link.",
+    "description": "Settings > Editor: description under the Link previews on hover switch"
+  },
   "settings.editor.linkedNotesDisplay": {
     "message": "Linked Notes Display",
     "description": "Settings editor: visible label or message."
