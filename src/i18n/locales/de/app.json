@@ -1819,7 +1819,7 @@
     "sourceHash": "f769e80468e61df884bcdda54a70bcbaaeeb601da7b4bdf3b5689ea7afa4665a"
   },
   "app.breadcrumb.unified.unpinNote": {
-    "message": "Anheftung aufheben",
+    "message": "Notiz lösen",
     "sourceHash": "d314861538252ddda1933449bf487747b9d8f4b8d51c6b54062c85ea2ba4240d"
   },
   "app.bulkNoteTypes.noteTypeNotFound": {
@@ -2315,7 +2315,7 @@
     "sourceHash": "743ce4d9b6cc98402fd6bcfa851a7691ad7783d09c63a3605c647eda62bde44b"
   },
   "app.commands.useNoteActions.unpin": {
-    "message": "Anheftung aufheben",
+    "message": "Lösen",
     "sourceHash": "b7f0488d3537cf161337d424e035251a61b2fc94976e52aae70c917c1444de99"
   },
   "app.commands.useNoteActions.unpublishNote": {
@@ -8772,9 +8772,33 @@
     "message": "Angeheftet",
     "sourceHash": "72efbff9625ab1550f470f1dec7c250d89b273cc6940f5abe0514886ed09a5f2"
   },
+  "app.sidebar.pinnedTree.kindFilter": {
+    "message": "Filter",
+    "sourceHash": "cec6b1ec669cf5260fd8ed46237d963a6ba0f13719412ca9e047baef0f63d979"
+  },
+  "app.sidebar.pinnedTree.kindProject": {
+    "message": "Projekt",
+    "sourceHash": "a5c04d1c2a3f9a393a25ce60d592a1732ed02b722a57529974320ce6f2ff3027"
+  },
+  "app.sidebar.pinnedTree.kindSpace": {
+    "message": "Bereich",
+    "sourceHash": "dce288b4888382b40c54495023a62446d28303358e1b2746c9df259101940993"
+  },
+  "app.sidebar.pinnedTree.kindView": {
+    "message": "Ansicht",
+    "sourceHash": "57dc2e858d81ac2ef0cb192673535a5bc50ed7a330f8fa25a6c0a212db99d26f"
+  },
+  "app.sidebar.pinnedTree.nothingPinnedYet": {
+    "message": "Noch nichts angeheftet.",
+    "sourceHash": "033815a75f3a85de31a508551cc613cd487ba0dfb0361af16a6017904b15e73e"
+  },
   "app.sidebar.pinnedTree.openInNewTab": {
     "message": "In neuem Tab öffnen",
     "sourceHash": "e4ee4f08e6ed15ba94404e148129377b287eaa571387d6acc01d7379ee1dfa15"
+  },
+  "app.sidebar.pinnedTree.unpinFilter": {
+    "message": "Filter lösen",
+    "sourceHash": "cd6d0ec55e400b0009e99cacbafe386f37d4d5f10d3e431ad794686f67500d9c"
   },
   "app.sidebar.pinnedTree.unpinProject": {
     "message": "Projekt lösen",

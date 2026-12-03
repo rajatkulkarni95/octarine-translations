@@ -862,7 +862,7 @@
     "sourceHash": "5915c5c26914dae90954149c3edcc928dd69f7d69fb0daeb654a3666d6b84d99"
   },
   "tasks.projectActions.Unpinproject": {
-    "message": "Projekt loslösen",
+    "message": "Projekt lösen",
     "sourceHash": "c6ac877229acd8b9c4b19b52e4dd19ce0a076c7be5c1c74a3d30bb3dac043364"
   },
   "tasks.projectDescription.rich.whatYouTypedIsStillHere": {
@@ -4446,7 +4446,7 @@
     "sourceHash": "e5348292bcfe4d12ccf93910fa6976d59ef2911570f55f9165dc0165b27c6ec0"
   },
   "tasks.useplacecommandbar.unpinProject": {
-    "message": "Projekt nicht mehr anheften",
+    "message": "Projekt lösen",
     "sourceHash": "c7bd7c2cfa5731a00522197343672938169420d80d956cd05803a9166c68ea22"
   },
   "tasks.usetaskcommandbar.archiveTask": {
@@ -4680,5 +4680,13 @@
   "tasks.usetaskcommandbar.unarchiveTask": {
     "message": "Aufgabe aus Archiv holen",
     "sourceHash": "5cbd5c13e47c086aedc34ccc3b408a3c7c6a52c6475c4f02935fa688eca3fe45"
+  },
+  "tasks.viewActions.pinFilter": {
+    "message": "Filter anheften",
+    "sourceHash": "9ebfca2abd0a72bdcf9aca8281e0b7f70c308401da5925e42bae1a6d37b170b9"
+  },
+  "tasks.viewActions.unpinFilter": {
+    "message": "Filter lösen",
+    "sourceHash": "62483a0b743dbe73d2cfd9649357cf30e450bf652ac8b721616a1080dbd843a8"
   }
 }

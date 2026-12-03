@@ -4750,5 +4750,13 @@
   "tasks.usetaskcommandbar.unarchiveTask": {
     "message": "Desarchivar tarea",
     "sourceHash": "5cbd5c13e47c086aedc34ccc3b408a3c7c6a52c6475c4f02935fa688eca3fe45"
+  },
+  "tasks.viewActions.pinFilter": {
+    "message": "Anclar filtro",
+    "sourceHash": "9ebfca2abd0a72bdcf9aca8281e0b7f70c308401da5925e42bae1a6d37b170b9"
+  },
+  "tasks.viewActions.unpinFilter": {
+    "message": "Desanclar filtro",
+    "sourceHash": "62483a0b743dbe73d2cfd9649357cf30e450bf652ac8b721616a1080dbd843a8"
   }
 }
