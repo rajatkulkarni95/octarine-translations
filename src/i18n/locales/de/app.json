@@ -8797,7 +8797,7 @@
     "sourceHash": "e4ee4f08e6ed15ba94404e148129377b287eaa571387d6acc01d7379ee1dfa15"
   },
   "app.sidebar.pinnedTree.unpinFilter": {
-    "message": "Filter loslösen",
+    "message": "Filter lösen",
     "sourceHash": "cd6d0ec55e400b0009e99cacbafe386f37d4d5f10d3e431ad794686f67500d9c"
   },
   "app.sidebar.pinnedTree.unpinProject": {
