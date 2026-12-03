@@ -672,7 +672,7 @@
     "sourceHash": "3971b8f73d82fd214bdfc0b0163b301b8014398bf00fa9355bd76a9aab465b1c"
   },
   "native.commands.window.failedToCreateQuickCaptureWindow": {
-    "message": "Impossibile creare la finestra dell’Appunto rapido",
+    "message": "Impossibile creare la finestra della Cattura rapida",
     "sourceHash": "b28a43c0d514a69eb251767aaccce452e437c683e4d3d4bef75c11a965783995"
   },
   "native.commands.window.failedToCreateSettingsWindow": {
@@ -688,7 +688,7 @@
     "sourceHash": "c5eabcd7bc96418337ef8e454eab5969a05a5a701fd3c4eb9c722e48e95c0666"
   },
   "native.commands.window.failedToHideQuickCapture": {
-    "message": "Impossibile nascondere Appunto rapido: {error}",
+    "message": "Impossibile nascondere la Cattura rapida: {error}",
     "sourceHash": "3eda0a2b45937559705f81d0de21557e46a457a97a9d31a46fa326accfdbab52"
   },
   "native.commands.window.failedToNavigateSettingsWindow": {
@@ -700,7 +700,7 @@
     "sourceHash": "a611fecc8285aa34ed63906aaee40af753aac9d80fe5383fc8b5c554859d5be8"
   },
   "native.commands.window.failedToRegisterQuickCaptureSatelliteMapping": {
-    "message": "Impossibile registrare l’associazione satellite dell’Appunto rapido: {error}",
+    "message": "Impossibile registrare l’associazione satellite della Cattura rapida: {error}",
     "sourceHash": "eccbe07008a18ded6b5db8866866ddbd392f05bad72e39533451388ca271b45d"
   },
   "native.commands.window.failedToRegisterSatelliteMapping": {
@@ -724,7 +724,7 @@
     "sourceHash": "adb3c71547e9331e7f8d0d64f77da5b72ee10ce0cd8c73fa18ba94901ca538fc"
   },
   "native.commands.window.missingWebviewToResolveQuickCaptureURL": {
-    "message": "Manca la webview per risolvere l’URL dell’Appunto rapido",
+    "message": "Manca la webview per risolvere l’URL della Cattura rapida",
     "sourceHash": "5e5db1d3e71a493ad8b77da40b9d6e1340719aa8ba8d0607b17dcd00a1513ee9"
   },
   "native.commands.window.noOctarineWindowAvailable": {
@@ -736,27 +736,27 @@
     "sourceHash": "ca075e401d87eadbfa7426fc4d0712ef81a7465bfb4ee147cb2c5a8d10824d91"
   },
   "native.commands.window.quickCapture": {
-    "message": "Appunto rapido",
+    "message": "Cattura rapida",
     "sourceHash": "0c2c3a663beaa67fad0c7d0e7e89a7ed491a137a5036184a5aefe152259c9c59"
   },
   "native.commands.window.quickCaptureCurrentURL": {
-    "message": "URL corrente di Appunto rapido: {error}",
+    "message": "URL corrente della Cattura rapida: {error}",
     "sourceHash": "67b5021b49b06c4b3df9740952cc7fb8b85ce1230b73ef28698dece28df45259"
   },
   "native.commands.window.quickCaptureDismissDispatch": {
-    "message": "Invio della chiusura di Appunto rapido: {error}",
+    "message": "Invio della chiusura della Cattura rapida: {error}",
     "sourceHash": "feb30a67ef87872f39b384970bcc19f698b2bdc962f9f7640887e51324820579"
   },
   "native.commands.window.quickCaptureNavigate": {
-    "message": "Navigazione di Appunto rapido: {error}",
+    "message": "Navigazione della Cattura rapida: {error}",
     "sourceHash": "cc25175d5730d5c02046387d6c8b1e72a6b6a72b06927ac9188db70c21f5f7ac"
   },
   "native.commands.window.quickCaptureRequiresAnActiveWorkspace": {
-    "message": "Appunto rapido richiede uno spazio di lavoro attivo.",
+    "message": "Cattura rapida richiede uno spazio di lavoro attivo.",
     "sourceHash": "71cb678f4ab9b3a1bef1028fac0ca029d7b8d46d131370a440fa7dffdbdee006"
   },
   "native.commands.window.quickCaptureURLBase": {
-    "message": "Base dell’URL di Appunto rapido: {error}",
+    "message": "Base dell’URL della Cattura rapida: {error}",
     "sourceHash": "47eafecec4a546f7fd14ac155f67a390b1e51fb9d3acae67e773c71881500a44"
   },
   "native.commands.window.settingsRouteDoesNotBelongToTheWorkspace": {
@@ -2676,7 +2676,7 @@
     "sourceHash": "15613a62fc63dc25f2f3c5e5aca27c8c76d7cba153afa6d3e6e6187eea81cf8f"
   },
   "native.windows.tray.quickCapture": {
-    "message": "Appunto rapido…",
+    "message": "Cattura rapida…",
     "sourceHash": "4cc95fbb02d0e892200099c97efc36dbc4ebe28e5ce21e26d0f8731458791703"
   },
   "native.windows.tray.quitOctarine": {

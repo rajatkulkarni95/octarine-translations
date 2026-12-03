@@ -780,11 +780,11 @@
     "sourceHash": "3a8f566355048657fa5653bfda206e60bcfbc33be7692bc813be634565208f3a"
   },
   "search.components.Settings.settingsSearch.allowDoubleControlToCapture": {
-    "message": "doppio controllo, doppio ⌃, appunto rapido, scorciatoia, tasto ctrl",
+    "message": "doppio controllo, doppio ⌃, cattura rapida, appunto rapido, scorciatoia, tasto ctrl",
     "sourceHash": "9b87ccb314c1b2f0d075b714a7adcd411eec64abfa5c3c54aaf895428daa98cf"
   },
   "search.components.Settings.settingsSearch.allowDoubleOptionToCapture": {
-    "message": "doppio tasto opzione, doppio ⌥, appunto rapido, scorciatoia",
+    "message": "doppio tasto opzione, doppio ⌥, cattura rapida, appunto rapido, scorciatoia",
     "sourceHash": "db51deade9d5c1c50d9c559c7e186c21f1e534c0df0a70aa47a21f4429d79cbe"
   },
   "search.components.Settings.settingsSearch.allowedExtensions": {
@@ -3156,7 +3156,7 @@
     "sourceHash": "44cffae1c6e43eb20a84c4245f6cefaeacb93c98fce96d46579819c008a7d95e"
   },
   "search.pages.workspace.uuid.settings.quickcapture.appendformatbullettaskcheckboxlistparagraphdailynote": {
-    "message": "appunto rapido, aggiungi in fondo, accoda, formato, elenco puntato, attività, casella, lista, paragrafo, nota giornaliera",
+    "message": "cattura rapida, appunto rapido, aggiungi in fondo, accoda, formato, elenco puntato, attività, casella, lista, paragrafo, nota giornaliera",
     "sourceHash": "74b2548e995075f5deb0049d072ae5936d4c9e38e743db8fdc67d4bc8a9b4971"
   },
   "search.pages.workspace.uuid.settings.quickcapture.clipboarddestinationinboxdailylastEntrynote": {

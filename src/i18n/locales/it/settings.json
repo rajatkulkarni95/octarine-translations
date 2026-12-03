@@ -432,7 +432,7 @@
     "sourceHash": "28093bacbc6c3cd7ca829b9a745e7aac3ca18b61e9721d5bc98698592395b5da"
   },
   "settings.app.hideTheInboxSystemTrayAndDisableQuickCapture": {
-    "message": "Nascondi l’icona di In arrivo nella barra di sistema e disattiva Appunto rapido in tutti gli spazi di lavoro",
+    "message": "Nascondi l’icona di In arrivo nella barra di sistema e disattiva la Cattura rapida in tutti gli spazi di lavoro",
     "sourceHash": "4100f0d5fe8672081a9661af064129c88849fe3ae60cd0b6c6c76937825b7133"
   },
   "settings.app.hideTheWindowsAppMenuWhileKeepingWindowControls": {
@@ -2836,11 +2836,11 @@
     "sourceHash": "50937825bb62ce85793eb31737244535a8716773ea8085aa31fba30eef92bae1"
   },
   "settings.quick-capture.quickCapture": {
-    "message": "Appunto rapido",
+    "message": "Cattura rapida",
     "sourceHash": "5492828f09e5150cb26f7052b37e5cd3e7153e5d3189e7282bbf7ada1dca00bd"
   },
   "settings.quick-capture.quickCaptureReady": {
-    "message": "Appunto rapido è pronto",
+    "message": "Cattura rapida è pronta",
     "sourceHash": "bdcb620e83b5792d4218c7f90d20c433b204f9e79a775295c2cd08ba5cfdcd4b"
   },
   "settings.quick-capture.saveTo": {
@@ -2852,7 +2852,7 @@
     "sourceHash": "8a9eb9d4a7ac84aa49294082b8ebccff7b925bd45ee025aefedda80ab9d986a3"
   },
   "settings.quickCapture": {
-    "message": "Appunto rapido",
+    "message": "Cattura rapida",
     "sourceHash": "f72c66dc57ae86abafd986c4d326966d2522feff33f6ceb4540e6ea2913ab1be"
   },
   "settings.quickCapture.accessibilityPermissionSelectionSelectedText": {
@@ -2900,7 +2900,7 @@
     "sourceHash": "1108798315cf5fefd1fddbf933bc8fbaedfa870249ce1f8ea49113da16cff6a6"
   },
   "settings.quickCapture.openQuickCapture": {
-    "message": "Apri Appunto rapido",
+    "message": "Apri Cattura rapida",
     "sourceHash": "5d6eee8b35bb4a340f5104460a09eaf790ebe7582070e3b89a8b8568854b8724"
   },
   "settings.quickCapture.pointsOutACaptureYouMayHaveWritten": {
