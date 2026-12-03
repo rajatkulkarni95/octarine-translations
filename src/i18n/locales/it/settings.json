@@ -1328,23 +1328,23 @@
     "sourceHash": "0800f0793b72fd2e23df27f157e5f4ebb1380e2c063bc8479f26c5a91826e461"
   },
   "settings.fields.bucketsHint": {
-    "message": "Colonne in cui ordini manualmente le attività. Clicca una colonna per modificarla, oppure trascinala per riordinarle.",
+    "message": "Corsie in cui smistare manualmente le attività. Fai clic su una di esse per modificarla oppure trascinala per riordinarla.",
     "sourceHash": "5ad123026122834ae959beeaa043e8c95d953a200389b1703e573dcd8567a2b6"
   },
   "settings.fields.category.backlog": {
-    "message": "Non ancora iniziate e non ancora pianificate.",
+    "message": "Non iniziata e non ancora pianificata.",
     "sourceHash": "63b0746477ca2e2affe79d98d11e225e10a1c41692492ff013ca2209eba09737"
   },
   "settings.fields.category.cancelled": {
-    "message": "Chiuse senza essere svolte. Escluse dall'avanzamento.",
+    "message": "Chiusa senza essere completata. Esclusa dall’avanzamento.",
     "sourceHash": "660d6acb97b05ee3a8a9a7f71d815543a7dfaa94f4f5f8eec666615054b3ada6"
   },
   "settings.fields.category.completed": {
-    "message": "Chiuse come completate. Contano per l'avanzamento.",
+    "message": "Chiusa come completata. Conta per l’avanzamento.",
     "sourceHash": "dd2f9c083800853ab1467ac1f0875e51ab5660c0441e9f6d51e837ec362de729"
   },
   "settings.fields.category.review": {
-    "message": "Completate, in attesa di una verifica.",
+    "message": "Finita, in attesa di una revisione.",
     "sourceHash": "a173fa3b351d2b55b33a97f2c0e8a18abc4cecc8e03efec160d98ad951287bca"
   },
   "settings.fields.category.started": {
@@ -1352,7 +1352,7 @@
     "sourceHash": "b3fb843c92ec1558b9fcc8d13e6627f1e1be6a32466a61deb58d64973c758dba"
   },
   "settings.fields.category.unstarted": {
-    "message": "Pianificate, ma nessuno ha iniziato.",
+    "message": "Pianificata, ma nessuno l’ha ancora iniziata.",
     "sourceHash": "e17e0057b0c358a504f1ae40d5ccb3547c4d39fe388d9f014fa4744f742d892c"
   },
   "settings.fields.fields": {
@@ -1364,11 +1364,11 @@
     "sourceHash": "42852f2898b0a67599c781b6b440e4766bb8fbd7f451b455f569f5a56cdfcb0e"
   },
   "settings.fields.labelsHint": {
-    "message": "Clicca un'etichetta per rinominarla o cambiarne il colore. Ogni attività che la usa si aggiorna di conseguenza.",
+    "message": "Fai clic su un’etichetta per rinominarla o cambiarne il colore. Tutte le attività che la usano si aggiornano.",
     "sourceHash": "782cbec26ed7b2de515a637b1cd2b2b0e2c0b9e27204fc3eb7c72a7d1f339007"
   },
   "settings.fields.none": {
-    "message": "Nessuno",
+    "message": "Nessuna",
     "sourceHash": "4ef311d25abb547813d952dfcad4d9dca6363196135cf9693582feb3d45a2f41"
   },
   "settings.fields.optionCount": {
@@ -3445,9 +3445,9 @@
   },
   "settings.tasks.taskPropertiesSettings.deleteDescription": {
     "message": {
-      "one": "{count} attività ha un valore per questa proprietà. Il valore resta sull’attività ma è nascosto.",
-      "many": "{count} attività hanno un valore per questa proprietà. I valori restano sulle attività ma sono nascosti.",
-      "other": "{count} attività hanno un valore per questa proprietà. I valori restano sulle attività ma sono nascosti."
+      "one": "{count} attività ha un valore per questa proprietà. Il valore resta sull’attività ma viene nascosto.",
+      "many": "{count} attività hanno un valore per questa proprietà. I valori restano sulle attività ma vengono nascosti.",
+      "other": "{count} attività hanno un valore per questa proprietà. I valori restano sulle attività ma vengono nascosti."
     },
     "sourceHash": "ea961246fcd6d560d64816411a7876fe8e5d80484bf5b7cbd341ff4cf472ebc3"
   },
@@ -3461,9 +3461,9 @@
   },
   "settings.tasks.taskPropertiesSettings.deleteOptionDescription": {
     "message": {
-      "one": "{count} attività la usa e non avrà alcun valore.",
-      "many": "{count} attività la usano e non avranno alcun valore.",
-      "other": "{count} attività la usano e non avranno alcun valore."
+      "one": "{count} attività la usa e resterà senza valore.",
+      "many": "{count} attività la usano e resteranno senza valore.",
+      "other": "{count} attività la usano e resteranno senza valore."
     },
     "sourceHash": "1b9c39947e571b0f48b05af661d81acffbc0e9a1e4d159cc5c8b8498d205759c"
   },
@@ -3488,11 +3488,11 @@
     "sourceHash": "a635be2ce9dbc73530d7ceaeaaff23f43b10acddb51915e7d5a393d75dfbe776"
   },
   "settings.tasks.taskPropertiesSettings.footnote": {
-    "message": "Una proprietà appare nelle attività dei tipi a cui è aggiunta. Ogni attività può aggiungerne una dal suo pannello.",
+    "message": "Una proprietà viene mostrata sulle attività dei tipi a cui è aggiunta. Ogni attività può aggiungerne una dal proprio pannello.",
     "sourceHash": "b8723ef1b09c87ece89bd1e1fd3bdc6b34d2233c507ea2b7ce7b5eb082d22850"
   },
   "settings.tasks.taskPropertiesSettings.moreFor": {
-    "message": "Altro per {name}",
+    "message": "Altre azioni per {name}",
     "sourceHash": "c7ef915ab17c66814affe85ae35d553859dc6d1b55af8955248ca1d67351ba22"
   },
   "settings.tasks.taskPropertiesSettings.newProperty": {
@@ -3500,7 +3500,7 @@
     "sourceHash": "721f1d2b8d4cadc4000c82023febc7e2b7b600399a84b9861306fd1822f24a42"
   },
   "settings.tasks.taskPropertiesSettings.noPropertiesYet": {
-    "message": "Nessuna proprietà. Aggiungine una per ciò che le tue attività tengono traccia e che i campi integrati non coprono.",
+    "message": "Nessuna proprietà ancora. Aggiungine una per qualsiasi elemento tracciato dalle tue attività che i campi predefiniti non includono.",
     "sourceHash": "81b632a84902dbd3b8ba83b7e7a4254bcf068b27be52a8b6eb2a8675fe7d5911"
   },
   "settings.tasks.taskPropertiesSettings.noTasksHaveAValue": {
@@ -3516,7 +3516,7 @@
     "sourceHash": "c4d1c6ba79e3853a25482905b4c178b738c4fb0578118247255462a957a5d703"
   },
   "settings.tasks.taskPropertiesSettings.optionName": {
-    "message": "Nome opzione",
+    "message": "Nome dell’opzione",
     "sourceHash": "7fface4998dc9314758c965da31cbace7d8bbf9a925ff2d3d596302133f7a01d"
   },
   "settings.tasks.taskPropertiesSettings.options": {
@@ -3524,7 +3524,7 @@
     "sourceHash": "a4a38961e8d5db227624861772d88ee9e589a62146a60c76b026134708611765"
   },
   "settings.tasks.taskPropertiesSettings.propertyName": {
-    "message": "Nome proprietà",
+    "message": "Nome della proprietà",
     "sourceHash": "710e5c92af823ec03f8deb6b0fbaf1844fccb80f768048b8b60730caea5aa3f8"
   },
   "settings.tasks.taskPropertiesSettings.propertyType": {
@@ -3544,7 +3544,7 @@
     "sourceHash": "daa83ae5933985c3f0e3c54b353d4b3ae56cae01dbd7c41e84ab913de8af2317"
   },
   "settings.tasks.taskPropertiesSettings.showOptions": {
-    "message": "Opzioni per {name}",
+    "message": "Opzioni di {name}",
     "sourceHash": "136f68e7794c069cde9d3cfdac9a9456d9786bf1d0c5b0cc73c4653558618f78"
   },
   "settings.tasks.taskPropertiesSettings.taskCount": {
