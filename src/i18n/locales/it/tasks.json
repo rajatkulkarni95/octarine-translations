@@ -343,6 +343,34 @@
     "message": "Impossibile copiare",
     "sourceHash": "92115a708db93196af3a02978695f1b80f46060d2a196a10e15a651034f6ba39"
   },
+  "tasks.customProperties.type.checkbox": {
+    "message": "Casella di controllo",
+    "sourceHash": "7c2c5add05b01f335f3795dbe6a18de91d761aaac3a7ed5ab65a047c26db723f"
+  },
+  "tasks.customProperties.type.date": {
+    "message": "Data",
+    "sourceHash": "7700830927e548a2e6367fad22f584459da99e16f956d433426e6c5901ce3f60"
+  },
+  "tasks.customProperties.type.multiSelect": {
+    "message": "Selezione multipla",
+    "sourceHash": "4473293f7be0990aee682ac926821eaf311ab9e315009fe38ff42e9a7b96accd"
+  },
+  "tasks.customProperties.type.number": {
+    "message": "Numero",
+    "sourceHash": "365b0200340eabf75fd439e9f13f6077eb0b4d9e8d3472ed98c14a2333781077"
+  },
+  "tasks.customProperties.type.select": {
+    "message": "Selezione",
+    "sourceHash": "f66efadfc435b80596e91ecf2cb95bf6db9d57b5fdf07b45468625203faa1104"
+  },
+  "tasks.customProperties.type.text": {
+    "message": "Testo",
+    "sourceHash": "5e915e4339511bd69cd42cc739a465210df221125474e6b41909323a7367519c"
+  },
+  "tasks.customProperties.type.url": {
+    "message": "URL",
+    "sourceHash": "2b364828a5697e9c89bafea03492e60181b7bbf06b6625d14e4d3f912bd5041f"
+  },
   "tasks.cycle.numbered": {
     "message": "Ciclo {number}",
     "sourceHash": "bad0d6fa532d30985c3f2f7710d37c542f20e5292206d92c6634591d272b50ba"
