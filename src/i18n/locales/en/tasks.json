@@ -3900,9 +3900,21 @@
     "message": "No bucket",
     "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskssearch.noCycle": {
+    "message": "No cycle",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `cycle:none`: tasks not in any cycle. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.noDueDate": {
+    "message": "No due date",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `due:none`: tasks without a due date. The query itself keeps the English keyword."
+  },
   "tasks.taskssearch.noSpace": {
     "message": "No space",
     "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskssearch.noStartDate": {
+    "message": "No start date",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `start:none`: tasks without a start date. The query itself keeps the English keyword."
   },
   "tasks.taskssearch.noType": {
     "message": "No type",
@@ -3951,6 +3963,88 @@
   "tasks.taskssearch.sectionProperties": {
     "message": "Properties",
     "description": "Tasks search suggestions: heading above the workspace's custom task properties."
+  },
+  "tasks.taskssearch.valueArchived": {
+    "message": "Archived",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:archived`: tasks that were archived. An adjective. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueClosed": {
+    "message": "Closed",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:closed`: tasks that are completed or cancelled. An adjective. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueCurrentCycle": {
+    "message": "Current",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Cycle: the cycle running now. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueFuture": {
+    "message": "Future",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `start:future`: the start date is after today. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueHasComments": {
+    "message": "Comments",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Has/No: whether the task has comments. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueHasDescription": {
+    "message": "Description",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Has/No: whether the task has a description. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueHasLabels": {
+    "message": "Labels",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Has/No: whether the task has labels. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueHasParent": {
+    "message": "Parent",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Has/No: whether the task has a parent task. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueHasSubtasks": {
+    "message": "Subtasks",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Has/No: whether the task has subtasks. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueIsParent": {
+    "message": "Parent",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:parent`: tasks that have subtasks, i.e. the task is a parent task. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueIsSubtask": {
+    "message": "Subtask",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:subtask`: tasks that sit under another task. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueOpen": {
+    "message": "Open",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:open`: tasks not yet completed or cancelled. An adjective (the task is open), not the verb. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueOverDays": {
+    "message": {
+      "one": "> {count} day",
+      "other": "> {count} days"
+    },
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for an age such as `>30d`: more than that many days. Keep the > sign. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueOverdue": {
+    "message": "Overdue",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:overdue` and `due:overdue`: tasks whose due date has passed. An adjective. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valuePreviousCycle": {
+    "message": "Previous",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Cycle: the cycle before the current one. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueStarted": {
+    "message": "Started",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `start:started`: the start date has passed. An adjective. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueToday": {
+    "message": "Today",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `due:today` and `start:today`. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueUpcomingCycle": {
+    "message": "Upcoming",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Cycle: the next cycle. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueWithinDays": {
+    "message": {
+      "one": "< {count} day",
+      "other": "< {count} days"
+    },
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for an age such as `<7d`: within that many days (ahead for Due and Start, back for Created and Completed). Keep the < sign. The query itself keeps the English keyword."
   },
   "tasks.taskstoolbar.allLabels": {
     "message": "All labels",
