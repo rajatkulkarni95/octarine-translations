@@ -308,9 +308,36 @@ export async function run(command, locale, options = {}) {
     return lines.length ? lines.join("\n") : "No translations of deleted messages";
   }
 
+  if (command === "complete") {
+    // Release gate for every language at once: each must be valid (the
+    // ordinary check), and complete and current. Unlike `check <locale>`, it
+    // reports every language before failing, so one run shows all the gaps.
+    await run("check");
+    const gaps = [];
+    for (const name of (await listLocales(root)).filter((n) => n !== SOURCE_LOCALE)) {
+      const catalog = await readLocale(root, name, { missingOk: true });
+      const missing = Object.keys(source).filter((key) => !catalog[key]).length;
+      const stale = Object.keys(source).filter(
+        (key) => catalog[key] && catalog[key].sourceHash !== sourceHash(source[key])
+      ).length;
+      if (missing || stale) gaps.push({ name, missing, stale });
+    }
+    if (!gaps.length)
+      return `Every language is complete and current (${Object.keys(source).length} English messages)`;
+    throw new Error(
+      [
+        "Translations are incomplete; not releasing.",
+        ...gaps.map(
+          ({ name, missing, stale }) => `  ${name}: ${missing} missing, ${stale} stale`
+        ),
+        "Run pnpm i18n:update to import the latest translations, or draft the gaps with pnpm i18n:translate <locale>.",
+      ].join("\n")
+    );
+  }
+
   if (command !== "check")
     throw new Error(
-      "Usage: node scripts/i18n.mjs types|check|format|pending|stamp|prune [locale] [--base ref]"
+      "Usage: node scripts/i18n.mjs types|check|complete|format|pending|stamp|prune [locale] [--base ref]"
     );
 
   const locales = await listLocales(root);
