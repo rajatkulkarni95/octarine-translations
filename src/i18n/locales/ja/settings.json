@@ -487,6 +487,22 @@
     "message": "接続",
     "sourceHash": "1a7cacafb0da4c44fabb3f3c23a7e482ea761a9a8e967573d70661fea2a03fb2"
   },
+  "settings.assistant.cliAccount.disable": {
+    "message": "無効にする",
+    "sourceHash": "a98b46d0ed83f03683be8048ebc7ce09fbfe2d07eca8b5b3e94cf967874fc7d1"
+  },
+  "settings.assistant.cliAccount.disabledError": {
+    "message": "{name} は無効になっています。使用するには、設定 → AI → アカウント で有効にしてください。",
+    "sourceHash": "b7db19f87294fe276122fceedfc682196da4d904aa0f674bc2fe02578b542197"
+  },
+  "settings.assistant.cliAccount.disabledNotice": {
+    "message": "{name} はオフです。ここで有効にするまで、Octarine は {name} CLI を探したり、何かを送信したりすることはありません。",
+    "sourceHash": "be1c7c83f0b3e64e2ba0be8c7b0936a8ab08d5a39b1a51fc058658e57709ffa1"
+  },
+  "settings.assistant.cliAccount.enable": {
+    "message": "{name} を有効にする",
+    "sourceHash": "ed910a0761b4f62d51e73806a60f3ea4d03df8980a6fb0d23f294f5019a83d87"
+  },
   "settings.assistant.cliAccount.openLogin": {
     "message": "{name} のログインを開く",
     "sourceHash": "13ce8ab16e38c9236e8fed540e814c4b35f18850cb2d704b85692971e41e11f0"
@@ -1063,6 +1079,14 @@
     "message": "左揃え",
     "sourceHash": "81b5f417392fe507c1ee9f841d9e8a736577c88b70853a864f39738dacfa4b7e"
   },
+  "settings.editor.linkHoverPreviews": {
+    "message": "ホバー時にリンクをプレビュー",
+    "sourceHash": "32bee7205a30ffc74bdb2b5856e6bd9a9c7714d982d33d517f14ec52b616cee7"
+  },
+  "settings.editor.linkHoverPreviewsDescription": {
+    "message": "ウェブリンクにポインターを合わせると、ページの画像、タイトル、概要を表示します。",
+    "sourceHash": "be65a86f963bd5868d52d1ce836b121b349efe9b63059cad020efddc9ec4e0cf"
+  },
   "settings.editor.linkedNotesDisplay": {
     "message": "リンクしたノートの表示",
     "sourceHash": "2c732a4d5c371b26ffc1a0b31ca20d5e283379654c112272bc4bd048df3198cc"
@@ -1303,6 +1327,34 @@
     "message": "レーン",
     "sourceHash": "0800f0793b72fd2e23df27f157e5f4ebb1380e2c063bc8479f26c5a91826e461"
   },
+  "settings.fields.bucketsHint": {
+    "message": "手動で振り分けるレーンです。クリックで編集、ドラッグで並べ替えできます。",
+    "sourceHash": "5ad123026122834ae959beeaa043e8c95d953a200389b1703e573dcd8567a2b6"
+  },
+  "settings.fields.category.backlog": {
+    "message": "未着手で、まだ計画されていません。",
+    "sourceHash": "63b0746477ca2e2affe79d98d11e225e10a1c41692492ff013ca2209eba09737"
+  },
+  "settings.fields.category.cancelled": {
+    "message": "実行せずに終了しました。進捗には含まれません。",
+    "sourceHash": "660d6acb97b05ee3a8a9a7f71d815543a7dfaa94f4f5f8eec666615054b3ada6"
+  },
+  "settings.fields.category.completed": {
+    "message": "完了として終了しました。進捗に含まれます。",
+    "sourceHash": "dd2f9c083800853ab1467ac1f0875e51ab5660c0441e9f6d51e837ec362de729"
+  },
+  "settings.fields.category.review": {
+    "message": "完了済みで、再確認を待っています。",
+    "sourceHash": "a173fa3b351d2b55b33a97f2c0e8a18abc4cecc8e03efec160d98ad951287bca"
+  },
+  "settings.fields.category.started": {
+    "message": "誰かが作業中です。",
+    "sourceHash": "b3fb843c92ec1558b9fcc8d13e6627f1e1be6a32466a61deb58d64973c758dba"
+  },
+  "settings.fields.category.unstarted": {
+    "message": "計画済みですが、まだ誰も着手していません。",
+    "sourceHash": "e17e0057b0c358a504f1ae40d5ccb3547c4d39fe388d9f014fa4744f742d892c"
+  },
   "settings.fields.fields": {
     "message": "フィールド",
     "sourceHash": "d9060a049d9acb353e9fc28f91e1112bb58cdc5fa0d71a04b24ee2a6b62d1f88"
@@ -1311,9 +1363,41 @@
     "message": "ラベル",
     "sourceHash": "42852f2898b0a67599c781b6b440e4766bb8fbd7f451b455f569f5a56cdfcb0e"
   },
+  "settings.fields.labelsHint": {
+    "message": "ラベルをクリックして名前や色を変更できます。そのラベルを使うすべてのタスクに反映されます。",
+    "sourceHash": "782cbec26ed7b2de515a637b1cd2b2b0e2c0b9e27204fc3eb7c72a7d1f339007"
+  },
+  "settings.fields.none": {
+    "message": "なし",
+    "sourceHash": "4ef311d25abb547813d952dfcad4d9dca6363196135cf9693582feb3d45a2f41"
+  },
+  "settings.fields.optionCount": {
+    "message": {
+      "other": "{count} 個のオプション"
+    },
+    "sourceHash": "344e9dd8f5f56c0585b51ef44b6fc924e03a15d46c6b615be6185183275541a6"
+  },
+  "settings.fields.properties": {
+    "message": "プロパティ",
+    "sourceHash": "457bdfeedd2967e8321f3daf602fc853fa949304f79e07525c9a2aea4c73dbf2"
+  },
+  "settings.fields.rename": {
+    "message": "名前を変更…",
+    "sourceHash": "877a22381f7756596541d71c2ef5803b0213ed53480d9eb36d54b257dcff7b30"
+  },
+  "settings.fields.setOnOpenTasks": {
+    "message": {
+      "other": "未完了のタスク {count} 件に設定"
+    },
+    "sourceHash": "583b12196621b55e7c85297a4f591bb1e1706f9e917585a0787a544222855815"
+  },
   "settings.fields.statuses": {
     "message": "ステータス",
     "sourceHash": "b2948184d9964654fdc98cb859715d3ab42ce97abbd0878c721ee4fbc78adfff"
+  },
+  "settings.fields.theStatusesLabelsTypesBucketsAndPropertiesYourTasks": {
+    "message": "タスクで使用するステータス、ラベル、タイプ、レーン、プロパティです。",
+    "sourceHash": "b20d18ba21c1fae3acd470ec49a2ef71b4d1a1f267e618ece77438838a3be065"
   },
   "settings.fields.types": {
     "message": "タイプ",
@@ -3323,6 +3407,136 @@
     "message": "保存",
     "sourceHash": "f3807eba6c85eddee750cc568188d191b94cb0e223cc5f4a0944e189535998cc"
   },
+  "settings.tasks.taskPropertiesSettings.addOption": {
+    "message": "オプションを追加",
+    "sourceHash": "7da0c74c9723dcfdf93a18a72b830e5a3e1482cb9cd78a98f86136bdfea98067"
+  },
+  "settings.tasks.taskPropertiesSettings.addProperty": {
+    "message": "プロパティを追加",
+    "sourceHash": "bfc07f086f10c142bc2426a7cf3e252d4d572217666001b38413eb9a4299d8aa"
+  },
+  "settings.tasks.taskPropertiesSettings.cancel": {
+    "message": "キャンセル",
+    "sourceHash": "df55fde7d3e5b1485029ee1476a654a8699221f53155674c84a306c485627b52"
+  },
+  "settings.tasks.taskPropertiesSettings.changeType": {
+    "message": "タイプを変更",
+    "sourceHash": "57a4ad287b8284b469b951cd2790b53bd525d7961142d839836e8a59f85d9004"
+  },
+  "settings.tasks.taskPropertiesSettings.delete": {
+    "message": "削除",
+    "sourceHash": "fc1f18a1f7f33a498924ad61a1494bb3e91fba60c750b8c3f01502fc1cb139a7"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteDescription": {
+    "message": {
+      "other": "{count} 件のタスクに値が設定されています。値はタスクに残りますが、非表示になります。"
+    },
+    "sourceHash": "ea961246fcd6d560d64816411a7876fe8e5d80484bf5b7cbd341ff4cf472ebc3"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOption": {
+    "message": "{name} を削除",
+    "sourceHash": "f639275b252e98a8f1c027f5787796b5290c2aecd104408d49265ebd9bf3f242"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionConfirm": {
+    "message": "オプションを削除",
+    "sourceHash": "72b74164115bb5cd7c4751e6e0856d5f2ad57a6ab2015ec231c02c7be1437494"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionDescription": {
+    "message": {
+      "other": "{count} 件のタスクがこのオプションを使用しており、値がなくなります。"
+    },
+    "sourceHash": "1b9c39947e571b0f48b05af661d81acffbc0e9a1e4d159cc5c8b8498d205759c"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteOptionTitle": {
+    "message": "{name} を削除しますか？",
+    "sourceHash": "695a63d548dfd229392eb12a5cc95c6f7e1f1a28c2aea88c00be6e3f78aa5a59"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteProperty": {
+    "message": "プロパティを削除",
+    "sourceHash": "74cc0d68ee15cedc4ad5aae8addab0f2201a0366385ccad8d0cfd74d7947dfde"
+  },
+  "settings.tasks.taskPropertiesSettings.deleteTitle": {
+    "message": "{name} を削除しますか？",
+    "sourceHash": "ee88b7c0f9eb634b92ca2522b37436970b226e67d16d339ef4ac3e5e6061c6be"
+  },
+  "settings.tasks.taskPropertiesSettings.edit": {
+    "message": "編集",
+    "sourceHash": "d3b5fb60ac5af51c77a0c2aa1942d7aa7668337f568abd33f54e4c5e59adbb23"
+  },
+  "settings.tasks.taskPropertiesSettings.editOption": {
+    "message": "{name} を編集",
+    "sourceHash": "a635be2ce9dbc73530d7ceaeaaff23f43b10acddb51915e7d5a393d75dfbe776"
+  },
+  "settings.tasks.taskPropertiesSettings.footnote": {
+    "message": "プロパティは、追加したタスクタイプに表示されます。どのタスクからも、パネルでプロパティを追加できます。",
+    "sourceHash": "b8723ef1b09c87ece89bd1e1fd3bdc6b34d2233c507ea2b7ce7b5eb082d22850"
+  },
+  "settings.tasks.taskPropertiesSettings.moreFor": {
+    "message": "{name} のその他メニュー",
+    "sourceHash": "c7ef915ab17c66814affe85ae35d553859dc6d1b55af8955248ca1d67351ba22"
+  },
+  "settings.tasks.taskPropertiesSettings.newProperty": {
+    "message": "新しいプロパティ",
+    "sourceHash": "721f1d2b8d4cadc4000c82023febc7e2b7b600399a84b9861306fd1822f24a42"
+  },
+  "settings.tasks.taskPropertiesSettings.noPropertiesYet": {
+    "message": "プロパティはまだありません。組み込みのフィールドにない、タスクで追跡したい項目を追加できます。",
+    "sourceHash": "81b632a84902dbd3b8ba83b7e7a4254bcf068b27be52a8b6eb2a8675fe7d5911"
+  },
+  "settings.tasks.taskPropertiesSettings.noTasksHaveAValue": {
+    "message": "このプロパティに値があるタスクはありません。",
+    "sourceHash": "9b8f743ea3e1880affd6469a337b4f8d493bac415a5b89bed512881721cc5ea7"
+  },
+  "settings.tasks.taskPropertiesSettings.noTypes": {
+    "message": "タイプなし",
+    "sourceHash": "ae31d719e9230e533f4eda68859fb90f9c752716a0a19497a323766e90b1e91b"
+  },
+  "settings.tasks.taskPropertiesSettings.optionColor": {
+    "message": "オプションの色を変更",
+    "sourceHash": "c4d1c6ba79e3853a25482905b4c178b738c4fb0578118247255462a957a5d703"
+  },
+  "settings.tasks.taskPropertiesSettings.optionName": {
+    "message": "オプション名",
+    "sourceHash": "7fface4998dc9314758c965da31cbace7d8bbf9a925ff2d3d596302133f7a01d"
+  },
+  "settings.tasks.taskPropertiesSettings.options": {
+    "message": "オプション",
+    "sourceHash": "a4a38961e8d5db227624861772d88ee9e589a62146a60c76b026134708611765"
+  },
+  "settings.tasks.taskPropertiesSettings.propertyName": {
+    "message": "プロパティ名",
+    "sourceHash": "710e5c92af823ec03f8deb6b0fbaf1844fccb80f768048b8b60730caea5aa3f8"
+  },
+  "settings.tasks.taskPropertiesSettings.propertyType": {
+    "message": "プロパティタイプ",
+    "sourceHash": "1a3e6e5f1c95b2a22be02d8928b320f6d5da8b1847e53723c2cf2dd79e7bdfad"
+  },
+  "settings.tasks.taskPropertiesSettings.rename": {
+    "message": "名前を変更",
+    "sourceHash": "3c19cf0be3b3995e424db4534234a88632a455a7382fd0101de2035b4812eb45"
+  },
+  "settings.tasks.taskPropertiesSettings.save": {
+    "message": "保存",
+    "sourceHash": "2211ce5bba5f09fa65ff2a95044acdfe42c335b5129bd4ccd8a481bb1ba1f68c"
+  },
+  "settings.tasks.taskPropertiesSettings.saving": {
+    "message": "保存中…",
+    "sourceHash": "daa83ae5933985c3f0e3c54b353d4b3ae56cae01dbd7c41e84ab913de8af2317"
+  },
+  "settings.tasks.taskPropertiesSettings.showOptions": {
+    "message": "{name} のオプション",
+    "sourceHash": "136f68e7794c069cde9d3cfdac9a9456d9786bf1d0c5b0cc73c4653558618f78"
+  },
+  "settings.tasks.taskPropertiesSettings.taskCount": {
+    "message": {
+      "other": "{count} 件のタスク"
+    },
+    "sourceHash": "6cf186b00c73f999df17fcf603e7e6d45409b83fe2e8e9b1a687f6cfcd2c6ebc"
+  },
+  "settings.tasks.taskPropertiesSettings.typesFor": {
+    "message": "{name} を表示するタイプ",
+    "sourceHash": "561d33cd9fdce5ec7c59649dfa187fd0ce98239d2f9a2fac379e8551f54af3c6"
+  },
   "settings.tasks.taskSettingsPage.couldNotLoadTasks": {
     "message": "タスクを読み込めませんでした：{error}",
     "sourceHash": "35103389dcfad0c7b3b107d9eb55e0b847c23439cdaae5c462eeba4b65925158"
@@ -3531,6 +3745,10 @@
     "message": "ラベルを追加",
     "sourceHash": "e90d827f355e528be67329db43ea903670e4838e730df68b25c89cce086dfd31"
   },
+  "settings.tasks.taskTypesSettings.addProperties": {
+    "message": "プロパティを追加",
+    "sourceHash": "60b70eafdc7b39a30974c5359b485bdec98cdd9149e06e4520f4ee5fd63fc254"
+  },
   "settings.tasks.taskTypesSettings.addType": {
     "message": "タイプを追加",
     "sourceHash": "909c0da6342b8088b765f053794f2c1f11fc396a47a7716bf76cdc9878be3a8e"
@@ -3604,6 +3822,10 @@
   "settings.tasks.taskTypesSettings.noTypesYet": {
     "message": "タイプはまだありません",
     "sourceHash": "55cc8185fa5999d30a418a8171d780ac39f58d6a1bc1576f14b2442c329207ed"
+  },
+  "settings.tasks.taskTypesSettings.propertiesFor": {
+    "message": "{name} のタスクに表示するプロパティ",
+    "sourceHash": "8939bafb153122ef7c91d868799faa6f3b9f04b83259fefbe0b6d8ca6cc803d4"
   },
   "settings.tasks.taskTypesSettings.save": {
     "message": "保存",
@@ -3891,6 +4113,10 @@
     "message": "新規タイプ",
     "sourceHash": "8556cb09fb0906e42470b14ca3d80ca435bbb25cacf6a530b06c860cd384adf2"
   },
+  "settings.types.noteTypeEditor.addADescriptionSoAICanFillThisIn": {
+    "message": "AI が入力できるように説明を追加",
+    "sourceHash": "1ab247b71cec68989b7d954ccf8af4b536b7a03c03213382ec97978fde3fe880"
+  },
   "settings.types.noteTypeEditor.addProperty": {
     "message": "プロパティを追加",
     "sourceHash": "8344fb6d4f7378bed57552c4d83eb7656e04b3f87668545743a899f36627ec4e"
@@ -3899,9 +4125,21 @@
     "message": "ノートタイプに戻る",
     "sourceHash": "47090a2668bad851cefaee7c428180714767e1009db1762ac37a6a9762eb027e"
   },
+  "settings.types.noteTypeEditor.createdOn": {
+    "message": "{date} に作成",
+    "sourceHash": "4bb1e4cc59673a45958f6d45a9f8daf6b979bcfd46a163e3a30fea92adb25b25"
+  },
   "settings.types.noteTypeEditor.description": {
     "message": "説明",
     "sourceHash": "e3ef9f46bb16995880e8bd7fa92f3dc48cf38a0e4f01b1475fffe0544f11380f"
+  },
+  "settings.types.noteTypeEditor.dragAPropertyToReorderIt": {
+    "message": "ハンドルをドラッグしてプロパティの順序を変更できます。説明は、AI が各プロパティを入力するときに何を入れるかを指示します。",
+    "sourceHash": "f01b296c889fa6dc56c01c299c13f7720ab5f8a0018ad3de8cb723eec4e864fb"
+  },
+  "settings.types.noteTypeEditor.dragToReorder": {
+    "message": "ドラッグで並べ替え",
+    "sourceHash": "7dfb4675596a783803bcc915294c32057e82db1d221d2eb9616dfc521a17b386"
   },
   "settings.types.noteTypeEditor.eachPropertyNameMustBeUniqueWithinThisType": {
     "message": "各プロパティ名は、このタイプ内で一意である必要があります。",
@@ -3911,9 +4149,23 @@
     "message": "名前",
     "sourceHash": "b496e82cd0c1ea7e839a8db8c55d0baea7396b25c348cd1c2b91d7f302703949"
   },
+  "settings.types.noteTypeEditor.nameAndIcon": {
+    "message": "名前とアイコン",
+    "sourceHash": "10bfacc39009f47a59c2419591c0a4b774e0f77116cc4fc6b928bfc2aff145c5"
+  },
   "settings.types.noteTypeEditor.noPropertiesYetAddAPropertyToDefineWhat": {
     "message": "まだプロパティがありません。このタイプで収集する内容を定義するには、プロパティを追加してください。",
     "sourceHash": "ecc3ad793920d63a3c1912ef5aad6700b3012248008f629b97035f16da4f8333"
+  },
+  "settings.types.noteTypeEditor.notOnAnyNotesYet": {
+    "message": "まだどのノートにも使われていません",
+    "sourceHash": "c14495413ff6936cd701f228ca88e4773bc4e256cdabb251fe63c4de340f18b0"
+  },
+  "settings.types.noteTypeEditor.onNotes": {
+    "message": {
+      "other": "{count} 件のノートで使用中"
+    },
+    "sourceHash": "69b58f70f49100dfec6f11419813132bfea0128bdaeaa57f043b37ac161fe64b"
   },
   "settings.types.noteTypeEditor.properties": {
     "message": "プロパティ",
@@ -3927,9 +4179,17 @@
     "message": "プロパティを削除",
     "sourceHash": "99c4092a2d1be5c3fc37a01c2023d8b3298b1e3aeb56a9a140ea3084c54ec565"
   },
+  "settings.types.noteTypeEditor.shownInTheTypePicker": {
+    "message": "タイプの選択画面と、各ノートの先頭に表示されます。",
+    "sourceHash": "6887ade2ddf3a39f366cafcd9c6bb1cf78daf69544c6ac4a7506fcc05c873d3c"
+  },
   "settings.types.noteTypeEditor.type": {
     "message": "タイプ",
     "sourceHash": "1a8376c13d0ad6295735caebe224fa8deaa514f3f5dcb10b9c4e23076fd672aa"
+  },
+  "settings.types.noteTypeEditor.untitledType": {
+    "message": "無題のタイプ",
+    "sourceHash": "2c091231d79ec92679635cc4a046ee407d4f93f5e2ff31eaeb48a9340dcbcd37"
   },
   "settings.types.noteTypesList.deleteNoteType": {
     "message": "ノートタイプを削除",
@@ -3942,6 +4202,20 @@
   "settings.types.noteTypesList.noNoteTypesCreatedYet": {
     "message": "ノートタイプはまだ作成されていません",
     "sourceHash": "6b74a20a2944a7a733f17b67cc60c858c5135c447f219f405f2c8025ae7025f6"
+  },
+  "settings.types.noteTypesList.noPropertiesYet": {
+    "message": "プロパティなし",
+    "sourceHash": "6015bc2119d7bcdbb7dc6efbb064e8047c4b7fa1bb088e965d94261aba3e9559"
+  },
+  "settings.types.noteTypesList.notUsed": {
+    "message": "未使用",
+    "sourceHash": "977f9ba8cbd191af3b1075bebf46daf87fb8a543b24f57c68c37c2d832e90116"
+  },
+  "settings.types.noteTypesList.noteCount": {
+    "message": {
+      "other": "{count} 件のノート"
+    },
+    "sourceHash": "bdff55b4daaa91632002b2f0650c883d887d2eba6daba23b9c404c5d65e36ba0"
   },
   "settings.types.noteTypesList.noteTypes": {
     "message": "ノートタイプ",

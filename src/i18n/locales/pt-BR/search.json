@@ -167,6 +167,10 @@
     "message": "personalizado, personalizar, próprio, sob medida",
     "sourceHash": "e273dcc92648b78e3bf825cf9d02dd1e4cc830e57f30ac13b60ddec5c6d3c22b"
   },
+  "search.components.Settings.settingsRegistry.customFields": {
+    "message": "campos personalizados, propriedades personalizadas, atributos extras",
+    "sourceHash": "dca241a0e69343598df4e60996146dfb0ab5d0548cb5c433ebd3c466718750bd"
+  },
   "search.components.Settings.settingsRegistry.cycle": {
     "message": "ciclo, sprint, período, ritmo",
     "sourceHash": "3673532d58b9b3f50f082c4b2791f001e5041b5eee2cdd94a2c370398e16d4fb"
@@ -1714,6 +1718,10 @@
   "search.components.Settings.settingsSearch.lines": {
     "message": "linhas, número de linhas, quebra de linha",
     "sourceHash": "c222031dff5450456dcd5cfd487a9756bd60618c55cbe73be99659df0895f779"
+  },
+  "search.components.Settings.settingsSearch.linkHoverPreviews": {
+    "message": "prévia de links, visualização ao passar o mouse, cartão de prévia, pré-visualização de link, prévia ao passar o mouse",
+    "sourceHash": "01cf72af46c8b970611be19e22e5ce6c6abe7469dc226c88b4539b14ccd82f01"
   },
   "search.components.Settings.settingsSearch.linkedNotesDisplay": {
     "message": "exibição de notas vinculadas, mostrar links, notas relacionadas, links de entrada",

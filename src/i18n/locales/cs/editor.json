@@ -1202,11 +1202,15 @@
   },
   "editor.linkcontainer.copyAsMarkdown": {
     "message": "Kopírovat jako Markdown",
-    "sourceHash": "ac74bcaa590280dbe6fd189122e7735c182fc89de4f2f2b0594f5af7c3738b93"
+    "sourceHash": "6da16a2829e69087345bbdc91fcc3ef47a018047d312aecc71ee711b5e526cb9"
   },
   "editor.linkcontainer.copyLink": {
     "message": "Kopírovat odkaz",
     "sourceHash": "94aa7d8957fc30581d0882811a4687dba936cd08a8d5c163f4cdfc17adb95615"
+  },
+  "editor.linkcontainer.edit": {
+    "message": "Upravit",
+    "sourceHash": "afd0541b7fa7981d548a2d63e320535917ef790ab7ed11b6b635f9d3b7c96283"
   },
   "editor.linkcontainer.embedHint": {
     "message": "Vložit odkaz {shortcut}",
@@ -1228,17 +1232,61 @@
     "message": "Odkaz zkopírován do schránky",
     "sourceHash": "24ef4309c08c3a4025fbb03b5de9af7d7d16e3155059d9d259eb787c4290fd7b"
   },
+  "editor.linkcontainer.linkField": {
+    "message": "Odkaz",
+    "sourceHash": "d99e2d5d7e9e10bdb39a92fe0108b3b8cba81e4c82c0e7c328e5a846fa270ede"
+  },
   "editor.linkcontainer.markdownLinkCopiedToClipboard": {
     "message": "Odkaz Markdown zkopírován do schránky",
     "sourceHash": "4e7d3606ab67e0aa6ef31348e55b5e43da1dc24c0c3ace0b8edc2daab91cb734"
+  },
+  "editor.linkcontainer.moreOptions": {
+    "message": "Další možnosti",
+    "sourceHash": "57a97e618149208fbf316f9687bf3b48a4f7fbbf38dc7ffe122969d000a7959c"
+  },
+  "editor.linkcontainer.openLink": {
+    "message": "Otevřít odkaz",
+    "sourceHash": "aa3d79de519bedd68543398fd3698562dbdfdb1d3be8478d9ac1ffeee01d2657"
   },
   "editor.linkcontainer.removeLink": {
     "message": "Odebrat odkaz",
     "sourceHash": "198962343bfcc46e69e959fbe1b51689a05dfd5c9edb4a40401d1e8c7b826148"
   },
+  "editor.linkcontainer.saveHint": {
+    "message": "↵ pro uložení · esc pro zrušení",
+    "sourceHash": "8803f244e674290d717ca6e87ca7d5e2e441df2224640e8d9305597f1e830b8e"
+  },
   "editor.linkcontainer.setAUrlToFollowLink": {
     "message": "Nastavte URL pro sledování odkazu",
     "sourceHash": "434d9afafb6ded16e069c425c78e55d0c6a2d00eeeb883f55dbd7c193d968d3e"
+  },
+  "editor.linkcontainer.textField": {
+    "message": "Text",
+    "sourceHash": "5731ffe9dae472a3a19a5e10583e9616615c969245a2211d293ff57738d653f9"
+  },
+  "editor.linkcontainer.usePageTitle": {
+    "message": "Použít název stránky",
+    "sourceHash": "6176943af62979111fb2338a72e535fb38b42adde9df551bc138183ca7c85e8b"
+  },
+  "editor.linkhovercard.showAsBookmark": {
+    "message": "Zobrazit jako záložku",
+    "sourceHash": "56f8a21727dc73e311c719c22d1dadb43f955079e2f310df388415e1a2a53363"
+  },
+  "editor.linkshowas.bookmark": {
+    "message": "Záložka",
+    "sourceHash": "9d426f7c6b2497e061b36f386d19fda7f80866ca0eb093bc367ceb63c7a49bc1"
+  },
+  "editor.linkshowas.heading": {
+    "message": "Zobrazit jako",
+    "sourceHash": "6854d1249ec2422e73ce085e715df2988083b7c881b6b5d0fac480bf637f96af"
+  },
+  "editor.linkshowas.plainLink": {
+    "message": "Prostý odkaz",
+    "sourceHash": "7382f6aac24722242a3021caf8aae6581c4b4b157bc16fe3f11faa9ce264bf42"
+  },
+  "editor.linkshowas.preview": {
+    "message": "Náhled",
+    "sourceHash": "c9d5ea2c0667e725c8976c0e59467a06a510139942ee12363f8041d483b2758a"
   },
   "editor.media.deleted": {
     "message": "Zdá se, že {name} byl smazán.",

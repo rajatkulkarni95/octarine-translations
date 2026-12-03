@@ -487,6 +487,22 @@
     "message": "Connessione",
     "sourceHash": "1a7cacafb0da4c44fabb3f3c23a7e482ea761a9a8e967573d70661fea2a03fb2"
   },
+  "settings.assistant.cliAccount.disable": {
+    "message": "Disattiva",
+    "sourceHash": "a98b46d0ed83f03683be8048ebc7ce09fbfe2d07eca8b5b3e94cf967874fc7d1"
+  },
+  "settings.assistant.cliAccount.disabledError": {
+    "message": "{name} è disattivato. Attivalo in Impostazioni → AI → Account per usarlo.",
+    "sourceHash": "b7db19f87294fe276122fceedfc682196da4d904aa0f674bc2fe02578b542197"
+  },
+  "settings.assistant.cliAccount.disabledNotice": {
+    "message": "{name} è disattivato. Octarine non cercherà la CLI di {name} né le invierà nulla finché non lo attivi qui.",
+    "sourceHash": "be1c7c83f0b3e64e2ba0be8c7b0936a8ab08d5a39b1a51fc058658e57709ffa1"
+  },
+  "settings.assistant.cliAccount.enable": {
+    "message": "Attiva {name}",
+    "sourceHash": "ed910a0761b4f62d51e73806a60f3ea4d03df8980a6fb0d23f294f5019a83d87"
+  },
   "settings.assistant.cliAccount.openLogin": {
     "message": "Apri accesso a {name}",
     "sourceHash": "13ce8ab16e38c9236e8fed540e814c4b35f18850cb2d704b85692971e41e11f0"
@@ -1062,6 +1078,14 @@
   "settings.editor.leftAligned": {
     "message": "Allineato a sinistra",
     "sourceHash": "81b5f417392fe507c1ee9f841d9e8a736577c88b70853a864f39738dacfa4b7e"
+  },
+  "settings.editor.linkHoverPreviews": {
+    "message": "Anteprime dei link al passaggio del mouse",
+    "sourceHash": "32bee7205a30ffc74bdb2b5856e6bd9a9c7714d982d33d517f14ec52b616cee7"
+  },
+  "settings.editor.linkHoverPreviewsDescription": {
+    "message": "Mostra immagine, titolo e riepilogo della pagina quando posizioni il puntatore su un link web.",
+    "sourceHash": "be65a86f963bd5868d52d1ce836b121b349efe9b63059cad020efddc9ec4e0cf"
   },
   "settings.editor.linkedNotesDisplay": {
     "message": "Visualizzazione delle note collegate",
@@ -4119,6 +4143,10 @@
     "message": "Nuovo tipo",
     "sourceHash": "8556cb09fb0906e42470b14ca3d80ca435bbb25cacf6a530b06c860cd384adf2"
   },
+  "settings.types.noteTypeEditor.addADescriptionSoAICanFillThisIn": {
+    "message": "Aggiungi una descrizione perché l’AI possa compilarla",
+    "sourceHash": "1ab247b71cec68989b7d954ccf8af4b536b7a03c03213382ec97978fde3fe880"
+  },
   "settings.types.noteTypeEditor.addProperty": {
     "message": "Aggiungi proprietà",
     "sourceHash": "8344fb6d4f7378bed57552c4d83eb7656e04b3f87668545743a899f36627ec4e"
@@ -4127,9 +4155,21 @@
     "message": "Torna ai tipi di nota",
     "sourceHash": "47090a2668bad851cefaee7c428180714767e1009db1762ac37a6a9762eb027e"
   },
+  "settings.types.noteTypeEditor.createdOn": {
+    "message": "Creato il {date}",
+    "sourceHash": "4bb1e4cc59673a45958f6d45a9f8daf6b979bcfd46a163e3a30fea92adb25b25"
+  },
   "settings.types.noteTypeEditor.description": {
     "message": "Descrizione",
     "sourceHash": "e3ef9f46bb16995880e8bd7fa92f3dc48cf38a0e4f01b1475fffe0544f11380f"
+  },
+  "settings.types.noteTypeEditor.dragAPropertyToReorderIt": {
+    "message": "Trascina una proprietà con la sua maniglia per riordinarla. Le descrizioni dicono all’AI cosa inserire in ogni proprietà quando le compila.",
+    "sourceHash": "f01b296c889fa6dc56c01c299c13f7720ab5f8a0018ad3de8cb723eec4e864fb"
+  },
+  "settings.types.noteTypeEditor.dragToReorder": {
+    "message": "Trascina per riordinare",
+    "sourceHash": "7dfb4675596a783803bcc915294c32057e82db1d221d2eb9616dfc521a17b386"
   },
   "settings.types.noteTypeEditor.eachPropertyNameMustBeUniqueWithinThisType": {
     "message": "Ogni nome di proprietà deve essere unico all'interno di questo tipo.",
@@ -4139,9 +4179,25 @@
     "message": "Nome",
     "sourceHash": "b496e82cd0c1ea7e839a8db8c55d0baea7396b25c348cd1c2b91d7f302703949"
   },
+  "settings.types.noteTypeEditor.nameAndIcon": {
+    "message": "Nome e icona",
+    "sourceHash": "10bfacc39009f47a59c2419591c0a4b774e0f77116cc4fc6b928bfc2aff145c5"
+  },
   "settings.types.noteTypeEditor.noPropertiesYetAddAPropertyToDefineWhat": {
     "message": "Nessuna proprietà ancora. Aggiungi una proprietà per definire cosa deve raccogliere questo tipo.",
     "sourceHash": "ecc3ad793920d63a3c1912ef5aad6700b3012248008f629b97035f16da4f8333"
+  },
+  "settings.types.noteTypeEditor.notOnAnyNotesYet": {
+    "message": "Non ancora in nessuna nota",
+    "sourceHash": "c14495413ff6936cd701f228ca88e4773bc4e256cdabb251fe63c4de340f18b0"
+  },
+  "settings.types.noteTypeEditor.onNotes": {
+    "message": {
+      "one": "In {count} nota",
+      "many": "In {count} note",
+      "other": "In {count} note"
+    },
+    "sourceHash": "69b58f70f49100dfec6f11419813132bfea0128bdaeaa57f043b37ac161fe64b"
   },
   "settings.types.noteTypeEditor.properties": {
     "message": "Proprietà",
@@ -4155,9 +4211,17 @@
     "message": "Rimuovi proprietà",
     "sourceHash": "99c4092a2d1be5c3fc37a01c2023d8b3298b1e3aeb56a9a140ea3084c54ec565"
   },
+  "settings.types.noteTypeEditor.shownInTheTypePicker": {
+    "message": "Mostrato nel selettore dei tipi e in cima a ogni nota.",
+    "sourceHash": "6887ade2ddf3a39f366cafcd9c6bb1cf78daf69544c6ac4a7506fcc05c873d3c"
+  },
   "settings.types.noteTypeEditor.type": {
     "message": "Tipo",
     "sourceHash": "1a8376c13d0ad6295735caebe224fa8deaa514f3f5dcb10b9c4e23076fd672aa"
+  },
+  "settings.types.noteTypeEditor.untitledType": {
+    "message": "Tipo senza nome",
+    "sourceHash": "2c091231d79ec92679635cc4a046ee407d4f93f5e2ff31eaeb48a9340dcbcd37"
   },
   "settings.types.noteTypesList.deleteNoteType": {
     "message": "Elimina tipo di nota",
@@ -4170,6 +4234,22 @@
   "settings.types.noteTypesList.noNoteTypesCreatedYet": {
     "message": "Nessun tipo di nota ancora creato",
     "sourceHash": "6b74a20a2944a7a733f17b67cc60c858c5135c447f219f405f2c8025ae7025f6"
+  },
+  "settings.types.noteTypesList.noPropertiesYet": {
+    "message": "Nessuna proprietà",
+    "sourceHash": "6015bc2119d7bcdbb7dc6efbb064e8047c4b7fa1bb088e965d94261aba3e9559"
+  },
+  "settings.types.noteTypesList.notUsed": {
+    "message": "Non usato",
+    "sourceHash": "977f9ba8cbd191af3b1075bebf46daf87fb8a543b24f57c68c37c2d832e90116"
+  },
+  "settings.types.noteTypesList.noteCount": {
+    "message": {
+      "one": "{count} nota",
+      "many": "{count} note",
+      "other": "{count} note"
+    },
+    "sourceHash": "bdff55b4daaa91632002b2f0650c883d887d2eba6daba23b9c404c5d65e36ba0"
   },
   "settings.types.noteTypesList.noteTypes": {
     "message": "Tipi di nota",
