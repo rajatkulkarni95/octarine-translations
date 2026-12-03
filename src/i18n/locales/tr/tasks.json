@@ -3904,9 +3904,21 @@
     "message": "Sütun yok",
     "sourceHash": "f20791479b95946f9046a1c93918f06a0913c5b7a014954feb1235a783cfcf2c"
   },
+  "tasks.taskssearch.noCycle": {
+    "message": "Döngü yok",
+    "sourceHash": "77b7caa9c96dadac883e552b35dcb65fe2f14d15de938ccbd2d3f5abacefb029"
+  },
+  "tasks.taskssearch.noDueDate": {
+    "message": "Bitiş tarihi yok",
+    "sourceHash": "17d1e4ec2dea7136e7e4cfd56197fd06c01d9512ebc269c3be375afc69748bfb"
+  },
   "tasks.taskssearch.noSpace": {
     "message": "Alan yok",
     "sourceHash": "a0a318d8b38459a3a8927ec61a0fa859e7721886265f825f02dad9e0698efb84"
+  },
+  "tasks.taskssearch.noStartDate": {
+    "message": "Başlangıç tarihi yok",
+    "sourceHash": "af246cd041172592447e708d7bfab67e7fa2191c9d3607bc06ae0d257174a750"
   },
   "tasks.taskssearch.noType": {
     "message": "Tür yok",
@@ -3955,6 +3967,88 @@
   "tasks.taskssearch.sectionProperties": {
     "message": "Özellikler",
     "sourceHash": "1c6bf6aa7039adf19f22e4877d5e6f5c9b56d595b919b45a906ea326160cd9b8"
+  },
+  "tasks.taskssearch.valueArchived": {
+    "message": "Arşivlenmiş",
+    "sourceHash": "4a365feb359e5fcd2a17015a5e2104dfae1f6a84508a918b98fbf82f1a1f875d"
+  },
+  "tasks.taskssearch.valueClosed": {
+    "message": "Kapalı",
+    "sourceHash": "80d99b6ee766976ce4735413036678ca04c95138849c338b9e4442a825efd7ff"
+  },
+  "tasks.taskssearch.valueCurrentCycle": {
+    "message": "Mevcut",
+    "sourceHash": "222228e6ab6d3f3b10c85a709c1b89763344dd77af44de5d09b28568e5dc4b55"
+  },
+  "tasks.taskssearch.valueFuture": {
+    "message": "Gelecek",
+    "sourceHash": "7700ea05ad83aeae74877995e699de55471e5f2fc4df15bb98b6b88931c21b45"
+  },
+  "tasks.taskssearch.valueHasComments": {
+    "message": "Yorumlar",
+    "sourceHash": "3e7738d1000e356af60e73c2277280d00fc3c867a2217da4a133390ada846159"
+  },
+  "tasks.taskssearch.valueHasDescription": {
+    "message": "Açıklama",
+    "sourceHash": "7137f62f6ac5788c3c35922c4d8f00a9b14fb888c36b599acbf9cd65bac0ef2b"
+  },
+  "tasks.taskssearch.valueHasLabels": {
+    "message": "Kategoriler",
+    "sourceHash": "75c2da0f81dffb5e6d6612e92dfc8951de658b1bab36eb33fcb8a8fcdd134d04"
+  },
+  "tasks.taskssearch.valueHasParent": {
+    "message": "Üst görev",
+    "sourceHash": "72dda2068cd3931d1c230560d08caaa4fbb883363da0d32833a961cc4e82438c"
+  },
+  "tasks.taskssearch.valueHasSubtasks": {
+    "message": "Alt görevler",
+    "sourceHash": "4b60e11aec3b1c5616bb2025b3c606af96de84f31c90f0b4c5cc96fab735ef7a"
+  },
+  "tasks.taskssearch.valueIsParent": {
+    "message": "Üst görev",
+    "sourceHash": "d496ca2a087cc8b36679a5fafe0d9492cc7fa20f4c38b7e88e0ae2938f4dbcb2"
+  },
+  "tasks.taskssearch.valueIsSubtask": {
+    "message": "Alt görev",
+    "sourceHash": "9ea6f0c26f7b4522a5a96833145ec28f9385c2bb5d30d7159af9f7527b526a69"
+  },
+  "tasks.taskssearch.valueOpen": {
+    "message": "Açık",
+    "sourceHash": "0a8463be8f83abb8035f140e387020b6dbf1da94bb0d61d053f849e49b130138"
+  },
+  "tasks.taskssearch.valueOverDays": {
+    "message": {
+      "one": "> {count} gün",
+      "other": "> {count} gün"
+    },
+    "sourceHash": "68ea0708f95fc8b6364ca1ff4062118bddba06ad13d69f9102bf684ab198cfda"
+  },
+  "tasks.taskssearch.valueOverdue": {
+    "message": "Gecikmiş",
+    "sourceHash": "217513ec374481012c26b47a5256d9ada6476f18646e9993420e4875bb098810"
+  },
+  "tasks.taskssearch.valuePreviousCycle": {
+    "message": "Önceki",
+    "sourceHash": "20690d89e6c5ee3ff349691dba1b390fe651599d20ec1b93debd6bd88449616b"
+  },
+  "tasks.taskssearch.valueStarted": {
+    "message": "Başlamış",
+    "sourceHash": "0a484c6dac9e494ec458e487b95f64c018f6fcc0ffd5c91abdb1576b0fc6e60c"
+  },
+  "tasks.taskssearch.valueToday": {
+    "message": "Bugün",
+    "sourceHash": "bf9d5b619ba89714bc9c81199601aa6c488521b3a8c7d0ba4594028e4c515dd2"
+  },
+  "tasks.taskssearch.valueUpcomingCycle": {
+    "message": "Yaklaşan",
+    "sourceHash": "1e0fc11f60e5a4e69f7e8e1166487e514f0eabe2a83aaa70e10a3a90d2ba4e91"
+  },
+  "tasks.taskssearch.valueWithinDays": {
+    "message": {
+      "one": "< {count} gün",
+      "other": "< {count} gün"
+    },
+    "sourceHash": "ebfc80edf85fbc3fdfce36fcc5fbc8f68be2d72dc7ace71e6589d54234545603"
   },
   "tasks.taskstoolbar.allLabels": {
     "message": "Tüm kategoriler",
