@@ -1719,6 +1719,10 @@
     "message": "wiersze, linie, linijki",
     "sourceHash": "c222031dff5450456dcd5cfd487a9756bd60618c55cbe73be99659df0895f779"
   },
+  "search.components.Settings.settingsSearch.linkHoverPreviews": {
+    "message": "podglądy linków, podgląd po najechaniu, zapowiedź strony, karta linku, podgląd linku",
+    "sourceHash": "01cf72af46c8b970611be19e22e5ce6c6abe7469dc226c88b4539b14ccd82f01"
+  },
   "search.components.Settings.settingsSearch.linkedNotesDisplay": {
     "message": "wyświetlanie powiązanych notatek, powiązane notatki, linki, wyświetlanie linków",
     "sourceHash": "e1ffc243806e8bf863fc80a62d3c29fcd804e5e498adb64ef9a262e77f1aada3"

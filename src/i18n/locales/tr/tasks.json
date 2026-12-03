@@ -31,6 +31,10 @@
     "message": "oluşturdu",
     "sourceHash": "ae1bfa45c241c86542a097200462024307d3d801a54c62741cb103b445408c37"
   },
+  "tasks.activity.deletedOption": {
+    "message": "silinmiş bir seçenek",
+    "sourceHash": "8c0b8eb3db2446c037a38c8a746243bfe47b9d16aeac344550908d5b56d3feb7"
+  },
   "tasks.activity.deletedStatus": {
     "message": "silinmiş bir durum",
     "sourceHash": "bb067e80648a0ea592d1f11ad439290a07255c4cc0abe40e4c9a9dcc76f238c5"
@@ -57,6 +61,26 @@
   "tasks.activity.projectChanged": {
     "message": "Taşındı: {from} → {to}",
     "sourceHash": "326e68a5ac2d25d1bb473ec90b5e923a4f87c8c37f3457f37edd1aa7de0715b5"
+  },
+  "tasks.activity.propChanged": {
+    "message": "{name} şuna değişti: {value}",
+    "sourceHash": "d58f89fa12e489c8871d87121a07cc18698c2ba0f8ea89ad5e17b797f6fddd2b"
+  },
+  "tasks.activity.propChecked": {
+    "message": "{name} işaretlendi",
+    "sourceHash": "6b6ec1e02d5c4b675ceb66b712d93cdd1db8961c2c5169f549af66f9b82a93cc"
+  },
+  "tasks.activity.propCleared": {
+    "message": "{name} temizlendi",
+    "sourceHash": "0ac181c28ad9121a82a5940db25eb3951cc3d5d48b1752a798d9986be213f5bf"
+  },
+  "tasks.activity.propSet": {
+    "message": "{name} şuna ayarlandı: {value}",
+    "sourceHash": "cf501f8f5bfe5d6ef03456857d7ee28c03641c452eb9be69231fba8f4e36ee63"
+  },
+  "tasks.activity.propUnchecked": {
+    "message": "{name} işareti kaldırıldı",
+    "sourceHash": "01b3287fca2d58430f506f355948f94ede634ea971c3d81de1894acf8139fe0a"
   },
   "tasks.activity.statusChanged": {
     "message": "Durum değiştirildi: {from} → {to}",
@@ -326,6 +350,34 @@
     "message": "Kopyalanamadı",
     "sourceHash": "92115a708db93196af3a02978695f1b80f46060d2a196a10e15a651034f6ba39"
   },
+  "tasks.customProperties.type.checkbox": {
+    "message": "Onay kutusu",
+    "sourceHash": "7c2c5add05b01f335f3795dbe6a18de91d761aaac3a7ed5ab65a047c26db723f"
+  },
+  "tasks.customProperties.type.date": {
+    "message": "Tarih",
+    "sourceHash": "7700830927e548a2e6367fad22f584459da99e16f956d433426e6c5901ce3f60"
+  },
+  "tasks.customProperties.type.multiSelect": {
+    "message": "Çoklu seçim",
+    "sourceHash": "4473293f7be0990aee682ac926821eaf311ab9e315009fe38ff42e9a7b96accd"
+  },
+  "tasks.customProperties.type.number": {
+    "message": "Sayı",
+    "sourceHash": "365b0200340eabf75fd439e9f13f6077eb0b4d9e8d3472ed98c14a2333781077"
+  },
+  "tasks.customProperties.type.select": {
+    "message": "Seçim",
+    "sourceHash": "f66efadfc435b80596e91ecf2cb95bf6db9d57b5fdf07b45468625203faa1104"
+  },
+  "tasks.customProperties.type.text": {
+    "message": "Metin",
+    "sourceHash": "5e915e4339511bd69cd42cc739a465210df221125474e6b41909323a7367519c"
+  },
+  "tasks.customProperties.type.url": {
+    "message": "URL",
+    "sourceHash": "2b364828a5697e9c89bafea03492e60181b7bbf06b6625d14e4d3f912bd5041f"
+  },
   "tasks.cycle.numbered": {
     "message": "Döngü {number}",
     "sourceHash": "bad0d6fa532d30985c3f2f7710d37c542f20e5292206d92c6634591d272b50ba"
@@ -397,6 +449,10 @@
   "tasks.display.bucketDraggingHint": {
     "message": "Panoda sürükleme yine sütunu değiştirir. Yeniden sıralama için el ile sıralama gerekir.",
     "sourceHash": "0340e4576055d15137c6985abe6e49d2fe122f1b79029fa197bef493f3d8d410"
+  },
+  "tasks.display.propertyDraggingHint": {
+    "message": "Panoda sürüklemek hâlâ {name} özelliğini değiştirir. Yeniden sıralama için el ile sıralama gerekir.",
+    "sourceHash": "6f048e1fc06616c20226de943f7637a376f41f454c24239994fc0dc783a18c9f"
   },
   "tasks.display.statusDraggingHint": {
     "message": "Panoda sürükleme yine durumu değiştirir. Yeniden sıralama için el ile sıralama gerekir.",
@@ -961,6 +1017,22 @@
     "message": "Tehlikeli bölge",
     "sourceHash": "b6231bc82e69e8a61aac552aa11ad84e78ce35f65921f45e117d7f1dbfe8b47e"
   },
+  "tasks.projectsettings.defaultPriority": {
+    "message": "Varsayılan öncelik",
+    "sourceHash": "f3cd958e85b6fd83c7313d5ad53496266bb79d5ad17e3051bc5abbbf1d69a21e"
+  },
+  "tasks.projectsettings.defaultPriorityDescription": {
+    "message": "Bu projedeki yeni görevler, ayrıca bir öncelik verilmedikçe bu önceliği alır.",
+    "sourceHash": "7849891ddc83c3a586b823fff353d2faa4472cfb4dd9f8bf414b6c1f53e11ad3"
+  },
+  "tasks.projectsettings.defaultStatus": {
+    "message": "Varsayılan durum",
+    "sourceHash": "1dbe1c1c3906f40c0052b77cd4287795469e7f639377b487debe9ffd1902c2e5"
+  },
+  "tasks.projectsettings.defaultStatusDescription": {
+    "message": "Bu projedeki yeni görevler, oluşturuldukları yer bir durum belirlemedikçe bu durumda başlar; örneğin bir pano sütunu gibi.",
+    "sourceHash": "411ea7f2bf24bfae8efa1dd123a448d349a7c79a774b4b60d53e548fe21b3b9d"
+  },
   "tasks.projectsettings.defaultTemplate": {
     "message": "Varsayılan şablon",
     "sourceHash": "2f255680e040faf58f2dd6d30f3e08094273fb8f344ce06241301ed8d2c08f63"
@@ -1044,6 +1116,10 @@
     "message": "Yok",
     "sourceHash": "bb39110be4201d0aca109c56dfb024fa731604001881904e6153cb9f3112cd85"
   },
+  "tasks.projectsettings.priorityForNewTasks": {
+    "message": "Yeni görevler için öncelik",
+    "sourceHash": "26e782b7f731a162c012a6028d5d9c1a2b0a9484c31efcc98b8bdcefe31d4f7a"
+  },
   "tasks.projectsettings.projectKey": {
     "message": "Proje anahtarı",
     "sourceHash": "0cb5a801cc8bcc0657a1a34d947287e93209021cd475104b6ef7a74115974916"
@@ -1071,6 +1147,10 @@
   "tasks.projectsettings.space": {
     "message": "Alan",
     "sourceHash": "de1d92c29e1c8a56172108d646b84405d01e62aee9290741516df71d151e354d"
+  },
+  "tasks.projectsettings.statusForNewTasks": {
+    "message": "Yeni görevler için durum",
+    "sourceHash": "d6820de40520be7450fab77243e23e7d6b4d07ff330e3cb84113c9d3cc0aac6c"
   },
   "tasks.projectsettings.statuses": {
     "message": "Durumlar",
@@ -1230,8 +1310,8 @@
     "sourceHash": "252cb385c1bb32e77f82a535ca6f2667834b9ca151b2642024badf83c52564ff"
   },
   "tasks.queryHelp.has": {
-    "message": "due, labels, comments, subtasks",
-    "sourceHash": "7e93a402b2cc01336ecfc941bf7510bae82fd705910633cff84cff415bb93d6d"
+    "message": "bitiş tarihi, kategoriler, yorumlar, bir özellik…",
+    "sourceHash": "90a2d934b85800f4314d455b2a928224dcb1ea5d896d6f69821a126bb27c7f38"
   },
   "tasks.queryHelp.is": {
     "message": "open, closed, overdue, parent, subtask",
@@ -1241,13 +1321,25 @@
     "message": "Kategori adı",
     "sourceHash": "3bad4afd4f92e4317f4a621d496854b02a1e8fa2fa243f2a1d8f923adefd97a7"
   },
+  "tasks.queryHelp.no": {
+    "message": "bitiş tarihi, kategoriler, bir özellik…",
+    "sourceHash": "fb7091fc5b69fa8ec008bb18070985f33a0f82bb7de6b64e32cb4488c936a89b"
+  },
   "tasks.queryHelp.priority": {
     "message": "Urgent, high, medium, low, none",
     "sourceHash": "a44bd82655ccf421772489e014b4881119ee29c912ce30a63b6b08c34002128b"
   },
+  "tasks.queryHelp.prop": {
+    "message": "Özellik değeri, ör. prop:release:v0.60.0",
+    "sourceHash": "9d6dbef5b533832bacdfb57badd02bef44ceddcbd2b2398f53e4b5407faa3afd"
+  },
   "tasks.queryHelp.space": {
     "message": "Alan adı ya da none",
     "sourceHash": "9a154c04132361f9b7363067052e34aaf2cc3c72b9d95bc4b8fb87fcfc018a47"
+  },
+  "tasks.queryHelp.start": {
+    "message": "started, today, future, <7d",
+    "sourceHash": "79c708ef446e5f3c199bea933c2bcb00ff7a99265093620a5a47812cfcab8aca"
   },
   "tasks.queryHelp.status": {
     "message": "Backlog, todo, in progress…",
@@ -1268,6 +1360,10 @@
   "tasks.quickcreatetask.taskCreated": {
     "message": "Görev oluşturuldu",
     "sourceHash": "323a6792629e2fa4111ac9ad3cd81cc863d5142b769ee0ceb4135741753d3cd6"
+  },
+  "tasks.resources.addNoteFileOrLink": {
+    "message": "Not, dosya veya bağlantı ekle",
+    "sourceHash": "a657966e290a700e1e0db9171abb368b9e345664fdb8c58db4c1e60a3d87ba03"
   },
   "tasks.resources.addResource": {
     "message": "Kaynak ekle",
@@ -1615,6 +1711,14 @@
     "message": "Alan adı",
     "sourceHash": "470224c055f01bbd435672002bf95fd3cf3807fe9b5ce596c5fd14d2b14473f0"
   },
+  "tasks.start.starts": {
+    "message": "Başlangıç: {date}",
+    "sourceHash": "e8ef2f26f2e8c4bb3c83d24eda3a0fc6420935e67b466b4093cd6e86f9261ad1"
+  },
+  "tasks.start.tooltip": {
+    "message": "Başlangıç: {date}",
+    "sourceHash": "cfb9bc9b681f9b3adf3cc1a14c23be20d1bae23317c54c6a3578071fa2dbc2d8"
+  },
   "tasks.status.backlog": {
     "message": "Birikmiş",
     "sourceHash": "27806f6d3fccbfaea894b4fde53729c568cb8f270cfacf58927b4ab61b12594d"
@@ -1727,6 +1831,18 @@
   "tasks.taskProjectDialog.rich.firstTaskWillBe": {
     "message": "İlk görev şu olacak: {content}",
     "sourceHash": "54c60aca577195ad9d7367926a9f36d8a52b3f3c6d86494fd50a9852c26bc418"
+  },
+  "tasks.taskPropertyMenu.clearValue": {
+    "message": "Değeri temizle",
+    "sourceHash": "f54b7661cf401fa63e121b9cc742f835a6052f374295871331cb3e77578eebaf"
+  },
+  "tasks.taskPropertyMenu.properties": {
+    "message": "Özellikler",
+    "sourceHash": "f91a2f6bbc0d6211def418fb66172d7ce2f113b12a50f30bb45a448f2c3559a6"
+  },
+  "tasks.taskPropertyMenu.valuePlaceholder": {
+    "message": "{name} ayarla, kaydetmek için ↵",
+    "sourceHash": "208bcdea05ecce4bb29eca8fd0ad3c2dada79a375707f74c574aa0655c6d0a0a"
   },
   "tasks.taskSubtasks.rich.addSubtask": {
     "message": "{icon} Alt görev ekle",
@@ -2097,6 +2213,10 @@
     "message": "Proje yok",
     "sourceHash": "9fec7ba7ba5d3a6d71507880bae8f73ac48c1526b65adc507f1a835cdab05f48"
   },
+  "tasks.taskcontextmenu.noSpace": {
+    "message": "Alan yok",
+    "sourceHash": "5251b1fbf30c82d4d861b6a1627f9c8952dc063c3097c9fb39de45d18cc52274"
+  },
   "tasks.taskcontextmenu.noType": {
     "message": "Tür yok",
     "sourceHash": "10dcd4ed46246f141cdbb2f12045d1ae4922755b754fe302bbbcd0c754fcc0b9"
@@ -2143,6 +2263,10 @@
   "tasks.taskcontextmenu.searchTasks": {
     "message": "Görevlerde ara...",
     "sourceHash": "3163f9252d9da89fad1da5a88e47ff674ae0d6a3ba8be198a7ee4e20acbb0118"
+  },
+  "tasks.taskcontextmenu.space": {
+    "message": "Alan",
+    "sourceHash": "29cf5c642c1411ca0f9c68a21b85f08dce550bafbf6b253c3f372026688b11ad"
   },
   "tasks.taskcontextmenu.status": {
     "message": "Durum",
@@ -2857,6 +2981,10 @@
     "message": "Kategori ekle",
     "sourceHash": "e062002718fa63b517b83bc39efb49d334f88ce05291c77811b1ec70b19475f7"
   },
+  "tasks.taskproperties.addProperty": {
+    "message": "Özellik ekle",
+    "sourceHash": "9b0e511e71bbc5a604c2fc3f212fd7b8c98d93d23d71582e9b848649a89137c8"
+  },
   "tasks.taskproperties.addResource": {
     "message": "Kaynak ekle",
     "sourceHash": "313bf4b5dc634b4b6be6184182a49ec5e6c375046c654a44f355da3c200f2d1f"
@@ -2885,6 +3013,10 @@
     "message": "Projeyi değiştir",
     "sourceHash": "4c1011e73ce613aab1d672fabfe793bea15249bb2a2f1b19580936c9713009d5"
   },
+  "tasks.taskproperties.changeProperty": {
+    "message": "{name} değiştir",
+    "sourceHash": "6c071b4a048f36e920d9a5c9870e8dd6caccc9852d6997f1bd83ddcf50b00954"
+  },
   "tasks.taskproperties.changeSpace": {
     "message": "Alanı değiştir",
     "sourceHash": "14698993b3efc36608611c3311641e244ba04eaac03d7036c43d20f0244b4842"
@@ -2905,6 +3037,10 @@
     "message": "Döngü",
     "sourceHash": "b5148700ebe2f57caa6d3cf4ff1d8c36f1afddf0d322836b78c2e2b37889f388"
   },
+  "tasks.taskproperties.dates": {
+    "message": "Tarihler",
+    "sourceHash": "884e1a43db0d9ec9f61f28fdfc4aab52d242eb1d544ae9c2271de88d3a7c6b98"
+  },
   "tasks.taskproperties.dropToAddToResources": {
     "message": "Kaynaklara eklemek için bırakın",
     "sourceHash": "ee5593526e001295246e7a4e9823d83e236e86ce164c046019e1851d3ba78171"
@@ -2912,6 +3048,18 @@
   "tasks.taskproperties.dueDate": {
     "message": "Bitiş tarihi",
     "sourceHash": "24d481ff54762f40d424cc473e0953f451ff1377876623058553ecde56e235ee"
+  },
+  "tasks.taskproperties.editProperty": {
+    "message": "{name} düzenle",
+    "sourceHash": "c0f3fac2bab4361b58eaa6572c6e6922fd75db12bd28f39cf623dbcf81e198e7"
+  },
+  "tasks.taskproperties.empty": {
+    "message": "Boş",
+    "sourceHash": "01b5c474192813ea3359a0474f18857801c5cdfe6a06ed04de9451bb8a0f7a69"
+  },
+  "tasks.taskproperties.findProperty": {
+    "message": "Bir özellik bulun…",
+    "sourceHash": "7691c1b192b88c654a087a35b5be99ba2084e615a4c24bb32bacb69b85828626"
   },
   "tasks.taskproperties.inheritedFromParent": {
     "message": "Üst görevden devralındı",
@@ -2928,6 +3076,14 @@
   "tasks.taskproperties.mentionedIn": {
     "message": "Bahsedildiği yerler",
     "sourceHash": "350154d6f9907ac4a267de71184ad880e19023cda7d5fdf4456febace91caaab"
+  },
+  "tasks.taskproperties.newOption": {
+    "message": "Yeni seçenek",
+    "sourceHash": "03db47f86995280d4ca167bc2505280dd2a1cf9449d0c482bf95bb851df4f814"
+  },
+  "tasks.taskproperties.newOptionNamed": {
+    "message": "“{value}” yeni seçeneği",
+    "sourceHash": "2560fbb98bd9ec44b761871152b762ffe7b64bc305099b78e01c612c2f5d00e0"
   },
   "tasks.taskproperties.nextWeek": {
     "message": "Gelecek hafta",
@@ -2949,9 +3105,17 @@
     "message": "Proje yok",
     "sourceHash": "cedd48bb2ccd9296b0a35177f6b4e96167486076921d6bbe67f61d5336ed3ff8"
   },
+  "tasks.taskproperties.noPropertyValue": {
+    "message": "{name} yok",
+    "sourceHash": "955eacf8c6a2ac83c91d998206d337ef89b482be0de56f03f6b691b8b4fe5ec8"
+  },
   "tasks.taskproperties.noSpace": {
     "message": "Alan yok",
     "sourceHash": "4d884e62125ae3a7a1887e26e46cb3b316ddde4dad805786431abc4f902dc211"
+  },
+  "tasks.taskproperties.noStartDate": {
+    "message": "Başlangıç tarihi yok",
+    "sourceHash": "217aabaaa31c0645ffa2da35ab14accff9e445aa24bd8cf46c01931c2857b6e4"
   },
   "tasks.taskproperties.noType": {
     "message": "Tür yok",
@@ -2964,6 +3128,14 @@
   "tasks.taskproperties.notesFilesAndLinksForThisTaskDropFilesHereToAddThem": {
     "message": "Bu görev için notlar, dosyalar ve bağlantılar. Eklemek için dosyaları buraya sürükleyip bırakın.",
     "sourceHash": "84c6bb22b07e9e88daa6c410c46b230be8dbed20a86d5ef9d1a2734756304667"
+  },
+  "tasks.taskproperties.openLink": {
+    "message": "{url} aç",
+    "sourceHash": "0b610b235536dc7b89edcbbb40fe72dc4541de0a218abd001de16a63b408235b"
+  },
+  "tasks.taskproperties.options": {
+    "message": "Seçenekler",
+    "sourceHash": "26f615bffa6d463de286d2c310e34bc20465ecf63469e760352e382fa602b669"
   },
   "tasks.taskproperties.overdue": {
     "message": "· Gecikmiş",
@@ -2993,6 +3165,14 @@
     "message": "Kaynaklar",
     "sourceHash": "241cf5869a556c15c99c890add9d525022af2649c87a5bd0bcd00e9003197aac"
   },
+  "tasks.taskproperties.searchOptions": {
+    "message": "Seçenekleri ara",
+    "sourceHash": "add316df261e7bb16f39906c717e3909e9598bb5f096608940ba343f7b76eda1"
+  },
+  "tasks.taskproperties.setProperty": {
+    "message": "{name} ayarla…",
+    "sourceHash": "aedb539150ec0404ba8a2f7331228c7a979d2b45ec22e15818bad0ccc67837c3"
+  },
   "tasks.taskproperties.showProperties": {
     "message": "Özellikleri göster",
     "sourceHash": "a929444239fb6826d080321e18bc1e19e853b20c17887a9d9b659d03f7df3243"
@@ -3000,6 +3180,10 @@
   "tasks.taskproperties.space": {
     "message": "Alan",
     "sourceHash": "7a795a024be10f9908bb8c116b8904eb412894d05aa4966ca7aaf98067f7dba8"
+  },
+  "tasks.taskproperties.startDate": {
+    "message": "Başlangıç tarihi",
+    "sourceHash": "cc670a42c7dc455f0f0c7a779a98f95ca90f21073407bbb0033974c9fe79d5cb"
   },
   "tasks.taskproperties.status": {
     "message": "Durum",
@@ -3033,6 +3217,10 @@
     "message": "Görev türü",
     "sourceHash": "9e806cc6700108765ff2ab9c63f88a6e21d13dde462309f5def5bcd16a67433f"
   },
+  "tasks.taskproperties.thisTask": {
+    "message": "bu görev",
+    "sourceHash": "abce2a19d11937828ac7f9978e32a07ab607a81d58cd19ffee1be80aa9ccdf41"
+  },
   "tasks.taskproperties.today": {
     "message": "Bugün",
     "sourceHash": "41f43b591e8fe0555ff360bf5ca471e329f3a3d33d8e54b41071d8be4701765a"
@@ -3044,6 +3232,10 @@
   "tasks.taskproperties.type": {
     "message": "Tür",
     "sourceHash": "4043fb903dc4f1d9623086ed591c1bb83c60d2e778695a849392120f82dd511a"
+  },
+  "tasks.taskproperties.typeANameForTheNewOption": {
+    "message": "Yeni seçenek için bir ad yazın",
+    "sourceHash": "f26b869fa3f229f6f2bac8f66edbdc95364da7939f0bbdd8cb74c5470f734777"
   },
   "tasks.tasksDashboard.options.later": {
     "message": "Daha sonra",
@@ -3127,6 +3319,10 @@
   "tasks.tasksdashboard.changeProjectIcon": {
     "message": "Proje simgesini değiştir",
     "sourceHash": "c825c954658687761945a4926fcf1dfc58766031c6678eaf6ffa8cf904c7a848"
+  },
+  "tasks.tasksdashboard.checked": {
+    "message": "İşaretli",
+    "sourceHash": "6349c764446f7bfa8119da01cd3e2e683f22ca065b5e89721cd58ca424b617fa"
   },
   "tasks.tasksdashboard.clearFilters": {
     "message": "Filtreleri temizle",
@@ -3241,6 +3437,10 @@
   "tasks.tasksdashboard.noProject": {
     "message": "Proje yok",
     "sourceHash": "3ab126520ba475dbd9b84f9684d241a53884c4daf31601d6c86980850d5ab14b"
+  },
+  "tasks.tasksdashboard.noPropertyName": {
+    "message": "{name} yok",
+    "sourceHash": "6e467416adf3c404e8d6931cc053d4da855fd90a6f88f97872a4aba93ca55230"
   },
   "tasks.tasksdashboard.noType": {
     "message": "Tür yok",
@@ -3373,6 +3573,10 @@
     "message": "Farklı bir arama veya filtre deneyin.",
     "sourceHash": "37869482f092eeed5bfd1c73cab22aae1d82bfdc06c394bad5af3516237b93df"
   },
+  "tasks.tasksdashboard.unchecked": {
+    "message": "İşaretsiz",
+    "sourceHash": "bf0c711f0e0640844c3f4e65774800b047134c15414beadbdc7160571508ec8f"
+  },
   "tasks.tasksdashboard.undo": {
     "message": "Geri al",
     "sourceHash": "89516d8c3ca3a150ab443cb1ffb0d1ccfed222fbc99b08290725f5ecca9968b9"
@@ -3383,6 +3587,10 @@
       "other": "{count} görev güncellendi"
     },
     "sourceHash": "f19dc0297644b55970d7bd7df0c1acfb526c49bc82236c8e66a29e385728b1c4"
+  },
+  "tasks.tasksdisplaypopover.aToZ": {
+    "message": "A'dan Z'ye",
+    "sourceHash": "6d4e042f5dc8ca7d0af38348e8bdbd316f882e3243a509b1befdd24846343449"
   },
   "tasks.tasksdisplaypopover.board": {
     "message": "Pano",
@@ -3415,6 +3623,34 @@
   "tasks.tasksdisplaypopover.dueDate": {
     "message": "Bitiş tarihi",
     "sourceHash": "f8488c2aa1cc084038d4c1c626a554f44c0081c200ac8fc6b7ace0a26699ed14"
+  },
+  "tasks.tasksdisplaypopover.fieldCycle": {
+    "message": "Döngü",
+    "sourceHash": "d5fce754a70a7be26a801fe0b4cff8ab9ece657821373fa84bd74f1f9bd831a1"
+  },
+  "tasks.tasksdisplaypopover.fieldDue": {
+    "message": "Bitiş",
+    "sourceHash": "9d8361d727785ff799781312f76f0e5fd86e599b032a8400d508b2bf740ac29b"
+  },
+  "tasks.tasksdisplaypopover.fieldId": {
+    "message": "ID",
+    "sourceHash": "f415c8890cf18ab1b2dbf952af38865b3bb04dba11df8b2373bab167ff482576"
+  },
+  "tasks.tasksdisplaypopover.fieldLabels": {
+    "message": "Kategoriler",
+    "sourceHash": "8a41bbda77936d29b673630c409a848ef0431ca205a9ee7ab55909a123d41eb8"
+  },
+  "tasks.tasksdisplaypopover.fieldStart": {
+    "message": "Başlangıç",
+    "sourceHash": "dae01aa0bcc4086b08f74f0dd8b008b2027c0a34648b4fd7d50332086d30a949"
+  },
+  "tasks.tasksdisplaypopover.fieldType": {
+    "message": "Tür",
+    "sourceHash": "98ebd620b56b2409d968837a95c84376c591fbb85d1b99f303772c79b20263da"
+  },
+  "tasks.tasksdisplaypopover.fieldsHint": {
+    "message": "Bu görünümle birlikte kaydedilir. ID kapalıyken, yerini ilk metin özelliği alır.",
+    "sourceHash": "763bc5d94e8b20d56a14807f4b2c32e1dc867c65dc4c0fe1b9b30a925f45412a"
   },
   "tasks.tasksdisplaypopover.groupByType": {
     "message": "Tür",
@@ -3460,6 +3696,14 @@
     "message": "En eski önce",
     "sourceHash": "e398a8f9409651d2abde1c775f91c9d20b3031c3e87bb7c6875b708a4391ca94"
   },
+  "tasks.tasksdisplaypopover.onCards": {
+    "message": "Kartlarda",
+    "sourceHash": "d345c23cfe1e2faecec088f7840a67737f033199dda37ad1ef0597ead13c04fb"
+  },
+  "tasks.tasksdisplaypopover.onRows": {
+    "message": "Satırlarda",
+    "sourceHash": "b73e78379b8315abd5728e28ef7cc23f61baef66b1a08b13a3b7d0bd894753fe"
+  },
   "tasks.tasksdisplaypopover.ordering": {
     "message": "Sıralama",
     "sourceHash": "ba0901791074e28457df95fcab3942e22facc479508d41bd1928ff03c76e83cb"
@@ -3492,6 +3736,10 @@
     "message": "Tür",
     "sourceHash": "0a0385fcf80d07afe2b84fd7480cffec5a6dd9d7ce4fd21395cfa884a9e06da7"
   },
+  "tasks.tasksdisplaypopover.startDate": {
+    "message": "Başlangıç tarihi",
+    "sourceHash": "dee78a533f4ba9ebf6553901c0d888dcc7d853dfb98676fc52d1a624725f19d3"
+  },
   "tasks.tasksdisplaypopover.status": {
     "message": "Durum",
     "sourceHash": "35762d8d72edcd927bdfc6a3923b68de63a243e82f3b9a721cfd4d1fa1e326c9"
@@ -3507,6 +3755,10 @@
   "tasks.tasksdisplaypopover.wrapOntoRows": {
     "message": "Satırlara sar",
     "sourceHash": "5363718d127f810e83d6c52ab14f271f0004b2b6a8d1175b784e7a64533fd047"
+  },
+  "tasks.tasksdisplaypopover.zToA": {
+    "message": "Z'den A'ya",
+    "sourceHash": "1d778489b5757f57431624c691e93e2f8873c414a4970a20c130979d559229b0"
   },
   "tasks.taskskanban.dropTaskHere": {
     "message": "Görevi buraya bırakın",
@@ -3541,12 +3793,12 @@
     "sourceHash": "b4cddca1fca091a26875dd7218589e3d85c90b3064b53f808c1fc99c0e64ef21"
   },
   "tasks.taskssearch.aBEither": {
-    "message": "a,b herhangi biri",
-    "sourceHash": "f7051249675d0bb27d0a424c586b8af888a8bbf3a8ad884b67e68c858f682a02"
+    "message": "ya da",
+    "sourceHash": "611051483f092b8521b44f6f4b4c6116f082a73c36e852b1ce0b0df000b46380"
   },
   "tasks.taskssearch.choose": {
     "message": "↑↓ seç",
-    "sourceHash": "65a3feb8f7573d0f4b922e8704acce6378e8f1d048498ca5eb8fbd6092e9bfa8"
+    "sourceHash": "dd929a7f2caa3669d96f0507f0a3e2d1b41f9385211cbbe7159819420e6738f8"
   },
   "tasks.taskssearch.clearSearch": {
     "message": "Aramayı temizle",
@@ -3554,7 +3806,7 @@
   },
   "tasks.taskssearch.complete": {
     "message": "⇥ tamamla",
-    "sourceHash": "e00b4f6da0a81b506ec8b404b09dca583ebe6a2494ab6ffd9880c2af625ceca7"
+    "sourceHash": "d18bef10e05998a420d76fa5c4d4a7db49ff522e74ec6d236bbbcd3e6aff71a8"
   },
   "tasks.taskssearch.excludeMatches": {
     "message": "Eşleşenleri hariç tut",
@@ -3564,9 +3816,65 @@
     "message": "Eşleşenleri dahil et",
     "sourceHash": "f32d2e3fd6546f9e85214a364179b9f78db1b81fccd7c6a1b76f214d4a6d8043"
   },
+  "tasks.taskssearch.keyBucket": {
+    "message": "Sütun",
+    "sourceHash": "96564f893adaf6b4eb12156028a373f6ef3137182de6c0f7ffefa2c29d56860d"
+  },
+  "tasks.taskssearch.keyCompleted": {
+    "message": "Tamamlanma",
+    "sourceHash": "51333ea771cee0a96cd467eb7233067086bf4fcaf8828df45bd7ad5f5d5563ef"
+  },
+  "tasks.taskssearch.keyCreated": {
+    "message": "Oluşturulma",
+    "sourceHash": "9e515a70d57a0864ec7cdf385cf3d5ba47066747dad6cf8fe55bdbf545a10bfa"
+  },
+  "tasks.taskssearch.keyCycle": {
+    "message": "Döngü",
+    "sourceHash": "82cb50968901d690476c9f9a2957a3abca236e169d186b23144321e05e1db9a3"
+  },
+  "tasks.taskssearch.keyDue": {
+    "message": "Bitiş tarihi",
+    "sourceHash": "664369ed0514c5404352423171057f199fd106534c9698547a098cd074bc5018"
+  },
   "tasks.taskssearch.keyExclude": {
     "message": "-anahtar: hariç tut",
-    "sourceHash": "7aaaa2716a1d8afde50786c4654b21231dc790f107fadb1b7186750841fa0303"
+    "sourceHash": "d74fee2f382eaccb491664cea89676f13ccd494178f6f138ad58b9cf35a3d326"
+  },
+  "tasks.taskssearch.keyHas": {
+    "message": "Var",
+    "sourceHash": "ce44bab35f00230620177b780b8079c6bab14d811c5d0d194a5b985bf9a2ecfb"
+  },
+  "tasks.taskssearch.keyIs": {
+    "message": "Durum",
+    "sourceHash": "06683941bfd4ee8e76129159e2263aae410e257d7c73cb9e7d95b6cb4bcc470c"
+  },
+  "tasks.taskssearch.keyLabel": {
+    "message": "Kategori",
+    "sourceHash": "0d62db417b3c14a0f071a790e5ece0136a939116869f4920b645576fdd477f54"
+  },
+  "tasks.taskssearch.keyNo": {
+    "message": "Eksik",
+    "sourceHash": "3d3ffd11806ac62cf02f34fe85e057731d4bef305d8b1eb92c17658ff7d4ae18"
+  },
+  "tasks.taskssearch.keyPriority": {
+    "message": "Öncelik",
+    "sourceHash": "98f72d43afac1c2ae284e081904aea5081049285c147595107d7bce6694261a0"
+  },
+  "tasks.taskssearch.keySpace": {
+    "message": "Alan",
+    "sourceHash": "a1c6d6cd8c7bd78d668e32e93ddac0e50d8435367c0da60d150c4e41dac8e392"
+  },
+  "tasks.taskssearch.keyStart": {
+    "message": "Başlangıç tarihi",
+    "sourceHash": "4746a9338e7003e471ffc00fab7647aa1f95b77421ed5067a83473f3b3811ca3"
+  },
+  "tasks.taskssearch.keyStatus": {
+    "message": "Durum",
+    "sourceHash": "29b816fbb24b7d7abd4f83f9154bffb73c9b8a2ddd2b69913d53a1b1eb800815"
+  },
+  "tasks.taskssearch.keyType": {
+    "message": "Tür",
+    "sourceHash": "7c3d38618f7ad46b261344459ebe81c0e548ec35827823b7e931bace8a427326"
   },
   "tasks.taskssearch.noBucket": {
     "message": "Sütun yok",
@@ -3584,6 +3892,18 @@
     "message": "değil",
     "sourceHash": "2955a02fc74165a419518fc128e4ff656b8d4c4f26ad1a1450d0fedfe0307f6a"
   },
+  "tasks.taskssearch.propertyHintCheckbox": {
+    "message": "evet, hayır",
+    "sourceHash": "e622f5a8664b8aadb029b2b39329b1e3d763b6b94a58729c9d80bc19f4a906e8"
+  },
+  "tasks.taskssearch.propertyHintDate": {
+    "message": "today, overdue, <7d, none",
+    "sourceHash": "d89affaf9374a0fa69e9d3c43a5d260bbe2fc8b171e5e8003d8a6602bb997b09"
+  },
+  "tasks.taskssearch.propertyHintText": {
+    "message": "Değer veya none",
+    "sourceHash": "78278150e47f122c3746c806e0af461394914cef6c8b648f9bfdc3ffc2cd00e5"
+  },
   "tasks.taskssearch.removeSerializetaskfilterfilter": {
     "message": "{serializetaskfilterFilter} filtresini kaldır",
     "sourceHash": "04c6a298cb56ee99d1c6782ef2f237cfd00778983d12c82bee675707aa869d47"
@@ -3599,6 +3919,18 @@
   "tasks.taskssearch.searchTasks": {
     "message": "Görevlerde ara",
     "sourceHash": "94c6e929635126fef0a3fb2160372001bed331d5666d35983fdce8aeb2bce050"
+  },
+  "tasks.taskssearch.sectionDates": {
+    "message": "Tarihler",
+    "sourceHash": "9229343ae1c283bcdd76308a3244f18778561b3a47dbb5da80cdefadcfad1b7f"
+  },
+  "tasks.taskssearch.sectionMore": {
+    "message": "Diğer",
+    "sourceHash": "4f6d07db92880a21f0dbc67a027a00cd842bc3494e82d0217cfebfa681119246"
+  },
+  "tasks.taskssearch.sectionProperties": {
+    "message": "Özellikler",
+    "sourceHash": "1c6bf6aa7039adf19f22e4877d5e6f5c9b56d595b919b45a906ea326160cd9b8"
   },
   "tasks.taskstoolbar.allLabels": {
     "message": "Tüm kategoriler",
