@@ -28,11 +28,11 @@
     "sourceHash": "e4a18c2034b9306b2648b22aacbabe7e78984c3f83a916467ff69f5d00373dc0"
   },
   "settings.about.iKnowOctarineIsnTAnywhereNearPerfectIf": {
-    "message": "Octarine はまだ完成には程遠いことは承知しています。不具合の報告や機能のご要望がありましたら、ぜひご連絡ください。",
+    "message": "Octarine はまだ完成には程遠いソフトウェアです。不具合の報告や機能のご要望がありましたら、ぜひご連絡ください。",
     "sourceHash": "2fce9171f119581c249824478564df019cd051a975773cfa1e7d17a428e02d98"
   },
   "settings.about.madeWithLoveBy": {
-    "message": "{link} が愛を込めて開発しました",
+    "message": "{link} より愛を込めて",
     "sourceHash": "5db79acaeb883ed6fcf2b18fb92d9d921c10a717991f02690fa0b1a8aa3196ea"
   },
   "settings.about.sendFeedback": {
@@ -40,7 +40,7 @@
     "sourceHash": "f8623b6bc32295cab1d70908a807f29fd1478df3e075325e907cb187eea44a0b"
   },
   "settings.about.viewAppInformationVersionDetailsAndAcknowledgements": {
-    "message": "アプリの情報、バージョンの詳細、謝辞を表示します。",
+    "message": "アプリの情報、バージョンの詳細、謝辞を確認します。",
     "sourceHash": "20b69c13678f95253e2fad90e0ae4d4e0187b0460ac705b8dce57c98bb4a86c3"
   },
   "settings.accounts": {
@@ -68,7 +68,7 @@
     "sourceHash": "2fce5eb5fa42610694752f08c44e8fe09e1057b73e5773b2a28b9749892d4556"
   },
   "settings.ai.accounts.useYourCodexCLIAccountForWritingAssistantAnd": {
-    "message": "ライティングアシスタントと Ask Octarine で Codex CLI アカウントを使用します。",
+    "message": "執筆アシスタントと Ask Octarine で Codex CLI アカウントを使用します。",
     "sourceHash": "ab214b09d6143f0da209674df6ba0807f239d732a3bdbaa99103caa70a06b5af"
   },
   "settings.ai.ignored.askOctarineExclusions": {
@@ -316,7 +316,7 @@
     "sourceHash": "e3fb88a862695d8de0e6c402dccd4e1f142b55c4b2dce63528a189ea19e5406b"
   },
   "settings.ai.slash-commands.commandsTurnRepeatableInstructionsIntoShortcutsInTheWriting": {
-    "message": "コマンドは、ライティングアシスタントで繰り返し使う指示をショートカットにします。",
+    "message": "コマンドは、執筆アシスタントで繰り返し使う指示をショートカットにします。",
     "sourceHash": "f4739dd12236573987c2574b551fc4236a70bed0f4610c5527526154ea722540"
   },
   "settings.ai.slash-commands.createCommand": {
@@ -364,7 +364,7 @@
     "sourceHash": "aee6871fd6b8c2f9b81cf912c57b12cf79d2207cedd30f26caf7619aac27103e"
   },
   "settings.ai.slash-commands.reusablePromptsThatRunFromTheWritingAssistant": {
-    "message": "ライティングアシスタントから実行できる再利用可能なプロンプトです。",
+    "message": "執筆アシスタントから実行できる再利用可能なプロンプトです。",
     "sourceHash": "30f111a8da4744e688b47a9350e23200d228c6c9a1b2908aa5147c675a882a7d"
   },
   "settings.ai.slash-commands.saveChanges": {
@@ -456,7 +456,7 @@
     "sourceHash": "3335f16f2c574c2ce7fb98933d5a12c23ad239e2a0b816ed47b2c19d52e7d261"
   },
   "settings.assistant.cliAccount.availableInTheModelSelectorForWritingAssistantAnd": {
-    "message": "ライティングアシスタントと Ask Octarine のモデル選択で利用できます。リクエストはローカルの {name} CLI を通じて実行され、認証情報は CLI 側に残ります。",
+    "message": "執筆アシスタントと Ask Octarine のモデル選択で利用できます。リクエストはローカルの {name} CLI を通じて実行され、認証情報は CLI 側に残ります。",
     "sourceHash": "d8f9e7d520342670c1a1a1daeecca28e6d3066da225a8895dc2297fc87d3b997"
   },
   "settings.assistant.cliAccount.cLIIsInstalledButNotSignedIn": {
@@ -728,7 +728,7 @@
     "sourceHash": "fe08e774c0123317482312e5d57c1bb44c68366e1c4d3882523af537b9a6450c"
   },
   "settings.assistant.genericAPIKey.thisWillRemoveTheAPIKeyYouWillLose": {
-    "message": "API キーを削除します。ライティングアシスタントと Ask Octarine で {value} モデルを利用できなくなります。",
+    "message": "API キーを削除します。執筆アシスタントと Ask Octarine で {value} モデルを利用できなくなります。",
     "sourceHash": "92290606e718591947c9fcb2fecff541eae569d5e93b4d786a7aee84b92378dc"
   },
   "settings.assistant.genericAPIKey.yesIMSure": {
@@ -784,7 +784,7 @@
     "sourceHash": "2895a98440372af0e6acc880ab94c79f02e0fa2d2d4f20e09586a3447b5edbf2"
   },
   "settings.assistant.lMStudio.thisWillRemoveTheServerURLYouWillLose": {
-    "message": "サーバー URL を削除します。ライティングアシスタントと Ask Octarine で LM Studio を利用できなくなります。",
+    "message": "サーバー URL を削除します。執筆アシスタントと Ask Octarine で LM Studio を利用できなくなります。",
     "sourceHash": "40222c649aa3fbfb63f72a45155f50aeaa177c7830f2fc6dcb5eda8d29efd2fc"
   },
   "settings.assistant.lMStudio.yesIMSure": {
@@ -848,7 +848,7 @@
     "sourceHash": "1c3d12365808da81d1bb55ad8a9504622ac54ae29daaa37386c3f238a5bc7cbf"
   },
   "settings.assistant.openAI.thisWillRemoveTheAPIKeyYouWillLose": {
-    "message": "API キーを削除します。ライティングアシスタントと Ask Octarine で OpenAI モデルを利用できなくなります。",
+    "message": "API キーを削除します。執筆アシスタントと Ask Octarine で OpenAI モデルを利用できなくなります。",
     "sourceHash": "eff1bc20561b50e7805f68164647480e096a2ca0bff029cf40a05cea56e01a4f"
   },
   "settings.assistant.openAI.yesIMSure": {
@@ -1160,7 +1160,7 @@
     "sourceHash": "8389d602ecc977273aa98fe0653e398c417e1bea9e8a283b27de6bb6368d430b"
   },
   "settings.editor.setsAReadableMaximumWidthAndShrinksToFit": {
-    "message": "読みやすい最大幅を設定し、小さいペインでは縮小して収まります。",
+    "message": "エディタの最大幅を設定します。ウィンドウが指定した幅に満たない場合は自動で縮小します。",
     "sourceHash": "62e556ef809a7efc96f1d483209aaf5b5231be2247e3cdcd61b1b62cd548a050"
   },
   "settings.editor.shapeTheWritingSurfaceTypographyAndEditorHelpers": {
@@ -1448,7 +1448,7 @@
     "sourceHash": "6cbd568447ef602680072e0d7907323ffc5bdb78f5b1e81e8f1ee9f11c9b90df"
   },
   "settings.files.defaultFolderSettings.learnMore": {
-    "message": "詳細を見る",
+    "message": "詳細",
     "sourceHash": "f61447d5fb4459c777205370e04b1755343c0bf7d1fa670c88eaeb9cca3f5643"
   },
   "settings.files.defaultFolderSettings.noFoldersAvailable": {
@@ -1532,15 +1532,15 @@
     "sourceHash": "3180296a2512998a7dbed3b1232487f72e15fe79b96a7c8c278a349c9271b61b"
   },
   "settings.files.noteNaming.appendUntitled": {
-    "message": "「Untitled」を追加しますか？",
+    "message": "「Untitled」を追加",
     "sourceHash": "70ac0039673a6949a9c7885a814e90d98d4154a5e3604548fdc411056639064b"
   },
   "settings.files.noteNaming.automaticallyGenerateUniqueNamesForNewNotesBasedOn": {
-    "message": "日付形式に基づいて、新しいノートの一意な名前を自動生成します。",
+    "message": "日付に基づいて、新しいノートの名前を自動生成します。",
     "sourceHash": "bf7421e08f8677432d63dff5bbf580ff9815b2a06b7a541279a999c7612816f9"
   },
   "settings.files.noteNaming.createUniqueNoteNames": {
-    "message": "一意なノート名を作成しますか？",
+    "message": "ノート名を自動生成",
     "sourceHash": "e6a3f6435a54e21d3500ae9e21b2fefd4c70781ce8c6bd98100194dac83bb3fc"
   },
   "settings.files.noteNaming.dateFormatForNewNotes": {
@@ -1556,7 +1556,7 @@
     "sourceHash": "d17dc5b898e5d3a841dcf8abef4a6382bbd6dceba7b3ccb9d71d0de30681f885"
   },
   "settings.files.noteNaming.invalidFilenameFormat": {
-    "message": "形式に含めることはできない文字: / \\ : * ? \" < > |",
+    "message": "以下の文字は使用できません: / \\ : * ? \" < > |",
     "sourceHash": "db1982be2cd8e6b94a143c6fe0910036656e28110cbc45d3d99a617158070e25"
   },
   "settings.files.noteNaming.save": {
@@ -1588,7 +1588,7 @@
     "sourceHash": "2980e2ffa0536b777d2f71d9a1b8bc4f73ca693a0515baffcd3153441b594abc"
   },
   "settings.files.showConfirmationWhenDeleting": {
-    "message": "削除時に確認を表示",
+    "message": "削除時に確認",
     "sourceHash": "13de3a809415777322e7653a0d328c7c56d6997abd7716bf6875aefe23d63607"
   },
   "settings.files.showDirectoryChildrenCount": {
@@ -1724,7 +1724,7 @@
     "sourceHash": "eb6a84840675b764ad91ad6dca8f36dfd507931b0831c1b3d05ccbf3cabb8bb7"
   },
   "settings.general.requireEnterToSendAIRequests": {
-    "message": "AI リクエストの送信に {modifierKey} + Enter を必須にする",
+    "message": "{modifierKey} + Enter で送信",
     "sourceHash": "39f49f678c7e9e13277e4b09f56e3bb32d647fae01cd0d44de38256741fa270f"
   },
   "settings.general.reset": {
@@ -2128,7 +2128,7 @@
     "sourceHash": "0215cbcbbb6549765565ab1fb46269adab26c3863f2a3673303f79d2c288d40d"
   },
   "settings.integrations.connectMCPServicesOnceOnThisDeviceThenChoose": {
-    "message": "MCP サービスはこのデバイスで一度接続し、Ask Octarine の会話ごとに情報源を選択します。",
+    "message": "MCP サービスは、このデバイス上で一度接続すれば、その後 Ask Octarine で会話ごとに有効化できます。",
     "sourceHash": "8670f09376bf6ec5a660c0cba09ad955f7ee1b308ae60fbb758245c32aa2d341"
   },
   "settings.integrations.connectServicesLikeLinearGitHubAndNotionThenChoose": {
@@ -2334,7 +2334,7 @@
     "sourceHash": "320ddfb512e3afcf57806bbb4340ad11c890e32eecc1ae15ad80b0ea25295e98"
   },
   "settings.integrations.yourConnections": {
-    "message": "あなたの接続",
+    "message": "接続済",
     "sourceHash": "f7d82118db0b2c9bedbd82146650769c89e590f5c9f8e96aa53224424af48c35"
   },
   "settings.noteTypes": {
@@ -2362,7 +2362,7 @@
     "sourceHash": "940232f507ec546876778353bac16a1f027c70e2ad8189b39223fa2f91d46a98"
   },
   "settings.preferences.applyARandomColorThemeEachTimeYouOpen": {
-    "message": "アプリを開くたびにランダムなカラーテーマを適用します。理由は？楽しいからです！",
+    "message": "アプリを開くたびにランダムなテーマを適用します。ちょっとした遊び心を追加。",
     "sourceHash": "9d2ab30dc59f4b6d369fd029e8b6e19c5be031bb52d71b05874fd0564c9190ef"
   },
   "settings.preferences.bottom": {
@@ -2382,7 +2382,7 @@
     "sourceHash": "89af4983e358629f192c0fd0c916c160c82cbfd0a747bf8bded59370e247c21a"
   },
   "settings.preferences.darkThemeDescription": {
-    "message": "システムのカラーモードがダークのときに使うカラーテーマを指定します",
+    "message": "システムがダークモードのときに使うテーマを指定します。",
     "sourceHash": "65b7c245ba94b1e607ebf58b9d5de59a162a648b5c4a5226c9c02d2724a05c37"
   },
   "settings.preferences.dateFormat": {
@@ -2402,7 +2402,7 @@
     "sourceHash": "93c6a00b966844cb867e16c9a0f601eb505ca47df7562097d609983570bdd3fd"
   },
   "settings.preferences.displayTimeIn24HourFormatEG14": {
-    "message": "時刻を 24 時間形式で表示（例: 2:30 PM ではなく 14:30）",
+    "message": "時刻を 24 時間形式で表示（例: 2:30 PM → 14:30）",
     "sourceHash": "dd10fb787df18d0441c0dec72218be09c890a9ad94cec7ccabe0ef24528fc7de"
   },
   "settings.preferences.fontSize": {
@@ -2450,7 +2450,7 @@
     "sourceHash": "98d4a0b0b208d20f6edc038cf3f8bfcfbb0d3552606cf9c36e84b31dde26751c"
   },
   "settings.preferences.lightThemeDescription": {
-    "message": "システムのカラーモードがライトのときに使うカラーテーマを指定します",
+    "message": "システムがライトモードのときに使うテーマを指定します。",
     "sourceHash": "ab05f222874d5094620c8e2ba2cf2cbec6c5edbfea1dbfec6e5ed2114dec4912"
   },
   "settings.preferences.monday": {
@@ -2494,11 +2494,11 @@
     "sourceHash": "9a2625d13f198f06dccf27fdc4f5a9e54b2cfb19b37594b9e4d8d0101b3bbec5"
   },
   "settings.preferences.preferredDarkColorTheme": {
-    "message": "優先するダークカラーテーマ",
+    "message": "ダークテーマ",
     "sourceHash": "c88224fc7f925d35a8d07092b1ebd9f48d9102bab8f4322928ba2f1a733da28c"
   },
   "settings.preferences.preferredLightColorTheme": {
-    "message": "優先するライトカラーテーマ",
+    "message": "ライトテーマ",
     "sourceHash": "44dcd8562c759f7c9fb87250672ff510409712c58ad4480165a4da8296de080a"
   },
   "settings.preferences.removeBordersFromPaneTabsForACleanerLook": {
@@ -2590,7 +2590,7 @@
     "sourceHash": "0d888714ee1ef14c0155a6596febf11d3708f3f5c056426cc7c64e7f5efb4bd6"
   },
   "settings.preferences.typeInYourPreferredDateFormatWillBeUsed": {
-    "message": "希望の日付形式を入力してください。表示目的でのみ使用されます",
+    "message": "日付の表示形式を設定します。表示にのみ影響します。",
     "sourceHash": "108b03fa452e98d1c06c185e801430950ce3b9b3aea99c9e567d7df446dc5b83"
   },
   "settings.preferences.wednesday": {
@@ -3864,7 +3864,7 @@
     "sourceHash": "c502a107a9ef566e0214a87bb17b6bf6670a901d6b89373e7257b428144cb65d"
   },
   "settings.theme-creator.createAndManageCustomColorThemesForOctarine": {
-    "message": "Octarine のカスタムカラーテーマを作成・管理します。",
+    "message": "Octarine のカスタムテーマを作成・管理します。",
     "sourceHash": "0907123205fd8d2ad9562173c66398e69c56a529746916770374c3e2bd0144de"
   },
   "settings.theme-creator.createdAndAppliedTheme": {
@@ -3904,7 +3904,7 @@
     "sourceHash": "67f3e575921f796e0f848001991285dd483e4089d23cb651787c398a01dad0d9"
   },
   "settings.theme-creator.themeCreatorIsAProFeatureUpgradeToCreate": {
-    "message": "テーマクリエイターは Pro 機能です。アップグレードすると、独自のカスタムカラーテーマを作成できます。",
+    "message": "テーマクリエイターは Pro 機能です。アップグレードすると、独自のカスタムテーマを作成できます。",
     "sourceHash": "ef3f8a3822e075150fac7d1390d3e78f58ea2055f5050bb81cb6e95cbf66a340"
   },
   "settings.theme-creator.updatedTheme": {

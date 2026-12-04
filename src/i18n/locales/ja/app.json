@@ -76,7 +76,7 @@
     "sourceHash": "e1d521951de3986723b399b290b03280ab4e84a171a709c661bb4e978b341b78"
   },
   "app.app.useMenuActionHandler.selectTextToUseWritingAssistant": {
-    "message": "ライティングアシスタントを使うにはテキストを選択してください。",
+    "message": "執筆アシスタントを使うにはテキストを選択してください。",
     "sourceHash": "3b5f9174ca49a01884e55b645d6a073c7998190001ac81d4b971930fc8ee51cc"
   },
   "app.app.useMenuActionHandler.templates": {
@@ -1586,7 +1586,7 @@
     "sourceHash": "f05dcb20f2cd7967f9fc959c2853b29aac4fc07c9c735636aa7a494c698b1ffc"
   },
   "app.breadcrumb.sharePopover.selectAModelInTheWritingAssistantFirst": {
-    "message": "まず、ライティングアシスタントでモデルを選択してください。",
+    "message": "まず、執筆アシスタントでモデルを選択してください。",
     "sourceHash": "ed4a232f80f4ad598b4a8b46f6c7246ce9e7f7160944bbc1269ab4058a9cd8e7"
   },
   "app.breadcrumb.sharePopover.shareNote": {
@@ -1802,7 +1802,7 @@
     "sourceHash": "d3c22a8ed19988f56bd3cae47750ae33fb1bb09c8898c9579eba131b897bcd78"
   },
   "app.breadcrumb.unified.selectAModelInTheWritingAssistantTo": {
-    "message": "プロパティを生成するには、ライティングアシスタントでモデルを選択してください。",
+    "message": "プロパティを生成するには、執筆アシスタントでモデルを選択してください。",
     "sourceHash": "f14eb0673b23085465be43e5476b7b4de9f43fcc319342297f7a99f9d4572b96"
   },
   "app.breadcrumb.unified.share": {
@@ -2274,7 +2274,7 @@
     "sourceHash": "0a3f42478032d25e6018bde778e12e19a27ac55a54cab3e5c2be34a004c739f4"
   },
   "app.commands.useNoteActions.selectTextToUseWritingAssistant": {
-    "message": "ライティングアシスタントを使うにはテキストを選択",
+    "message": "執筆アシスタントを使うにはテキストを選択",
     "sourceHash": "b9619e1bca404f65783e9916b59a41e77175d229f67ae537762d53c3c504c53b"
   },
   "app.commands.useNoteActions.setNoteType": {
@@ -2330,7 +2330,7 @@
     "sourceHash": "93679758bca6e751860f96106dfe2203ac4558e71bbd0d889ab9f031d30e9b8d"
   },
   "app.commands.useNoteActions.writingAssistant": {
-    "message": "ライティングアシスタント",
+    "message": "執筆アシスタント",
     "sourceHash": "522a083b0a768fc32709277e785ddb0e3a1e1d4a765d9717bd8b9bd152c61d06"
   },
   "app.commands.useOutlineActions.h": {
@@ -5790,15 +5790,15 @@
     "sourceHash": "d36b011e2804eabc5f66dd0fcf73b56190dc88f5991fa1de8f36f8862dee6392"
   },
   "app.notes.meta.statsSection.ago": {
-    "message": "{value} 前",
+    "message": "{value}前",
     "sourceHash": "1afe79cffd553c1eecae6caa4376b6f6ecee678289325a7e84b3cdbff4f4e908"
   },
   "app.notes.meta.statsSection.characters": {
-    "message": "{value} 文字",
+    "message": "{value} 文字数",
     "sourceHash": "f1eff78351a7219c994c72f2c41ed0d87847634988b456108d645095c260781d"
   },
   "app.notes.meta.statsSection.created": {
-    "message": "作成: {value}",
+    "message": "{value} 作成日",
     "sourceHash": "35c7f6866ab1f089e7b4a719ad4554ba14300b4321d3ae3810fead930f61c7c5"
   },
   "app.notes.meta.statsSection.incompleteTasksMigratedTo": {
@@ -5806,19 +5806,19 @@
     "sourceHash": "3c0ffdebf2067b76efef0ca5bf51a77d086b4fd6afd41319956242e0735748c7"
   },
   "app.notes.meta.statsSection.lines": {
-    "message": "{value} 行",
+    "message": "{value} 行数",
     "sourceHash": "0af4d63827aa4de7b8e51a27945122cb820f4c2d3cee819a4869f72e4ef4a5b0"
   },
   "app.notes.meta.statsSection.readingTime": {
-    "message": "読了時間 {value}",
+    "message": "{value} 読了目安",
     "sourceHash": "80cdb32cd213eaf8c37777f52c8c2ed2963c73393c13c44d328692f2e5e9beb7"
   },
   "app.notes.meta.statsSection.updated": {
-    "message": "更新: {value}",
+    "message": "{value} 更新日",
     "sourceHash": "d0f6ca79c04156c0cd2628e1e4b2461a111bde8c4f54d8aab431da2bbe01f8ce"
   },
   "app.notes.meta.statsSection.words": {
-    "message": "{value} 語",
+    "message": "{value} 単語数",
     "sourceHash": "02318c754ca18e96f7f30c539194387f59bf4d97431303f077e87ad020e271a9"
   },
   "app.notes.notesEmptyState.aFreshStart": {
@@ -5938,7 +5938,7 @@
     "sourceHash": "626a0fe2981e5090d5889773bc183352f69e9211f40de311ed66dd1485499dc8"
   },
   "app.notes.references.linkedNotes.noOutgoingWikilinksFound": {
-    "message": "送信 Wikilink が見つかりません",
+    "message": "リンクされたノートはありません",
     "sourceHash": "c938ca6579263420afd2bd4fefc6c4ad88cb625f20623fddb7016d445ec1b06f"
   },
   "app.notes.references.linkedTasks.linkedTasks": {
@@ -6342,7 +6342,7 @@
     "sourceHash": "99e9acb284729267196ab348e803082dcfd7795d83fa1bcabd3c1923754a6589"
   },
   "app.onboarding.about.writingLinkingAndSearchingYourNotesAreFree": {
-    "message": "ノートの作成、リンク、検索は無料です。このデバイスの Pro トライアルはすでに使用済みのため、Ask Octarine やライティングアシスタントなどの Pro 機能にはライセンスが必要です。",
+    "message": "ノートの作成、リンク、検索は無料です。このデバイスの Pro トライアルはすでに使用済みのため、Ask Octarine や執筆アシスタントなどの Pro 機能にはライセンスが必要です。",
     "sourceHash": "9817fb3ff158b269b85a74c0a1cc313b526322ee8e4c66d2bf7b67d1b2d22dfd"
   },
   "app.onboarding.about.youHaveA7DayTrialWithEverything": {
@@ -6830,7 +6830,7 @@
     "sourceHash": "56f1541444d43eaccb0b6355e7c02314422c2b9a29d4482f799f058b8c084d2d"
   },
   "app.properties.propertiesSection.selectAModelInTheWritingAssistantTo": {
-    "message": "プロパティを生成するには、ライティングアシスタントでモデルを選択してください。",
+    "message": "プロパティを生成するには、執筆アシスタントでモデルを選択してください。",
     "sourceHash": "ffa60cebf8843b725a36c3027b83daafaa11ed426a74be4c09663187cabd34eb"
   },
   "app.properties.propertiesSection.upgradeToPro": {
@@ -8326,7 +8326,7 @@
     "sourceHash": "b038ba87c485b5e8e6db7ba3efb92d55dfe2dc33b25dd152ec7fe8791e191a72"
   },
   "app.shortcuts.writingAssistant": {
-    "message": "ライティングアシスタント",
+    "message": "執筆アシスタント",
     "sourceHash": "19f0e077029dbcd5229c2bb272da42ff3019db0d672bf2b362bb9c930cbef49c"
   },
   "app.shortcuts.zoomIn": {

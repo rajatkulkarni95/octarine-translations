@@ -2692,7 +2692,7 @@
     "sourceHash": "41cf17d80dabbc9ab6aa308e8759c20b203a7461699cebd8e0023968228d67e1"
   },
   "search.components.Settings.settingsSearch.writingAssistantPrompts": {
-    "message": "ライティングアシスタント プロンプト,ライティング 指示,文章 プロンプト,プロンプト",
+    "message": "執筆アシスタント プロンプト,ライティング 指示,文章 プロンプト,プロンプト",
     "sourceHash": "05799eb867182875bd0279d8da9aad96197c98a0577d821e44b9f11dfcaa8866"
   },
   "search.components.Settings.settingsSearch.xai": {

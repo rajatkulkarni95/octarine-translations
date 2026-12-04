@@ -8,7 +8,7 @@
     "sourceHash": "403130f480bd0d2422f206b013f95769ff40e23587667fc6ccbb29432d9bc8c6"
   },
   "menu.alwaysOnTop": {
-    "message": "常に手前に表示を維持",
+    "message": "常に手前に表示",
     "sourceHash": "e0c184e4d829ae7c95b0a4694af4d56eaf4c78f3b74becfcf6b1bda6ccc3d35f"
   },
   "menu.ask": {
@@ -232,7 +232,7 @@
     "sourceHash": "4bf32b1981bd0b867e51366760aa74f377841d493ea63442b64f80c61cb9c200"
   },
   "menu.writingAssistant": {
-    "message": "ライティングアシスタント",
+    "message": "執筆アシスタント",
     "sourceHash": "70ff9056d865a5476bf9f145d4367ffddc5ab0af016da5146064b0393fe7d079"
   },
   "menu.zoomIn": {
