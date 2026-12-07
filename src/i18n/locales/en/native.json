@@ -663,8 +663,16 @@
     "message": "Workspace path does not exist: {value}",
     "description": "Native commands/views.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
+  "native.commands.window.askRouteDoesNotBelongToTheWorkspace": {
+    "message": "Chat window route does not belong to the workspace",
+    "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
   "native.commands.window.failedToClearWorkspaceMapping": {
     "message": "Failed to clear workspace mapping: {error}",
+    "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
+  "native.commands.window.failedToCreateAskWindow": {
+    "message": "Failed to create chat window",
     "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
   "native.commands.window.failedToCreateNoteWindow": {
@@ -695,6 +703,10 @@
     "message": "Failed to navigate settings window: {error}",
     "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
+  "native.commands.window.failedToRegisterAskWindowSatelliteMapping": {
+    "message": "Failed to register chat window satellite mapping: {error}",
+    "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
   "native.commands.window.failedToRegisterNoteWindowSatelliteMapping": {
     "message": "Failed to register note window satellite mapping: {error}",
     "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
@@ -721,6 +733,10 @@
   },
   "native.commands.window.failedToSetWindowTitle": {
     "message": "Failed to set window title: {error}",
+    "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
+  "native.commands.window.failedToSwitchAskWindowChat": {
+    "message": "Failed to switch the chat window's chat: {error}",
     "description": "Native commands/window.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
   "native.commands.window.missingWebviewToResolveQuickCaptureURL": {

@@ -982,6 +982,18 @@
     "message": "Hovers over your notes",
     "description": "askOctarine / presentationControls: application-owned label or notification."
   },
+  "app.askOctarine.presentationControls.keepsTheChatBesideYourWork": {
+    "message": "Its own window, beside your work",
+    "description": "Ask Octarine view menu: description under “Open in new window”."
+  },
+  "app.askOctarine.presentationControls.moveBackIntoTheApp": {
+    "message": "Move back into the app",
+    "description": "Ask Octarine view menu in the detached chat window: heading above Floating/Sidebar/Tab, which move the chat back into the workspace window."
+  },
+  "app.askOctarine.presentationControls.openInNewWindow": {
+    "message": "Open in new window",
+    "description": "Ask Octarine view menu (components/AskOctarine/PresentationControls.tsx): item that detaches the chat into its own window, separate from the Floating/Sidebar/Tab choices."
+  },
   "app.askOctarine.presentationControls.opensAsAFullWorkspaceTab": {
     "message": "Opens as a full workspace tab",
     "description": "askOctarine / presentationControls: application-owned label or notification."
@@ -997,6 +1009,14 @@
   "app.askOctarine.presentationControls.tab": {
     "message": "Tab",
     "description": "askOctarine / presentationControls: application-owned label or notification."
+  },
+  "app.askOctarine.presentationControls.waitForTheReplyToFinish": {
+    "message": "Wait for the reply to finish",
+    "description": "Ask Octarine view menu: replaces the “Open in new window” description while a reply is still being written, when detaching is unavailable."
+  },
+  "app.askOctarine.presentationControls.window": {
+    "message": "Window",
+    "description": "Ask Octarine view name for the detached chat window, used in the view button's accessible name."
   },
   "app.askOctarine.promptBox.addContextOrImages": {
     "message": "Add context or images",
@@ -6382,6 +6402,22 @@
     "message": "PDF export: missing chunk viewport nodes",
     "description": "pdf: application-owned label or notification."
   },
+  "app.popout.askOctarinePopoutPage.loading": {
+    "message": "Loading…",
+    "description": "popout / askOctarinePopoutPage (pages/popout/AskOctarinePopoutPage.tsx): shown while the window loads its workspace."
+  },
+  "app.popout.askOctarinePopoutPage.missingWorkspace": {
+    "message": "Missing workspace",
+    "description": "popout / askOctarinePopoutPage (pages/popout/AskOctarinePopoutPage.tsx): shown when the window's route names no workspace."
+  },
+  "app.popout.askOctarinePopoutPage.title": {
+    "message": "Ask Octarine",
+    "description": "popout / askOctarinePopoutPage (pages/popout/AskOctarinePopoutPage.tsx): window title when the chat has no title yet."
+  },
+  "app.popout.askOctarinePopoutPage.titleWithChat": {
+    "message": "{title} — Ask Octarine",
+    "description": "popout / askOctarinePopoutPage (pages/popout/AskOctarinePopoutPage.tsx): window title; {title} is the chat's title."
+  },
   "app.popout.externalDocumentPage.addToWorkspace": {
     "message": "Add to workspace",
     "description": "popout / externalDocumentPage: application-owned label or notification."
@@ -7921,6 +7957,10 @@
   "app.shortcuts.addProperty": {
     "message": "Add Property",
     "description": "shortcuts: application-owned label or notification."
+  },
+  "app.shortcuts.askOctarineWindow": {
+    "message": "Ask Octarine Window",
+    "description": "shortcuts: keyboard shortcuts list entry for the global shortcut that shows or hides the detached Ask Octarine chat window."
   },
   "app.shortcuts.blockQuote": {
     "message": "Block Quote",

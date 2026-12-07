@@ -1677,6 +1677,18 @@
     "message": "Change workspace color",
     "description": "Settings general: visible label or message."
   },
+  "settings.general.chatWindow": {
+    "message": "Chat window",
+    "description": "general (pages/workspace/[uuid]/settings/ai/general.tsx): section title for the detached Ask Octarine chat window."
+  },
+  "settings.general.chatWindowShortcutOffWhileMenuBarIconHidden": {
+    "message": "The shortcut is off while the menu bar icon is hidden.",
+    "description": "general (pages/workspace/[uuid]/settings/ai/general.tsx): macOS notice above the chat window shortcut when the menu bar icon is hidden."
+  },
+  "settings.general.chatWindowShortcutOffWhileTrayIconHidden": {
+    "message": "The shortcut is off while the tray icon is hidden.",
+    "description": "general (pages/workspace/[uuid]/settings/ai/general.tsx): Windows/Linux notice above the chat window shortcut when the tray icon is hidden."
+  },
   "settings.general.chooseWhereAIShowsUpAndHowAsk": {
     "message": "Choose where AI shows up and how Ask Octarine behaves.",
     "description": "general (pages/workspace/[uuid]/settings/ai/general.tsx): description."
@@ -1713,6 +1725,10 @@
     "message": "Manage this workspace's identity and location.",
     "description": "Settings general: visible label or message."
   },
+  "settings.general.openAskOctarineWindow": {
+    "message": "Open Ask Octarine window",
+    "description": "general (pages/workspace/[uuid]/settings/ai/general.tsx): label of the global shortcut that shows or hides the Ask Octarine chat window. Also names that shortcut when another shortcut clashes with it."
+  },
   "settings.general.pastWeek": {
     "message": "Past Week",
     "description": "general (pages/workspace/[uuid]/settings/ai/general.tsx): label text."
@@ -1736,6 +1752,10 @@
   "settings.general.saveChanges": {
     "message": "Save changes",
     "description": "Settings general: visible label or message."
+  },
+  "settings.general.showsOrHidesTheChatWindowFromAnyApp": {
+    "message": "Shows or hides the chat window from any app, with your last chat.",
+    "description": "general (pages/workspace/[uuid]/settings/ai/general.tsx): description of the chat window's global shortcut."
   },
   "settings.general.weeklyRecapPeriod": {
     "message": "Weekly Recap Period",
@@ -3118,6 +3138,10 @@
   "settings.sharing.yourName": {
     "message": "Your name",
     "description": "Settings sharing: visible label or message."
+  },
+  "settings.shortcutRecorder.alreadyUsedByOctarine": {
+    "message": "{shortcut} already opens “{label}”. Try another combination.",
+    "description": "Global shortcut recorder (components/Settings/ShortcutRecorder.tsx): error when the combination is already Octarine's other global shortcut. {shortcut} is the key combination; {label} names the shortcut's action, e.g. “Open Quick Capture”."
   },
   "settings.skills": {
     "message": "Skills",

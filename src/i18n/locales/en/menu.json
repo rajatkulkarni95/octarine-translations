@@ -15,6 +15,10 @@
     "message": "Ask Octarine",
     "description": "Open AI conversation product; keep Octarine unchanged."
   },
+  "menu.askOctarineWindow": {
+    "message": "Ask Octarine Window…",
+    "description": "Show or hide the detached Ask Octarine chat window."
+  },
   "menu.changelog": {
     "message": "View Changelog...",
     "description": "Native macOS menu action."
