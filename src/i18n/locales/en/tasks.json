@@ -1184,6 +1184,10 @@
     "message": "Add label",
     "description": "Tasks ProjectSidebar: aria-label. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.projectsidebar.addResource": {
+    "message": "Add a note, file or link",
+    "description": "Project panel in the right sidebar: accessible name of the + button in the Resources header."
+  },
   "tasks.projectsidebar.editLabels": {
     "message": "Edit labels",
     "description": "ProjectSidebar (components/Tasks/ProjectSidebar.tsx): accessible name."
@@ -1202,6 +1206,18 @@
   "tasks.projectsidebar.late": {
     "message": "· Late",
     "description": "Tasks ProjectSidebar: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.projectsidebar.noResources": {
+    "message": "Notes, files and links for this project. Drop files here to add them.",
+    "description": "Project panel in the right sidebar: shown under Resources when the project has none."
+  },
+  "tasks.projectsidebar.openOverview": {
+    "message": "Overview",
+    "description": "Project panel in the right sidebar: link at the end of the heading that opens the project's Overview tab."
+  },
+  "tasks.projectsidebar.openOverviewLabel": {
+    "message": "Open the project's Overview",
+    "description": "Project panel in the right sidebar: accessible name and tooltip of the Overview link in the heading."
   },
   "tasks.projectsidebar.priority": {
     "message": "Priority",
@@ -1226,6 +1242,10 @@
   "tasks.projectsidebar.removeLabelLabel": {
     "message": "Remove label {label}",
     "description": "Tasks ProjectSidebar: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.projectsidebar.resources": {
+    "message": "Resources",
+    "description": "Project panel in the right sidebar: section heading for the notes, files and links kept with the project."
   },
   "tasks.projectsidebar.start": {
     "message": "Start",
@@ -3070,6 +3090,10 @@
     "message": "Due date",
     "description": "Tasks TaskProperties: aria-label. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskproperties.dueShort": {
+    "message": "Due",
+    "description": "Task panel in the right sidebar: placeholder for an unset due date, after the arrow in the Dates row (\"Start → Due\")."
+  },
   "tasks.taskproperties.editProperty": {
     "message": "Edit {name}",
     "description": "Task properties panel: accessible name of the button that edits a URL property's link. name is the property's name."
@@ -3205,6 +3229,10 @@
   "tasks.taskproperties.startDate": {
     "message": "Start date",
     "description": "Task panel: label and accessible name for the date work on the task is planned to begin."
+  },
+  "tasks.taskproperties.startShort": {
+    "message": "Start",
+    "description": "Task panel in the right sidebar: placeholder for an unset start date, before the arrow in the Dates row (\"Start → Due\")."
   },
   "tasks.taskproperties.status": {
     "message": "Status",
