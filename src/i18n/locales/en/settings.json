@@ -1063,6 +1063,14 @@
     "message": "Invert Copy Shortcuts",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.keepFormattingToolbarVisible": {
+    "message": "Keep Formatting Toolbar Visible",
+    "description": "Settings editor: switch label for pinning the formatting toolbar to the bottom of every note."
+  },
+  "settings.editor.keepFormattingToolbarVisibleDescription": {
+    "message": "Pin a compact formatting toolbar to the bottom of every note instead of showing it only when text is selected.",
+    "description": "Settings editor: description under the Keep Formatting Toolbar Visible switch."
+  },
   "settings.editor.keepTheActiveLineCenteredWhileWritingInFocus": {
     "message": "Keep the active line centered while writing in Focus Mode.",
     "description": "Settings editor: visible label or message."

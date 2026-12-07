@@ -31,9 +31,17 @@
     "message": "Code Block",
     "description": "Editor components/Editor/BubbleMenu.tsx: Code Block"
   },
+  "editor.bubblemenu.color": {
+    "message": "Color",
+    "description": "Editor formatting toolbar (components/Editor/BubbleMenu.tsx): tooltip for the button that opens text color and highlight choices"
+  },
   "editor.bubblemenu.error": {
     "message": "Error",
     "description": "Editor components/Editor/BubbleMenu.tsx: Error"
+  },
+  "editor.bubblemenu.formattingToolbar": {
+    "message": "Formatting toolbar",
+    "description": "Editor formatting toolbar (components/Editor/BubbleMenu.tsx): accessible name of the toolbar pinned to the bottom of a note"
   },
   "editor.bubblemenu.green": {
     "message": "Green",
@@ -75,13 +83,25 @@
     "message": "Inline Code",
     "description": "Editor components/Editor/BubbleMenu.tsx: Inline Code"
   },
+  "editor.bubblemenu.insertTable": {
+    "message": "Insert table",
+    "description": "Editor formatting toolbar (components/Editor/BubbleMenu.tsx): tooltip for the button that inserts a 3×3 table"
+  },
   "editor.bubblemenu.italic": {
     "message": "Italic",
     "description": "Editor components/Editor/BubbleMenu.tsx: Italic"
   },
+  "editor.bubblemenu.keepToolbarVisible": {
+    "message": "Keep toolbar visible",
+    "description": "Editor formatting toolbar (components/Editor/BubbleMenu.tsx): menu item that pins the formatting toolbar to the bottom of every note"
+  },
   "editor.bubblemenu.link": {
     "message": "Link",
     "description": "Editor components/Editor/BubbleMenu.tsx: Link"
+  },
+  "editor.bubblemenu.more": {
+    "message": "More",
+    "description": "Editor formatting toolbar (components/Editor/BubbleMenu.tsx): tooltip for the overflow menu button"
   },
   "editor.bubblemenu.none": {
     "message": "None",
@@ -110,6 +130,10 @@
   "editor.bubblemenu.red": {
     "message": "Red",
     "description": "Editor components/Editor/BubbleMenu.tsx: Red"
+  },
+  "editor.bubblemenu.rewrite": {
+    "message": "Rewrite",
+    "description": "Editor formatting toolbar (components/Editor/BubbleMenu.tsx): short label on the button that opens the writing assistant for the selection"
   },
   "editor.bubblemenu.strike": {
     "message": "Strike",
