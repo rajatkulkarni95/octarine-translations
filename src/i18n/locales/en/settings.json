@@ -2594,6 +2594,26 @@
     "message": "Supported formats can be found here",
     "description": "Settings preferences: visible label or message."
   },
+  "settings.preferences.tabHoverPreview": {
+    "message": "Tab hover",
+    "description": "Settings preferences: visible label or message. Label of the setting for what hovering a tab shows."
+  },
+  "settings.preferences.tabHoverPreviewDescription": {
+    "message": "Choose what appears when you hover over a tab",
+    "description": "Settings preferences: visible label or message."
+  },
+  "settings.preferences.tabHoverPreviewNone": {
+    "message": "Nothing",
+    "description": "Settings preferences: visible label or message. Option: no tooltip or preview."
+  },
+  "settings.preferences.tabHoverPreviewPreview": {
+    "message": "Preview",
+    "description": "Settings preferences: visible label or message. Option: a card with the tab's context, body and one action."
+  },
+  "settings.preferences.tabHoverPreviewTitle": {
+    "message": "Title only",
+    "description": "Settings preferences: visible label or message. Option: just the tab's title and shortcut."
+  },
   "settings.preferences.theme": {
     "message": "Theme",
     "description": "Settings preferences: visible label or message."

@@ -3003,6 +3003,16 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.tabHoverPreview": {
+    "message": "tab hover preview",
+    "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.components.Settings.settingsSearch.tabPreview": {
+    "message": "tab preview",
+    "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.tableOfContents": {
     "message": "table of contents",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
@@ -3936,6 +3946,11 @@
   },
   "search.pages.workspace.uuid.settings.preferences.dateformatdisplay": {
     "message": "date,format,display",
+    "description": "Search synonyms or display labels for src/pages/workspace/[uuid]/settings/preferences.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.pages.workspace.uuid.settings.preferences.tabHoverPreview": {
+    "message": "tab,hover,preview,tooltip",
     "description": "Search synonyms or display labels for src/pages/workspace/[uuid]/settings/preferences.tsx. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },

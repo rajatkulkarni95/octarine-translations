@@ -9062,6 +9062,114 @@
     "message": "View",
     "description": "splitPane / tabBar: application-owned label or notification."
   },
+  "app.splitPane.tabPreview.complete": {
+    "message": "complete",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Follows the large completion percentage, e.g. '62% complete'."
+  },
+  "app.splitPane.tabPreview.done": {
+    "message": "Done",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. An Inbox capture that has been processed."
+  },
+  "app.splitPane.tabPreview.due": {
+    "message": "Due {date}",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. A task's due date."
+  },
+  "app.splitPane.tabPreview.edited": {
+    "message": "Edited {time}",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. When the file last changed; time is relative, e.g. '2 hours ago'."
+  },
+  "app.splitPane.tabPreview.emptyNote": {
+    "message": "Empty note",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Shown in place of the body of a note with no content."
+  },
+  "app.splitPane.tabPreview.inboxClear": {
+    "message": "Nothing to process",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The inbox has no waiting captures."
+  },
+  "app.splitPane.tabPreview.kindInbox": {
+    "message": "Inbox",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The glyph after a title that names what the tab holds."
+  },
+  "app.splitPane.tabPreview.kindNote": {
+    "message": "Note",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The glyph after a title that names what the tab holds."
+  },
+  "app.splitPane.tabPreview.kindProject": {
+    "message": "Project",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The glyph after a title that names what the tab holds."
+  },
+  "app.splitPane.tabPreview.kindSpace": {
+    "message": "Space",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The glyph after a title that names what the tab holds."
+  },
+  "app.splitPane.tabPreview.kindTask": {
+    "message": "Task",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The glyph after a title that names what the tab holds."
+  },
+  "app.splitPane.tabPreview.kindView": {
+    "message": "View",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The glyph after a title that names what the tab holds."
+  },
+  "app.splitPane.tabPreview.messages": {
+    "message": {
+      "one": "{count} message",
+      "other": "{count} messages"
+    },
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Number of messages in a chat."
+  },
+  "app.splitPane.tabPreview.missingDescription": {
+    "message": "It was moved or deleted outside Octarine.",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Explains the missing file."
+  },
+  "app.splitPane.tabPreview.missingTitle": {
+    "message": "This note isn’t on disk anymore",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Shown when the tab's file was moved or deleted."
+  },
+  "app.splitPane.tabPreview.missingWithEdits": {
+    "message": "It was moved or deleted outside Octarine. The tab still holds your unsaved edits.",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Explains the missing file when the tab has unsaved edits."
+  },
+  "app.splitPane.tabPreview.moreProjects": {
+    "message": {
+      "one": "{count} more project",
+      "other": "{count} more projects"
+    },
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Projects in a space beyond those listed."
+  },
+  "app.splitPane.tabPreview.openTasks": {
+    "message": {
+      "one": "{count} open",
+      "other": "{count} open"
+    },
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Number of open tasks in a project."
+  },
+  "app.splitPane.tabPreview.openToTheRight": {
+    "message": "Open to the right",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Button that opens the tab in a split to the right."
+  },
+  "app.splitPane.tabPreview.percent": {
+    "message": "{percent}%",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. A project's completion percentage, shown large."
+  },
+  "app.splitPane.tabPreview.popOut": {
+    "message": "Pop out",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Button that opens the note in its own window."
+  },
+  "app.splitPane.tabPreview.toProcess": {
+    "message": {
+      "one": "{count} to process",
+      "other": "{count} to process"
+    },
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Inbox captures waiting to be processed."
+  },
+  "app.splitPane.tabPreview.unsaved": {
+    "message": "Unsaved",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. The tab has unsaved changes."
+  },
+  "app.splitPane.tabPreview.wasIn": {
+    "message": "Was in {path}",
+    "description": "splitPane / tabPreview: the card shown when hovering a tab. Folder a missing note used to be in."
+  },
   "app.splitPane.tabs.cannotCreateATabWithoutAValidLeaf": {
     "message": "Cannot create a tab without a valid leaf pane",
     "description": "splitPane / tabs: application-owned label or notification."
