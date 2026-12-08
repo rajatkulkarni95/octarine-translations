@@ -1230,10 +1230,6 @@
     "message": "Copy link",
     "description": "Editor components/Editor/LinkContainer.tsx: Copy link"
   },
-  "editor.linkcontainer.edit": {
-    "message": "Edit",
-    "description": "Editor components/Editor/LinkContainer.tsx: toolbar button that opens the link's Link and Text fields"
-  },
   "editor.linkcontainer.embedHint": {
     "message": "Embed link {shortcut}",
     "description": "Editor interface: linkcontainer embedHint"
@@ -1273,10 +1269,6 @@
   "editor.linkcontainer.removeLink": {
     "message": "Remove link",
     "description": "Editor components/Editor/LinkContainer.tsx: Remove link"
-  },
-  "editor.linkcontainer.saveHint": {
-    "message": "↵ to save · esc to cancel",
-    "description": "Editor components/Editor/LinkContainer.tsx: keyboard hint at the bottom of the link editor; ↵ is the Return key"
   },
   "editor.linkcontainer.setAUrlToFollowLink": {
     "message": "Set a URL to follow link",

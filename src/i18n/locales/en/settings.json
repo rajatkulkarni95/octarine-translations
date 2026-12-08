@@ -1087,6 +1087,14 @@
     "message": "Left aligned",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.linkFavicons": {
+    "message": "Link icons",
+    "description": "Settings > Editor: switch label; shows each website's small icon (favicon) in front of web links in a note"
+  },
+  "settings.editor.linkFaviconsDescription": {
+    "message": "Show the site's icon in front of web links.",
+    "description": "Settings > Editor: description under the Link icons switch"
+  },
   "settings.editor.linkHoverPreviews": {
     "message": "Link previews on hover",
     "description": "Settings > Editor: switch label; shows a card previewing a web page when the pointer rests on a link in a note"

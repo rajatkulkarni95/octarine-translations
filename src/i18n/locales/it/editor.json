@@ -1207,10 +1207,6 @@
     "message": "Copia link",
     "sourceHash": "94aa7d8957fc30581d0882811a4687dba936cd08a8d5c163f4cdfc17adb95615"
   },
-  "editor.linkcontainer.edit": {
-    "message": "Modifica",
-    "sourceHash": "afd0541b7fa7981d548a2d63e320535917ef790ab7ed11b6b635f9d3b7c96283"
-  },
   "editor.linkcontainer.embedHint": {
     "message": "Incorpora link {shortcut}",
     "sourceHash": "074a643392d0269fcc48842016495e54eb15b2f1344cf7b9ecb922f8c0c82cd8"
@@ -1250,10 +1246,6 @@
   "editor.linkcontainer.removeLink": {
     "message": "Rimuovi link",
     "sourceHash": "198962343bfcc46e69e959fbe1b51689a05dfd5c9edb4a40401d1e8c7b826148"
-  },
-  "editor.linkcontainer.saveHint": {
-    "message": "↵ per salvare · esc per annullare",
-    "sourceHash": "8803f244e674290d717ca6e87ca7d5e2e441df2224640e8d9305597f1e830b8e"
   },
   "editor.linkcontainer.setAUrlToFollowLink": {
     "message": "Imposta un URL da seguire",

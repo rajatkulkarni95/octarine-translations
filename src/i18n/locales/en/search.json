@@ -2148,6 +2148,11 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.linkFavicons": {
+    "message": "link icons, favicon, site icon",
+    "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.linkHoverPreviews": {
     "message": "link previews, hover card, link preview",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
