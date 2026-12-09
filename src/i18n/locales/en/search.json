@@ -1228,6 +1228,11 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.checklists": {
+    "message": "checklists",
+    "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.childrenCount": {
     "message": "children count",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
@@ -3931,6 +3936,21 @@
   },
   "search.pages.workspace.uuid.settings.editor.papertypebackgroundgridlinesdots": {
     "message": "paper,type,background,grid,lines,dots",
+    "description": "Search synonyms or display labels for src/pages/workspace/[uuid]/settings/editor.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesbacklinkslinkedbelowaboveendofnote": {
+    "message": "references,backlinks,linked,below,above,end of note",
+    "description": "Search synonyms or display labels for src/pages/workspace/[uuid]/settings/editor.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesmentionsplaintextunlinked": {
+    "message": "references,mentions,plain text,unlinked",
+    "description": "Search synonyms or display labels for src/pages/workspace/[uuid]/settings/editor.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencespositiontopbottomabovebelow": {
+    "message": "references,position,top,bottom,above,below",
     "description": "Search synonyms or display labels for src/pages/workspace/[uuid]/settings/editor.tsx. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },

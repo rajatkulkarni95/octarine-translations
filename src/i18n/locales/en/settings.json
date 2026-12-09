@@ -944,7 +944,7 @@
     "description": "Settings editor: visible label or message."
   },
   "settings.editor.addsALineThroughCompletedTasks": {
-    "message": "Adds a line through completed tasks.",
+    "message": "Adds a line through checked checklist items.",
     "description": "Settings editor: visible label or message."
   },
   "settings.editor.addsMathSupportToTheEditor": {
@@ -963,6 +963,10 @@
     "message": "Blue",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.bottomOfNote": {
+    "message": "Bottom of note",
+    "description": "Settings > Editor > References: references position option"
+  },
   "settings.editor.brown": {
     "message": "Brown",
     "description": "Settings editor: visible label or message."
@@ -970,6 +974,10 @@
   "settings.editor.centered": {
     "message": "Centered",
     "description": "Settings editor: visible label or message."
+  },
+  "settings.editor.checklists": {
+    "message": "Checklists",
+    "description": "Settings > Editor: section title for how Markdown checklist items (- [ ] / - [x]) display in notes"
   },
   "settings.editor.chooseIfYouWantToDisplayTheFullPath": {
     "message": "Choose if you want to display the full path or just the shortest name of the linked note.",
@@ -1004,7 +1012,7 @@
     "description": "Settings editor: visible label or message."
   },
   "settings.editor.displayCompletedAndTotalTaskCountsBesideThe": {
-    "message": "Display completed and total task counts beside the task progress indicator",
+    "message": "Display checked and total item counts beside the checklist progress indicator",
     "description": "editor (pages/workspace/[uuid]/settings/editor.tsx): description."
   },
   "settings.editor.displayImageCaptionsBelowImagesInTheEditor": {
@@ -1059,6 +1067,14 @@
     "message": "Green",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.includeReferenceMentions": {
+    "message": "Include mentions",
+    "description": "Settings > Editor > References: switch label; also lists plain-text mentions of the note title in the in-note references"
+  },
+  "settings.editor.includeReferenceMentionsDescription": {
+    "message": "Also find this note's title in plain text. Slower on large workspaces.",
+    "description": "Settings > Editor > References: description under the Include mentions switch"
+  },
   "settings.editor.invertCopyShortcuts": {
     "message": "Invert Copy Shortcuts",
     "description": "Settings editor: visible label or message."
@@ -1107,9 +1123,9 @@
     "message": "Linked Notes Display",
     "description": "Settings editor: visible label or message."
   },
-  "settings.editor.linksReferences": {
-    "message": "Links & References",
-    "description": "Settings editor: visible label or message."
+  "settings.editor.links": {
+    "message": "Links",
+    "description": "Settings > Editor: section title for web link display settings"
   },
   "settings.editor.medium": {
     "message": "Medium",
@@ -1146,6 +1162,18 @@
   "settings.editor.red": {
     "message": "Red",
     "description": "Settings editor: visible label or message."
+  },
+  "settings.editor.references": {
+    "message": "References",
+    "description": "Settings > Editor: section title for note-link (wikilink) display and in-note references settings"
+  },
+  "settings.editor.referencesPosition": {
+    "message": "Position",
+    "description": "Settings > Editor > References: label for where the references block sits in a note"
+  },
+  "settings.editor.referencesPositionDescription": {
+    "message": "Show references at the top or bottom of the note.",
+    "description": "Settings > Editor > References: description under the references Position setting"
   },
   "settings.editor.renderMathEquations": {
     "message": "Render Math Equations",
@@ -1203,8 +1231,16 @@
     "message": "Show Outline",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.showReferencesInNotes": {
+    "message": "Show references in notes",
+    "description": "Settings > Editor > References: switch label; shows the notes and tasks that reference a note inside that note"
+  },
+  "settings.editor.showReferencesInNotesDescription": {
+    "message": "Linked notes and tasks appear in every note.",
+    "description": "Settings > Editor > References: description under the Show references in notes switch"
+  },
   "settings.editor.showTaskCompletionCount": {
-    "message": "Show Task Completion Count",
+    "message": "Show completion count",
     "description": "editor (pages/workspace/[uuid]/settings/editor.tsx): label."
   },
   "settings.editor.showTheInEditorOutlineControlsForNotesWith": {
@@ -1232,7 +1268,7 @@
     "description": "Settings editor: visible label or message."
   },
   "settings.editor.strikeCompletedTasks": {
-    "message": "Strike completed tasks",
+    "message": "Strike completed items",
     "description": "Settings editor: visible label or message."
   },
   "settings.editor.structure": {
@@ -1242,6 +1278,10 @@
   "settings.editor.suggestionFromTheEditorForCorrections": {
     "message": "Suggestion from the editor for corrections.",
     "description": "Settings editor: visible label or message."
+  },
+  "settings.editor.topOfNote": {
+    "message": "Top of note",
+    "description": "Settings > Editor > References: references position option"
   },
   "settings.editor.typewriterInFocusMode": {
     "message": "Typewriter in Focus Mode",

@@ -1107,10 +1107,6 @@
     "message": "链接笔记显示方式",
     "sourceHash": "2c732a4d5c371b26ffc1a0b31ca20d5e283379654c112272bc4bd048df3198cc"
   },
-  "settings.editor.linksReferences": {
-    "message": "链接与引用",
-    "sourceHash": "b31416c3990e625b35ce0de7ac6cef270aa042a0754af367e07a174712c09011"
-  },
   "settings.editor.medium": {
     "message": "中",
     "sourceHash": "bd76bec902c89a2a962ca66656c4e121aa01ad2fac2783999b29e596fee2faf0"

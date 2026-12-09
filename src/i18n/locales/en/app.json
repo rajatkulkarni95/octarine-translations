@@ -5727,9 +5727,20 @@
     "message": "Clear or adjust a filter to see more references.",
     "description": "notes / backlinksSheet: application-owned label or notification."
   },
+  "app.notes.backlinksSheet.clearSearch": {
+    "message": "Clear search",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): accessible name of the button that clears the search field"
+  },
   "app.notes.backlinksSheet.close": {
     "message": "Close",
     "description": "notes / backlinksSheet: application-owned label or notification."
+  },
+  "app.notes.backlinksSheet.filteredNotes": {
+    "message": {
+      "one": "{shown} of {count} note",
+      "other": "{shown} of {count} notes"
+    },
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): subtitle while filters or search narrow the list; shown is how many source notes are visible, count the total"
   },
   "app.notes.backlinksSheet.headingWasNotFound": {
     "message": "Heading “{missing}” was not found",
@@ -5750,6 +5761,13 @@
   "app.notes.backlinksSheet.loadingReferences": {
     "message": "Loading references…",
     "description": "notes / backlinksSheet: application-owned label or notification."
+  },
+  "app.notes.backlinksSheet.matchCount": {
+    "message": {
+      "one": "{count} match",
+      "other": "{count} matches"
+    },
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): number of search matches shown in the search field"
   },
   "app.notes.backlinksSheet.mentions": {
     "message": "Mentions",
@@ -5779,6 +5797,17 @@
     "message": "{totalFileCount} note{value}",
     "description": "notes / backlinksSheet: application-owned label or notification."
   },
+  "app.notes.backlinksSheet.noteCount": {
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    },
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): subtitle part: number of notes that reference this one"
+  },
+  "app.notes.backlinksSheet.notes": {
+    "message": "Notes",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): section label above the referencing notes"
+  },
   "app.notes.backlinksSheet.notesThatLinkToOrMentionThisOne": {
     "message": "Notes that link to or mention this one, and tasks that link to it, will appear here.",
     "description": "notes / backlinksSheet: application-owned explanatory message."
@@ -5786,6 +5815,14 @@
   "app.notes.backlinksSheet.notesThatUseToReferenceThisOneWill": {
     "message": "Notes that use [[...]] to reference this one will appear here.",
     "description": "notes / backlinksSheet: application-owned label or notification."
+  },
+  "app.notes.backlinksSheet.nothingMatches": {
+    "message": "Nothing matches “{query}”",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): empty state title when the search finds nothing; query is the typed search text"
+  },
+  "app.notes.backlinksSheet.nothingReferencesThisNote": {
+    "message": "Nothing references this note yet",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): subtitle when nothing references the note"
   },
   "app.notes.backlinksSheet.nothingReferencesThisNoteYet": {
     "message": "Nothing references this note yet.",
@@ -5803,6 +5840,10 @@
     "message": "Plain-text mentions of this note's title will appear here.",
     "description": "notes / backlinksSheet: application-owned label or notification."
   },
+  "app.notes.backlinksSheet.recent": {
+    "message": "Recent",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): sort option, newest modified first"
+  },
   "app.notes.backlinksSheet.reference": {
     "message": "{totalHits} reference{value}",
     "description": "notes / backlinksSheet: application-owned label or notification."
@@ -5815,13 +5856,32 @@
     "message": "Refresh",
     "description": "notes / backlinksSheet: application-owned label or notification."
   },
+  "app.notes.backlinksSheet.removeAFilterOrClearTheSearch": {
+    "message": "Remove a filter chip or clear the search to see more.",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): empty state body when filters hide every reference"
+  },
+  "app.notes.backlinksSheet.searchReferences": {
+    "message": "Search references",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): search field placeholder and accessible name"
+  },
   "app.notes.backlinksSheet.task": {
     "message": "{value} task{value1}",
     "description": "notes / backlinksSheet: application-owned label or notification."
   },
+  "app.notes.backlinksSheet.taskCount": {
+    "message": {
+      "one": "{count} task",
+      "other": "{count} tasks"
+    },
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): subtitle part: number of tasks that link to this note"
+  },
   "app.notes.backlinksSheet.tasks": {
     "message": "Tasks",
     "description": "notes / backlinksSheet: application-owned label or notification."
+  },
+  "app.notes.backlinksSheet.tryADifferentWord": {
+    "message": "Try a different word, or search by note name.",
+    "description": "References sheet (side panel listing notes and tasks that reference the open note): empty state body when the search finds nothing"
   },
   "app.notes.backlinksSheet.zA": {
     "message": "Z → A",
@@ -5967,6 +6027,13 @@
     "message": "Open",
     "description": "notes / references / file: application-owned label or notification."
   },
+  "app.notes.references.linkAll": {
+    "message": {
+      "one": "Link all {count}",
+      "other": "Link all {count}"
+    },
+    "description": "References: button on a source note that turns all of its plain-text mentions into links; count is how many mentions"
+  },
   "app.notes.references.linkedFiles.linkedFiles": {
     "message": "Linked Files",
     "description": "notes / references / linkedFiles: application-owned label or notification."
@@ -6015,6 +6082,18 @@
     "message": "Open in Browser",
     "description": "notes / references / media: application-owned label or notification."
   },
+  "app.notes.references.noNotesLinkHereYet": {
+    "message": "No notes link here yet.",
+    "description": "References block shown inside a note (notes and tasks that reference it): empty state on the Linked tab"
+  },
+  "app.notes.references.noPlainTextMentions": {
+    "message": "No plain-text mentions.",
+    "description": "References block shown inside a note (notes and tasks that reference it): empty state on the Mentions tab"
+  },
+  "app.notes.references.openReferences": {
+    "message": "Open references",
+    "description": "References block shown inside a note (notes and tasks that reference it): tooltip of the button that opens the full references sheet"
+  },
   "app.notes.references.referenceFiltersPopover.anyNoteType": {
     "message": "Any note type",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
@@ -6032,12 +6111,20 @@
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
   },
   "app.notes.references.referenceFiltersPopover.clear": {
-    "message": "{value}Clear",
-    "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
+    "message": "Clear",
+    "description": "References sheet filter menu and filter chips: button that removes every filter"
   },
   "app.notes.references.referenceFiltersPopover.dailyDesk": {
     "message": "Daily Desk",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
+  },
+  "app.notes.references.referenceFiltersPopover.dailyNotes": {
+    "message": "Daily notes",
+    "description": "References sheet filter menu and filter chips: folder filter value for the daily notes folder"
+  },
+  "app.notes.references.referenceFiltersPopover.filter": {
+    "message": "Filter",
+    "description": "References sheet filter menu and filter chips: toolbar button that opens the filter menu"
   },
   "app.notes.references.referenceFiltersPopover.filterReferences": {
     "message": "Filter references",
@@ -6046,6 +6133,14 @@
   "app.notes.references.referenceFiltersPopover.filters": {
     "message": "Filters",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
+  },
+  "app.notes.references.referenceFiltersPopover.folder": {
+    "message": "Folder",
+    "description": "References sheet filter menu and filter chips: filter field: the folder a referencing note lives in"
+  },
+  "app.notes.references.referenceFiltersPopover.folderIsNot": {
+    "message": "Folder is not",
+    "description": "References sheet filter menu and filter chips: chip label for an excluding folder filter"
   },
   "app.notes.references.referenceFiltersPopover.frontmatter": {
     "message": "Frontmatter",
@@ -6075,9 +6170,21 @@
     "message": "Last 7 days",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
   },
+  "app.notes.references.referenceFiltersPopover.linkedFrom": {
+    "message": "Linked from",
+    "description": "References sheet filter menu and filter chips: filter field: where in the note the link sits (body or properties)"
+  },
+  "app.notes.references.referenceFiltersPopover.linkedFromIsNot": {
+    "message": "Linked from is not",
+    "description": "References sheet filter menu and filter chips: chip label for an excluding Linked from filter"
+  },
   "app.notes.references.referenceFiltersPopover.modified": {
     "message": "Modified",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
+  },
+  "app.notes.references.referenceFiltersPopover.noMatches": {
+    "message": "No matches",
+    "description": "References sheet filter menu and filter chips: empty state when the value search finds nothing"
   },
   "app.notes.references.referenceFiltersPopover.noNoteType": {
     "message": "No note type",
@@ -6091,17 +6198,57 @@
     "message": "Note type",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
   },
+  "app.notes.references.referenceFiltersPopover.noteTypeIsNot": {
+    "message": "Note type is not",
+    "description": "References sheet filter menu and filter chips: chip label for an excluding note type filter"
+  },
   "app.notes.references.referenceFiltersPopover.notes": {
     "message": "Notes",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
+  },
+  "app.notes.references.referenceFiltersPopover.nothingToFilterBy": {
+    "message": "Nothing to filter by",
+    "description": "References sheet filter menu and filter chips: empty state when a field has no values"
+  },
+  "app.notes.references.referenceFiltersPopover.properties": {
+    "message": "Properties",
+    "description": "References sheet filter menu and filter chips: Linked from filter value: the link is in the note properties (frontmatter)"
   },
   "app.notes.references.referenceFiltersPopover.referenceIn": {
     "message": "Reference in",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
   },
+  "app.notes.references.referenceFiltersPopover.removeFilter": {
+    "message": "Remove {label} filter",
+    "description": "References sheet filter menu and filter chips: accessible name of the × on a filter chip; label is the chip label"
+  },
+  "app.notes.references.referenceFiltersPopover.searchFolders": {
+    "message": "Search folders…",
+    "description": "References sheet filter menu and filter chips: search field in the folder filter values"
+  },
+  "app.notes.references.referenceFiltersPopover.searchLinkedFrom": {
+    "message": "Search…",
+    "description": "References sheet filter menu and filter chips: search field in the Linked from filter values"
+  },
+  "app.notes.references.referenceFiltersPopover.searchNoteTypes": {
+    "message": "Search note types…",
+    "description": "References sheet filter menu and filter chips: search field in the note type filter values"
+  },
+  "app.notes.references.referenceFiltersPopover.searchTags": {
+    "message": "Search tags…",
+    "description": "References sheet filter menu and filter chips: search field in the tag filter values"
+  },
   "app.notes.references.referenceFiltersPopover.sourceNote": {
     "message": "Source note",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
+  },
+  "app.notes.references.referenceFiltersPopover.tag": {
+    "message": "Tag",
+    "description": "References sheet filter menu and filter chips: filter field: tags on a referencing note"
+  },
+  "app.notes.references.referenceFiltersPopover.tagIsNot": {
+    "message": "Tag is not",
+    "description": "References sheet filter menu and filter chips: chip label for an excluding tag filter"
   },
   "app.notes.references.referenceFiltersPopover.templates": {
     "message": "Templates",
@@ -6110,6 +6257,10 @@
   "app.notes.references.referenceFiltersPopover.today": {
     "message": "Today",
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
+  },
+  "app.notes.references.referenceFiltersPopover.topLevel": {
+    "message": "Top level",
+    "description": "References sheet filter menu and filter chips: folder filter value for notes at the workspace root"
   },
   "app.notes.references.referenceFiltersPopover.unknownNoteType": {
     "message": "Unknown note type",
@@ -6134,6 +6285,13 @@
   "app.notes.references.relatedEntity.removeFromRelatedNotes": {
     "message": "Remove from related notes",
     "description": "notes / references / relatedEntity: application-owned label or notification."
+  },
+  "app.notes.references.showMore": {
+    "message": {
+      "one": "Show {count} more",
+      "other": "Show {count} more"
+    },
+    "description": "References block shown inside a note (notes and tasks that reference it): button that reveals the remaining referencing notes; count is how many are hidden"
   },
   "app.notes.relatedNotes.embeddingModelMissingPleaseHeadOverToTo": {
     "message": "Embedding model missing. Please head over to {button} to download it.",
@@ -10680,6 +10838,13 @@
   "app.workspace.useAppendToExistingNote.theDestinationNoteCouldNotBeSaved": {
     "message": "The destination note could not be saved",
     "description": "workspace / useAppendToExistingNote: application-owned label or notification."
+  },
+  "app.workspace.useBacklinks.convertedMentionsToLinks": {
+    "message": {
+      "one": "Converted to link",
+      "other": "Converted {count} mentions to links"
+    },
+    "description": "References: toast after turning plain-text mentions of a note into links; count is how many were converted"
   },
   "app.workspace.useBacklinks.convertedToLink": {
     "message": "Converted to link",

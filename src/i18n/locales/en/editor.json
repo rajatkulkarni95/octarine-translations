@@ -1391,6 +1391,10 @@
     "message": "Invalid YAML.",
     "description": "Editor components/Editor/RawFrontmatterEditor.tsx: Invalid YAML."
   },
+  "editor.rawfrontmattereditor.properties": {
+    "message": "Properties",
+    "description": "Editor: collapsible section header above the raw YAML properties (frontmatter) editor at the top of a note"
+  },
   "editor.rawfrontmattereditor.rawFrontmatter": {
     "message": "Raw frontmatter",
     "description": "Editor components/Editor/RawFrontmatterEditor.tsx: Raw frontmatter"
