@@ -1111,6 +1111,10 @@
     "message": "identifiant de tâche {value} en double ; fichiers conservés",
     "sourceHash": "33d369dcee4864e5413bf01e9cb2951d389716b5928a888490fbfa45dcacc750"
   },
+  "native.core.tasks.eachHeaderNeedsAnIdAndAName": {
+    "message": "chaque en-tête doit avoir un identifiant et un nom",
+    "sourceHash": "c137758d3665073faa6f5bd552875463d99166dda85e97eeee5379e32c917922"
+  },
   "native.core.tasks.eventIdMissing": {
     "message": "identifiant d’événement manquant",
     "sourceHash": "4bc71e722a2fc78e3fd67b8a564efbfe25d670eb73da146656363f086af3d870"
@@ -1138,6 +1142,18 @@
   "native.core.tasks.hasNoYAMLFrontmatter": {
     "message": "{value} n’a pas de frontmatter YAML",
     "sourceHash": "fc1f72dcf2eb6afcb7fbcb19c3d9a2d0992e3b4954df92991a53f048fa61128f"
+  },
+  "native.core.tasks.headerIdIsUsedTwice": {
+    "message": "l’identifiant d’en-tête {id} est utilisé deux fois",
+    "sourceHash": "1bd76b4c527857fe8f774ef8b16304e48f40d80214cbbd1b9add78a09e5a2afe"
+  },
+  "native.core.tasks.headerMustBeAHeaderId": {
+    "message": "l’en-tête doit être un identifiant d’en-tête",
+    "sourceHash": "6030b2b5e555c7b3a486be29177492cf28879cde68f0d8eeefc6b9a0b667456f"
+  },
+  "native.core.tasks.headersMustBeAList": {
+    "message": "les en-têtes doivent être une liste",
+    "sourceHash": "330e49f8dcf01856792050880eb0153f989338b802330035b63fee24408a84b8"
   },
   "native.core.tasks.idMustBeA24CharacterLowercaseCUID2BeginningWithALetter": {
     "message": "l’ID doit être un CUID2 de 24 caractères en minuscules commençant par une lettre",

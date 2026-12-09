@@ -4459,6 +4459,14 @@
     },
     "sourceHash": "324b33fcdcdf01e3aa39509248a5cd3942267ff45a45e1d9779e6ce8080cb2d9"
   },
+  "tasks.tree.countProjectsInName": {
+    "message": {
+      "one": "{count} progetto in {name}",
+      "many": "{count} progetti in {name}",
+      "other": "{count} progetti in {name}"
+    },
+    "sourceHash": "738e0ed3ded95815dfc34c659beaddff2fed070034921c2330d966b88987c077"
+  },
   "tasks.tree.cycles": {
     "message": "Cicli",
     "sourceHash": "182813f0dd035f9dd4a16f5e6fdf711dae79459794f2a2b29fa16398da28c697"
@@ -4491,9 +4499,25 @@
     "message": "Comprimi {name}",
     "sourceHash": "c505731ac0eedd5bdaf01e8d8e4157890012a92b78bf97299848a10b9b4eab6e"
   },
+  "tasks.tree.foldOtherHeaders": {
+    "message": "Comprimi le altre intestazioni",
+    "sourceHash": "ad3f4d9a20c54cf607bbab9456cb72d04b327f6f91992b5f1a7391bfc1faa884"
+  },
   "tasks.tree.groupProjectsIntoOngoingAreas": {
     "message": "Raggruppa i progetti in aree continuative",
     "sourceHash": "a9fcbd3e171cc1f1fb5b75d268c87a6af3375918cd1c9cd04a148d46d5313f1e"
+  },
+  "tasks.tree.headerName": {
+    "message": "Nome intestazione",
+    "sourceHash": "d8218f9449e04ecfef0fe27f40268444f3365405ed9d9000e03b5e34423d4700"
+  },
+  "tasks.tree.headerOptions": {
+    "message": "Opzioni intestazione",
+    "sourceHash": "1fd5799fe21ab72910cb8083b756bbaf78a52ea9dc0defef31b3d87ed032e575"
+  },
+  "tasks.tree.itsProjectsStayInTheSpace": {
+    "message": "I suoi progetti restano nell’area",
+    "sourceHash": "c5a1da9326fb85e78e7370d0ca380351836d8974851fd1f5d375bcea1a42acef"
   },
   "tasks.tree.loadingFilters": {
     "message": "Caricamento dei filtri…",
@@ -4507,13 +4531,33 @@
     "message": "Caricamento delle aree…",
     "sourceHash": "7c3ea8efc8728f00fd9bbbb5e6209ff75e291251d0746c6a2588d68bdb655635"
   },
+  "tasks.tree.moveToHeader": {
+    "message": "Sposta nell’intestazione",
+    "sourceHash": "1147abe8ccef3b6fa6922043c78fa372982ea32dcbf0d2c3cac6463b86fc433c"
+  },
   "tasks.tree.newFilter": {
     "message": "Nuovo filtro",
     "sourceHash": "f56eded2a26f51b0fe93ebc0b7fab660329040d0dc08ee92288a48cd031f9066"
   },
+  "tasks.tree.newHeader": {
+    "message": "Nuova intestazione",
+    "sourceHash": "0288b4f812e8e496c782997e24198fcb7b530da294a0aad0ab6e674e35be8b12"
+  },
+  "tasks.tree.newHeaderEllipsis": {
+    "message": "Nuova intestazione…",
+    "sourceHash": "1e935b7c5f272a2cc25fd199120f1a27eed5e01150d7ca080825410aeaaf45fa"
+  },
   "tasks.tree.newProject": {
     "message": "Nuovo progetto",
     "sourceHash": "112527b362296d4717df3dfde28514d4ff0bef94e14fb6bdfaa494bd431f7aae"
+  },
+  "tasks.tree.newProjectHere": {
+    "message": "Nuovo progetto qui",
+    "sourceHash": "0a70f57b693c460226b47d0c5d67da462551a61f3f63c0f17110068c0d6f6d47"
+  },
+  "tasks.tree.newProjectUnderName": {
+    "message": "Nuovo progetto in {name}",
+    "sourceHash": "e19bdd21ed9e2014cd63532ff43635680f9b8126ad08829d88a30e96adb553d2"
   },
   "tasks.tree.newSpace": {
     "message": "Nuova area",
@@ -4526,6 +4570,10 @@
   "tasks.tree.noFiltersYet": {
     "message": "Nessun filtro ancora",
     "sourceHash": "5179cf3d30406ddd95606811ca67f9e4c74c4b823fae60b3975a372f9d263732"
+  },
+  "tasks.tree.noHeader": {
+    "message": "Nessuna intestazione",
+    "sourceHash": "2c266255de659699fda68f751c854c83b24632a71a955e1b6dc86429675f93f2"
   },
   "tasks.tree.noProject": {
     "message": "Nessun progetto",
@@ -4559,6 +4607,18 @@
     "message": "Progetti",
     "sourceHash": "8a538e2a2120681b79b40898ed29bf665421622e074856b5eb2197972b781993"
   },
+  "tasks.tree.removeHeader": {
+    "message": "Rimuovi intestazione",
+    "sourceHash": "93a90ab7d2bc65b9f12bfc77154ef9a38d33a1784bd34466afbbd08871fdcdee"
+  },
+  "tasks.tree.removedName": {
+    "message": "{name} rimosso",
+    "sourceHash": "831c3ee20579f984dabc039b396a73f2d5839fcfc254969a843e33c3b93a9863"
+  },
+  "tasks.tree.rename": {
+    "message": "Rinomina",
+    "sourceHash": "149cb1a5f9a00cd4219a9ad531c2d68ecc14843d6a346a8b1816a73807af38cc"
+  },
   "tasks.tree.savedviewnamedeletingfilterWillBeRemovedFromTheSidebarAndEveryProjectThatAddedItItsTa": {
     "message": "«{savedviewnameDeletingfilter}» verrà rimosso dalla barra laterale e da ogni progetto che lo ha aggiunto. Le sue attività non vengono modificate.",
     "sourceHash": "31ad777c4b5326f223b263ad338e880b52e41a4b3888e41aacbb69eb67e15b42"
@@ -4570,6 +4630,10 @@
   "tasks.tree.spaces": {
     "message": "Aree",
     "sourceHash": "26d6dd7c84a38716856697a5f20917664500c8d5540d43ce9a9e33cc49bc1068"
+  },
+  "tasks.tree.undo": {
+    "message": "Annulla",
+    "sourceHash": "5232c046f23cb668f3eab017ce9c3d5bdced240f1603e0f16c3c24292d8664e2"
   },
   "tasks.tree.unfoldName": {
     "message": "Espandi {name}",
