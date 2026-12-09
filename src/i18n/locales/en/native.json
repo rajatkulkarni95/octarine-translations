@@ -1115,6 +1115,10 @@
     "message": "event id missing",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
+  "native.core.tasks.extraFieldsMustBeAListOfFieldIds": {
+    "message": "extraFields must be a list of field ids",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
   "native.core.tasks.fieldsPatchMustBeAJSONObject": {
     "message": "fields patch must be a JSON object",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
@@ -1433,6 +1437,14 @@
   },
   "native.core.tasks.taskFieldsMustBeAnObject": {
     "message": "task fields must be an object",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.taskFieldsMustBeSectionsOfFieldIds": {
+    "message": "taskFields must be a list of sections, each a list of field ids",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.taskFieldsMustKeepStatusAndProject": {
+    "message": "a project's task fields must keep status and project",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
   "native.core.tasks.taskNumberHighWaterMarkExhausted": {

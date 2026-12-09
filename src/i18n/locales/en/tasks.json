@@ -929,6 +929,58 @@
     "message": "Resources {value}",
     "description": "ProjectOverview inline presentation sentence. Named slots preserve the existing React elements or literal display values and may be reordered; no HTML in translations."
   },
+  "tasks.projectTaskFields.addField": {
+    "message": "Add field",
+    "description": "Tasks ProjectSettings Task fields: button that opens a menu of hidden fields and properties to add."
+  },
+  "tasks.projectTaskFields.addFieldPlaceholder": {
+    "message": "Add field…",
+    "description": "Tasks ProjectSettings Task fields: filter placeholder in the Add field menu."
+  },
+  "tasks.projectTaskFields.addSection": {
+    "message": "Add section",
+    "description": "Tasks ProjectSettings Task fields: button that adds an empty section, shown as a divider in the task panel."
+  },
+  "tasks.projectTaskFields.alwaysShown": {
+    "message": "Always shown",
+    "description": "Tasks ProjectSettings Task fields: accessible name of the lock on Status and Project, which can't be removed."
+  },
+  "tasks.projectTaskFields.builtIn": {
+    "message": "Built-in",
+    "description": "Tasks ProjectSettings Task fields: tag beside a field that is part of Tasks rather than a custom property."
+  },
+  "tasks.projectTaskFields.description": {
+    "message": "The task panel, peek sheet and new-task dialog show these, in this order. Removing a field keeps its values.",
+    "description": "Tasks ProjectSettings Task fields: description of the ordered list of fields."
+  },
+  "tasks.projectTaskFields.dragFieldsHere": {
+    "message": "Drag fields here",
+    "description": "Tasks ProjectSettings Task fields: placeholder inside an empty section."
+  },
+  "tasks.projectTaskFields.groupTitle": {
+    "message": "Task fields",
+    "description": "Tasks ProjectSettings: title of the settings group where a project picks the fields its tasks show."
+  },
+  "tasks.projectTaskFields.moveField": {
+    "message": "Move {name}",
+    "description": "Tasks ProjectSettings Task fields: accessible name of a field's drag handle. {name} is the field's name."
+  },
+  "tasks.projectTaskFields.newProperty": {
+    "message": "New property…",
+    "description": "Tasks ProjectSettings Task fields: menu item that opens the settings where custom properties are created."
+  },
+  "tasks.projectTaskFields.removeField": {
+    "message": "Remove {name}",
+    "description": "Tasks ProjectSettings Task fields: accessible name of the button that hides a field. {name} is the field's name."
+  },
+  "tasks.projectTaskFields.resetToDefault": {
+    "message": "Reset to default",
+    "description": "Tasks ProjectSettings Task fields: button that restores the default field layout."
+  },
+  "tasks.projectTaskFields.title": {
+    "message": "Fields on this project's tasks",
+    "description": "Tasks ProjectSettings Task fields: label above the ordered list of fields."
+  },
   "tasks.projectactions.archiveProject": {
     "message": "Archive project?",
     "description": "Tasks projectActions: title. Placeholders are literal display values, not persisted identifiers."
@@ -3110,9 +3162,17 @@
     "message": "Empty",
     "description": "Task properties panel: muted placeholder for a custom property with no value."
   },
+  "tasks.taskproperties.enterAFullLink": {
+    "message": "Not a link — enter one like https://…",
+    "description": "Task properties panel: shown when text typed into a URL property isn't a link, so it wasn't saved."
+  },
   "tasks.taskproperties.findProperty": {
     "message": "Find a property…",
     "description": "Task properties panel: filter field in the Add property menu."
+  },
+  "tasks.taskproperties.hiddenInThisProject": {
+    "message": "Hidden in this project",
+    "description": "Task properties panel and project settings: heading over built-in fields the project leaves out, in an add menu."
   },
   "tasks.taskproperties.inheritedFromParent": {
     "message": "Inherited from parent",
@@ -3209,6 +3269,18 @@
   "tasks.taskproperties.project": {
     "message": "Project",
     "description": "Tasks TaskProperties: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskproperties.propertiesHeading": {
+    "message": "Properties",
+    "description": "Task properties panel and project settings: heading over custom properties in an add menu."
+  },
+  "tasks.taskproperties.removeFieldFromThisTask": {
+    "message": "Remove {field} from this task",
+    "description": "Task properties panel: accessible name of the × beside a field added to this one task. {field} is the field's name."
+  },
+  "tasks.taskproperties.removeFromThisTask": {
+    "message": "Remove from this task",
+    "description": "Task properties panel: tooltip on the × beside a field that was added to this one task beyond its project's fields."
   },
   "tasks.taskproperties.removeLabelLabel": {
     "message": "Remove label {label}",
