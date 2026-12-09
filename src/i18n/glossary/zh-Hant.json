@@ -1,0 +1,261 @@
+{
+  "locale": "zh-Hant",
+  "language": "Traditional Chinese (Taiwan conventions)",
+  "status": "pilot",
+  "reviewedBy": null,
+  "reviewers": [],
+  "style": [
+    "Write natural, concise UI Chinese as a Taiwanese product designer would; never translate word-for-word, and never write Simplified Chinese wording in Traditional characters.",
+    "Use Taiwan software vocabulary as macOS, Windows and Google products use it in Taiwan, not mainland terms: 檔案 (not 文件) for file, 資料 (not 數據), 資訊 (not 信息), 預設 (not 默認), 使用者 (not 用戶), 支援 (not 支持), 文字 (not 文本), 選單 (not 菜單), 視窗 (not 窗口), 網路 (not 網絡), 程式 (not 程序), 伺服器 (not 服務器), 帳號 (not 賬號), 螢幕 (not 屏幕), 快速鍵 (not 快捷鍵), 貼上 (not 粘貼), 匯入/匯出 (not 導入/導出), 載入 (not 加載), 游標 (not 光標), 影片 (not 視頻), 搜尋 (not 搜索), 儲存 (not 保存), 連結 (not 鏈接), 設定 (not 設置).",
+    "Use Taiwan character forms: 裡 (not 裏), 為, 線, 群組, 著.",
+    "Use full-width punctuation (，。：；？！「」『』（）) inside Chinese sentences, with 「」 as the primary quotation marks. Keep the source's ellipsis “…” and the middle dot “·” as they are.",
+    "Put a half-width space between Chinese characters and adjacent Latin letters or digits (e.g. “3 個任務”, “匯出為 PDF”). No space between Chinese and full-width punctuation.",
+    "Buttons and menu items are short verb phrases without a final full stop (e.g. “新增筆記”, not “新增一則筆記。”). Keep a final full stop only where the English sentence has one.",
+    "Address the user neutrally; avoid “您” and “你” unless the sentence needs a subject, and then use “你”.",
+    "Keep placeholders such as {count} or {title} exactly as written, and reorder them freely to fit Chinese word order.",
+    "Keep keyboard symbols and key names (⌘ ⌥ ⇧ ⌃ ↵ Esc Tab Enter Space) and shortcut letters unchanged.",
+    "Lowercase English source text (for example search keywords or inline hints) does not need to stay lowercase in Chinese.",
+    "Number words that follow a Chinese word still take the space: “標題 1”, not “標題1”."
+  ],
+  "keep": [
+    "Octarine",
+    "Octarine Pro",
+    "Ask Octarine",
+    "Pro",
+    "Markdown",
+    "Git",
+    "GitHub",
+    "Linear",
+    "Notion",
+    "Ollama",
+    "OpenAI",
+    "Claude",
+    "macOS",
+    "Windows",
+    "Linux",
+    "PDF",
+    "CSV",
+    "URL",
+    "API",
+    "AI",
+    "MCP",
+    "ID",
+    "Wikilink",
+    "!urgent",
+    "!high",
+    "!medium",
+    "!low"
+  ],
+  "terms": [
+    {
+      "source": "note",
+      "target": "筆記"
+    },
+    {
+      "source": "daily note",
+      "target": "每日筆記"
+    },
+    {
+      "source": "weekly note",
+      "target": "每週筆記"
+    },
+    {
+      "source": "workspace",
+      "target": "工作區"
+    },
+    {
+      "source": "folder",
+      "target": "資料夾"
+    },
+    {
+      "source": "template",
+      "target": "範本"
+    },
+    {
+      "source": "property",
+      "target": "屬性",
+      "note": "Note frontmatter fields."
+    },
+    {
+      "source": "note type",
+      "target": "筆記類型"
+    },
+    {
+      "source": "tag",
+      "target": "標籤",
+      "note": "Note tags (#tag)."
+    },
+    {
+      "source": "label",
+      "target": "標記",
+      "note": "Task labels. Distinct from note tags; never translate as 標籤."
+    },
+    {
+      "source": "backlink",
+      "target": "反向連結"
+    },
+    {
+      "source": "view",
+      "target": "檢視",
+      "note": "Saved table/board/list views and task views."
+    },
+    {
+      "source": "filter",
+      "target": "篩選"
+    },
+    {
+      "source": "task",
+      "target": "任務"
+    },
+    {
+      "source": "subtask",
+      "target": "子任務"
+    },
+    {
+      "source": "project",
+      "target": "專案"
+    },
+    {
+      "source": "space",
+      "target": "空間",
+      "note": "Tasks spaces: ongoing areas you keep up rather than finish."
+    },
+    {
+      "source": "status",
+      "target": "狀態"
+    },
+    {
+      "source": "priority",
+      "target": "優先順序"
+    },
+    {
+      "source": "bucket",
+      "target": "分欄",
+      "note": "Lanes like Now, Next, Later that tasks are sorted into by hand."
+    },
+    {
+      "source": "cycle",
+      "target": "週期",
+      "note": "Time-boxed iterations of work."
+    },
+    {
+      "source": "due date",
+      "target": "截止日期"
+    },
+    {
+      "source": "Inbox",
+      "target": "收件匣"
+    },
+    {
+      "source": "capture",
+      "target": "速記",
+      "note": "An item captured into the Inbox (noun); as a verb, 記錄."
+    },
+    {
+      "source": "Quick Capture",
+      "target": "快速記錄"
+    },
+    {
+      "source": "snooze",
+      "target": "稍後處理"
+    },
+    {
+      "source": "Someday",
+      "target": "以後再說",
+      "note": "Inbox bucket for things not needed now."
+    },
+    {
+      "source": "Writing Assistant",
+      "target": "寫作助理"
+    },
+    {
+      "source": "skill",
+      "target": "技能",
+      "note": "Ask Octarine skills."
+    },
+    {
+      "source": "Trash",
+      "target": "垃圾桶",
+      "note": "macOS Taiwan wording; acceptable on all platforms."
+    },
+    {
+      "source": "Settings",
+      "target": "設定"
+    },
+    {
+      "source": "license",
+      "target": "授權"
+    },
+    {
+      "source": "seat",
+      "target": "席位"
+    },
+    {
+      "source": "share / publish",
+      "target": "分享 / 發佈"
+    },
+    {
+      "source": "split pane",
+      "target": "分割畫面"
+    },
+    {
+      "source": "tab",
+      "target": "分頁"
+    },
+    {
+      "source": "sidebar",
+      "target": "側邊欄"
+    },
+    {
+      "source": "command bar",
+      "target": "指令列"
+    },
+    {
+      "source": "Daily Desk",
+      "target": "每日工作台",
+      "note": "Feature name: the daily page with today's note and tasks. Never translate as 每日筆記."
+    },
+    {
+      "source": "Active",
+      "target": "待處理",
+      "note": "Inbox bucket and tray section for captures still to decide on. Use the same word everywhere it means this."
+    },
+    {
+      "source": "File (Inbox action)",
+      "target": "歸入",
+      "note": "Move a capture into a note or folder. Distinct from Archive (封存)."
+    },
+    {
+      "source": "Archive",
+      "target": "封存"
+    },
+    {
+      "source": "file",
+      "target": "檔案"
+    },
+    {
+      "source": "search",
+      "target": "搜尋"
+    },
+    {
+      "source": "link",
+      "target": "連結"
+    },
+    {
+      "source": "save",
+      "target": "儲存"
+    },
+    {
+      "source": "default",
+      "target": "預設"
+    },
+    {
+      "source": "import / export",
+      "target": "匯入 / 匯出"
+    },
+    {
+      "source": "shortcut",
+      "target": "快速鍵"
+    }
+  ]
+}
