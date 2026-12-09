@@ -9178,10 +9178,6 @@
     },
     "description": "splitPane / tabPreview: the card shown when hovering a tab. Inbox captures waiting to be processed."
   },
-  "app.splitPane.tabPreview.unsaved": {
-    "message": "Unsaved",
-    "description": "splitPane / tabPreview: the card shown when hovering a tab. The tab has unsaved changes."
-  },
   "app.splitPane.tabPreview.wasIn": {
     "message": "Was in {path}",
     "description": "splitPane / tabPreview: the card shown when hovering a tab. Folder a missing note used to be in."

@@ -9210,10 +9210,6 @@
     },
     "sourceHash": "6ed0ca0c3dc7a2ce128997b417531dabde40f0ef672cf885d6de7de9305da54a"
   },
-  "app.splitPane.tabPreview.unsaved": {
-    "message": "Niezapisane",
-    "sourceHash": "ceeae0eda89de1124c2614579e65d17a2029699e72523e4afa984994947fbc74"
-  },
   "app.splitPane.tabPreview.wasIn": {
     "message": "Znajdowała się w: {path}",
     "sourceHash": "4957eb2aa19cc97d506c7f3fc4095e621bdfb4db9730acf2ee849d20da652ec3"

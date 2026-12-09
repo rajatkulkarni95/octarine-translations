@@ -2596,6 +2596,10 @@
     "message": "Edited {newDateEditedatTolocalestring}",
     "description": "Tasks TaskDetails: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskdetails.export": {
+    "message": "Export…",
+    "description": "Tasks TaskDetails: task actions menu item that opens the export dialog for the task."
+  },
   "tasks.taskdetails.keepMine": {
     "message": "Keep mine",
     "description": "Tasks TaskDetails: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -2695,6 +2699,10 @@
   "tasks.taskdetails.theCommentIsRemovedFromThisTaskSActivityThisCanTBeUndone": {
     "message": "The comment is removed from this task's activity. This can't be undone.",
     "description": "Tasks TaskDetails: description. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskexport.id": {
+    "message": "ID",
+    "description": "Tasks export: property label for the task display id (e.g. TAM-24) in an exported PDF/HTML/DOCX/text file."
   },
   "tasks.taskfieldchips.appliedcountLabels": {
     "message": {
