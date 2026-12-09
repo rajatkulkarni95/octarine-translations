@@ -12,11 +12,11 @@
     "sourceHash": "e0c184e4d829ae7c95b0a4694af4d56eaf4c78f3b74becfcf6b1bda6ccc3d35f"
   },
   "menu.ask": {
-    "message": "詢問 Octarine",
+    "message": "Ask Octarine",
     "sourceHash": "cb2484181434895de6828e2d2b1f59f43a1a7497534bbcacaca039a59f725a02"
   },
   "menu.askOctarineWindow": {
-    "message": "詢問 Octarine 視窗…",
+    "message": "Ask Octarine 視窗…",
     "sourceHash": "819e81fd7ace56b1414e6a7bbf83fb5fc4f8979473e3eba9c6a71cf892a300dc"
   },
   "menu.changelog": {
