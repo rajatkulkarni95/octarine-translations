@@ -983,6 +983,10 @@
     "message": "アップデート確認,更新確認,アップデートをチェック,バージョン更新,最新版",
     "sourceHash": "17d046610be8d74ff6878cf641471f9ccea2cbfe683fcf7d941b90ae8eaf51f2"
   },
+  "search.components.Settings.settingsSearch.checklists": {
+    "message": "チェックリスト,タスク,チェック項目,チェックボックス,リスト",
+    "sourceHash": "710b353ea638e8fc643318dc497d1eca7468e289cffc96320fd055e432832497"
+  },
   "search.components.Settings.settingsSearch.childrenCount": {
     "message": "子の数,子ノート数,子要素数,子の件数",
     "sourceHash": "ce457da0480e96c5e464b7f61c678adfe97f13c99885c8b082fd5b825e5e3d55"
@@ -3150,6 +3154,18 @@
   "search.pages.workspace.uuid.settings.editor.papertypebackgroundgridlinesdots": {
     "message": "用紙,紙,背景,種類,グリッド,罫線,方眼,ドット,点線",
     "sourceHash": "7ef43e68f433dd900c61282478a640c8a31ed70f182e2b934b7d928054489c08"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesbacklinkslinkedbelowaboveendofnote": {
+    "message": "参照,バックリンク,リンク,下,上,ノートの末尾,ノート末尾",
+    "sourceHash": "3ae59a5af4b03955e85fd6d73313f672d912b39a8444e1af9889cf2e115a7c02"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesmentionsplaintextunlinked": {
+    "message": "言及,メンション,プレーンテキスト,未リンク,リンクなし",
+    "sourceHash": "bdf8f649327d8dc3dce9758b7a414d2acdfdae1c8c07781d055e332fe7cccf10"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencespositiontopbottomabovebelow": {
+    "message": "位置,上部,下部,上,下",
+    "sourceHash": "17fb51d795bf81f163091e6917df494b66f664d6bc0e8056a2978a1e523a9cf1"
   },
   "search.pages.workspace.uuid.settings.editor.wraplinecodeblockhorizontalscroll": {
     "message": "折り返し,改行,コード,コードブロック,横スクロール,ラップ,折りたたみ",

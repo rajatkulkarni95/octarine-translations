@@ -944,8 +944,8 @@
     "sourceHash": "7f02fcb6bb635a4c3dd4cb175f4a83569a6fe30225c655fc8e8f1d745fda70d1"
   },
   "settings.editor.addsALineThroughCompletedTasks": {
-    "message": "Tacha las tareas completadas.",
-    "sourceHash": "6bbf2c10f54157d9b5758ad0b38eeb830775d2736c20c58cac2fe5903269c3fd"
+    "message": "Tacha con una línea los elementos marcados de las listas de verificación.",
+    "sourceHash": "53306b1ff9429dfd596c50d3bb7391b6b356f7353dfc527ebc3f0ce899039e97"
   },
   "settings.editor.addsMathSupportToTheEditor": {
     "message": "Añade compatibilidad con matemáticas al editor.",
@@ -963,6 +963,10 @@
     "message": "Azul",
     "sourceHash": "eedac783acb3c4badc3b58cb3b946549977f30905b3a0dc80cd141004192549d"
   },
+  "settings.editor.bottomOfNote": {
+    "message": "Final de la nota",
+    "sourceHash": "f8203f2708f9ad6af87324c46a813135fc3357c2b4e9f8b1e35dd443a2e6cf77"
+  },
   "settings.editor.brown": {
     "message": "Marrón",
     "sourceHash": "beb112242c30449b332d547d68cfdc0d2b17289a77dfb504ef1efa6b87aaf139"
@@ -970,6 +974,10 @@
   "settings.editor.centered": {
     "message": "Centrado",
     "sourceHash": "51a8721b1a6fd424ba12cdb951318c7fab81c9284dbe849bf297d0f4da29029e"
+  },
+  "settings.editor.checklists": {
+    "message": "Listas de verificación",
+    "sourceHash": "71a15065dfcd83c3335a03ebdea413e180515ba47ef3999937a2873f51cef3e7"
   },
   "settings.editor.chooseIfYouWantToDisplayTheFullPath": {
     "message": "Elige si quieres mostrar la ruta completa o solo el nombre más corto de la nota enlazada.",
@@ -1004,8 +1012,8 @@
     "sourceHash": "214baa65836c8ba0f7e9b603a5c3b0d75fe6cc7adbbdc61b184eb4ef884f37fa"
   },
   "settings.editor.displayCompletedAndTotalTaskCountsBesideThe": {
-    "message": "Muestra el número de tareas completadas y el total junto al indicador de progreso de tareas",
-    "sourceHash": "e97ddab6347c058271a8caf89a5369d23ed4c8f91bb6895f20140b263adbd56e"
+    "message": "Muestra el número de elementos marcados y el total junto al indicador de progreso de la lista de verificación",
+    "sourceHash": "7fa44f6cbf7c775b46a67ef314d15439a0668af627c64cd27ec57d3d6bfac76e"
   },
   "settings.editor.displayImageCaptionsBelowImagesInTheEditor": {
     "message": "Muestra los pies de imagen debajo de las imágenes en el editor",
@@ -1059,6 +1067,14 @@
     "message": "Verde",
     "sourceHash": "9a4fb051049827dd52b99e66fc63d21f3fa4ddb2a8345183ea9d92af87e871f4"
   },
+  "settings.editor.includeReferenceMentions": {
+    "message": "Incluir menciones",
+    "sourceHash": "1ae094ad69c83b4ec928cfbc73be38921beb80c5440a7e99ebb52e029b871771"
+  },
+  "settings.editor.includeReferenceMentionsDescription": {
+    "message": "Busca también el título de esta nota en texto plano. Es más lento en espacios de trabajo grandes.",
+    "sourceHash": "976d44c8101b557fee26b5a4a513485a5b71932f8c1d21a5e26b43ed28b1382e"
+  },
   "settings.editor.invertCopyShortcuts": {
     "message": "Invertir atajos de copia",
     "sourceHash": "6d6f309f7ceb72705eaed6c527701223050256b3c564128ac45742e47918fe56"
@@ -1107,6 +1123,10 @@
     "message": "Visualización de notas enlazadas",
     "sourceHash": "2c732a4d5c371b26ffc1a0b31ca20d5e283379654c112272bc4bd048df3198cc"
   },
+  "settings.editor.links": {
+    "message": "Enlaces",
+    "sourceHash": "7756febc6ca9918acc5a9050bf3ff3e2b44e8d2c53d57f9db824981db9275a2a"
+  },
   "settings.editor.medium": {
     "message": "Mediano",
     "sourceHash": "bd76bec902c89a2a962ca66656c4e121aa01ad2fac2783999b29e596fee2faf0"
@@ -1142,6 +1162,18 @@
   "settings.editor.red": {
     "message": "Rojo",
     "sourceHash": "25344dc8ad2518cf85a784ab1d0bd1743bb29ce96aac1598cf117a87c46ede34"
+  },
+  "settings.editor.references": {
+    "message": "Referencias",
+    "sourceHash": "85e39443095d2b101cce954eec1a548a129fde20754854ac2968513fa6aa5894"
+  },
+  "settings.editor.referencesPosition": {
+    "message": "Posición",
+    "sourceHash": "724597aca0dea2f272b00beb2f5a4f7d8b614c0bb1ea9a3501a544925c530a66"
+  },
+  "settings.editor.referencesPositionDescription": {
+    "message": "Muestra las referencias al principio o al final de la nota.",
+    "sourceHash": "dba9e441cd310e5b713b16cbf6268417eebf549f71a30d6568d6796dc9cf7d28"
   },
   "settings.editor.renderMathEquations": {
     "message": "Renderizar ecuaciones matemáticas",
@@ -1199,9 +1231,17 @@
     "message": "Mostrar esquema",
     "sourceHash": "63b6c1fb7db7084b11945b0d43171664643dadb1edd06e6ad2609acc929a19df"
   },
+  "settings.editor.showReferencesInNotes": {
+    "message": "Mostrar referencias en las notas",
+    "sourceHash": "7cb5a505048eb715bf9156ee10af17c38f2c155b2c91a5f25f7eb0121658ac19"
+  },
+  "settings.editor.showReferencesInNotesDescription": {
+    "message": "Las notas y tareas enlazadas aparecen en cada nota.",
+    "sourceHash": "9f2582663c248d69ec8f94216d9647d2095017ec25414e558fec68f83f64fad3"
+  },
   "settings.editor.showTaskCompletionCount": {
-    "message": "Mostrar recuento de tareas completadas",
-    "sourceHash": "e1774eba84dd83a7036085da2a0d864d512f5fa803ee099827dbedef49063987"
+    "message": "Mostrar recuento de completados",
+    "sourceHash": "959f1234962a86dcf5cdde46cbdc9bfb50fa429596d891bffc5f7d146208017f"
   },
   "settings.editor.showTheInEditorOutlineControlsForNotesWith": {
     "message": "Mostrar los controles de esquema del editor para notas con encabezados.",
@@ -1228,8 +1268,8 @@
     "sourceHash": "6b843cdd37d94e4bbb4dcae73b666c92273f4048f25352cdfde8452faf2b229c"
   },
   "settings.editor.strikeCompletedTasks": {
-    "message": "Tachar las tareas completadas",
-    "sourceHash": "d05299a425754ecfa3f452cc277cfc923643a365b93ce58a2b4ea9385632f6d4"
+    "message": "Tachar elementos completados",
+    "sourceHash": "04c77ffb6eaf9c6f686cbf2a1869ab3ba4cfea7641d379d8ad6ea65041433be4"
   },
   "settings.editor.structure": {
     "message": "Estructura",
@@ -1238,6 +1278,10 @@
   "settings.editor.suggestionFromTheEditorForCorrections": {
     "message": "Sugerencias del editor para correcciones.",
     "sourceHash": "01c0373e188a9365c753a7c0c90e5456b43f28a97a50afa288e48b7e445e2e1a"
+  },
+  "settings.editor.topOfNote": {
+    "message": "Principio de la nota",
+    "sourceHash": "8695ca2406b877d4c751788e59376f49996653f11f87b77afe85df7fa03d888b"
   },
   "settings.editor.typewriterInFocusMode": {
     "message": "Máquina de escribir en modo concentración",

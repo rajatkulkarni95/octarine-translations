@@ -5736,9 +5736,22 @@
     "message": "Wyczyść lub zmień filtr, aby zobaczyć więcej odwołań.",
     "sourceHash": "18fcb6af15e9e598aa9056b0566041381a2ce08359d7e08f6b227b4442b48e03"
   },
+  "app.notes.backlinksSheet.clearSearch": {
+    "message": "Wyczyść wyszukiwanie",
+    "sourceHash": "eefdc4d1179b53e2b7590a955c6e5c528b2ee2b5c00a9edc4640ec307266aa8b"
+  },
   "app.notes.backlinksSheet.close": {
     "message": "Zamknij",
     "sourceHash": "843f58f8d98b8d268144bf403c2dc17ceba564cce81799979b31512af1ac3148"
+  },
+  "app.notes.backlinksSheet.filteredNotes": {
+    "message": {
+      "one": "{shown} z {count} notatki",
+      "few": "{shown} z {count} notatek",
+      "many": "{shown} z {count} notatek",
+      "other": "{shown} z {count} notatki"
+    },
+    "sourceHash": "eb8ac882f4273d4f9dff77888b22a34bd947a2005e68721432996451400511ff"
   },
   "app.notes.backlinksSheet.headingWasNotFound": {
     "message": "Nie znaleziono nagłówka „{missing}”",
@@ -5759,6 +5772,15 @@
   "app.notes.backlinksSheet.loadingReferences": {
     "message": "Wczytywanie odwołań…",
     "sourceHash": "6ae18f9f6b15890b253970131165368c6a38214363770bbd69db307de9d36fe9"
+  },
+  "app.notes.backlinksSheet.matchCount": {
+    "message": {
+      "one": "{count} trafienie",
+      "few": "{count} trafienia",
+      "many": "{count} trafień",
+      "other": "{count} trafienia"
+    },
+    "sourceHash": "db52dfcc99b9abec3eb4d0d291eec072c94835bfd5caeacaffd52cb73e151672"
   },
   "app.notes.backlinksSheet.mentions": {
     "message": "Wzmianki",
@@ -5788,6 +5810,19 @@
     "message": "{totalFileCount} notatk{value}",
     "sourceHash": "f220315ac74e05449452b535d4b214ef37b51da4d99cd0bf346575b1be4d917a"
   },
+  "app.notes.backlinksSheet.noteCount": {
+    "message": {
+      "one": "{count} notatka",
+      "few": "{count} notatki",
+      "many": "{count} notatek",
+      "other": "{count} notatki"
+    },
+    "sourceHash": "92b068cfa2d1faad96f9764c6a2a4c117c4e832a90014b674b7e1b2b57eb6cca"
+  },
+  "app.notes.backlinksSheet.notes": {
+    "message": "Notatki",
+    "sourceHash": "670b3f8cec55c71d87d1c6d10a54822e22f9d5606348061a05df850615a1ea5a"
+  },
   "app.notes.backlinksSheet.notesThatLinkToOrMentionThisOne": {
     "message": "Tutaj pojawią się notatki linkujące do tej notatki lub ją wspominające oraz zadania, które się do niej odnoszą.",
     "sourceHash": "c3c2dbb24857af60c0467ee617b14a5017f62aa4ac929e67d7b5e8716022e2d8"
@@ -5795,6 +5830,14 @@
   "app.notes.backlinksSheet.notesThatUseToReferenceThisOneWill": {
     "message": "Tutaj pojawią się notatki, które używają [[...]] do odwołania się do tej notatki.",
     "sourceHash": "9b2e4d85130766218c0da2be1384a89735867187ed81d1824a77945a5733843d"
+  },
+  "app.notes.backlinksSheet.nothingMatches": {
+    "message": "Nic nie pasuje do „{query}”",
+    "sourceHash": "868155389d147ef76bc5817397068a600c5c11ea4daa1fa1c6c24b5fb7bba2f8"
+  },
+  "app.notes.backlinksSheet.nothingReferencesThisNote": {
+    "message": "Nic jeszcze nie odwołuje się do tej notatki",
+    "sourceHash": "c784f0a551ee68f40047271175ce1131f966390357d74ecdb0149234208d320b"
   },
   "app.notes.backlinksSheet.nothingReferencesThisNoteYet": {
     "message": "Żadna notatka jeszcze nie odwołuje się do tej notatki.",
@@ -5812,6 +5855,10 @@
     "message": "Tutaj pojawią się zwykłe wzmianki o tytule tej notatki.",
     "sourceHash": "64388d466b501d6e02f962169fc64706c258d37700fa905873a346d9143188e6"
   },
+  "app.notes.backlinksSheet.recent": {
+    "message": "Ostatnie",
+    "sourceHash": "d07f01eeda707ff1d105a6238b39d87c8c17ce392a6bcf7956341a74a112f260"
+  },
   "app.notes.backlinksSheet.reference": {
     "message": "{totalHits} odwołan{value}",
     "sourceHash": "e08aea137fc896c26db49a981838f75a7497ad1fc06777780296db585c874802"
@@ -5824,13 +5871,34 @@
     "message": "Odśwież",
     "sourceHash": "559da5fdce61e9c8af651d3ca079354e0d6f0509ce40a8a4d3766bbf714aa395"
   },
+  "app.notes.backlinksSheet.removeAFilterOrClearTheSearch": {
+    "message": "Usuń filtr lub wyczyść wyszukiwanie, aby zobaczyć więcej.",
+    "sourceHash": "3468e92a6a7f1d0753035c8f86722829d10158ac6761bf8611f8bc650db117cc"
+  },
+  "app.notes.backlinksSheet.searchReferences": {
+    "message": "Szukaj odwołań",
+    "sourceHash": "b35f44a3a50c0cf843c699e3be26d37505688a3e770fef892bf13a6b9dd90dda"
+  },
   "app.notes.backlinksSheet.task": {
     "message": "{value} zadani{value1}",
     "sourceHash": "5c1d5858a946a9093ef8bc468bd5d5a83363fb9cce0085814a3f817d3fd8a3ab"
   },
+  "app.notes.backlinksSheet.taskCount": {
+    "message": {
+      "one": "{count} zadanie",
+      "few": "{count} zadania",
+      "many": "{count} zadań",
+      "other": "{count} zadania"
+    },
+    "sourceHash": "f27cf3cfb2c2111c87d194930e0aecfc7133e83cfc5f0e1190014bcf0aa811a9"
+  },
   "app.notes.backlinksSheet.tasks": {
     "message": "Zadania",
     "sourceHash": "8d0021285f415f62fcd7df3128705d2eb0417a58d1debece83da838753f19abf"
+  },
+  "app.notes.backlinksSheet.tryADifferentWord": {
+    "message": "Spróbuj innego słowa lub wyszukaj według nazwy notatki.",
+    "sourceHash": "9012204f219688230063e9f539ffbe5900cf49e752caa52751e69e467f635c62"
   },
   "app.notes.backlinksSheet.zA": {
     "message": "Z → A",
@@ -5976,6 +6044,15 @@
     "message": "Otwórz",
     "sourceHash": "ce29a5770da37fc020ad2653cd17327eaa7864528416ea54beed0b237ba17be6"
   },
+  "app.notes.references.linkAll": {
+    "message": {
+      "one": "Połącz wszystkie ({count})",
+      "few": "Połącz wszystkie ({count})",
+      "many": "Połącz wszystkie ({count})",
+      "other": "Połącz wszystkie ({count})"
+    },
+    "sourceHash": "e0096cd0a509c91d76af78ae1f0af8daaa23f8c85c0040205523f4c66c6c788c"
+  },
   "app.notes.references.linkedFiles.linkedFiles": {
     "message": "Powiązane pliki",
     "sourceHash": "9f34d1c4febea4ab09af0545cc729d43fcdffd17736a7a1ec5baeb4c58d1aeda"
@@ -6024,6 +6101,18 @@
     "message": "Otwórz w przeglądarce",
     "sourceHash": "1a2f5f04d82900f96d3d00e0394819d9e73a0fc60ded65c5fd0521ee1995b508"
   },
+  "app.notes.references.noNotesLinkHereYet": {
+    "message": "Żadna notatka jeszcze tutaj nie linkuje.",
+    "sourceHash": "09f3afda35f8bdef6d5ba26b443e3fbdbc62262d38f06913861d9297ec14f83e"
+  },
+  "app.notes.references.noPlainTextMentions": {
+    "message": "Brak wzmianek w zwykłym tekście.",
+    "sourceHash": "4adc661f01f02141d3f68eafc5297b88a2d487a1885ebd00b8d36a5c5eaa3753"
+  },
+  "app.notes.references.openReferences": {
+    "message": "Otwórz odwołania",
+    "sourceHash": "e914745adbb8c0c506c83d95c2f46a635cbe038519466fbafb736d7ccd625885"
+  },
   "app.notes.references.referenceFiltersPopover.anyNoteType": {
     "message": "Dowolny typ notatki",
     "sourceHash": "91012b2dc7cda8423006f83fc5b6a0a8d924880ddea3d800fef265794c1431bb"
@@ -6041,12 +6130,20 @@
     "sourceHash": "46c539086e18dca317f760b1530d5aa357996b63c650c304f118fb49d1c476e7"
   },
   "app.notes.references.referenceFiltersPopover.clear": {
-    "message": "{value}Wyczyść",
-    "sourceHash": "c8ce6c3c693160fb48bb7c28a78d3ff0c85ec15077c7545bf303501bc328c17a"
+    "message": "Wyczyść",
+    "sourceHash": "9231ae800bde5f489a2508b7d5194c4984e438d2a5d885b8fdc8a7608a222d6d"
   },
   "app.notes.references.referenceFiltersPopover.dailyDesk": {
     "message": "Pulpit dnia",
     "sourceHash": "a0f0cd56659d60fe87a9b4112da2f49729ed718f6fc2b0147742d576e62cc4b4"
+  },
+  "app.notes.references.referenceFiltersPopover.dailyNotes": {
+    "message": "Notatki dzienne",
+    "sourceHash": "44a9abda226077027f6adeb1da59fd43c7bcee5b0810fd32dba171821b151cbf"
+  },
+  "app.notes.references.referenceFiltersPopover.filter": {
+    "message": "Filtr",
+    "sourceHash": "23a10ecf2a8c3acac4f7ae3c2e31bf575c582b6bdf0b9398ae5e0a562686331c"
   },
   "app.notes.references.referenceFiltersPopover.filterReferences": {
     "message": "Filtruj odwołania",
@@ -6055,6 +6152,14 @@
   "app.notes.references.referenceFiltersPopover.filters": {
     "message": "Filtry",
     "sourceHash": "e4204ac2fe9e36ea901c6b8c26dc365e0b1fb827909b2acc52ca91d7db6dfbf2"
+  },
+  "app.notes.references.referenceFiltersPopover.folder": {
+    "message": "Folder",
+    "sourceHash": "22ce494528750db3d593d566d76c224ce48907e3166ece31100f952b2cf7fcef"
+  },
+  "app.notes.references.referenceFiltersPopover.folderIsNot": {
+    "message": "Folder nie jest",
+    "sourceHash": "f63867b135d0a8b5ab5bdaf424d1f9dc955da55fc18575b31b802e802f0a39a7"
   },
   "app.notes.references.referenceFiltersPopover.frontmatter": {
     "message": "Frontmatter",
@@ -6084,9 +6189,21 @@
     "message": "Ostatnie 7 dni",
     "sourceHash": "5f5982728b4389ef933126608b450ad3dc1d4aefaf822d17ce5fdf1e897fb747"
   },
+  "app.notes.references.referenceFiltersPopover.linkedFrom": {
+    "message": "Link z",
+    "sourceHash": "15f77a75b8aba6c4b27b5bdb9feec6d43f62a7e792f3c23379ac04891a39a888"
+  },
+  "app.notes.references.referenceFiltersPopover.linkedFromIsNot": {
+    "message": "Link z nie jest",
+    "sourceHash": "bad119bcba2958031d86f04d94aea7a1d2df5ecb58f4d0cc0847ee0da807693d"
+  },
   "app.notes.references.referenceFiltersPopover.modified": {
     "message": "Zmodyfikowane",
     "sourceHash": "a042ffcde1fde7d3639d0c4a52d6342ae2a838e8caa79f0dd7b36443c09ba38d"
+  },
+  "app.notes.references.referenceFiltersPopover.noMatches": {
+    "message": "Brak dopasowań",
+    "sourceHash": "53aa8886b8d0e53becf29e669acc2bc8ff97deb84b2b8e522b81b4cf3cc2e7cd"
   },
   "app.notes.references.referenceFiltersPopover.noNoteType": {
     "message": "Brak typu notatki",
@@ -6100,17 +6217,57 @@
     "message": "Typ notatki",
     "sourceHash": "f3b19fd12b1002fdb5a51718e33c7dfab2094858e3079b421f83bcad222f50a4"
   },
+  "app.notes.references.referenceFiltersPopover.noteTypeIsNot": {
+    "message": "Typ notatki nie jest",
+    "sourceHash": "5d80f91be6af1b4d4a1a04bd1b83d995d90df618a661e560e92ccf7fdfada909"
+  },
   "app.notes.references.referenceFiltersPopover.notes": {
     "message": "Notatki",
     "sourceHash": "ad16c3821196def5b4758c6fb82955e89f70361279366826b703f751040b2b0e"
+  },
+  "app.notes.references.referenceFiltersPopover.nothingToFilterBy": {
+    "message": "Brak wartości do filtrowania",
+    "sourceHash": "973fb10e531d594bda9cdc41012cdca9ad67adf35ca0234524d74897e3bc8fb7"
+  },
+  "app.notes.references.referenceFiltersPopover.properties": {
+    "message": "Właściwości",
+    "sourceHash": "50f89af15261ffcd42153ffa4ba4b89d18473af94885c33f1a8fc34ceb56e6ec"
   },
   "app.notes.references.referenceFiltersPopover.referenceIn": {
     "message": "Odwołanie w",
     "sourceHash": "0b932ef747437c549d79bb26a82c6f56870dbeaaafdb3e6e98c9f1417350307a"
   },
+  "app.notes.references.referenceFiltersPopover.removeFilter": {
+    "message": "Usuń filtr: {label}",
+    "sourceHash": "15fb33b89c99b91f757778a475bf1a1b1f6532635ed864d65f1276304e3c5b81"
+  },
+  "app.notes.references.referenceFiltersPopover.searchFolders": {
+    "message": "Szukaj folderów…",
+    "sourceHash": "4466fb30ca56c6ec1f406cdf4763f1187c54c498cc4e9dcbfacc524717105989"
+  },
+  "app.notes.references.referenceFiltersPopover.searchLinkedFrom": {
+    "message": "Szukaj…",
+    "sourceHash": "a96d7708058bb55e456eabcb0ca2bb0c98d57c6c667cb4f3ec934a1a63979aa1"
+  },
+  "app.notes.references.referenceFiltersPopover.searchNoteTypes": {
+    "message": "Szukaj typów notatek…",
+    "sourceHash": "d92cdaceed28a84426e13ac34c2ae810319df8b78bdc93081d6ae9d50f2590e7"
+  },
+  "app.notes.references.referenceFiltersPopover.searchTags": {
+    "message": "Szukaj tagów…",
+    "sourceHash": "d2c9abfe1eba330a73e6f3657df62791cecd745919e61fad8061af2f0dc49ca2"
+  },
   "app.notes.references.referenceFiltersPopover.sourceNote": {
     "message": "Notatka źródłowa",
     "sourceHash": "0739d898a5ac1d02fe2aab44e42b0452a32df1542f27ec891fbc12897a56e439"
+  },
+  "app.notes.references.referenceFiltersPopover.tag": {
+    "message": "Tag",
+    "sourceHash": "20e3662e4d69470ef788e308f87531ee969aed757ce181f2a6ae3570e5531542"
+  },
+  "app.notes.references.referenceFiltersPopover.tagIsNot": {
+    "message": "Tag nie jest",
+    "sourceHash": "6a8a35712e1d14c01a5fa455f4f95c28727fc04a321f2fb6602f1d4873a822ef"
   },
   "app.notes.references.referenceFiltersPopover.templates": {
     "message": "Szablony",
@@ -6119,6 +6276,10 @@
   "app.notes.references.referenceFiltersPopover.today": {
     "message": "Dziś",
     "sourceHash": "4c37074654d0393547af4f97e18b2f3a2f59fddf7e0bc63294ff4f35ca97319d"
+  },
+  "app.notes.references.referenceFiltersPopover.topLevel": {
+    "message": "Najwyższy poziom",
+    "sourceHash": "e1fce7ce08924394abe756db278304d1b0c7c5d8a9153f21ac2838cd845544e2"
   },
   "app.notes.references.referenceFiltersPopover.unknownNoteType": {
     "message": "Nieznany typ notatki",
@@ -6143,6 +6304,15 @@
   "app.notes.references.relatedEntity.removeFromRelatedNotes": {
     "message": "Usuń z powiązanych notatek",
     "sourceHash": "d31243ed635d14d9a5e41d5d10243aae8f23b2257af8bc3e7c16c58ceb9b39ea"
+  },
+  "app.notes.references.showMore": {
+    "message": {
+      "one": "Pokaż {count} więcej",
+      "few": "Pokaż {count} więcej",
+      "many": "Pokaż {count} więcej",
+      "other": "Pokaż {count} więcej"
+    },
+    "sourceHash": "117df9ad03acf4f87bbfb731207d824a31849e3b29516032a44eb7bdacceefef"
   },
   "app.notes.relatedNotes.embeddingModelMissingPleaseHeadOverToTo": {
     "message": "Brak modelu osadzeń. Przejdź do {button}, aby go pobrać.",
@@ -10714,6 +10884,15 @@
   "app.workspace.useAppendToExistingNote.theDestinationNoteCouldNotBeSaved": {
     "message": "Nie udało się zapisać notatki docelowej",
     "sourceHash": "bea18551cbb607b6211e37893c8f23d5b866e58ed6ff45d1154f347095c17eeb"
+  },
+  "app.workspace.useBacklinks.convertedMentionsToLinks": {
+    "message": {
+      "one": "Przekonwertowano na link",
+      "few": "Przekonwertowano {count} wzmianki na linki",
+      "many": "Przekonwertowano {count} wzmianek na linki",
+      "other": "Przekonwertowano {count} wzmianki na linki"
+    },
+    "sourceHash": "6c22ede83afd97c625cb030019db850fc37f355699be26c98c8a43eff3ff5514"
   },
   "app.workspace.useBacklinks.convertedToLink": {
     "message": "Przekonwertowano na link",

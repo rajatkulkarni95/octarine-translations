@@ -983,6 +983,10 @@
     "message": "verificar atualizações, buscar atualizações, atualizar, nova versão, atualização de software",
     "sourceHash": "17d046610be8d74ff6878cf641471f9ccea2cbfe683fcf7d941b90ae8eaf51f2"
   },
+  "search.components.Settings.settingsSearch.checklists": {
+    "message": "lista de verificação, lista de tarefas, caixa de seleção, marcar, itens",
+    "sourceHash": "710b353ea638e8fc643318dc497d1eca7468e289cffc96320fd055e432832497"
+  },
   "search.components.Settings.settingsSearch.childrenCount": {
     "message": "contagem de filhos, número de subitens, quantidade de filhos",
     "sourceHash": "ce457da0480e96c5e464b7f61c678adfe97f13c99885c8b082fd5b825e5e3d55"
@@ -3150,6 +3154,18 @@
   "search.pages.workspace.uuid.settings.editor.papertypebackgroundgridlinesdots": {
     "message": "papel, tipo de papel, fundo, grade, linhas, pontos, pautado, quadriculado, plano de fundo, bolinhas, padrão",
     "sourceHash": "7ef43e68f433dd900c61282478a640c8a31ed70f182e2b934b7d928054489c08"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesbacklinkslinkedbelowaboveendofnote": {
+    "message": "referências, links de entrada, vinculados, abaixo, acima, fim da nota",
+    "sourceHash": "3ae59a5af4b03955e85fd6d73313f672d912b39a8444e1af9889cf2e115a7c02"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesmentionsplaintextunlinked": {
+    "message": "referências, menções, texto simples, sem link",
+    "sourceHash": "bdf8f649327d8dc3dce9758b7a414d2acdfdae1c8c07781d055e332fe7cccf10"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencespositiontopbottomabovebelow": {
+    "message": "referências, posição, topo, base, acima, abaixo",
+    "sourceHash": "17fb51d795bf81f163091e6917df494b66f664d6bc0e8056a2978a1e523a9cf1"
   },
   "search.pages.workspace.uuid.settings.editor.wraplinecodeblockhorizontalscroll": {
     "message": "quebra de linha, quebrar linha, bloco de código, código, rolagem horizontal, rolar, ajustar texto, linha, quebra automática",
