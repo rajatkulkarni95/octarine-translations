@@ -218,5 +218,33 @@
       "output_tokens": 6665,
       "cache_read_input_tokens": 0
     }
+  },
+  {
+    "at": "2026-12-09T14:58:23.579Z",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "sourceCommit": "32244a18c68ce15b95a0bb993c4e92e292cd4d19",
+    "glossarySha256": "20ee46c7c212a6050f7c712ee46fd1f7815f3fffcdeec44c9604a80dcae752d0",
+    "translated": 76,
+    "failed": 4,
+    "usage": {
+      "input_tokens": 8105,
+      "output_tokens": 7569,
+      "cache_read_input_tokens": 2513
+    }
+  },
+  {
+    "at": "2026-12-09T14:59:00.575Z",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "sourceCommit": "b613d3772670403d872c098fff19e631cdea855c",
+    "glossarySha256": "20ee46c7c212a6050f7c712ee46fd1f7815f3fffcdeec44c9604a80dcae752d0",
+    "translated": 4,
+    "failed": 0,
+    "usage": {
+      "input_tokens": 548,
+      "output_tokens": 674,
+      "cache_read_input_tokens": 2513
+    }
   }
 ]

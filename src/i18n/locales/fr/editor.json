@@ -1395,6 +1395,10 @@
     "message": "YAML invalide.",
     "sourceHash": "9ac14b5e8984431d176397a5aa0966b979f9f5fafda45cb072ea47e024fe3c4d"
   },
+  "editor.rawfrontmattereditor.properties": {
+    "message": "Propriétés",
+    "sourceHash": "a4cf811fddcd88fd86f4ab0c6749b8d5ca6e2d30eaf74c25f151a1405f8e164a"
+  },
   "editor.rawfrontmattereditor.rawFrontmatter": {
     "message": "Frontmatter brut",
     "sourceHash": "1ea4ac09dace218c2ddcac958ed549a7d348af3a6fa5b51a6fb9086eea0a061e"

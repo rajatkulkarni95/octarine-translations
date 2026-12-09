@@ -983,6 +983,10 @@
     "message": "güncelleme kontrolü, güncelleme ara, sürüm kontrolü, yeni sürüm",
     "sourceHash": "17d046610be8d74ff6878cf641471f9ccea2cbfe683fcf7d941b90ae8eaf51f2"
   },
+  "search.components.Settings.settingsSearch.checklists": {
+    "message": "kontrol listesi,yapılacaklar,madde,onay kutusu,liste",
+    "sourceHash": "710b353ea638e8fc643318dc497d1eca7468e289cffc96320fd055e432832497"
+  },
   "search.components.Settings.settingsSearch.childrenCount": {
     "message": "alt öğe sayısı, alt not sayısı, çocuk sayısı",
     "sourceHash": "ce457da0480e96c5e464b7f61c678adfe97f13c99885c8b082fd5b825e5e3d55"
@@ -3150,6 +3154,18 @@
   "search.pages.workspace.uuid.settings.editor.papertypebackgroundgridlinesdots": {
     "message": "kağıt, sayfa türü, arka plan, ızgara, çizgi, nokta, noktalı, kareli, çizgili",
     "sourceHash": "7ef43e68f433dd900c61282478a640c8a31ed70f182e2b934b7d928054489c08"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesbacklinkslinkedbelowaboveendofnote": {
+    "message": "başvurular,geri bağlantılar,bağlantılı,altta,üstte,not sonu",
+    "sourceHash": "3ae59a5af4b03955e85fd6d73313f672d912b39a8444e1af9889cf2e115a7c02"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencesmentionsplaintextunlinked": {
+    "message": "başvurular,anılmalar,düz metin,bağlantısız",
+    "sourceHash": "bdf8f649327d8dc3dce9758b7a414d2acdfdae1c8c07781d055e332fe7cccf10"
+  },
+  "search.pages.workspace.uuid.settings.editor.referencespositiontopbottomabovebelow": {
+    "message": "başvurular,konum,üst,alt,yukarı,aşağı",
+    "sourceHash": "17fb51d795bf81f163091e6917df494b66f664d6bc0e8056a2978a1e523a9cf1"
   },
   "search.pages.workspace.uuid.settings.editor.wraplinecodeblockhorizontalscroll": {
     "message": "satır, satır sarma, kaydır, kod bloğu, yatay, kaydırma çubuğu",

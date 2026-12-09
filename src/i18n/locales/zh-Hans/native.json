@@ -1115,6 +1115,10 @@
     "message": "缺少事件 ID",
     "sourceHash": "4bc71e722a2fc78e3fd67b8a564efbfe25d670eb73da146656363f086af3d870"
   },
+  "native.core.tasks.extraFieldsMustBeAListOfFieldIds": {
+    "message": "extraFields 必须是字段 ID 列表",
+    "sourceHash": "05a409285136ffd357c83923b84a4f7954fd7504cbce246db21236346f1dd8c6"
+  },
   "native.core.tasks.fieldsPatchMustBeAJSONObject": {
     "message": "字段补丁必须为 JSON 对象",
     "sourceHash": "edc7b6ff7b147c3b1f08f3450ab5a7834f292f7f8bb1821aaff1c2effe0caf92"
@@ -1434,6 +1438,14 @@
   "native.core.tasks.taskFieldsMustBeAnObject": {
     "message": "任务字段必须是对象",
     "sourceHash": "98fcbdda7d1cbf928fa20285e8b940ca17174cb3ec9547c4aad7d3850042a24e"
+  },
+  "native.core.tasks.taskFieldsMustBeSectionsOfFieldIds": {
+    "message": "taskFields 必须是分节列表，每节为字段 ID 列表",
+    "sourceHash": "572647b9e5eddd1cebd9b6ef3ecdb7b2f912c8bffb65661a6355faafcfb8a47c"
+  },
+  "native.core.tasks.taskFieldsMustKeepStatusAndProject": {
+    "message": "项目的任务字段必须保留 status 和 project",
+    "sourceHash": "c537c6b3818762bb5473a3127d9927eb208ebe3934682fd9d2acc3c6db46ef50"
   },
   "native.core.tasks.taskNumberHighWaterMarkExhausted": {
     "message": "任务编号上限已耗尽",

@@ -895,6 +895,58 @@
     "message": "资源 {value}",
     "sourceHash": "2aaa8b3d1285fbab475ce55d741b6ad06323d7ace09f707ec53e20352636c329"
   },
+  "tasks.projectTaskFields.addField": {
+    "message": "添加字段",
+    "sourceHash": "2c42114497ce8bdb778d124ea3bc50914780ed99ad20cb86625ef0796f000a46"
+  },
+  "tasks.projectTaskFields.addFieldPlaceholder": {
+    "message": "添加字段…",
+    "sourceHash": "6f325c23cf1543412ff64b71e063da35d50522b79770cc9ab3d4a509bf805809"
+  },
+  "tasks.projectTaskFields.addSection": {
+    "message": "添加分区",
+    "sourceHash": "947a9c0a2fd799eb109dfab28e6ce3e85ba04b49bb2dd6e043922f45b1d95923"
+  },
+  "tasks.projectTaskFields.alwaysShown": {
+    "message": "始终显示",
+    "sourceHash": "f6f9d2c45b1725067cc7ae37478d99174c23de874adbe596848d29333cecabc1"
+  },
+  "tasks.projectTaskFields.builtIn": {
+    "message": "内置",
+    "sourceHash": "d5f54edc6e3a3c9d304a8747143befacc5f0507436a592af3476d0f8138d14b9"
+  },
+  "tasks.projectTaskFields.description": {
+    "message": "任务面板、弹出预览和新建任务对话框会按此顺序显示这些字段。移除字段不会删除其中的值。",
+    "sourceHash": "04279ab1b0e3d49e995711e21d1de7558c1fe3efa8f4f66a79392fa1edbe7fed"
+  },
+  "tasks.projectTaskFields.dragFieldsHere": {
+    "message": "将字段拖到此处",
+    "sourceHash": "fa59728c105520bd833ab5b6c02016274552ecaf455b9ec36f95bfad059460dc"
+  },
+  "tasks.projectTaskFields.groupTitle": {
+    "message": "任务字段",
+    "sourceHash": "2b434113414b101278c57652c419f13c9d620b63d1df4f07509f2721d6c51980"
+  },
+  "tasks.projectTaskFields.moveField": {
+    "message": "移动 {name}",
+    "sourceHash": "65f187ae6ff2f2feb51d1faac16e87be532a6fc638abaf11b378bc1cfd2c39d9"
+  },
+  "tasks.projectTaskFields.newProperty": {
+    "message": "新建属性…",
+    "sourceHash": "439b01f2d1341a2f0f29d1397d69a84cdedfe676643de7ad5728e95dce4b69e7"
+  },
+  "tasks.projectTaskFields.removeField": {
+    "message": "移除 {name}",
+    "sourceHash": "96d32729cb3a5ab4fb0aa9f0cfe92016a4e6c78aa46e3b033c97659bb584048f"
+  },
+  "tasks.projectTaskFields.resetToDefault": {
+    "message": "恢复默认",
+    "sourceHash": "d7e634fe529a502681405a896c5553150d20c8a810f9e3290fbaa28a6339ba77"
+  },
+  "tasks.projectTaskFields.title": {
+    "message": "此项目任务的字段",
+    "sourceHash": "a9993796f72771f1edaecf1ab043000b3835452740069e46e0ca9a40a063e295"
+  },
   "tasks.projectactions.archiveProject": {
     "message": "归档项目？",
     "sourceHash": "82ca99f615e406aad5d408da2be769abd236d57068bde420d0790b2a6b2da324"
@@ -2543,6 +2595,10 @@
     "message": "编辑于 {newDateEditedatTolocalestring}",
     "sourceHash": "740b6567b42a12a96f9de3cd4d8f67fcc7ba8c1138d7441fc4006be996574e92"
   },
+  "tasks.taskdetails.export": {
+    "message": "导出…",
+    "sourceHash": "f50ad2d72619d84022f6205deb459bb55572cbf77356437afeab69f9251e7f6f"
+  },
   "tasks.taskdetails.keepMine": {
     "message": "保留我的修改",
     "sourceHash": "24684fb7a3974f5d0fc16f232c6af018ff0c5f1bd27a578cba7872509c1aa10b"
@@ -2642,6 +2698,10 @@
   "tasks.taskdetails.theCommentIsRemovedFromThisTaskSActivityThisCanTBeUndone": {
     "message": "该评论将从此任务的活动中移除，此操作无法撤销。",
     "sourceHash": "d394444cee960a7f307376c8328f42d05955e0e7c205f88110176bb0244dde61"
+  },
+  "tasks.taskexport.id": {
+    "message": "ID",
+    "sourceHash": "0b92f1e8ff70ab41a36691e93b20561b1b6eaf7841606e2c9810e78b08712685"
   },
   "tasks.taskfieldchips.appliedcountLabels": {
     "message": {
@@ -3047,9 +3107,17 @@
     "message": "空",
     "sourceHash": "01b5c474192813ea3359a0474f18857801c5cdfe6a06ed04de9451bb8a0f7a69"
   },
+  "tasks.taskproperties.enterAFullLink": {
+    "message": "不是链接，请输入类似 https://… 的地址",
+    "sourceHash": "a1c5987e34673c554fd182f7c629800d88c4abadbec99ee60b310d2388518412"
+  },
   "tasks.taskproperties.findProperty": {
     "message": "查找属性…",
     "sourceHash": "7691c1b192b88c654a087a35b5be99ba2084e615a4c24bb32bacb69b85828626"
+  },
+  "tasks.taskproperties.hiddenInThisProject": {
+    "message": "在此项目中隐藏",
+    "sourceHash": "b15f7527ff69a3b424124ffa4e69a7407c06f7d9004058a4a7f15506513548d7"
   },
   "tasks.taskproperties.inheritedFromParent": {
     "message": "从父任务继承",
@@ -3146,6 +3214,18 @@
   "tasks.taskproperties.project": {
     "message": "项目",
     "sourceHash": "1a4d9bedb143b2599d0edb14975663b33d29e15bcc7dac05ce8e574f27fc315b"
+  },
+  "tasks.taskproperties.propertiesHeading": {
+    "message": "属性",
+    "sourceHash": "cd6ee2957a959e1fb4a153356945c9606b78ba759a4946776b25b5615c4c9298"
+  },
+  "tasks.taskproperties.removeFieldFromThisTask": {
+    "message": "从此任务中移除 {field}",
+    "sourceHash": "41a93ae6f9c94cc694560f4e91cc04d5a077ebae16105bf0f2ad53ef37e4ccd4"
+  },
+  "tasks.taskproperties.removeFromThisTask": {
+    "message": "从此任务中移除",
+    "sourceHash": "867bebb2f83a5b4a51340ee37b4d58f2d1b7f06e933c2e497bfe84e20cd663f5"
   },
   "tasks.taskproperties.removeLabelLabel": {
     "message": "移除标记 {label}",
