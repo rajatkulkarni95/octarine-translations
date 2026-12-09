@@ -1719,6 +1719,10 @@
     "message": "行,行数,行距,行高",
     "sourceHash": "c222031dff5450456dcd5cfd487a9756bd60618c55cbe73be99659df0895f779"
   },
+  "search.components.Settings.settingsSearch.linkFavicons": {
+    "message": "链接图标,网站图标,站点图标,图标",
+    "sourceHash": "052811518e7574a0a5f8d8b8129b99dee8febe74ee563a2e35020050c1c0da70"
+  },
   "search.components.Settings.settingsSearch.linkHoverPreviews": {
     "message": "链接预览，悬停卡片，悬停预览，网页预览，链接卡片",
     "sourceHash": "01cf72af46c8b970611be19e22e5ce6c6abe7469dc226c88b4539b14ccd82f01"
@@ -2402,6 +2406,14 @@
   "search.components.Settings.settingsSearch.tabBorders": {
     "message": "标签页边框，标签页分隔线，边框，分隔线",
     "sourceHash": "154bbc0f96e0f04e5bb2af8d0d8ef07026257857c932d6d0c00c779163836dfd"
+  },
+  "search.components.Settings.settingsSearch.tabHoverPreview": {
+    "message": "标签页悬停预览,标签页预览,悬停提示,预览",
+    "sourceHash": "3c0334082e4f9097b3c23dcb242735d550363d094e6132593141ca0d914fcf1d"
+  },
+  "search.components.Settings.settingsSearch.tabPreview": {
+    "message": "标签页预览,标签页提示,预览",
+    "sourceHash": "fe53c2786f297d54fcdf8b5e65ef91228ae2b6c1efc4513b4bbcfabb0c1eb1cc"
   },
   "search.components.Settings.settingsSearch.tableOfContents": {
     "message": "目录，大纲，目录表，文档目录，标题导航",
@@ -3154,6 +3166,10 @@
   "search.pages.workspace.uuid.settings.preferences.dateformatdisplay": {
     "message": "日期,格式,显示,日期格式",
     "sourceHash": "44cffae1c6e43eb20a84c4245f6cefaeacb93c98fce96d46579819c008a7d95e"
+  },
+  "search.pages.workspace.uuid.settings.preferences.tabHoverPreview": {
+    "message": "标签页,悬停,预览,提示,工具提示",
+    "sourceHash": "2975b51d663e50b70d60ac2b8fc9f20fe8ef0523d1148d2f91fc045ca48d1ede"
   },
   "search.pages.workspace.uuid.settings.quickcapture.appendformatbullettaskcheckboxlistparagraphdailynote": {
     "message": "追加,格式,项目符号,列表,任务,复选框,段落,每日笔记,笔记,无序列表",

@@ -1719,6 +1719,10 @@
     "message": "righe, linee, numeri di riga",
     "sourceHash": "c222031dff5450456dcd5cfd487a9756bd60618c55cbe73be99659df0895f779"
   },
+  "search.components.Settings.settingsSearch.linkFavicons": {
+    "message": "icone dei link, icona del sito, icona del collegamento, icona del sito web",
+    "sourceHash": "052811518e7574a0a5f8d8b8129b99dee8febe74ee563a2e35020050c1c0da70"
+  },
   "search.components.Settings.settingsSearch.linkHoverPreviews": {
     "message": "anteprime link, anteprima al passaggio, scheda link, anteprima collegamento",
     "sourceHash": "01cf72af46c8b970611be19e22e5ce6c6abe7469dc226c88b4539b14ccd82f01"
@@ -2402,6 +2406,14 @@
   "search.components.Settings.settingsSearch.tabBorders": {
     "message": "bordi schede, bordi scheda, contorno scheda, linee schede, bordi linguette",
     "sourceHash": "154bbc0f96e0f04e5bb2af8d0d8ef07026257857c932d6d0c00c779163836dfd"
+  },
+  "search.components.Settings.settingsSearch.tabHoverPreview": {
+    "message": "anteprima al passaggio, anteprima scheda al passaggio del mouse, passa con il mouse, anteprima al passaggio su scheda",
+    "sourceHash": "3c0334082e4f9097b3c23dcb242735d550363d094e6132593141ca0d914fcf1d"
+  },
+  "search.components.Settings.settingsSearch.tabPreview": {
+    "message": "anteprima scheda, anteprima della scheda, anteprima schede, miniatura scheda",
+    "sourceHash": "fe53c2786f297d54fcdf8b5e65ef91228ae2b6c1efc4513b4bbcfabb0c1eb1cc"
   },
   "search.components.Settings.settingsSearch.tableOfContents": {
     "message": "sommario, indice, indice dei contenuti, indice dei titoli, struttura",
@@ -3154,6 +3166,10 @@
   "search.pages.workspace.uuid.settings.preferences.dateformatdisplay": {
     "message": "data, formato data, visualizzazione, mostra, aspetto, stile data",
     "sourceHash": "44cffae1c6e43eb20a84c4245f6cefaeacb93c98fce96d46579819c008a7d95e"
+  },
+  "search.pages.workspace.uuid.settings.preferences.tabHoverPreview": {
+    "message": "scheda, passaggio del mouse, anteprima, suggerimento, testo di aiuto, descrizione comando",
+    "sourceHash": "2975b51d663e50b70d60ac2b8fc9f20fe8ef0523d1148d2f91fc045ca48d1ede"
   },
   "search.pages.workspace.uuid.settings.quickcapture.appendformatbullettaskcheckboxlistparagraphdailynote": {
     "message": "cattura rapida, appunto rapido, aggiungi in fondo, accoda, formato, elenco puntato, attività, casella, lista, paragrafo, nota giornaliera",

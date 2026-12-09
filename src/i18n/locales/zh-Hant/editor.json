@@ -75,6 +75,10 @@
     "message": "螢光標示",
     "sourceHash": "7e30fd67f7c79c1f282548a8e1193392e3a0f980fd0d8b41f0065716c191fc57"
   },
+  "editor.bubblemenu.highlightOption": {
+    "message": "螢光筆：{color}",
+    "sourceHash": "d8a45829dd65f6c4b76f9b407ff08ba7054e20c62199e463b09a13303263107c"
+  },
   "editor.bubblemenu.info": {
     "message": "資訊",
     "sourceHash": "0fa6173b589937602baaaccf6b8ad6d1cafcc6624da2951f5d91da7750a78639"
@@ -150,6 +154,10 @@
   "editor.bubblemenu.textColor": {
     "message": "文字顏色",
     "sourceHash": "e33c779cadc240cf03798c7130f7387cc41f864786187824b45ada4a0c41eab3"
+  },
+  "editor.bubblemenu.textColorOption": {
+    "message": "文字顏色：{color}",
+    "sourceHash": "8aaef24ce7ade276dd34718083ee59eed41f5670487afce0ae1a372087e5a265"
   },
   "editor.bubblemenu.textColorPro": {
     "message": "文字顏色（Pro）",

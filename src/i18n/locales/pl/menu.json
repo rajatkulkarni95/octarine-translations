@@ -15,6 +15,10 @@
     "message": "Ask Octarine",
     "sourceHash": "cb2484181434895de6828e2d2b1f59f43a1a7497534bbcacaca039a59f725a02"
   },
+  "menu.askOctarineWindow": {
+    "message": "Okno Ask Octarine…",
+    "sourceHash": "819e81fd7ace56b1414e6a7bbf83fb5fc4f8979473e3eba9c6a71cf892a300dc"
+  },
   "menu.changelog": {
     "message": "Wyświetl dziennik zmian...",
     "sourceHash": "ca43289e5100ccb7226313029de6fdc32cdb95ce4e847a3bc56074342cbbd917"

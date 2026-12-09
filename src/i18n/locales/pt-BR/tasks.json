@@ -1219,6 +1219,10 @@
     "message": "Adicionar etiqueta",
     "sourceHash": "984ea6d7256e07c8297ea07365b53d44ec1cfb1ab79934e966253baccd2a6102"
   },
+  "tasks.projectsidebar.addResource": {
+    "message": "Adicionar uma nota, arquivo ou link",
+    "sourceHash": "63c1d56fdfd4f1b9354beb46f3c9431aa97ef06c0edd789aa3a35aecc3ba251d"
+  },
   "tasks.projectsidebar.editLabels": {
     "message": "Editar etiquetas",
     "sourceHash": "c418a38212fa8da970352380785e7e62becf8377c9abc231959b091cd823234e"
@@ -1238,6 +1242,18 @@
   "tasks.projectsidebar.late": {
     "message": "· Atrasado",
     "sourceHash": "ebc28cc89ba97ff4a093926b570602862ce52dcebb02a2051a9f27149645d6b9"
+  },
+  "tasks.projectsidebar.noResources": {
+    "message": "Notas, arquivos e links deste projeto. Arraste arquivos para cá para adicioná-los.",
+    "sourceHash": "696717365dd0642692da7e644b3fde736953db7a211c1c8c1f64eed114e6ab02"
+  },
+  "tasks.projectsidebar.openOverview": {
+    "message": "Visão geral",
+    "sourceHash": "6ed73345e54a75733c922f0fce5d00f70ce4b4876ea0e36bd299819d3806eefb"
+  },
+  "tasks.projectsidebar.openOverviewLabel": {
+    "message": "Abrir a visão geral do projeto",
+    "sourceHash": "86bb7a464fe6fbbd41e6b2c27a9d0b0c51816a74c14ea3cbc8ccc17659ef430a"
   },
   "tasks.projectsidebar.priority": {
     "message": "Prioridade",
@@ -1262,6 +1278,10 @@
   "tasks.projectsidebar.removeLabelLabel": {
     "message": "Remover etiqueta {label}",
     "sourceHash": "1976dd61e490178c2d4c393ba3905c5290f418ecdefa34cad1a384492ec7c0be"
+  },
+  "tasks.projectsidebar.resources": {
+    "message": "Recursos",
+    "sourceHash": "c510727e0b1684728138ef8b42513c1d0a5beb1f3af45520647fa4ad00e84fcf"
   },
   "tasks.projectsidebar.start": {
     "message": "Início",
@@ -3131,6 +3151,10 @@
     "message": "Prazo",
     "sourceHash": "24d481ff54762f40d424cc473e0953f451ff1377876623058553ecde56e235ee"
   },
+  "tasks.taskproperties.dueShort": {
+    "message": "Prazo",
+    "sourceHash": "41cad795fe3c20f2216306142021b69f385661eade7f67a45f571147b463994f"
+  },
   "tasks.taskproperties.editProperty": {
     "message": "Editar {name}",
     "sourceHash": "c0f3fac2bab4361b58eaa6572c6e6922fd75db12bd28f39cf623dbcf81e198e7"
@@ -3266,6 +3290,10 @@
   "tasks.taskproperties.startDate": {
     "message": "Data de início",
     "sourceHash": "cc670a42c7dc455f0f0c7a779a98f95ca90f21073407bbb0033974c9fe79d5cb"
+  },
+  "tasks.taskproperties.startShort": {
+    "message": "Início",
+    "sourceHash": "f43dbd350713ee19163a39a4884333d0d427475bb3985b07528ec0bf8b92c41c"
   },
   "tasks.taskproperties.status": {
     "message": "Status",
