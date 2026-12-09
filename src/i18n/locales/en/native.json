@@ -1111,6 +1111,10 @@
     "message": "duplicate task ID {value}; files preserved",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
+  "native.core.tasks.eachHeaderNeedsAnIdAndAName": {
+    "message": "each header needs an id and a name",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
   "native.core.tasks.eventIdMissing": {
     "message": "event id missing",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
@@ -1137,6 +1141,18 @@
   },
   "native.core.tasks.hasNoYAMLFrontmatter": {
     "message": "{value} has no YAML frontmatter",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.headerIdIsUsedTwice": {
+    "message": "header id {id} is used twice",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.headerMustBeAHeaderId": {
+    "message": "header must be a header id",
+    "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.headersMustBeAList": {
+    "message": "headers must be a list",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
   "native.core.tasks.idMustBeA24CharacterLowercaseCUID2BeginningWithALetter": {

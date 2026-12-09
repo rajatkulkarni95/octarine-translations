@@ -4386,6 +4386,13 @@
     },
     "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.tree.countProjectsInName": {
+    "message": {
+      "one": "{count} project in {name}",
+      "other": "{count} projects in {name}"
+    },
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
   "tasks.tree.cycles": {
     "message": "Cycles",
     "description": "Tasks Tree: label. Placeholders are literal display values, not persisted identifiers."
@@ -4417,8 +4424,24 @@
     "message": "Fold {name}",
     "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.tree.foldOtherHeaders": {
+    "message": "Fold other headers",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
   "tasks.tree.groupProjectsIntoOngoingAreas": {
     "message": "Group projects into ongoing areas",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.headerName": {
+    "message": "Header name",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.headerOptions": {
+    "message": "Header options",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.itsProjectsStayInTheSpace": {
+    "message": "Its projects stay in the space",
     "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.tree.loadingFilters": {
@@ -4433,13 +4456,33 @@
     "message": "Loading spaces…",
     "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.tree.moveToHeader": {
+    "message": "Move to header",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
   "tasks.tree.newFilter": {
     "message": "New filter",
     "description": "Tasks Tree: tooltip. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.tree.newHeader": {
+    "message": "New header",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.newHeaderEllipsis": {
+    "message": "New header…",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
   "tasks.tree.newProject": {
     "message": "New project",
     "description": "Tasks Tree: tooltip. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.newProjectHere": {
+    "message": "New project here",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.newProjectUnderName": {
+    "message": "New project under {name}",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.tree.newSpace": {
     "message": "New space",
@@ -4451,6 +4494,10 @@
   },
   "tasks.tree.noFiltersYet": {
     "message": "No filters yet",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.noHeader": {
+    "message": "No header",
     "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.tree.noProject": {
@@ -4485,6 +4532,18 @@
     "message": "Projects",
     "description": "Tasks Tree: label. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.tree.removeHeader": {
+    "message": "Remove header",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.removedName": {
+    "message": "Removed {name}",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.rename": {
+    "message": "Rename",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
   "tasks.tree.savedviewnamedeletingfilterWillBeRemovedFromTheSidebarAndEveryProjectThatAddedItItsTa": {
     "message": "“{savedviewnameDeletingfilter}” will be removed from the sidebar and every project that added it. Its tasks are not affected.",
     "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -4496,6 +4555,10 @@
   "tasks.tree.spaces": {
     "message": "Spaces",
     "description": "Tasks Tree: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.undo": {
+    "message": "Undo",
+    "description": "Tasks Tree: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.tree.unfoldName": {
     "message": "Unfold {name}",
