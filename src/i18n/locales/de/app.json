@@ -8524,10 +8524,6 @@
     "message": "AI-Anbieter",
     "sourceHash": "9d9f3596e1b485dd3ec89a16d5371c4ea82ba638055f16c88efd5878a2394191"
   },
-  "app.sidebar.askAssistant.promptBox.modelSelector.models": {
-    "message": "{value} Modelle",
-    "sourceHash": "c7e2e258061bff13f7b47b899b8a3bf2864cc9f57cbd334d687f699bb5e4c0ef"
-  },
   "app.sidebar.askAssistant.promptBox.modelSelector.noMatchingModelsFound": {
     "message": "Keine passenden Modelle gefunden",
     "sourceHash": "9a5c7f332e763c29c0baedf6cee7454d2961a95b150666f838adb4a325d1d80a"
@@ -8547,10 +8543,6 @@
   "app.sidebar.askAssistant.promptBox.modelSelector.reasoning2": {
     "message": "Reasoning: {label}",
     "sourceHash": "846ac1745dda9a10c8147781c534679d835caedfbd08023cd93e7ed30dca82aa"
-  },
-  "app.sidebar.askAssistant.promptBox.modelSelector.searchModels": {
-    "message": "Modelle suchen…",
-    "sourceHash": "edbb56ddf18f17566f8306d44a2390f2c909b04f48fe2085116a8a7722f94348"
   },
   "app.sidebar.askAssistant.promptBox.modelSelector.searchModels2": {
     "message": "Modelle suchen",

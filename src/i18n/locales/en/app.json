@@ -263,8 +263,16 @@
     "message": "Create note",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.createNoteType": {
+    "message": "Create note type",
+    "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.createTask": {
     "message": "Create task",
+    "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
+  },
+  "app.askOctarine.chatMessage.agentTraceFormat.createTheme": {
+    "message": "Create theme",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
   },
   "app.askOctarine.chatMessage.agentTraceFormat.createView": {
@@ -319,6 +327,10 @@
     "message": "Move project",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.noteTypes": {
+    "message": "Note types",
+    "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.notesTagged": {
     "message": "Notes tagged",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
@@ -367,6 +379,10 @@
     "message": "Tasks in view",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.themes": {
+    "message": "Themes",
+    "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.undoChange": {
     "message": "Undo change",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
@@ -375,8 +391,16 @@
     "message": "Update note",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.updateNoteType": {
+    "message": "Update note type",
+    "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.updateTask": {
     "message": "Update task",
+    "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
+  },
+  "app.askOctarine.chatMessage.agentTraceFormat.updateTheme": {
+    "message": "Update theme",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
   },
   "app.askOctarine.chatMessage.agentTraceFormat.updateView": {
@@ -8562,10 +8586,6 @@
     "message": "AI providers",
     "description": "sidebar / askAssistant / promptBox / modelSelector: application-owned label or notification."
   },
-  "app.sidebar.askAssistant.promptBox.modelSelector.models": {
-    "message": "{value} Models",
-    "description": "sidebar / askAssistant / promptBox / modelSelector: application-owned label or notification."
-  },
   "app.sidebar.askAssistant.promptBox.modelSelector.noMatchingModelsFound": {
     "message": "No matching models found",
     "description": "sidebar / askAssistant / promptBox / modelSelector: application-owned label or notification."
@@ -8584,10 +8604,6 @@
   },
   "app.sidebar.askAssistant.promptBox.modelSelector.reasoning2": {
     "message": "Reasoning: {label}",
-    "description": "sidebar / askAssistant / promptBox / modelSelector: application-owned label or notification."
-  },
-  "app.sidebar.askAssistant.promptBox.modelSelector.searchModels": {
-    "message": "Search models...",
     "description": "sidebar / askAssistant / promptBox / modelSelector: application-owned label or notification."
   },
   "app.sidebar.askAssistant.promptBox.modelSelector.searchModels2": {
