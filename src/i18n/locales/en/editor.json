@@ -75,6 +75,10 @@
     "message": "Highlight",
     "description": "Editor components/Editor/BubbleMenu.tsx: Highlight"
   },
+  "editor.bubblemenu.highlightOption": {
+    "message": "Highlight: {color}",
+    "description": "Editor components/Editor/BubbleMenu.tsx: accessible name of a highlight color swatch button. {color} is the color's name, e.g. Yellow or None."
+  },
   "editor.bubblemenu.info": {
     "message": "Info",
     "description": "Editor components/Editor/BubbleMenu.tsx: Info"
@@ -150,6 +154,10 @@
   "editor.bubblemenu.textColor": {
     "message": "Text Color",
     "description": "Editor components/Editor/BubbleMenu.tsx: Text Color"
+  },
+  "editor.bubblemenu.textColorOption": {
+    "message": "Text Color: {color}",
+    "description": "Editor components/Editor/BubbleMenu.tsx: accessible name of a text color swatch button. {color} is the color's name, e.g. Red or Default."
   },
   "editor.bubblemenu.textColorPro": {
     "message": "Text Color (Pro)",
