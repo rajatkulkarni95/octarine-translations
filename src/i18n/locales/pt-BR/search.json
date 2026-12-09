@@ -1719,6 +1719,10 @@
     "message": "linhas, número de linhas, quebra de linha",
     "sourceHash": "c222031dff5450456dcd5cfd487a9756bd60618c55cbe73be99659df0895f779"
   },
+  "search.components.Settings.settingsSearch.linkFavicons": {
+    "message": "ícones de link, ícone do site, ícone da página, ícone de favorito, ícones de endereço",
+    "sourceHash": "052811518e7574a0a5f8d8b8129b99dee8febe74ee563a2e35020050c1c0da70"
+  },
   "search.components.Settings.settingsSearch.linkHoverPreviews": {
     "message": "prévia de links, visualização ao passar o mouse, cartão de prévia, pré-visualização de link, prévia ao passar o mouse",
     "sourceHash": "01cf72af46c8b970611be19e22e5ce6c6abe7469dc226c88b4539b14ccd82f01"
@@ -2402,6 +2406,14 @@
   "search.components.Settings.settingsSearch.tabBorders": {
     "message": "bordas das abas, contorno das abas, linhas das abas, divisórias das abas",
     "sourceHash": "154bbc0f96e0f04e5bb2af8d0d8ef07026257857c932d6d0c00c779163836dfd"
+  },
+  "search.components.Settings.settingsSearch.tabHoverPreview": {
+    "message": "aba, pré-visualização ao passar o mouse, visualização ao passar o cursor, prévia da aba, aba ao passar o mouse",
+    "sourceHash": "3c0334082e4f9097b3c23dcb242735d550363d094e6132593141ca0d914fcf1d"
+  },
+  "search.components.Settings.settingsSearch.tabPreview": {
+    "message": "prévia da aba, pré-visualização de aba, visualizar aba, miniatura da aba",
+    "sourceHash": "fe53c2786f297d54fcdf8b5e65ef91228ae2b6c1efc4513b4bbcfabb0c1eb1cc"
   },
   "search.components.Settings.settingsSearch.tableOfContents": {
     "message": "sumário, índice, índice de conteúdo, lista de títulos, índice do documento",
@@ -3154,6 +3166,10 @@
   "search.pages.workspace.uuid.settings.preferences.dateformatdisplay": {
     "message": "formato de data, data, exibição, mostrar, apresentação, dia, mês, ano, formatação",
     "sourceHash": "44cffae1c6e43eb20a84c4245f6cefaeacb93c98fce96d46579819c008a7d95e"
+  },
+  "search.pages.workspace.uuid.settings.preferences.tabHoverPreview": {
+    "message": "aba, passar o mouse, pré-visualização, dica de ferramenta, balão de ajuda, visualização rápida",
+    "sourceHash": "2975b51d663e50b70d60ac2b8fc9f20fe8ef0523d1148d2f91fc045ca48d1ede"
   },
   "search.pages.workspace.uuid.settings.quickcapture.appendformatbullettaskcheckboxlistparagraphdailynote": {
     "message": "captura rápida, anexar, acrescentar, formato, marcador, lista, tarefa, caixa de seleção, parágrafo, nota diária, adicionar, final, marcadores",

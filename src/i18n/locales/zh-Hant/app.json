@@ -263,9 +263,17 @@
     "message": "建立筆記",
     "sourceHash": "19a9522188fa6969fc6462ddd45b54c0093fe583d21dbb7afaba439af7d3e1ea"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.createNoteType": {
+    "message": "建立筆記類型",
+    "sourceHash": "8e44e6306c9a9f8eefa09c9baf191b9fe43c20fe811a9fd1818689f7f1917c61"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.createTask": {
     "message": "建立任務",
     "sourceHash": "2b06be3ddc82ef873d607b600d4c44f180958976be0cc687ee832725db974eba"
+  },
+  "app.askOctarine.chatMessage.agentTraceFormat.createTheme": {
+    "message": "建立主題",
+    "sourceHash": "b503ac606ac4da54605f8c7696d5cab6b6d1a59e8a18dc3a15f5e3974e47f3b1"
   },
   "app.askOctarine.chatMessage.agentTraceFormat.createView": {
     "message": "建立檢視",
@@ -319,6 +327,10 @@
     "message": "移動專案",
     "sourceHash": "a8ac81b9dbdcec295cb22d98794f32081c3d356be68d8d53755be1b754b2bdcd"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.noteTypes": {
+    "message": "筆記類型",
+    "sourceHash": "85d0134264666c5511318448942387e51edc18fc29a276bca7114e84682d1689"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.notesTagged": {
     "message": "已加標籤的筆記",
     "sourceHash": "954b7b7dc07132fc0ca76f604a790ef7bc3eb9f9dcefa8fee81859c65e8edf7e"
@@ -367,6 +379,10 @@
     "message": "檢視中的任務",
     "sourceHash": "c8b008abf5bc4d7233699d49fd6d27836c6c35237066c01bfe952bf20729edd5"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.themes": {
+    "message": "主題",
+    "sourceHash": "706e1486f7d31ae65d81fd29a6432997260bb9e8a80d2d7b197fd87f82443740"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.undoChange": {
     "message": "復原變更",
     "sourceHash": "af01a8da2f4bffc1aa72d32d1714d663a258feb70324629b6280f33418e66070"
@@ -375,9 +391,17 @@
     "message": "更新筆記",
     "sourceHash": "4c73cb78ed7a762ea6528db81ba9836b50efc0761d9a78d157ad3cd7c3e7ef5c"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.updateNoteType": {
+    "message": "更新筆記類型",
+    "sourceHash": "960d958858669d530d2e9ba20414c55dd2a9eadc591f4836395e2558599c5a89"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.updateTask": {
     "message": "更新任務",
     "sourceHash": "cba092d1fffd543a4a0a906a932230e297d98c9615df054aba5a2dffb73bdfeb"
+  },
+  "app.askOctarine.chatMessage.agentTraceFormat.updateTheme": {
+    "message": "更新主題",
+    "sourceHash": "b430a72863bc6dff90c71011a2ae6f0d793a7026dd199c42b3fbc651b95b4c6d"
   },
   "app.askOctarine.chatMessage.agentTraceFormat.updateView": {
     "message": "更新檢視",

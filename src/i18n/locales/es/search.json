@@ -1719,6 +1719,10 @@
     "message": "líneas, renglones, número de líneas",
     "sourceHash": "c222031dff5450456dcd5cfd487a9756bd60618c55cbe73be99659df0895f779"
   },
+  "search.components.Settings.settingsSearch.linkFavicons": {
+    "message": "iconos de enlaces, icono del sitio, icono de sitio web, imagen del sitio, logotipo del sitio web, icono de pestaña",
+    "sourceHash": "052811518e7574a0a5f8d8b8129b99dee8febe74ee563a2e35020050c1c0da70"
+  },
   "search.components.Settings.settingsSearch.linkHoverPreviews": {
     "message": "vista previa de enlaces, tarjeta al pasar el ratón, vista previa al pasar el cursor, previsualización de enlaces, enlaces",
     "sourceHash": "01cf72af46c8b970611be19e22e5ce6c6abe7469dc226c88b4539b14ccd82f01"
@@ -2402,6 +2406,14 @@
   "search.components.Settings.settingsSearch.tabBorders": {
     "message": "bordes de pestañas, líneas de pestañas, contornos de pestañas",
     "sourceHash": "154bbc0f96e0f04e5bb2af8d0d8ef07026257857c932d6d0c00c779163836dfd"
+  },
+  "search.components.Settings.settingsSearch.tabHoverPreview": {
+    "message": "vista previa al pasar el ratón, previsualización de pestaña, vista previa al pasar el cursor, pestaña, información emergente de pestaña",
+    "sourceHash": "3c0334082e4f9097b3c23dcb242735d550363d094e6132593141ca0d914fcf1d"
+  },
+  "search.components.Settings.settingsSearch.tabPreview": {
+    "message": "vista previa de pestaña, previsualización de pestaña, miniatura de pestaña, pestañas, vista previa de pestañas",
+    "sourceHash": "fe53c2786f297d54fcdf8b5e65ef91228ae2b6c1efc4513b4bbcfabb0c1eb1cc"
   },
   "search.components.Settings.settingsSearch.tableOfContents": {
     "message": "índice, tabla de contenidos, índice de contenidos, esquema",
@@ -3154,6 +3166,10 @@
   "search.pages.workspace.uuid.settings.preferences.dateformatdisplay": {
     "message": "fecha, formato, visualización, mostrar, formato de fecha, aspecto",
     "sourceHash": "44cffae1c6e43eb20a84c4245f6cefaeacb93c98fce96d46579819c008a7d95e"
+  },
+  "search.pages.workspace.uuid.settings.preferences.tabHoverPreview": {
+    "message": "pestaña, pasar el ratón, vista previa, previsualización, descripción emergente, información al pasar el cursor",
+    "sourceHash": "2975b51d663e50b70d60ac2b8fc9f20fe8ef0523d1148d2f91fc045ca48d1ede"
   },
   "search.pages.workspace.uuid.settings.quickcapture.appendformatbullettaskcheckboxlistparagraphdailynote": {
     "message": "añadir, anexar, formato, viñeta, lista, tarea, casilla, párrafo, nota diaria, al final, agregar",

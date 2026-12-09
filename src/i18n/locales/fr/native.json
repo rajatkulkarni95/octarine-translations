@@ -663,9 +663,17 @@
     "message": "Le chemin de l’espace de travail n’existe pas : {value}",
     "sourceHash": "e534a2a57e35558853d734b4f3bf3e8090b01d693c0e9a3333097d663cbbb124"
   },
+  "native.commands.window.askRouteDoesNotBelongToTheWorkspace": {
+    "message": "La route de la fenêtre de discussion n’appartient pas à l’espace de travail",
+    "sourceHash": "63023fd703bfe300d8d675cd76a2dc355d5ad22e6920e677fbd5d738e1951275"
+  },
   "native.commands.window.failedToClearWorkspaceMapping": {
     "message": "Échec de la suppression de l’association de l’espace de travail : {error}",
     "sourceHash": "dc414b0be47cc64a3d875053fd97ea87150a9deb91d2c225884bda1bd8696817"
+  },
+  "native.commands.window.failedToCreateAskWindow": {
+    "message": "Échec de la création de la fenêtre de discussion",
+    "sourceHash": "c70844087123dd4f04b5e5951cc15c2a66d43b8628088204e0ad192b9e8a3f99"
   },
   "native.commands.window.failedToCreateNoteWindow": {
     "message": "Échec de la création de la fenêtre de note",
@@ -695,6 +703,10 @@
     "message": "Échec de la navigation dans la fenêtre des réglages : {error}",
     "sourceHash": "3c4f2d5c5313bc8369545ea98ae6b4f87e3921dd1cb164dbe3f5dfbd94ead9dd"
   },
+  "native.commands.window.failedToRegisterAskWindowSatelliteMapping": {
+    "message": "Échec de l’enregistrement de la correspondance satellite de la fenêtre de discussion : {error}",
+    "sourceHash": "e46ab831fb6afd63609388192cadd8c2d6d58d6ef3da74db15ce8e6d987fa963"
+  },
   "native.commands.window.failedToRegisterNoteWindowSatelliteMapping": {
     "message": "Échec de l’enregistrement de l’association de la fenêtre de note : {error}",
     "sourceHash": "a611fecc8285aa34ed63906aaee40af753aac9d80fe5383fc8b5c554859d5be8"
@@ -722,6 +734,10 @@
   "native.commands.window.failedToSetWindowTitle": {
     "message": "Échec de la définition du titre de la fenêtre : {error}",
     "sourceHash": "adb3c71547e9331e7f8d0d64f77da5b72ee10ce0cd8c73fa18ba94901ca538fc"
+  },
+  "native.commands.window.failedToSwitchAskWindowChat": {
+    "message": "Échec du changement de discussion de la fenêtre : {error}",
+    "sourceHash": "0a00b7241f77978f3f2dbea8856d036f101ed91037961dcc9b903fc04b869cff"
   },
   "native.commands.window.missingWebviewToResolveQuickCaptureURL": {
     "message": "Vue web manquante pour résoudre l’URL de la Capture rapide",

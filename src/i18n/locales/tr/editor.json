@@ -31,9 +31,17 @@
     "message": "Kod Bloğu",
     "sourceHash": "c1200d345bde8ab6236b706328c430b96378125a9a3bfa00dd8b3863ad79496b"
   },
+  "editor.bubblemenu.color": {
+    "message": "Renk",
+    "sourceHash": "04e737a445727fcec9c7e27e0f85e214739a442dcc45b40b772ecfcdef963fd0"
+  },
   "editor.bubblemenu.error": {
     "message": "Hata",
     "sourceHash": "42308aa205eaf911bef68058ba6b9a1fea72a90e548860098390ae741e3e698b"
+  },
+  "editor.bubblemenu.formattingToolbar": {
+    "message": "Biçimlendirme araç çubuğu",
+    "sourceHash": "5f2fa09c72337bb1114c17379b281aa601081a7db2147635cd3eaf39e23ce335"
   },
   "editor.bubblemenu.green": {
     "message": "Yeşil",
@@ -67,6 +75,10 @@
     "message": "Vurgula",
     "sourceHash": "7e30fd67f7c79c1f282548a8e1193392e3a0f980fd0d8b41f0065716c191fc57"
   },
+  "editor.bubblemenu.highlightOption": {
+    "message": "Vurgu: {color}",
+    "sourceHash": "d8a45829dd65f6c4b76f9b407ff08ba7054e20c62199e463b09a13303263107c"
+  },
   "editor.bubblemenu.info": {
     "message": "Bilgi",
     "sourceHash": "0fa6173b589937602baaaccf6b8ad6d1cafcc6624da2951f5d91da7750a78639"
@@ -75,13 +87,25 @@
     "message": "Satır İçi Kod",
     "sourceHash": "f727d720274c41ba38b3e736f16cc44acf86fec431e9709efb640c08f843513c"
   },
+  "editor.bubblemenu.insertTable": {
+    "message": "Tablo ekle",
+    "sourceHash": "ac089084441d06df17b1383a640076394b0cc1b5a0fd9c38449aeaca82010c7c"
+  },
   "editor.bubblemenu.italic": {
     "message": "İtalik",
     "sourceHash": "69124bf1d41a3206d0d3e056f08280a016af91be5af8bb96eb9cfff6bb8b40fe"
   },
+  "editor.bubblemenu.keepToolbarVisible": {
+    "message": "Araç çubuğunu görünür tut",
+    "sourceHash": "369d0ed0099b0dfa12faa14a4cfed4c666f0da98ff440c2ffd1ad2b9885dbaf5"
+  },
   "editor.bubblemenu.link": {
     "message": "Bağlantı",
     "sourceHash": "9e0ff4881def3d2d3ca60ea54c2ab0319ca562af35ccb2dbde22727031cbcf20"
+  },
+  "editor.bubblemenu.more": {
+    "message": "Diğer",
+    "sourceHash": "f9346df8586c39d2ea8d75168aee0bbdb6d1d1eb38fb95e71e1c434f5662a284"
   },
   "editor.bubblemenu.none": {
     "message": "Yok",
@@ -111,6 +135,10 @@
     "message": "Kırmızı",
     "sourceHash": "62cf7ee4aad9757680eff035e6da33030dca40ed2bfc13eda78823c2e6503cad"
   },
+  "editor.bubblemenu.rewrite": {
+    "message": "Yeniden yaz",
+    "sourceHash": "7cf43388163ea7ec5aec3ce82e17de12d06dc4602564e8099a7ed65e9b9bcbab"
+  },
   "editor.bubblemenu.strike": {
     "message": "Üstü Çizili",
     "sourceHash": "1c45a8b9aaf249f19bffa2aa9d28abdac99d8d76a230d1c73af33df9e05738a8"
@@ -126,6 +154,10 @@
   "editor.bubblemenu.textColor": {
     "message": "Metin Rengi",
     "sourceHash": "e33c779cadc240cf03798c7130f7387cc41f864786187824b45ada4a0c41eab3"
+  },
+  "editor.bubblemenu.textColorOption": {
+    "message": "Metin rengi: {color}",
+    "sourceHash": "8aaef24ce7ade276dd34718083ee59eed41f5670487afce0ae1a372087e5a265"
   },
   "editor.bubblemenu.textColorPro": {
     "message": "Metin Rengi (Pro)",

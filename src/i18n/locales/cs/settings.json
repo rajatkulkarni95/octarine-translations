@@ -1063,6 +1063,14 @@
     "message": "Obrátit zkratky kopírování",
     "sourceHash": "6d6f309f7ceb72705eaed6c527701223050256b3c564128ac45742e47918fe56"
   },
+  "settings.editor.keepFormattingToolbarVisible": {
+    "message": "Ponechat panel formátování viditelný",
+    "sourceHash": "1bd07b8d03451bd636d4ee247cd17a41b99b94db039fc2396ad5e31dba1c4101"
+  },
+  "settings.editor.keepFormattingToolbarVisibleDescription": {
+    "message": "Připnout kompaktní panel formátování na spodní okraj každé poznámky, namísto zobrazení jen při výběru textu.",
+    "sourceHash": "fc799f79c767fa68fc19848188a90af8aba5a25d62ccab2fdfc7cfe99a8c6917"
+  },
   "settings.editor.keepTheActiveLineCenteredWhileWritingInFocus": {
     "message": "V režimu soustředění udržovat aktivní řádek uprostřed při psaní.",
     "sourceHash": "d519810dabfedc5710b4e8c903fd3bb55b640be8f489b7bfdc47e5e2027483a5"
@@ -1078,6 +1086,14 @@
   "settings.editor.leftAligned": {
     "message": "Zarovnat doleva",
     "sourceHash": "81b5f417392fe507c1ee9f841d9e8a736577c88b70853a864f39738dacfa4b7e"
+  },
+  "settings.editor.linkFavicons": {
+    "message": "Ikony odkazů",
+    "sourceHash": "f7d6a610bc8b45aefb90ed718f803acb7bdd7d830911983fd1d0cb138e8f707f"
+  },
+  "settings.editor.linkFaviconsDescription": {
+    "message": "Zobrazit ikonu webu před webovými odkazy.",
+    "sourceHash": "6aef8f8d8c6a8dad52ae3edd6be39ac608231dc6f478f8f818b696ccfff8e795"
   },
   "settings.editor.linkHoverPreviews": {
     "message": "Náhledy odkazů při najetí",
@@ -1681,6 +1697,18 @@
     "message": "Změnit barvu pracovního prostoru",
     "sourceHash": "55ead8c9dbdc7844616d0e55e016e91fbc02fbe98089577763516ba5883fce80"
   },
+  "settings.general.chatWindow": {
+    "message": "Okno chatu",
+    "sourceHash": "3e2c67c080a42f9ba8f9edb4298ab24279d260d106a11ff8715899d4608fe57a"
+  },
+  "settings.general.chatWindowShortcutOffWhileMenuBarIconHidden": {
+    "message": "Zkratka je vypnutá, dokud je ikona v liště nabídek skrytá.",
+    "sourceHash": "50266e94ae268f1472bab395ab31b9f04d4a2cb6dbc7b82ec7c8dee662640814"
+  },
+  "settings.general.chatWindowShortcutOffWhileTrayIconHidden": {
+    "message": "Zkratka je vypnutá, dokud je ikona v oznamovací oblasti skrytá.",
+    "sourceHash": "dd42effc85ede6b2c57cc5f50b22f0ba6814147600a998dc9d10336abe8d6df9"
+  },
   "settings.general.chooseWhereAIShowsUpAndHowAsk": {
     "message": "Vyberte, kde se AI zobrazuje a jak se má Ask Octarine chovat.",
     "sourceHash": "80fc898bddfb2345fa84c5e068801113699a502e7a464cc711816927ea17557f"
@@ -1717,6 +1745,10 @@
     "message": "Spravujte název a umístění tohoto pracovního prostoru.",
     "sourceHash": "c281d27b492e2871db9e315805e7db15927be876dda163cda189ff1002a7bd97"
   },
+  "settings.general.openAskOctarineWindow": {
+    "message": "Otevřít okno Ask Octarine",
+    "sourceHash": "2e9825388c203468d3b260470cc074f080234a2d60a099f6e33b7199d9f0b5fa"
+  },
   "settings.general.pastWeek": {
     "message": "Minulý týden",
     "sourceHash": "99ec5bcc856d2e9f2a3dc885fd0f99becd1066f9c92b79f4c07b033756c5bbcc"
@@ -1740,6 +1772,10 @@
   "settings.general.saveChanges": {
     "message": "Uložit změny",
     "sourceHash": "970debd2b1c6439b8a17a38d4f1805c5a04854cddff776160f9bd35c2dfa3649"
+  },
+  "settings.general.showsOrHidesTheChatWindowFromAnyApp": {
+    "message": "Zobrazí nebo skryje okno chatu z libovolné aplikace s vaším posledním chatem.",
+    "sourceHash": "2bc77e1f16fab0871e93d0972409ce9bb3973b768fb8b1f406916e623452b9c6"
   },
   "settings.general.weeklyRecapPeriod": {
     "message": "Období týdenního shrnutí",
@@ -2570,6 +2606,26 @@
     "message": "Podporované formáty najdete zde",
     "sourceHash": "0c6f950375deb0fc6474ef050cd4c19ddf58cf185b1720d70965154a178ab15c"
   },
+  "settings.preferences.tabHoverPreview": {
+    "message": "Náhled panelu při najetí",
+    "sourceHash": "882c05bd0a28c8d3bef1cd6ff19ff0d49c87f026772c96c9116dcf5a6a136d11"
+  },
+  "settings.preferences.tabHoverPreviewDescription": {
+    "message": "Zvolte, co se zobrazí při najetí myší na panel",
+    "sourceHash": "643d3b1d9e26932d1db6a1717596f6f4258fbaf9361f373eabfff5eba4c889ca"
+  },
+  "settings.preferences.tabHoverPreviewNone": {
+    "message": "Nic",
+    "sourceHash": "010e61c0c5fc3c173d74493e719e72827409230d4a2af3f450d9ec17ff50adf2"
+  },
+  "settings.preferences.tabHoverPreviewPreview": {
+    "message": "Náhled",
+    "sourceHash": "e080b8858536e9033e8323000477b577d00a0e34b3a5a4f0e4492744325a2777"
+  },
+  "settings.preferences.tabHoverPreviewTitle": {
+    "message": "Pouze název",
+    "sourceHash": "d816f0b1b94e1520626150da8512669519797a9930eabd90a6ae2347947d27ab"
+  },
   "settings.preferences.theme": {
     "message": "Motiv",
     "sourceHash": "c9488d23458cf4a3e372732bc3e73748d3da4aa712848c2fdc2f0194984a9597"
@@ -3123,6 +3179,10 @@
   "settings.sharing.yourName": {
     "message": "Vaše jméno",
     "sourceHash": "00c26572c1e3a89c1defc2fcb8a2ce34634df238197ae05ceb43766efc3c5e2d"
+  },
+  "settings.shortcutRecorder.alreadyUsedByOctarine": {
+    "message": "{shortcut} už otevírá „{label}“. Zkuste jinou kombinaci.",
+    "sourceHash": "49d2068af40dbf51e87e00de1186ce0a18a0b820058b7ff3df909962773eabc8"
   },
   "settings.skills": {
     "message": "Dovednosti",

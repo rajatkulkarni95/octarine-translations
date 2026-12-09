@@ -263,9 +263,17 @@
     "message": "Vytvořit poznámku",
     "sourceHash": "19a9522188fa6969fc6462ddd45b54c0093fe583d21dbb7afaba439af7d3e1ea"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.createNoteType": {
+    "message": "Vytvořit typ poznámky",
+    "sourceHash": "8e44e6306c9a9f8eefa09c9baf191b9fe43c20fe811a9fd1818689f7f1917c61"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.createTask": {
     "message": "Vytvořit úkol",
     "sourceHash": "2b06be3ddc82ef873d607b600d4c44f180958976be0cc687ee832725db974eba"
+  },
+  "app.askOctarine.chatMessage.agentTraceFormat.createTheme": {
+    "message": "Vytvořit motiv",
+    "sourceHash": "b503ac606ac4da54605f8c7696d5cab6b6d1a59e8a18dc3a15f5e3974e47f3b1"
   },
   "app.askOctarine.chatMessage.agentTraceFormat.createView": {
     "message": "Vytvořit zobrazení",
@@ -319,6 +327,10 @@
     "message": "Přesunout projekt",
     "sourceHash": "a8ac81b9dbdcec295cb22d98794f32081c3d356be68d8d53755be1b754b2bdcd"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.noteTypes": {
+    "message": "Typy poznámek",
+    "sourceHash": "85d0134264666c5511318448942387e51edc18fc29a276bca7114e84682d1689"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.notesTagged": {
     "message": "Poznámky se štítky",
     "sourceHash": "954b7b7dc07132fc0ca76f604a790ef7bc3eb9f9dcefa8fee81859c65e8edf7e"
@@ -367,6 +379,10 @@
     "message": "Úkoly v zobrazení",
     "sourceHash": "c8b008abf5bc4d7233699d49fd6d27836c6c35237066c01bfe952bf20729edd5"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.themes": {
+    "message": "Motivy",
+    "sourceHash": "706e1486f7d31ae65d81fd29a6432997260bb9e8a80d2d7b197fd87f82443740"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.undoChange": {
     "message": "Vrátit změnu",
     "sourceHash": "af01a8da2f4bffc1aa72d32d1714d663a258feb70324629b6280f33418e66070"
@@ -375,9 +391,17 @@
     "message": "Aktualizovat poznámku",
     "sourceHash": "4c73cb78ed7a762ea6528db81ba9836b50efc0761d9a78d157ad3cd7c3e7ef5c"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.updateNoteType": {
+    "message": "Upravit typ poznámky",
+    "sourceHash": "960d958858669d530d2e9ba20414c55dd2a9eadc591f4836395e2558599c5a89"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.updateTask": {
     "message": "Aktualizovat úkol",
     "sourceHash": "cba092d1fffd543a4a0a906a932230e297d98c9615df054aba5a2dffb73bdfeb"
+  },
+  "app.askOctarine.chatMessage.agentTraceFormat.updateTheme": {
+    "message": "Upravit motiv",
+    "sourceHash": "b430a72863bc6dff90c71011a2ae6f0d793a7026dd199c42b3fbc651b95b4c6d"
   },
   "app.askOctarine.chatMessage.agentTraceFormat.updateView": {
     "message": "Aktualizovat zobrazení",
@@ -984,6 +1008,18 @@
     "message": "Vznáší se nad poznámkami",
     "sourceHash": "57b8328f06b103374b675b6640a299dccb7f790297de917eaf42b8bec84b17c3"
   },
+  "app.askOctarine.presentationControls.keepsTheChatBesideYourWork": {
+    "message": "Vlastní okno vedle vaší práce",
+    "sourceHash": "7cc67f741aa4b3b8a90a991f0d544612c32d978bafc7aa456ca9e61b700000a2"
+  },
+  "app.askOctarine.presentationControls.moveBackIntoTheApp": {
+    "message": "Vrátit zpět do aplikace",
+    "sourceHash": "dc4250ff7b2bc0bd80312024885243620dfde3ff809357158b22dbe417756d0c"
+  },
+  "app.askOctarine.presentationControls.openInNewWindow": {
+    "message": "Otevřít v novém okně",
+    "sourceHash": "8c3b96532e366c35c9c0e15ff8c32cd5219b8db35c9f683aa277eb6c5e6e1d8f"
+  },
   "app.askOctarine.presentationControls.opensAsAFullWorkspaceTab": {
     "message": "Otevře se jako celý panel pracovního prostoru",
     "sourceHash": "3eb988456fe93e7131eeb97781ec4c8cea289548068a51fc6c3146379fc8b6ca"
@@ -999,6 +1035,14 @@
   "app.askOctarine.presentationControls.tab": {
     "message": "Panel",
     "sourceHash": "089a0a958d531ef0c0b79209c063353639adb253db23db4384d8e8f39dd69ff1"
+  },
+  "app.askOctarine.presentationControls.waitForTheReplyToFinish": {
+    "message": "Počkejte na dokončení odpovědi",
+    "sourceHash": "66f9c9ff6a11d0a1027f0ebb34b77341c4912241dbb88765349dbbf58f287f62"
+  },
+  "app.askOctarine.presentationControls.window": {
+    "message": "Okno",
+    "sourceHash": "b246670bb9794be4b7e6eec4d782f37d055b02134503c88b4ac9a96eba224986"
   },
   "app.askOctarine.promptBox.addContextOrImages": {
     "message": "Přidat kontext nebo obrázky",
@@ -6393,6 +6437,22 @@
     "message": "Export PDF: chybí uzly viewportu pro části dokumentu",
     "sourceHash": "bcf020b303c5238b0db41a7d76a10777d79ccd139ae6de98ffde383565d5af1f"
   },
+  "app.popout.askOctarinePopoutPage.loading": {
+    "message": "Načítání…",
+    "sourceHash": "5aac4c36d23c80bb49372eacebc7cd48ea39f33c1be3c8dacba72c54968381c1"
+  },
+  "app.popout.askOctarinePopoutPage.missingWorkspace": {
+    "message": "Chybí pracovní prostor",
+    "sourceHash": "3e23ca9d7086553bd8f02fe2364f7891b65ad3a84465b786b79a0d36e1168f4c"
+  },
+  "app.popout.askOctarinePopoutPage.title": {
+    "message": "Ask Octarine",
+    "sourceHash": "dd060cca2161ca228db197443d0d182c78f55ffe16ad06d5213a62264f9e0ab9"
+  },
+  "app.popout.askOctarinePopoutPage.titleWithChat": {
+    "message": "{title} — Ask Octarine",
+    "sourceHash": "9730f11c4414a1a0098ec69cc7f8df8882d0bdc6f75b73b841079f92f5aa7be4"
+  },
   "app.popout.externalDocumentPage.addToWorkspace": {
     "message": "Přidat do pracovního prostoru",
     "sourceHash": "a871bdc49581a6151494d3880978158dfae1838b4d5c6a95a0acd9e913f4e514"
@@ -7946,6 +8006,10 @@
     "message": "Přidat vlastnost",
     "sourceHash": "e511ba397e084b0d8dbaba98675131ca8c8a35d3c6bff37a29cc0ba33c64bb00"
   },
+  "app.shortcuts.askOctarineWindow": {
+    "message": "Okno Ask Octarine",
+    "sourceHash": "e9a7d49941ef82d68497d6d1b491d5a6768986708032556ccd2448dd85907372"
+  },
   "app.shortcuts.blockQuote": {
     "message": "Citace",
     "sourceHash": "b89a4c5a748484743daa752276e308d0b5aad0ba1fbba01d8e64a9e52bbe4bd8"
@@ -9037,6 +9101,122 @@
   "app.splitPane.tabBar.view": {
     "message": "Zobrazení",
     "sourceHash": "abfe3b83527577192dfbd6d4729fc1487a10d7007f18ec0c26aa0d8382fb87a5"
+  },
+  "app.splitPane.tabPreview.complete": {
+    "message": "dokončeno",
+    "sourceHash": "0080e91382bf65c5893037d3a145834ac39af7c39a49bf7cf942470aa92c64f5"
+  },
+  "app.splitPane.tabPreview.done": {
+    "message": "Hotovo",
+    "sourceHash": "986ac4728b352bb9be77aa2fe160acde495fdc4198c0e68686c14f75980ff12c"
+  },
+  "app.splitPane.tabPreview.due": {
+    "message": "Termín: {date}",
+    "sourceHash": "746b99081ae46a3084508c7bebe9e27c129d37df540ab359054e902ddf011d1a"
+  },
+  "app.splitPane.tabPreview.edited": {
+    "message": "Upraveno {time}",
+    "sourceHash": "f867b20b6d1fbf94bb6e4a44c361d02b5110319a697389ce99d92aa5c6d1bbc6"
+  },
+  "app.splitPane.tabPreview.emptyNote": {
+    "message": "Prázdná poznámka",
+    "sourceHash": "2eac838a3ee8397465b49304a21895d2ceb71af3660694f73b70a883ea916578"
+  },
+  "app.splitPane.tabPreview.inboxClear": {
+    "message": "Nic ke zpracování",
+    "sourceHash": "3e3c742ced38c04796c17741b183f729b8174a1abd47452f74e35a2457c155a6"
+  },
+  "app.splitPane.tabPreview.kindInbox": {
+    "message": "Příchozí",
+    "sourceHash": "b06ba9e0b04381a0bc95e152384190020c4ae094451000b3c7187127fbefce24"
+  },
+  "app.splitPane.tabPreview.kindNote": {
+    "message": "Poznámka",
+    "sourceHash": "86e9074333ce2e8e4f8fec57838d96eceba3a7153969a8f9adaa718fc20a0ac4"
+  },
+  "app.splitPane.tabPreview.kindProject": {
+    "message": "Projekt",
+    "sourceHash": "52fd8346a7cf1ca4ef3406130b2ce66ad43905fb6ba17234b9fed8b09d8bdbc1"
+  },
+  "app.splitPane.tabPreview.kindSpace": {
+    "message": "Oblast",
+    "sourceHash": "1296fb8f3fa0441027ec5fb508a94ccdfd9c4efcf8fa2ec54cbbd5cce246ada6"
+  },
+  "app.splitPane.tabPreview.kindTask": {
+    "message": "Úkol",
+    "sourceHash": "2449ed8c00ff76cbdbecfb94fa4b3699e600dcdf5d89986bd97a011ebcf4de2b"
+  },
+  "app.splitPane.tabPreview.kindView": {
+    "message": "Zobrazení",
+    "sourceHash": "d7a39a4724b76d1473bf031cec3e1e51ad5d2568fd5793758799246bac17e403"
+  },
+  "app.splitPane.tabPreview.messages": {
+    "message": {
+      "one": "{count} zpráva",
+      "few": "{count} zprávy",
+      "many": "{count} zpráv",
+      "other": "{count} zprávy"
+    },
+    "sourceHash": "d11a453a0518d8a3101cfa7fd397db0452e9d37cb5c369919f213bd3801b3dd4"
+  },
+  "app.splitPane.tabPreview.missingDescription": {
+    "message": "Byl přesunut nebo smazán mimo Octarine.",
+    "sourceHash": "7aec44dfd4cb1ed3a85ea9b73cfdc7a5d0d29da508d6c46df090b1d0993462ac"
+  },
+  "app.splitPane.tabPreview.missingTitle": {
+    "message": "Tato poznámka už není na disku",
+    "sourceHash": "33a0b0fcd415e98c07daf79fbee4b5bc558a850e1f7410ccb236b64df494d2ca"
+  },
+  "app.splitPane.tabPreview.missingWithEdits": {
+    "message": "Byl přesunut nebo smazán mimo Octarine. Panel stále obsahuje vaše neuložené změny.",
+    "sourceHash": "bd459f7c02c00d49faef94e29192652acbf8058234a3619b01c500a7c9bf8e66"
+  },
+  "app.splitPane.tabPreview.moreProjects": {
+    "message": {
+      "one": "{count} další projekt",
+      "few": "{count} další projekty",
+      "many": "{count} dalších projektů",
+      "other": "{count} dalších projektů"
+    },
+    "sourceHash": "111b6da17cba8b2d34746aed385afe259723290c23106f8e7ce14adf1f5c3f04"
+  },
+  "app.splitPane.tabPreview.openTasks": {
+    "message": {
+      "one": "{count} otevřený",
+      "few": "{count} otevřené",
+      "many": "{count} otevřených",
+      "other": "{count} otevřených"
+    },
+    "sourceHash": "b6d1f962cbf7ce14dd6482fcfbb4bf07f6613ab99d93a88949da02eb22e0d355"
+  },
+  "app.splitPane.tabPreview.openToTheRight": {
+    "message": "Otevřít vpravo",
+    "sourceHash": "bc6b50abecec8b5bba8b001d2e92cb9fe2d5fd3be7d4f4585336624a6b6d98d8"
+  },
+  "app.splitPane.tabPreview.percent": {
+    "message": "{percent}%",
+    "sourceHash": "58280d52cf3c258d0d65fbd9e7b6121029f32f1155f89793c15ce0b6dd1b63b5"
+  },
+  "app.splitPane.tabPreview.popOut": {
+    "message": "Oddělit do vlastního okna",
+    "sourceHash": "eda518d30470d63b33eee412cc5b02dd9b5010bf93e5fa96916091024c730e0f"
+  },
+  "app.splitPane.tabPreview.toProcess": {
+    "message": {
+      "one": "{count} ke zpracování",
+      "few": "{count} ke zpracování",
+      "many": "{count} ke zpracování",
+      "other": "{count} ke zpracování"
+    },
+    "sourceHash": "6ed0ca0c3dc7a2ce128997b417531dabde40f0ef672cf885d6de7de9305da54a"
+  },
+  "app.splitPane.tabPreview.unsaved": {
+    "message": "Neuloženo",
+    "sourceHash": "ceeae0eda89de1124c2614579e65d17a2029699e72523e4afa984994947fbc74"
+  },
+  "app.splitPane.tabPreview.wasIn": {
+    "message": "Bylo v {path}",
+    "sourceHash": "4957eb2aa19cc97d506c7f3fc4095e621bdfb4db9730acf2ee849d20da652ec3"
   },
   "app.splitPane.tabs.cannotCreateATabWithoutAValidLeaf": {
     "message": "Panel nelze vytvořit bez platného koncového podokna",
