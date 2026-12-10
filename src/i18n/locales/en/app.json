@@ -171,6 +171,10 @@
     "message": "No matching chats found",
     "description": "askOctarine / auxiliaryHistory: application-owned label or notification."
   },
+  "app.askOctarine.auxiliaryHistory.regenerateTitle": {
+    "message": "Regenerate title",
+    "description": "AuxiliaryHistory (components/AskOctarine/AuxiliaryHistory.tsx): context menu item that asks AI for a new chat title."
+  },
   "app.askOctarine.auxiliaryHistory.renameChat": {
     "message": "Rename chat",
     "description": "AuxiliaryHistory (components/AskOctarine/AuxiliaryHistory.tsx): visible text."
@@ -731,6 +735,10 @@
     "message": "Re-indexing can be resource-intensive, may take some time, and will result in Ask Octarine being unusable until it's done. Proceed?",
     "description": "askOctarine / history: application-owned explanatory message."
   },
+  "app.askOctarine.history.regenerateTitle": {
+    "message": "Regenerate title",
+    "description": "History (components/AskOctarine/History.tsx): context menu item that asks AI for a new chat title."
+  },
   "app.askOctarine.history.switchEmbeddingModel": {
     "message": "Switch Embedding Model?",
     "description": "askOctarine / history: application-owned label or notification."
@@ -1265,6 +1273,14 @@
   "app.askOctarine.writeApprovalDecision.workspaceChanges": {
     "message": "{count} workspace changes",
     "description": "askOctarine / writeApprovalDecision: application-owned label or notification."
+  },
+  "app.assistant.regenerateChatTitle.failed": {
+    "message": "Couldn't regenerate the chat title",
+    "description": "useRegenerateChatTitle (hooks/assistant/useRegenerateChatTitle.ts): error toast when title generation fails; the existing title is kept."
+  },
+  "app.assistant.regenerateChatTitle.needsAResponse": {
+    "message": "This chat needs a response before its title can be regenerated",
+    "description": "useRegenerateChatTitle (hooks/assistant/useRegenerateChatTitle.ts): error toast when a chat has no completed question and answer to title."
   },
   "app.assistant.useChatDatabase.emptyChat": {
     "message": "Empty Chat",
@@ -9719,8 +9735,8 @@
     "message": "Inbox",
     "description": "tabs / useOpenInboxTab: application-owned label or notification."
   },
-  "app.tabs.useOpenTasksTab.archivedProjects": {
-    "message": "Archived projects",
+  "app.tabs.useOpenTasksTab.archived": {
+    "message": "Archived",
     "description": "tabs / useOpenTasksTab: application-owned label or notification."
   },
   "app.tabs.useOpenTasksTab.cycle": {

@@ -3483,10 +3483,6 @@
     "message": "Arquivadas",
     "sourceHash": "f22b37281c88deccbf23143be55f17d90db326271c1edee5b5cdf47225af71a2"
   },
-  "tasks.tasksdashboard.archivedProjects": {
-    "message": "Projetos arquivados",
-    "sourceHash": "b3844d7a5cb80d43bd77b004fdfccd1919f760f6c28340b533930457d46dc1e1"
-  },
   "tasks.tasksdashboard.archivedSpaces": {
     "message": "Áreas arquivadas",
     "sourceHash": "03191b48da782e06461ecd45a0bc554ec664fde4618adbc158d50c528460fa55"

@@ -3421,13 +3421,13 @@
     "message": "Archived",
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
-  "tasks.tasksdashboard.archivedProjects": {
-    "message": "Archived projects",
-    "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
   "tasks.tasksdashboard.archivedSpaces": {
     "message": "Archived spaces",
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdashboard.archivedTasks": {
+    "message": "Archived tasks",
+    "description": "Tasks TasksDashboard: heading above the archived tasks on the Archived page."
   },
   "tasks.tasksdashboard.backToArchivedProjects": {
     "message": "Back to archived projects",
@@ -3597,6 +3597,10 @@
     "message": "Open in new tab",
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.tasksdashboard.openRestoredTask": {
+    "message": "Open",
+    "description": "Tasks TasksDashboard: toast action that opens the task just restored."
+  },
   "tasks.tasksdashboard.pastWorkKeptForReferenceRestoreAProjectToBringItBackToTheSidebar": {
     "message": "Past work, kept for reference. Restore a project to bring it back to the sidebar.",
     "description": "Tasks TasksDashboard: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -3632,6 +3636,10 @@
   "tasks.tasksdashboard.restore": {
     "message": "Restore",
     "description": "Tasks TasksDashboard: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tasksdashboard.restoredTask": {
+    "message": "{identifier} restored",
+    "description": "Tasks TasksDashboard: toast title after restoring an archived task. {identifier} is the task's display id, such as SYNC-4."
   },
   "tasks.tasksdashboard.save": {
     "message": "Save",
@@ -4349,6 +4357,13 @@
   "tasks.tree.archived": {
     "message": "Archived",
     "description": "Tasks Tree: name. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.tree.archivedItems": {
+    "message": {
+      "one": "{count} archived item",
+      "other": "{count} archived items"
+    },
+    "description": "Tasks Tree: count label beside Archived when archived tasks are among the archived projects, spaces, and tasks."
   },
   "tasks.tree.archivedProjects": {
     "message": {

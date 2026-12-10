@@ -9679,10 +9679,6 @@
     "message": "Boîte de réception",
     "sourceHash": "a1dd896c02c982cf89581ecf1fafebddcac16d516693032344211e8b86184676"
   },
-  "app.tabs.useOpenTasksTab.archivedProjects": {
-    "message": "Projets archivés",
-    "sourceHash": "5413b124620ea4f3a4b16d5dce58741874f9035773f9172154c59e0a4d5b26db"
-  },
   "app.tabs.useOpenTasksTab.cycle": {
     "message": "Cycle",
     "sourceHash": "e1edf7a64e90b45b552815f6a5b0fa9b152d95d28fa5796c083b9d124a994981"
