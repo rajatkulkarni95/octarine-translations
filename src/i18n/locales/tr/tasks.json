@@ -2603,9 +2603,17 @@
     "message": "Yorum",
     "sourceHash": "d45bd45a346ee0b4c8a236d029b5cd25234019902580180e22aa9ca6fff98a65"
   },
+  "tasks.taskdetails.copiedAsMarkdown": {
+    "message": "Görev {id} içeriği panoya kopyalandı",
+    "sourceHash": "5726fde497ad203be009c893d21f566cffa4efc90bae7c920c4e2c731b82128a"
+  },
   "tasks.taskdetails.copiedWikilink": {
     "message": "Wikilink kopyalandı",
     "sourceHash": "f99acdeeb761d9828da982574a5f624916b4a9bc560a1b094865f1f09bb48f51"
+  },
+  "tasks.taskdetails.copyAsMarkdown": {
+    "message": "Markdown olarak kopyala",
+    "sourceHash": "49744e39b164043e3720ab8a4cb833ce0c5640084c4ee54d6ba4318b022c9d03"
   },
   "tasks.taskdetails.copyId": {
     "message": "Kimliği kopyala",
@@ -2755,9 +2763,25 @@
     "message": "Yorum bu görevin etkinliğinden kaldırılır. Bu işlem geri alınamaz.",
     "sourceHash": "d394444cee960a7f307376c8328f42d05955e0e7c205f88110176bb0244dde61"
   },
+  "tasks.taskexport.created": {
+    "message": "Oluşturulma",
+    "sourceHash": "f7d8efe7542fdf9b57ff6f9b4322bbf0f9090bf18de317f4cb00cc7aecaa0293"
+  },
   "tasks.taskexport.id": {
     "message": "ID",
     "sourceHash": "0b92f1e8ff70ab41a36691e93b20561b1b6eaf7841606e2c9810e78b08712685"
+  },
+  "tasks.taskexport.metadata": {
+    "message": "Üst veriler",
+    "sourceHash": "172cbcd2ee18f7059751f26823abf4b9fc8a7079b243e72a07d9a78a16294544"
+  },
+  "tasks.taskexport.updated": {
+    "message": "Güncellenme",
+    "sourceHash": "3b7aa46e5f91e01f24fd09198ba63a461503b2e2123c9373baa98e61a1267b91"
+  },
+  "tasks.taskexport.url": {
+    "message": "URL",
+    "sourceHash": "9a2e7b6beb7af4027ac4df926ae275089c3fc0c60f3491fd86d033504fd82d79"
   },
   "tasks.taskfieldchips.appliedcountLabels": {
     "message": {
@@ -3428,6 +3452,10 @@
     "message": "Arşivlenmiş alanlar",
     "sourceHash": "03191b48da782e06461ecd45a0bc554ec664fde4618adbc158d50c528460fa55"
   },
+  "tasks.tasksdashboard.archivedTasks": {
+    "message": "Arşivlenmiş görevler",
+    "sourceHash": "25127a6e070a8dffc306d412695c441f6c0ccb6e54ba29694747a1bc1b912c2d"
+  },
   "tasks.tasksdashboard.backToArchivedProjects": {
     "message": "Arşivlenmiş projelere dön",
     "sourceHash": "17221cc450be1c8cd0b15d3927c145f740b72cc308fc050da60ba1d3f0cf35e9"
@@ -3597,6 +3625,10 @@
     "message": "Yeni sekmede aç",
     "sourceHash": "5548917318527edc4aeab3b4772c5a17e99119694698df469a694a42da6dd63e"
   },
+  "tasks.tasksdashboard.openRestoredTask": {
+    "message": "Aç",
+    "sourceHash": "0f900ba126f573bc8ddcb39fcc393614988cda58566b288c74ed88d1d7568338"
+  },
   "tasks.tasksdashboard.pastWorkKeptForReferenceRestoreAProjectToBringItBackToTheSidebar": {
     "message": "Geçmiş çalışmalar, başvuru için saklanıyor. Bir projeyi kenar çubuğuna geri getirmek için geri yükleyin.",
     "sourceHash": "0f22624ff2afd069ef010a022c8d9cd7bb679a86fbc636137fa27c6a970fef36"
@@ -3632,6 +3664,10 @@
   "tasks.tasksdashboard.restore": {
     "message": "Geri yükle",
     "sourceHash": "f99f51f1f7ab27708e5a1179b6c23884a8697641646b5ea77e658852b989b8d6"
+  },
+  "tasks.tasksdashboard.restoredTask": {
+    "message": "{identifier} geri yüklendi",
+    "sourceHash": "291b0332b8c51c766a6df3af8e3e0e5fe75b64ff22a344ef273e7d487e680d44"
   },
   "tasks.tasksdashboard.save": {
     "message": "Kaydet",
@@ -4032,6 +4068,14 @@
     "message": "değil",
     "sourceHash": "2955a02fc74165a419518fc128e4ff656b8d4c4f26ad1a1450d0fedfe0307f6a"
   },
+  "tasks.taskssearch.orHint": {
+    "message": "Bu filtrelerle veya sonrakilerle eşleş",
+    "sourceHash": "07d32342274902d6fa4d341bcdd4dc687a62f6c71d8b89aafaa5a4eb7e29d09f"
+  },
+  "tasks.taskssearch.orInstead": {
+    "message": "veya",
+    "sourceHash": "4c6dd9f03bb83c5b21122fb8219b29932f26d64a1a71ec25ef9dd254999bb115"
+  },
   "tasks.taskssearch.propertyHintCheckbox": {
     "message": "evet, hayır",
     "sourceHash": "e622f5a8664b8aadb029b2b39329b1e3d763b6b94a58729c9d80bc19f4a906e8"
@@ -4349,6 +4393,13 @@
   "tasks.tree.archived": {
     "message": "Arşivlendi",
     "sourceHash": "62dd01783ef3c2ecb35f8e9dcfed5cf6a17e9fe2e6c04d29a8eb1e3ac33426f1"
+  },
+  "tasks.tree.archivedItems": {
+    "message": {
+      "one": "{count} arşivlenmiş öğe",
+      "other": "{count} arşivlenmiş öğe"
+    },
+    "sourceHash": "6984474206a38add08bc1dd171f235a678e94818841a68648e4336625c4c3fbf"
   },
   "tasks.tree.archivedProjects": {
     "message": {

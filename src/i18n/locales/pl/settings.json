@@ -2458,6 +2458,34 @@
     "message": "Kalendarz",
     "sourceHash": "05229b8b42d711b9a9e323df1b2f4be898790d1032ffc45ea2e2c79d258ff90c"
   },
+  "settings.preferences.calendarPlacement.label": {
+    "message": "Położenie kalendarza",
+    "sourceHash": "5139244368d66eb52b3eea097f3ff476315b1dc145fabf5ac7511a8c79f87748"
+  },
+  "settings.preferences.calendarPlacement.off": {
+    "message": "Wyłączony",
+    "sourceHash": "18d45a3ad6fafe2411cf63dca3306aa2df68383921a706de838bff8d2b4843db"
+  },
+  "settings.preferences.calendarPlacement.offDescription": {
+    "message": "Bez kalendarza. Notatki dzienne pozostają w ⌘K.",
+    "sourceHash": "3a8b8ce4983dbfff4852e77bd95e13f511c4ff107efcb005ff757d27b6483d8b"
+  },
+  "settings.preferences.calendarPlacement.popover": {
+    "message": "Wyskakujące okno",
+    "sourceHash": "ee86e0f6c337d33a1fe5713f385a5fdaa83f103d9d0f420cb3ef7d2889e2651f"
+  },
+  "settings.preferences.calendarPlacement.popoverDescription": {
+    "message": "Otwiera się z przycisku daty na pasku tytułowym.",
+    "sourceHash": "343bbf49c82dad021278391f609b69d0115af2d6cc134a610ea99fb41ffd374c"
+  },
+  "settings.preferences.calendarPlacement.sidebar": {
+    "message": "Pasek boczny",
+    "sourceHash": "c49bfc7a5dcd39c9fd624c67ae9d47f95b010078abdc6e808312e8d4fe938137"
+  },
+  "settings.preferences.calendarPlacement.sidebarDescription": {
+    "message": "Zawsze widoczny na górze lub na dole paska bocznego.",
+    "sourceHash": "3cd89cf248c538e6f1d37d9fe5989b030da0bfa286ffd6b5221dd7d4742477c4"
+  },
   "settings.preferences.calendarPosition": {
     "message": "Położenie kalendarza",
     "sourceHash": "4bf790009d41351eae9e3d5b4ac24d8bddc5f03a080f8e6d18a6d7665c750fcd"
@@ -2947,6 +2975,26 @@
   "settings.quick-capture.saveTo": {
     "message": "Zapisz do",
     "sourceHash": "575d09265d8efe2a827d212c12e48f596682359a8d0943fe814b3c5e31740504"
+  },
+  "settings.quick-capture.taskProject": {
+    "message": "Zaczynaj zadania w",
+    "sourceHash": "eb4a0e8c061d1fb5115cc4eeba00c30d3d59dd772d26026618c88a9200dfbf6b"
+  },
+  "settings.quick-capture.taskProjectDescription": {
+    "message": "Za każdym razem, gdy Szybki wpis się otwiera, zadanie zaczyna się tutaj. Wybierz inny projekt dla jednego zadania skrótem projektu.",
+    "sourceHash": "be1838078096edbe1940e4514fdbb8e15237712982aa799883f1eb60860d0dac"
+  },
+  "settings.quick-capture.taskProjectLastUsed": {
+    "message": "Ostatnio użyty projekt",
+    "sourceHash": "8349007ccfca61c3dd15fcf655027dfac9ff032ed48d4bdb040abe7500868ad8"
+  },
+  "settings.quick-capture.taskProjectNone": {
+    "message": "Bez projektu",
+    "sourceHash": "a8d21be4983d9d208dae863a9e7468f1a88bffe1f2601350699c89d626fa29cf"
+  },
+  "settings.quick-capture.tasks": {
+    "message": "Zadania",
+    "sourceHash": "452bf46543ca12655f85b48446336fc809faef519b6f2ae53b5c99d9a773c814"
   },
   "settings.quick-capture.whenAppendingToTodaySDailyNoteOrA": {
     "message": "Podczas dołączania do dzisiejszej notatki dziennej lub wybranej notatki dodaj czas wpisu.",
@@ -3762,6 +3810,10 @@
   "settings.tasks.taskStatusesSettings.resetColour": {
     "message": "Przywróć domyślny kolor",
     "sourceHash": "2933b8581e0776f96352cc0d633739ef0a098918ee2dca83e9a04065884ec090"
+  },
+  "settings.tasks.taskStatusesSettings.resetIcon": {
+    "message": "Użyj ikony kategorii",
+    "sourceHash": "1a12c5ab88bcd0e328c6abea96f9b5dcb644020fced52b8bd79f897d079cc19f"
   },
   "settings.tasks.taskStatusesSettings.save": {
     "message": "Zapisz",

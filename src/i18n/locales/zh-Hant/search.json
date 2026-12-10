@@ -3059,6 +3059,14 @@
     "message": "AI 斜線指令,斜線指令,快速鍵,捷徑,指令",
     "sourceHash": "0d8bd1e54c4a440b0e8ce5e32dff1945bd01e7643e60c5572735d4dc5509435d"
   },
+  "search.hooks.commands.useWorkspaceActions.calendarPlacement": {
+    "message": "行事曆位置, 側邊欄, 標題列, 彈出視窗, 停靠, 固定, 放置",
+    "sourceHash": "aa0b779baa86295f69d1f09b60e23f87fbb645d65211c7f4fd65873068491de5"
+  },
+  "search.hooks.commands.useWorkspaceActions.calendarPosition": {
+    "message": "行事曆位置, 側邊欄, 頂部, 底部, 移動, 調整",
+    "sourceHash": "b3c01b5c0e214c50c9549b860e0b8317eac7154a9163b4afb3c5ebc02a77a0cd"
+  },
   "search.hooks.commands.useWorkspaceActions.calendarVisibilitySidebar": {
     "message": "行事曆,顯示,隱藏,側邊欄,側欄,可見性",
     "sourceHash": "c10a14739a2d113886fa40438f066da789e971b1a54352c73d6f601b35d6f391"
@@ -3114,6 +3122,10 @@
   "search.hooks.commands.useWorkspaceActions.noteTypesPropertiesSchemaMetadata": {
     "message": "筆記類型,屬性,結構,綱要,後設資料,中繼資料,欄位",
     "sourceHash": "cf18e1fce9b2aa1b74cac8afd564908739716e351aaa3a7f146260b24c75b546"
+  },
+  "search.hooks.commands.useWorkspaceActions.openCalendar": {
+    "message": "行事曆, 彈出視窗, 每日筆記, 每週筆記, 日期, 開啟",
+    "sourceHash": "17d3254a4233c449b4686d934672429642d33dba5946e22d5460a31a0604ef81"
   },
   "search.hooks.commands.useWorkspaceActions.sharingPublishPublicAuthorTheme": {
     "message": "分享,發佈,公開,作者,主題,配色,外觀",
@@ -3194,5 +3206,9 @@
   "search.pages.workspace.uuid.settings.quickcapture.clipboarddestinationinboxdailylastEntrynote": {
     "message": "剪貼簿,目的地,收件匣,每日筆記,最後項目,最後一筆,筆記,速記,貼上",
     "sourceHash": "7ba265e2d2ad43eacbf95e93f114faf43d74b952d76ee1926e9b98aff0a4462d"
+  },
+  "search.pages.workspace.uuid.settings.quickcapture.taskprojectdefaultinbox": {
+    "message": "任務, 專案, 預設, 收件匣, 無專案, 上次使用, 速記",
+    "sourceHash": "ea5e4be591befdfb1d7e7b84a95fc62157ce24fc9c57952fed80be3207000a0d"
   }
 }

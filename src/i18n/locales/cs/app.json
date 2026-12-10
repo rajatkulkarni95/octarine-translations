@@ -171,6 +171,10 @@
     "message": "Nenalezeny žádné odpovídající chaty",
     "sourceHash": "994b47ff5f053d5dd16353fa643a14c299909f2cf370fe7dc03f5d0e9a550c92"
   },
+  "app.askOctarine.auxiliaryHistory.regenerateTitle": {
+    "message": "Znovu vygenerovat název",
+    "sourceHash": "e7ca3d6608ce6839b2f7d6027a946d485be7d2b41b233f43bc6ce701148ff9e1"
+  },
   "app.askOctarine.auxiliaryHistory.renameChat": {
     "message": "Přejmenovat chat",
     "sourceHash": "e1476566b9d98a31b7bd4b875f7db5292cda374dd3da49e016430c5198a72bad"
@@ -731,6 +735,10 @@
     "message": "Přeindexování může být náročné na prostředky, může trvat delší dobu a Ask Octarine nebude použitelný, dokud nebude hotovo. Pokračovat?",
     "sourceHash": "20e6c671620178f55cbce7fc6ef209e3b3f16972bb73a07ff2370a2e92b69914"
   },
+  "app.askOctarine.history.regenerateTitle": {
+    "message": "Znovu vygenerovat název",
+    "sourceHash": "0f3c0f569a4c3927865451e8eccb5afbe206a515d95da19dc073c1e434416b13"
+  },
   "app.askOctarine.history.switchEmbeddingModel": {
     "message": "Přepnout model pro embedding?",
     "sourceHash": "d68f48c6b91ad41043b280c306d87eeab0dfcc9151fca3c2c3ba95c0fe6ed5a4"
@@ -1267,6 +1275,14 @@
   "app.askOctarine.writeApprovalDecision.workspaceChanges": {
     "message": "Změny v pracovním prostoru: {count}",
     "sourceHash": "9b96c1fca69db87c4df1e5a1b7ab061de655dd1968af704f2c8d2d4842229eeb"
+  },
+  "app.assistant.regenerateChatTitle.failed": {
+    "message": "Název chatu se nepodařilo znovu vygenerovat",
+    "sourceHash": "7fe6d13071b6f39bdfdaa8ea028213d654b5fc2f4116fa02d535ee1675fe076f"
+  },
+  "app.assistant.regenerateChatTitle.needsAResponse": {
+    "message": "Před novým vygenerováním názvu tento chat potřebuje odpověď",
+    "sourceHash": "b266869ea0462c5362e8919ff1fc1bc1e40adee3604807f4cdb7a5b19f91f0c6"
   },
   "app.assistant.useChatDatabase.emptyChat": {
     "message": "Prázdný chat",
@@ -1972,6 +1988,14 @@
     "message": "Další měsíc",
     "sourceHash": "c94a7ecca2fc726a5db82a84429fe0bc606744432bf08002ca6ffa668f4685e9"
   },
+  "app.calendar.pinToSidebar": {
+    "message": "Přesunout do postranního panelu",
+    "sourceHash": "fe302c28e6f32ad65a4f01aab09ed87f9b14dbfb01f75c35982e79133fb53295"
+  },
+  "app.calendar.popoverButton.openCalendar": {
+    "message": "Otevřít kalendář",
+    "sourceHash": "976c90c894b112366457668627f999afaa4583cdd5c4e0b058ef80a492054d69"
+  },
   "app.calendar.previewNote": {
     "message": "Zobrazit náhled poznámky",
     "sourceHash": "86d94c1cc473b6df668bc86c6d6cc078b7d8eee9bf2a85adb98c917815d4efd8"
@@ -2676,6 +2700,14 @@
     "message": "Ztlumení neaktivního zobrazení: {value}",
     "sourceHash": "14688db9c2f0f76083a4c9d585e0aef6e51a6ff53dc594cf355adc5b16133771"
   },
+  "app.commands.useWorkspaceActions.moveCalendarToSidebarBottom": {
+    "message": "Přesunout kalendář na konec postranního panelu",
+    "sourceHash": "035514c46581a202c250da065d473c4edd62ab8bcfe6cab061d846ede665be32"
+  },
+  "app.commands.useWorkspaceActions.moveCalendarToSidebarTop": {
+    "message": "Přesunout kalendář na začátek postranního panelu",
+    "sourceHash": "9b2cad2cba89e139c1561c804a067e0e4a2200c7b955c8c3b66af0d8c96ba6d7"
+  },
   "app.commands.useWorkspaceActions.newNoteRoot": {
     "message": "Nová poznámka (kořen)",
     "sourceHash": "1c0253850a312f4b580bc2df8f9a14f639c6ebe9997c6edb532560cb1972bb49"
@@ -2691,6 +2723,10 @@
   "app.commands.useWorkspaceActions.notes": {
     "message": "Poznámky",
     "sourceHash": "55e74b09bdac3cf3f56a5e897c4d506d3ef41470190bae50532ed4763d231b1f"
+  },
+  "app.commands.useWorkspaceActions.openCalendar": {
+    "message": "Otevřít kalendář",
+    "sourceHash": "4a4f45855cb338a24a553b6275dcb90dedb387dcac3dffc56ab6cc2fbac783e5"
   },
   "app.commands.useWorkspaceActions.openGraphView": {
     "message": "Otevřít zobrazení grafu",
@@ -2723,6 +2759,14 @@
   "app.commands.useWorkspaceActions.refreshWorkspace": {
     "message": "Obnovit pracovní prostor",
     "sourceHash": "3f247570fc17d21258d8d06a522fa20bd401bc01edccaab380bba573302ebd84"
+  },
+  "app.commands.useWorkspaceActions.showCalendarInSidebar": {
+    "message": "Zobrazit kalendář v postranním panelu",
+    "sourceHash": "ea5bbbf715c6b40283fc1cf44c1102a35745dd10ee33eeaf7e38137c962ea457"
+  },
+  "app.commands.useWorkspaceActions.showCalendarInTitlebar": {
+    "message": "Zobrazit kalendář v horní liště",
+    "sourceHash": "9b4a15a3ba36f4a8434f29d43013020a2db768ee928228e7693ad476e3ef9d13"
   },
   "app.commands.useWorkspaceActions.switchWorkspaceHere": {
     "message": "Přepnout pracovní prostor sem",
@@ -6354,6 +6398,42 @@
     "message": "Upgradovat na Pro",
     "sourceHash": "d2c48450b7ac7252972f4d26ba0f961298f41f5fbb33fc5d5105ea7582f5b056"
   },
+  "app.notifications.calendarPopover.notNow": {
+    "message": "Teď ne",
+    "sourceHash": "23f88db2f6499ed001b3ded9d717660db1d66cf683d7ef045575b75503983c6d"
+  },
+  "app.notifications.calendarPopover.offDescription": {
+    "message": "V horní liště se objeví tlačítko data, které otevře kalendář jako vyskakovací okno. Do postranního panelu se nic nevrátí.",
+    "sourceHash": "3f50458805e2d2c8d46f7b6f1094f1ec1ec8dbd5f2e7ae914cb9c8885c45eaa9"
+  },
+  "app.notifications.calendarPopover.offTitle": {
+    "message": "Kalendář, jen když ho budete chtít",
+    "sourceHash": "f3299d2b619f0c74b0d95c6db5aeef02028829e6f4754b995c9c3fce17507920"
+  },
+  "app.notifications.calendarPopover.pickedDescription": {
+    "message": "Kliknutím na dnešní datum vedle tlačítek zpět a vpřed ho otevřete.",
+    "sourceHash": "8cfc945b544d35ee188cefd16ad721da4815c058c1c7727f481308f18f3946c2"
+  },
+  "app.notifications.calendarPopover.pickedTitle": {
+    "message": "Váš kalendář je v horní liště",
+    "sourceHash": "a51eed6405aaa821ce0b6e59e0ff3723e5d260a35b31daab9b116bc05649ce70"
+  },
+  "app.notifications.calendarPopover.showMe": {
+    "message": "Ukázat mi to",
+    "sourceHash": "be75d6500a4f1ae86e2bafd1f6c495bd95aaf28c9b44fcd5ceb7f28f133e79a2"
+  },
+  "app.notifications.calendarPopover.sidebarDescription": {
+    "message": "Ponechte ho v postranním panelu, nebo ho schovejte do horní lišty a otevřete jen tehdy, když ho potřebujete.",
+    "sourceHash": "645fe92e81282a9383bf2f4af9a010883100acc6e4dd6fabf1b980038d08bca6"
+  },
+  "app.notifications.calendarPopover.sidebarTitle": {
+    "message": "Váš kalendář může uvolnit místo",
+    "sourceHash": "36089521c63460b299db2f9113d1196484cda95569ad6be776a4565ad1a4d4e3"
+  },
+  "app.notifications.calendarPopover.undo": {
+    "message": "Vrátit zpět",
+    "sourceHash": "108048fe6056f2c1c32fa33af1103ff0f17ce9653ccb56aac206c5a6dd2631b4"
+  },
   "app.notifications.languages.appLanguage": {
     "message": "Jazyk aplikace",
     "sourceHash": "ba95dfdb5050859e2d60e60e83db648a216f9cfb80a3974850f576c83f2eecb9"
@@ -6787,9 +6867,25 @@
     "message": "Označení",
     "sourceHash": "9b56899bb54fd4d99123b4c3b7a18e67ea3b4cb0fbb24b669415a2e9c7bcf7f0"
   },
+  "app.popout.quickCapturePopoutPage.moveToProject": {
+    "message": "Přesunout do projektu…",
+    "sourceHash": "17f43ff075edec0d4a429dc213085eb6d5b527260549aa71e785ff360cfe088a"
+  },
+  "app.popout.quickCapturePopoutPage.noBucket": {
+    "message": "Bez sloupce",
+    "sourceHash": "b2506f92f2861f36698fb9d1ef67fb28b6f68d33390b4cb587f19892cb390c51"
+  },
   "app.popout.quickCapturePopoutPage.noDueDate": {
     "message": "Bez termínu",
     "sourceHash": "089ec45aaf9108f3c883f82d95088a09a26eac2e7376445db7720aaa0dc0d58f"
+  },
+  "app.popout.quickCapturePopoutPage.noProject": {
+    "message": "Bez projektu",
+    "sourceHash": "cff2ea0d973f19c8835408b6351bdd6a1f9f619249cb3e7f158b94c1e5855e59"
+  },
+  "app.popout.quickCapturePopoutPage.project": {
+    "message": "Projekt",
+    "sourceHash": "6957938fb6edeaa144d0cbd229e63d5aa8203c87ec09addb5554647f461a1c15"
   },
   "app.popout.quickCapturePopoutPage.quickCaptureNeedsAnActiveProOrTrial": {
     "message": "Rychlý záznam vyžaduje aktivní licenci Pro nebo zkušební verzi.",
@@ -6852,6 +6948,10 @@
     },
     "sourceHash": "ce237e3ddcab7b16bdc94e5c4016995cdf6215ba4806829e863ab0b87e497eb7"
   },
+  "app.popout.quickCapturePopoutPage.setBucket": {
+    "message": "Nastavit sloupec…",
+    "sourceHash": "52f9285fdbda410f0d7f8e3ade49e8eee23788f98fb4c537324ea4a3dab4a269"
+  },
   "app.popout.quickCapturePopoutPage.setPriority": {
     "message": "Nastavit prioritu…",
     "sourceHash": "27629d6bcfc3c99120a68a60ce248e31454fefb27c2d2d4f2f4f1eae8744f88d"
@@ -6883,6 +6983,10 @@
   "app.popout.quickCapturePopoutPage.targetTask": {
     "message": "Úkol",
     "sourceHash": "ab9149c3ea19f6b1b1092f90b1905415b0c23fd707b90b565b6a909b8aad3d51"
+  },
+  "app.popout.quickCapturePopoutPage.taskBucketChip": {
+    "message": "Sloupec úkolu",
+    "sourceHash": "befd3549c7122b4fc8e8d7caf9df247112813c3f74bc40a4d0c0dc8f2be53f10"
   },
   "app.popout.quickCapturePopoutPage.taskLabelsChip": {
     "message": "Označení úkolu",
@@ -9700,6 +9804,10 @@
   "app.tabs.useOpenInboxTab.inbox": {
     "message": "Příchozí",
     "sourceHash": "a1dd896c02c982cf89581ecf1fafebddcac16d516693032344211e8b86184676"
+  },
+  "app.tabs.useOpenTasksTab.archived": {
+    "message": "Archivováno",
+    "sourceHash": "651933fdcbac7d20bf41272e46c346df5302babdb1824a91c528121b239371e8"
   },
   "app.tabs.useOpenTasksTab.cycle": {
     "message": "Cyklus",
