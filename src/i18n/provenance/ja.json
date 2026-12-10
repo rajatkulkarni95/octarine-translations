@@ -166,5 +166,19 @@
       "output_tokens": 1810,
       "cache_read_input_tokens": 0
     }
+  },
+  {
+    "at": "2026-12-10T12:40:20.916Z",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "sourceCommit": "5dcda0f573e434a43472128d78a185fe2497d0de",
+    "glossarySha256": "a5b54588b1b0403e86b66b527747e0225f93d957fed6254fda7a6d1ada2a3c50",
+    "translated": 56,
+    "failed": 0,
+    "usage": {
+      "input_tokens": 5656,
+      "output_tokens": 5692,
+      "cache_read_input_tokens": 2258
+    }
   }
 ]

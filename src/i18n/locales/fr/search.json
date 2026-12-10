@@ -3059,6 +3059,14 @@
     "message": "IA, commandes slash, commandes, barre oblique, raccourcis, touches",
     "sourceHash": "0d8bd1e54c4a440b0e8ce5e32dff1945bd01e7643e60c5572735d4dc5509435d"
   },
+  "search.hooks.commands.useWorkspaceActions.calendarPlacement": {
+    "message": "emplacement, position, agenda, barre latérale, barre de titre, fenêtre flottante, ancrer, épingler, détacher",
+    "sourceHash": "aa0b779baa86295f69d1f09b60e23f87fbb645d65211c7f4fd65873068491de5"
+  },
+  "search.hooks.commands.useWorkspaceActions.calendarPosition": {
+    "message": "position, haut, bas, déplacer, placer, barre latérale, calendrier, emplacement",
+    "sourceHash": "b3c01b5c0e214c50c9549b860e0b8317eac7154a9163b4afb3c5ebc02a77a0cd"
+  },
   "search.hooks.commands.useWorkspaceActions.calendarVisibilitySidebar": {
     "message": "calendrier, affichage, visibilité, afficher, masquer, cacher, barre latérale, panneau latéral",
     "sourceHash": "c10a14739a2d113886fa40438f066da789e971b1a54352c73d6f601b35d6f391"
@@ -3114,6 +3122,10 @@
   "search.hooks.commands.useWorkspaceActions.noteTypesPropertiesSchemaMetadata": {
     "message": "type de note, types de notes, propriétés, schéma, métadonnées, champs, structure, modèle de données",
     "sourceHash": "cf18e1fce9b2aa1b74cac8afd564908739716e351aaa3a7f146260b24c75b546"
+  },
+  "search.hooks.commands.useWorkspaceActions.openCalendar": {
+    "message": "calendrier, agenda, fenêtre, date, note du jour, note de la semaine, ouvrir",
+    "sourceHash": "17d3254a4233c449b4686d934672429642d33dba5946e22d5460a31a0604ef81"
   },
   "search.hooks.commands.useWorkspaceActions.sharingPublishPublicAuthorTheme": {
     "message": "partage, partager, publier, publication, public, auteur, thème, apparence, couleurs, mode sombre, mode clair, web",
@@ -3194,5 +3206,9 @@
   "search.pages.workspace.uuid.settings.quickcapture.clipboarddestinationinboxdailylastEntrynote": {
     "message": "presse-papiers, destination, boîte de réception, note du jour, dernière entrée, dernière saisie, note, capture rapide, emplacement, copier, coller",
     "sourceHash": "7ba265e2d2ad43eacbf95e93f114faf43d74b952d76ee1926e9b98aff0a4462d"
+  },
+  "search.pages.workspace.uuid.settings.quickcapture.taskprojectdefaultinbox": {
+    "message": "tâche, projet, par défaut, boîte de réception, aucun projet, dernier utilisé, capture",
+    "sourceHash": "ea5e4be591befdfb1d7e7b84a95fc62157ce24fc9c57952fed80be3207000a0d"
   }
 }
