@@ -4040,6 +4040,14 @@
     "message": "not",
     "description": "Tasks TasksSearch: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskssearch.orHint": {
+    "message": "Match these filters or the ones after",
+    "description": "Tasks search suggestion hint for the OR operator, which starts another group of filters a task may match instead."
+  },
+  "tasks.taskssearch.orInstead": {
+    "message": "or",
+    "description": "Tasks search suggestions footer: shown after the OR keyword, which separates alternative groups of filters."
+  },
   "tasks.taskssearch.propertyHintCheckbox": {
     "message": "yes, no",
     "description": "Task search suggestions: the values a checkbox custom property filters on."

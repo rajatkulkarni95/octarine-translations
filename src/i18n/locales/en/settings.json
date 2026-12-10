@@ -2970,6 +2970,26 @@
     "message": "Save to",
     "description": "Settings quick-capture: visible label or message."
   },
+  "settings.quick-capture.taskProject": {
+    "message": "Start tasks in",
+    "description": "Settings quick-capture: label of the select choosing which project a new task capture starts in."
+  },
+  "settings.quick-capture.taskProjectDescription": {
+    "message": "Each time Quick Capture opens, a task starts here. Pick another project for one task with the project shortcut.",
+    "description": "Settings quick-capture: description of the setting choosing which project a new task capture starts in."
+  },
+  "settings.quick-capture.taskProjectLastUsed": {
+    "message": "Last used project",
+    "description": "Settings quick-capture: option that starts each task capture in the project used for the previous one."
+  },
+  "settings.quick-capture.taskProjectNone": {
+    "message": "No project",
+    "description": "Settings quick-capture: option that starts each task capture outside any project."
+  },
+  "settings.quick-capture.tasks": {
+    "message": "Tasks",
+    "description": "Settings quick-capture: section heading for options that apply when a capture becomes a task."
+  },
   "settings.quick-capture.whenAppendingToTodaySDailyNoteOrA": {
     "message": "When appending to today's daily note or a chosen note, add the capture time.",
     "description": "Settings quick-capture: visible label or message."

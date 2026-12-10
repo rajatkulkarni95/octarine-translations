@@ -6844,9 +6844,25 @@
     "message": "Labels",
     "description": "QuickCapturePopoutPage (pages/popout/QuickCapturePopoutPage.tsx): title text."
   },
+  "app.popout.quickCapturePopoutPage.moveToProject": {
+    "message": "Move to project…",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): placeholder of the searchable project picker opened with Ctrl/Alt+M; picking a project makes the capture a task in it."
+  },
+  "app.popout.quickCapturePopoutPage.noBucket": {
+    "message": "No bucket",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): bucket picker row that removes the new task's bucket."
+  },
   "app.popout.quickCapturePopoutPage.noDueDate": {
     "message": "No due date",
     "description": "QuickCapturePopoutPage (pages/popout/QuickCapturePopoutPage.tsx): label text."
+  },
+  "app.popout.quickCapturePopoutPage.noProject": {
+    "message": "No project",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): project picker row that makes the capture a task outside any project."
+  },
+  "app.popout.quickCapturePopoutPage.project": {
+    "message": "Project",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): destination button tooltip, before the shortcut that opens the project picker for a task."
   },
   "app.popout.quickCapturePopoutPage.quickCaptureNeedsAnActiveProOrTrial": {
     "message": "Quick Capture needs an active Pro or trial license.",
@@ -6894,6 +6910,10 @@
     },
     "description": "Quick Capture toast after saving several split lines at once. {note} is the note's title."
   },
+  "app.popout.quickCapturePopoutPage.setBucket": {
+    "message": "Set bucket…",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): placeholder of the searchable bucket picker for the new task."
+  },
   "app.popout.quickCapturePopoutPage.setPriority": {
     "message": "Set priority…",
     "description": "QuickCapturePopoutPage (pages/popout/QuickCapturePopoutPage.tsx): input placeholder."
@@ -6925,6 +6945,10 @@
   "app.popout.quickCapturePopoutPage.targetTask": {
     "message": "Task",
     "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): destination button: the capture becomes a task with no project."
+  },
+  "app.popout.quickCapturePopoutPage.taskBucketChip": {
+    "message": "Task bucket",
+    "description": "Quick Capture (pages/popout/QuickCapturePopoutPage.tsx): accessible name of the button that shows and changes the new task's bucket."
   },
   "app.popout.quickCapturePopoutPage.taskLabelsChip": {
     "message": "Task labels",
