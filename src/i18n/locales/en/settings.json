@@ -2453,6 +2453,34 @@
     "message": "Calendar",
     "description": "Settings preferences: visible label or message."
   },
+  "settings.preferences.calendarPlacement.label": {
+    "message": "Calendar placement",
+    "description": "Accessible name of the choice between showing the calendar in the sidebar, as a titlebar popover, or not at all."
+  },
+  "settings.preferences.calendarPlacement.off": {
+    "message": "Off",
+    "description": "Calendar placement option: no calendar."
+  },
+  "settings.preferences.calendarPlacement.offDescription": {
+    "message": "No calendar. Daily notes stay in ⌘K.",
+    "description": "Description of turning the calendar off."
+  },
+  "settings.preferences.calendarPlacement.popover": {
+    "message": "Popover",
+    "description": "Calendar placement option: opened from a date button in the titlebar."
+  },
+  "settings.preferences.calendarPlacement.popoverDescription": {
+    "message": "Opens from the date button in the titlebar.",
+    "description": "Description of the popover calendar placement."
+  },
+  "settings.preferences.calendarPlacement.sidebar": {
+    "message": "Sidebar",
+    "description": "Calendar placement option: always visible in the sidebar."
+  },
+  "settings.preferences.calendarPlacement.sidebarDescription": {
+    "message": "Always visible at the top or bottom of the sidebar.",
+    "description": "Description of the sidebar calendar placement."
+  },
   "settings.preferences.calendarPosition": {
     "message": "Calendar Position",
     "description": "Settings preferences: visible label or message."

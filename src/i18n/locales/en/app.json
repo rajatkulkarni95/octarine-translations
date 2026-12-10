@@ -1970,6 +1970,14 @@
     "message": "Next Month",
     "description": "calendar: application-owned label or notification."
   },
+  "app.calendar.pinToSidebar": {
+    "message": "Move to sidebar",
+    "description": "Calendar popover: button that docks the calendar in the sidebar instead of the titlebar popover."
+  },
+  "app.calendar.popoverButton.openCalendar": {
+    "message": "Open calendar",
+    "description": "Titlebar button showing today's day number that opens the calendar popover."
+  },
   "app.calendar.previewNote": {
     "message": "Preview Note",
     "description": "calendar: application-owned label or notification."
@@ -2674,6 +2682,14 @@
     "message": "{value} Inactive Pane Dimming",
     "description": "commands / useWorkspaceActions: application-owned label or notification."
   },
+  "app.commands.useWorkspaceActions.moveCalendarToSidebarBottom": {
+    "message": "Move Calendar to Bottom of Sidebar",
+    "description": "Command palette action that docks the sidebar calendar at the bottom of the sidebar."
+  },
+  "app.commands.useWorkspaceActions.moveCalendarToSidebarTop": {
+    "message": "Move Calendar to Top of Sidebar",
+    "description": "Command palette action that docks the sidebar calendar at the top of the sidebar."
+  },
   "app.commands.useWorkspaceActions.newNoteRoot": {
     "message": "New Note (Root)",
     "description": "commands / useWorkspaceActions: application-owned label or notification."
@@ -2689,6 +2705,10 @@
   "app.commands.useWorkspaceActions.notes": {
     "message": "Notes",
     "description": "commands / useWorkspaceActions: application-owned label or notification."
+  },
+  "app.commands.useWorkspaceActions.openCalendar": {
+    "message": "Open Calendar",
+    "description": "Command palette action that opens the titlebar calendar popover."
   },
   "app.commands.useWorkspaceActions.openGraphView": {
     "message": "Open Graph View",
@@ -2721,6 +2741,14 @@
   "app.commands.useWorkspaceActions.refreshWorkspace": {
     "message": "Refresh Workspace",
     "description": "commands / useWorkspaceActions: application-owned label or notification."
+  },
+  "app.commands.useWorkspaceActions.showCalendarInSidebar": {
+    "message": "Show Calendar in Sidebar",
+    "description": "Command palette action that moves the calendar from the titlebar popover into the sidebar."
+  },
+  "app.commands.useWorkspaceActions.showCalendarInTitlebar": {
+    "message": "Show Calendar in Titlebar",
+    "description": "Command palette action that moves the calendar into a popover opened from the titlebar date button."
   },
   "app.commands.useWorkspaceActions.switchWorkspaceHere": {
     "message": "Switch Workspace Here",
@@ -6332,6 +6360,42 @@
   "app.notes.relatedNotes.upgradeToPro": {
     "message": "Upgrade to Pro",
     "description": "notes / relatedNotes: application-owned label or notification."
+  },
+  "app.notifications.calendarPopover.notNow": {
+    "message": "Not now",
+    "description": "Button in the calendar popover toast: close it without changing the calendar placement."
+  },
+  "app.notifications.calendarPopover.offDescription": {
+    "message": "Put a date button in the titlebar that opens the calendar as a popover. Nothing comes back to your sidebar.",
+    "description": "Body of the calendar popover toast for people who turned the calendar off."
+  },
+  "app.notifications.calendarPopover.offTitle": {
+    "message": "A calendar, only when you want it",
+    "description": "Title of the calendar popover toast for people who turned the calendar off."
+  },
+  "app.notifications.calendarPopover.pickedDescription": {
+    "message": "Click today's date next to back and forward to open it.",
+    "description": "Body of the calendar popover toast after picking the popover placement."
+  },
+  "app.notifications.calendarPopover.pickedTitle": {
+    "message": "Your calendar is in the titlebar",
+    "description": "Title of the calendar popover toast after picking the popover placement."
+  },
+  "app.notifications.calendarPopover.showMe": {
+    "message": "Show me",
+    "description": "Button in the calendar popover toast: close it and open the calendar popover."
+  },
+  "app.notifications.calendarPopover.sidebarDescription": {
+    "message": "Keep it in the sidebar, or tuck it into the titlebar and open it only when you need it.",
+    "description": "Body of the calendar popover toast for people with the calendar in the sidebar."
+  },
+  "app.notifications.calendarPopover.sidebarTitle": {
+    "message": "Your calendar can step aside",
+    "description": "Title of the one-time toast shown to people with the calendar in the sidebar, announcing the titlebar popover."
+  },
+  "app.notifications.calendarPopover.undo": {
+    "message": "Undo",
+    "description": "Button in the calendar popover toast: restore the previous calendar placement."
   },
   "app.notifications.languages.appLanguage": {
     "message": "App language",

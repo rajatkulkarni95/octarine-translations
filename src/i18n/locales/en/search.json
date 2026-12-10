@@ -3819,6 +3819,16 @@
     "description": "Search synonyms or display labels for src/hooks/commands/useWorkspaceActions.tsx. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.hooks.commands.useWorkspaceActions.calendarPlacement": {
+    "message": "calendar placement sidebar titlebar popover dock pin",
+    "description": "Search synonyms or display labels for src/hooks/commands/useWorkspaceActions.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.hooks.commands.useWorkspaceActions.calendarPosition": {
+    "message": "calendar position sidebar top bottom move",
+    "description": "Search synonyms or display labels for src/hooks/commands/useWorkspaceActions.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
   "search.hooks.commands.useWorkspaceActions.calendarVisibilitySidebar": {
     "message": "calendar visibility sidebar",
     "description": "Search synonyms or display labels for src/hooks/commands/useWorkspaceActions.tsx. Retain useful English search terms alongside translated synonyms.",
@@ -3886,6 +3896,11 @@
   },
   "search.hooks.commands.useWorkspaceActions.noteTypesPropertiesSchemaMetadata": {
     "message": "note types properties schema metadata",
+    "description": "Search synonyms or display labels for src/hooks/commands/useWorkspaceActions.tsx. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.hooks.commands.useWorkspaceActions.openCalendar": {
+    "message": "calendar popover daily weekly note date",
     "description": "Search synonyms or display labels for src/hooks/commands/useWorkspaceActions.tsx. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
