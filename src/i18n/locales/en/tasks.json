@@ -2600,9 +2600,17 @@
     "message": "Comment",
     "description": "Tasks TaskDetails: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskdetails.copiedAsMarkdown": {
+    "message": "Task {id} content copied to clipboard",
+    "description": "Tasks TaskDetails: notification after copying a task as Markdown. {id} is the task's display id, e.g. TAM-24."
+  },
   "tasks.taskdetails.copiedWikilink": {
     "message": "Copied wikilink",
     "description": "TaskDetails (components/Tasks/TaskDetails.tsx): notification."
+  },
+  "tasks.taskdetails.copyAsMarkdown": {
+    "message": "Copy as Markdown",
+    "description": "Tasks TaskDetails: task actions menu item that copies the whole task (title, description, properties) as Markdown."
   },
   "tasks.taskdetails.copyId": {
     "message": "Copy ID",
@@ -2752,9 +2760,25 @@
     "message": "The comment is removed from this task's activity. This can't be undone.",
     "description": "Tasks TaskDetails: description. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskexport.created": {
+    "message": "Created",
+    "description": "Tasks copy as Markdown: metadata label for when the task was created (ISO timestamp)."
+  },
   "tasks.taskexport.id": {
     "message": "ID",
     "description": "Tasks export: property label for the task display id (e.g. TAM-24) in an exported PDF/HTML/DOCX/text file."
+  },
+  "tasks.taskexport.metadata": {
+    "message": "Metadata",
+    "description": "Tasks copy as Markdown: heading above the task's link and properties."
+  },
+  "tasks.taskexport.updated": {
+    "message": "Updated",
+    "description": "Tasks copy as Markdown: metadata label for when the task was last changed (ISO timestamp)."
+  },
+  "tasks.taskexport.url": {
+    "message": "URL",
+    "description": "Tasks copy as Markdown: metadata label for the task's octarine:// link."
   },
   "tasks.taskfieldchips.appliedcountLabels": {
     "message": {

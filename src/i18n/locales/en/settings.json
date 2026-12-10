@@ -3792,6 +3792,10 @@
     "message": "Reset colour",
     "description": "Settings tasks.taskStatusesSettings: visible label or message."
   },
+  "settings.tasks.taskStatusesSettings.resetIcon": {
+    "message": "Use category icon",
+    "description": "Settings Tasks statuses: action in a custom status's editor that drops its chosen icon and draws its category's glyph again."
+  },
   "settings.tasks.taskStatusesSettings.save": {
     "message": "Save",
     "description": "Settings tasks.taskStatusesSettings: visible label or message."
