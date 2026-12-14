@@ -10,6 +10,12 @@ name: Draft translations
 on:
   workflow_dispatch:
     inputs:
+      app:
+        description: "Which app's text to draft"
+        required: true
+        default: desktop
+        type: choice
+        options: [desktop, mobile]
       locale:
         description: "Locale to translate, or all"
         required: true
@@ -55,6 +61,7 @@ jobs:
       - name: Translate
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          INPUT_APP: ${{ inputs.app }}
           INPUT_LOCALE: ${{ inputs.locale }}
           INPUT_ONLY: ${{ inputs.only }}
           INPUT_LIMIT: ${{ inputs.limit }}
@@ -67,25 +74,32 @@ jobs:
           # Failed entries stay untranslated and are listed in the log; the
           # rest is still worth a pull request.
           status=0
-          node scripts/i18n-translate.mjs "${args[@]}" || status=1
+          # Mobile's drafts reuse desktop translations of identical English.
+          script=scripts/i18n-translate.mjs
+          [ "$INPUT_APP" = mobile ] && script=mobile/scripts/i18n-translate.mjs
+          node "$script" "${args[@]}" || status=1
           echo "TRANSLATE_STATUS=$status" >> "$GITHUB_ENV"
 
       - name: Validate
-        run: node scripts/i18n.mjs check
+        run: |
+          node scripts/i18n.mjs check
+          if [ -d mobile ]; then node mobile/scripts/i18n.mjs check; fi
 
       - name: Open or update the drafts pull request
         uses: peter-evans/create-pull-request@v7
         with:
-          branch: drafts/update-translations
+          branch: ${{ inputs.app == 'mobile' && 'drafts/update-mobile-translations' || 'drafts/update-translations' }}
           commit-message: Draft translations
-          title: Update translations
+          title: ${{ inputs.app == 'mobile' && 'Update mobile translations' || 'Update translations' }}
           body: |
             Drafted by Claude (`scripts/i18n-translate.mjs`) for new or changed English.
             Language reviewers: read the diff for your language and suggest or push fixes.
             Anything you edit is kept; later drafts never overwrite it.
-            Run details (model, glossary, token use) are in `src/i18n/provenance/`.
+            Run details (model, glossary, token use) are in `src/i18n/provenance/` (`mobile/src/i18n/provenance/` for the mobile app).
             ${{ env.TRANSLATE_STATUS == '1' && 'Some entries failed validation and were left untranslated; see the workflow log.' || '' }}
           add-paths: |
             src/i18n/locales/**
             src/i18n/provenance/**
+            mobile/src/i18n/locales/**
+            mobile/src/i18n/provenance/**
           delete-branch: true

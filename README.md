@@ -30,3 +30,4 @@ Claude drafts each language from the English source, and the people who use Octa
 - `src/i18n/glossary/<code>.json`: each language's style rules, fixed terms, names that stay in English, and its reviewers.
 - `src/i18n/provenance/`: a log of each Claude drafting run. It doesn't ship in the app.
 - `scripts/`: validation and drafting, synced from the app.
+- `mobile/`: the same layout for Octarine on iPhone and iPad: `mobile/src/i18n/locales/en/` (synced from the mobile app), `mobile/src/i18n/locales/<code>/`, `mobile/src/i18n/provenance/` and `mobile/scripts/`. Mobile shares the glossaries above. When mobile has exactly the same English as desktop, its drafts reuse desktop's translation, so fix wording in both places if it's wrong in both.
