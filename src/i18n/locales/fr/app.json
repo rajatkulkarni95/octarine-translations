@@ -1211,6 +1211,10 @@
     "message": "Arrêter la génération{value}",
     "sourceHash": "8078d0782302c5e0d0630ba80e1b2e5206671be8063bb5ef20b3eae3941a8f67"
   },
+  "app.askOctarine.promptBox.stopGeneratingLabel": {
+    "message": "Arrêter la génération",
+    "sourceHash": "8704e45efd8014e68d98cb6ea0c52629a46ca1d553cf5e20d42d7a4da35246ed"
+  },
   "app.askOctarine.promptBox.thisModelDoesNotSupportImages": {
     "message": "Ce modèle ne prend pas en charge les images",
     "sourceHash": "0ddba5143e902efd2471bb2207ba1b9fd8e9f6fed4f5fb9e889a6090f4310282"
@@ -1218,6 +1222,18 @@
   "app.askOctarine.promptBox.thisModelDoesNotSupportImagesChooseA": {
     "message": "Ce modèle ne prend pas en charge les images. Choisissez un modèle compatible avec la vision ou supprimez les images.",
     "sourceHash": "68f7c367ad51c6e31eb958dc30a4dac0f120b04d6b9c232b286702cad7301351"
+  },
+  "app.askOctarine.promptBox.tokensUsed": {
+    "message": {
+      "one": "{value} jeton",
+      "many": "{value} de jetons",
+      "other": "{value} jetons"
+    },
+    "sourceHash": "4a1823f4365e876ddff688dcdcfa019c481ba9bfe67ceac47faad8ed601ea5dd"
+  },
+  "app.askOctarine.promptBox.tokensUsedBreakdown": {
+    "message": "{input} jetons en entrée et {output} en sortie dans cette conversation",
+    "sourceHash": "a74b3fa0e772f99113f41b3849dbaea55bbb395415ccf90c44976c946352dd9c"
   },
   "app.askOctarine.skillSelector.createSkill": {
     "message": "Créer une compétence…",
@@ -1523,6 +1539,10 @@
     "message": "Ajoutez du contenu à la note avant de générer un résumé",
     "sourceHash": "cd9021d8a181ab22b06d156790cd830b9e92f7fd53a562035fa12433fc383590"
   },
+  "app.breadcrumb.sharePopover.anyoneWithThisLinkCanOpenTheNote": {
+    "message": "Toute personne disposant de cette version du lien peut ouvrir la note sans saisir le mot de passe.",
+    "sourceHash": "805098c66d11745127666c0fb40b9f792e5b38cc9a7478a67a83b148587c2a19"
+  },
   "app.breadcrumb.sharePopover.brieflyDescribeWhatThisNoteIsAbout": {
     "message": "Décrivez brièvement le sujet de cette note",
     "sourceHash": "ac9f433b1d2aaac3b00a80f0ed72ea309dd6ba1425a8c349d3f327ce41cffe4a"
@@ -1538,6 +1558,10 @@
   "app.breadcrumb.sharePopover.copyLink": {
     "message": "Copier le lien",
     "sourceHash": "a042827e16f27cb6b7d4fa69d49e896483a1cec95d5e8dfe39e228cfff6e5e04"
+  },
+  "app.breadcrumb.sharePopover.copyLinkWithPasswordIncluded": {
+    "message": "Copier le lien avec le mot de passe",
+    "sourceHash": "5012e4870f451084d41e198f889f341e3d82ed8c95ce53a20e6cf0025e0ce2d3"
   },
   "app.breadcrumb.sharePopover.copyPassword": {
     "message": "Copier le mot de passe",
@@ -1558,6 +1582,10 @@
   "app.breadcrumb.sharePopover.doesNotExpire": {
     "message": "N’expire pas",
     "sourceHash": "823f92874ad1a2e2c89f890e431962ba0f7adadd10268f85969e1ffcb15e1964"
+  },
+  "app.breadcrumb.sharePopover.done": {
+    "message": "Terminé",
+    "sourceHash": "abfc6f9e74baced2e9057907fcd21568528ac13b0c1d6dca4067ba977356cfaa"
   },
   "app.breadcrumb.sharePopover.expired": {
     "message": "Expiré",
@@ -1590,6 +1618,14 @@
   "app.breadcrumb.sharePopover.generating": {
     "message": "Génération...",
     "sourceHash": "a4ad7e5807663ba1816f2ae8d48acb3912f8b379aa9e61ea0b502c1c54e29344"
+  },
+  "app.breadcrumb.sharePopover.linkCopiedRecipientsWillNeedThe": {
+    "message": "Lien copié. Les destinataires devront saisir le mot de passe pour l'ouvrir.",
+    "sourceHash": "afbf88a90e838b0c4187f915a1451f19fe2d10c5c3962c878c3dd0a6ee8aa29c"
+  },
+  "app.breadcrumb.sharePopover.linkWithPasswordIncludedCopied": {
+    "message": "Lien avec le mot de passe copié",
+    "sourceHash": "832487f72b1aaae551553db9a397db737e455c2250db11c49213d56da5796153"
   },
   "app.breadcrumb.sharePopover.loadingShareDetails": {
     "message": "Chargement des détails du partage",
@@ -1630,6 +1666,14 @@
   "app.breadcrumb.sharePopover.protectedLinkCreated": {
     "message": "Lien protégé créé",
     "sourceHash": "5bd5fd784eb0d4b75c175591ecfa94770ac15dbdba618ed84b97e56e7f69c523"
+  },
+  "app.breadcrumb.sharePopover.recipientsNeedThePasswordToOpenThis": {
+    "message": "Les destinataires ont besoin du mot de passe pour ouvrir ce lien. Envoyez-le séparément.",
+    "sourceHash": "ff6caa2f8ae1a48078bcd751c41ab2913d265d4c72bfe41d76ffd81df2945b47"
+  },
+  "app.breadcrumb.sharePopover.recipientsWillBeAskedForThisPassword": {
+    "message": "Toute personne qui ouvre le lien devra saisir ce mot de passe. Envoyez-le séparément, par exemple dans un autre message ou une autre application.",
+    "sourceHash": "43a4f979dd8861de933e6de19b871324daba1156f520f06dd63deac74b0b72c4"
   },
   "app.breadcrumb.sharePopover.saveChanges": {
     "message": "Enregistrer les modifications",
@@ -8183,6 +8227,10 @@
     "message": "Échec de la copie du lien de la note partagée",
     "sourceHash": "3ec180cf22c2994e7b608781ffc785fed2905750c7934b732441a2d3eb2546f7"
   },
+  "app.sharing.useNoteSharing.failedToCopySharedNotePassword": {
+    "message": "Échec de la copie du mot de passe de la note partagée",
+    "sourceHash": "8c92a282014cffe0e5fea6fc8ef0b6851d027b91ba0129227bb8cc0f0d1fbac1"
+  },
   "app.sharing.useNoteSharing.failedToOpenSharedNote": {
     "message": "Échec de l'ouverture de la note partagée",
     "sourceHash": "d9f1ec5939c9b2ea9f3f10f87d836d5dcd8d401ffd715456ce349ed3d4864bd5"
@@ -8223,9 +8271,17 @@
     "message": "Ouvrir le lien",
     "sourceHash": "ad1eb46847eca640b33c18f14c5c2f5a4c1b66f6c800275d23605643adb00954"
   },
+  "app.sharing.useNoteSharing.passwordCopiedSendItSeparatelyFromThe": {
+    "message": "Mot de passe copié. Envoyez-le séparément du lien.",
+    "sourceHash": "463a4a7b49b9672392233f251df706f37b898fde4fa872d518ac7ea36ffbdbd4"
+  },
   "app.sharing.useNoteSharing.protectedShareLinkDidNotIncludeAPassword": {
     "message": "Le lien de partage protégé ne comporte pas de mot de passe",
     "sourceHash": "cbfebc9ef204a98a35f678e88f56cbbcd3b0c23c8414941162b052071bc380c9"
+  },
+  "app.sharing.useNoteSharing.recipientsWillNeedThePasswordToOpenIt": {
+    "message": "Les destinataires devront saisir le mot de passe pour l'ouvrir",
+    "sourceHash": "1c5d58d0e186a8658c2893c42e11d6e29de29236f93174784f20b71cb7f97794"
   },
   "app.sharing.useNoteSharing.sharedNoteUpdated": {
     "message": "Note partagée mise à jour",
@@ -8850,6 +8906,10 @@
   "app.sidebar.askAssistant.promptBox.modelSelector.aIProviders": {
     "message": "Fournisseurs d'IA",
     "sourceHash": "9d9f3596e1b485dd3ec89a16d5371c4ea82ba638055f16c88efd5878a2394191"
+  },
+  "app.sidebar.askAssistant.promptBox.modelSelector.modelWithReasoning": {
+    "message": "{model}, raisonnement : {reasoning}",
+    "sourceHash": "182f32b7de4a4b9bcccc1c89ee75243144a7b79a10aa590674045a38cd75d56d"
   },
   "app.sidebar.askAssistant.promptBox.modelSelector.noMatchingModelsFound": {
     "message": "Aucun modèle correspondant",

@@ -1209,6 +1209,10 @@
     "message": "停止生成{value}",
     "sourceHash": "8078d0782302c5e0d0630ba80e1b2e5206671be8063bb5ef20b3eae3941a8f67"
   },
+  "app.askOctarine.promptBox.stopGeneratingLabel": {
+    "message": "停止生成",
+    "sourceHash": "8704e45efd8014e68d98cb6ea0c52629a46ca1d553cf5e20d42d7a4da35246ed"
+  },
   "app.askOctarine.promptBox.thisModelDoesNotSupportImages": {
     "message": "此模型不支援圖片",
     "sourceHash": "0ddba5143e902efd2471bb2207ba1b9fd8e9f6fed4f5fb9e889a6090f4310282"
@@ -1216,6 +1220,16 @@
   "app.askOctarine.promptBox.thisModelDoesNotSupportImagesChooseA": {
     "message": "此模型不支援圖片。請選擇支援視覺的模型，或移除圖片。",
     "sourceHash": "68f7c367ad51c6e31eb958dc30a4dac0f120b04d6b9c232b286702cad7301351"
+  },
+  "app.askOctarine.promptBox.tokensUsed": {
+    "message": {
+      "other": "{value} 個 token"
+    },
+    "sourceHash": "4a1823f4365e876ddff688dcdcfa019c481ba9bfe67ceac47faad8ed601ea5dd"
+  },
+  "app.askOctarine.promptBox.tokensUsedBreakdown": {
+    "message": "本對話中有 {input} 個輸入 token 與 {output} 個輸出 token",
+    "sourceHash": "a74b3fa0e772f99113f41b3849dbaea55bbb395415ccf90c44976c946352dd9c"
   },
   "app.askOctarine.skillSelector.createSkill": {
     "message": "建立技能…",
@@ -1521,6 +1535,10 @@
     "message": "請先新增一些筆記內容，再產生摘要",
     "sourceHash": "cd9021d8a181ab22b06d156790cd830b9e92f7fd53a562035fa12433fc383590"
   },
+  "app.breadcrumb.sharePopover.anyoneWithThisLinkCanOpenTheNote": {
+    "message": "任何取得此版本連結的人，都可以不輸入密碼開啟筆記。",
+    "sourceHash": "805098c66d11745127666c0fb40b9f792e5b38cc9a7478a67a83b148587c2a19"
+  },
   "app.breadcrumb.sharePopover.brieflyDescribeWhatThisNoteIsAbout": {
     "message": "請簡短描述這則筆記的內容",
     "sourceHash": "ac9f433b1d2aaac3b00a80f0ed72ea309dd6ba1425a8c349d3f327ce41cffe4a"
@@ -1536,6 +1554,10 @@
   "app.breadcrumb.sharePopover.copyLink": {
     "message": "複製連結",
     "sourceHash": "a042827e16f27cb6b7d4fa69d49e896483a1cec95d5e8dfe39e228cfff6e5e04"
+  },
+  "app.breadcrumb.sharePopover.copyLinkWithPasswordIncluded": {
+    "message": "連同密碼一併複製連結",
+    "sourceHash": "5012e4870f451084d41e198f889f341e3d82ed8c95ce53a20e6cf0025e0ce2d3"
   },
   "app.breadcrumb.sharePopover.copyPassword": {
     "message": "複製密碼",
@@ -1556,6 +1578,10 @@
   "app.breadcrumb.sharePopover.doesNotExpire": {
     "message": "不會過期",
     "sourceHash": "823f92874ad1a2e2c89f890e431962ba0f7adadd10268f85969e1ffcb15e1964"
+  },
+  "app.breadcrumb.sharePopover.done": {
+    "message": "完成",
+    "sourceHash": "abfc6f9e74baced2e9057907fcd21568528ac13b0c1d6dca4067ba977356cfaa"
   },
   "app.breadcrumb.sharePopover.expired": {
     "message": "已過期",
@@ -1588,6 +1614,14 @@
   "app.breadcrumb.sharePopover.generating": {
     "message": "產生中...",
     "sourceHash": "a4ad7e5807663ba1816f2ae8d48acb3912f8b379aa9e61ea0b502c1c54e29344"
+  },
+  "app.breadcrumb.sharePopover.linkCopiedRecipientsWillNeedThe": {
+    "message": "已複製連結。收件者需要密碼才能開啟。",
+    "sourceHash": "afbf88a90e838b0c4187f915a1451f19fe2d10c5c3962c878c3dd0a6ee8aa29c"
+  },
+  "app.breadcrumb.sharePopover.linkWithPasswordIncludedCopied": {
+    "message": "已複製含密碼的連結",
+    "sourceHash": "832487f72b1aaae551553db9a397db737e455c2250db11c49213d56da5796153"
   },
   "app.breadcrumb.sharePopover.loadingShareDetails": {
     "message": "正在載入分享詳細資料",
@@ -1628,6 +1662,14 @@
   "app.breadcrumb.sharePopover.protectedLinkCreated": {
     "message": "已建立受保護的連結",
     "sourceHash": "5bd5fd784eb0d4b75c175591ecfa94770ac15dbdba618ed84b97e56e7f69c523"
+  },
+  "app.breadcrumb.sharePopover.recipientsNeedThePasswordToOpenThis": {
+    "message": "收件者需要密碼才能開啟此連結。請另外傳送。",
+    "sourceHash": "ff6caa2f8ae1a48078bcd751c41ab2913d265d4c72bfe41d76ffd81df2945b47"
+  },
+  "app.breadcrumb.sharePopover.recipientsWillBeAskedForThisPassword": {
+    "message": "開啟連結的人都會被要求輸入此密碼。請透過其他訊息或應用程式另外傳送密碼。",
+    "sourceHash": "43a4f979dd8861de933e6de19b871324daba1156f520f06dd63deac74b0b72c4"
   },
   "app.breadcrumb.sharePopover.saveChanges": {
     "message": "儲存變更",
@@ -8149,6 +8191,10 @@
     "message": "無法複製分享筆記的連結",
     "sourceHash": "3ec180cf22c2994e7b608781ffc785fed2905750c7934b732441a2d3eb2546f7"
   },
+  "app.sharing.useNoteSharing.failedToCopySharedNotePassword": {
+    "message": "無法複製分享筆記的密碼",
+    "sourceHash": "8c92a282014cffe0e5fea6fc8ef0b6851d027b91ba0129227bb8cc0f0d1fbac1"
+  },
   "app.sharing.useNoteSharing.failedToOpenSharedNote": {
     "message": "無法開啟分享的筆記",
     "sourceHash": "d9f1ec5939c9b2ea9f3f10f87d836d5dcd8d401ffd715456ce349ed3d4864bd5"
@@ -8189,9 +8235,17 @@
     "message": "開啟連結",
     "sourceHash": "ad1eb46847eca640b33c18f14c5c2f5a4c1b66f6c800275d23605643adb00954"
   },
+  "app.sharing.useNoteSharing.passwordCopiedSendItSeparatelyFromThe": {
+    "message": "已複製密碼。請與連結分開傳送。",
+    "sourceHash": "463a4a7b49b9672392233f251df706f37b898fde4fa872d518ac7ea36ffbdbd4"
+  },
   "app.sharing.useNoteSharing.protectedShareLinkDidNotIncludeAPassword": {
     "message": "受保護的分享連結未包含密碼",
     "sourceHash": "cbfebc9ef204a98a35f678e88f56cbbcd3b0c23c8414941162b052071bc380c9"
+  },
+  "app.sharing.useNoteSharing.recipientsWillNeedThePasswordToOpenIt": {
+    "message": "收件者需要密碼才能開啟",
+    "sourceHash": "1c5d58d0e186a8658c2893c42e11d6e29de29236f93174784f20b71cb7f97794"
   },
   "app.sharing.useNoteSharing.sharedNoteUpdated": {
     "message": "分享的筆記已更新",
@@ -8816,6 +8870,10 @@
   "app.sidebar.askAssistant.promptBox.modelSelector.aIProviders": {
     "message": "AI 供應商",
     "sourceHash": "9d9f3596e1b485dd3ec89a16d5371c4ea82ba638055f16c88efd5878a2394191"
+  },
+  "app.sidebar.askAssistant.promptBox.modelSelector.modelWithReasoning": {
+    "message": "{model}，推理：{reasoning}",
+    "sourceHash": "182f32b7de4a4b9bcccc1c89ee75243144a7b79a10aa590674045a38cd75d56d"
   },
   "app.sidebar.askAssistant.promptBox.modelSelector.noMatchingModelsFound": {
     "message": "找不到符合的模型",
