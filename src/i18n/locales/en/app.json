@@ -1210,6 +1210,10 @@
     "message": "Stop Generating{value}",
     "description": "askOctarine / promptBox: application-owned label or notification."
   },
+  "app.askOctarine.promptBox.stopGeneratingLabel": {
+    "message": "Stop generating",
+    "description": "askOctarine / promptBox: accessible name of the button that stops the response being generated."
+  },
   "app.askOctarine.promptBox.thisModelDoesNotSupportImages": {
     "message": "This model does not support images",
     "description": "askOctarine / promptBox: application-owned label or notification."
@@ -1217,6 +1221,17 @@
   "app.askOctarine.promptBox.thisModelDoesNotSupportImagesChooseA": {
     "message": "This model does not support images. Choose a vision-capable model or remove the images.",
     "description": "askOctarine / promptBox: application-owned explanatory message."
+  },
+  "app.askOctarine.promptBox.tokensUsed": {
+    "message": {
+      "one": "{value} token",
+      "other": "{value} tokens"
+    },
+    "description": "askOctarine / promptBox: total tokens the open chat has used, shown below the composer. {value} is the count already formatted compactly (e.g. 2.3M); {count} selects the plural form."
+  },
+  "app.askOctarine.promptBox.tokensUsedBreakdown": {
+    "message": "{input} input and {output} output tokens in this chat",
+    "description": "askOctarine / promptBox: tooltip on the token count below the composer. {input} and {output} are formatted numbers."
   },
   "app.askOctarine.skillSelector.createSkill": {
     "message": "Create skill…",
@@ -1522,6 +1537,10 @@
     "message": "Add some note content before generating a summary",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
+  "app.breadcrumb.sharePopover.anyoneWithThisLinkCanOpenTheNote": {
+    "message": "Anyone with this version of the link can open the note without entering the password.",
+    "description": "breadcrumb / sharePopover: application-owned label or notification."
+  },
   "app.breadcrumb.sharePopover.brieflyDescribeWhatThisNoteIsAbout": {
     "message": "Briefly describe what this note is about",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
@@ -1538,12 +1557,12 @@
     "message": "Copy link",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
-  "app.breadcrumb.sharePopover.copyPassword": {
-    "message": "Copy password",
+  "app.breadcrumb.sharePopover.copyLinkWithPasswordIncluded": {
+    "message": "Copy link with password included",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
-  "app.breadcrumb.sharePopover.copyProtectedLink": {
-    "message": "Copy protected link",
+  "app.breadcrumb.sharePopover.copyPassword": {
+    "message": "Copy password",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
   "app.breadcrumb.sharePopover.couldnTLoadShareDetails": {
@@ -1562,8 +1581,8 @@
     "message": "Does not expire",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
-  "app.breadcrumb.sharePopover.doneDismissPassword": {
-    "message": "Done — dismiss password",
+  "app.breadcrumb.sharePopover.done": {
+    "message": "Done",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
   "app.breadcrumb.sharePopover.expired": {
@@ -1596,6 +1615,14 @@
   },
   "app.breadcrumb.sharePopover.generating": {
     "message": "Generating...",
+    "description": "breadcrumb / sharePopover: application-owned label or notification."
+  },
+  "app.breadcrumb.sharePopover.linkCopiedRecipientsWillNeedThe": {
+    "message": "Link copied. Recipients will need the password to open it.",
+    "description": "breadcrumb / sharePopover: application-owned label or notification."
+  },
+  "app.breadcrumb.sharePopover.linkWithPasswordIncludedCopied": {
+    "message": "Link with password included copied",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
   "app.breadcrumb.sharePopover.loadingShareDetails": {
@@ -1634,12 +1661,16 @@
     "message": "Protect with a password",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
-  "app.breadcrumb.sharePopover.protectedLinkCopied": {
-    "message": "Protected link copied",
-    "description": "breadcrumb / sharePopover: application-owned label or notification."
-  },
   "app.breadcrumb.sharePopover.protectedLinkCreated": {
     "message": "Protected link created",
+    "description": "breadcrumb / sharePopover: application-owned label or notification."
+  },
+  "app.breadcrumb.sharePopover.recipientsNeedThePasswordToOpenThis": {
+    "message": "Recipients need the password to open this link. Send it separately.",
+    "description": "breadcrumb / sharePopover: application-owned label or notification."
+  },
+  "app.breadcrumb.sharePopover.recipientsWillBeAskedForThisPassword": {
+    "message": "Anyone who opens the link will be asked for this password. Send the password separately, such as in a different message or app.",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
   },
   "app.breadcrumb.sharePopover.saveChanges": {
@@ -1677,10 +1708,6 @@
   "app.breadcrumb.sharePopover.summary": {
     "message": "Summary {span}",
     "description": "breadcrumb / sharePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.sharePopover.this22CharacterPasswordWasGeneratedSecurelyYou": {
-    "message": "This 22-character password was generated securely. You can copy the protected link again while this note remains shared.",
-    "description": "breadcrumb / sharePopover: application-owned explanatory message."
   },
   "app.breadcrumb.sharePopover.tryAgain": {
     "message": "Try again",
@@ -8180,6 +8207,10 @@
     "message": "Failed to copy shared note link",
     "description": "sharing / useNoteSharing: application-owned label or notification."
   },
+  "app.sharing.useNoteSharing.failedToCopySharedNotePassword": {
+    "message": "Failed to copy the shared note password",
+    "description": "sharing / useNoteSharing: application-owned label or notification."
+  },
   "app.sharing.useNoteSharing.failedToOpenSharedNote": {
     "message": "Failed to open shared note",
     "description": "sharing / useNoteSharing: application-owned label or notification."
@@ -8220,8 +8251,16 @@
     "message": "Open link",
     "description": "sharing / useNoteSharing: application-owned label or notification."
   },
+  "app.sharing.useNoteSharing.passwordCopiedSendItSeparatelyFromThe": {
+    "message": "Password copied. Send it separately from the link.",
+    "description": "sharing / useNoteSharing: application-owned label or notification."
+  },
   "app.sharing.useNoteSharing.protectedShareLinkDidNotIncludeAPassword": {
     "message": "Protected share link did not include a password",
+    "description": "sharing / useNoteSharing: application-owned label or notification."
+  },
+  "app.sharing.useNoteSharing.recipientsWillNeedThePasswordToOpenIt": {
+    "message": "Recipients will need the password to open it",
     "description": "sharing / useNoteSharing: application-owned label or notification."
   },
   "app.sharing.useNoteSharing.sharedNoteUpdated": {
@@ -8847,6 +8886,10 @@
   "app.sidebar.askAssistant.promptBox.modelSelector.aIProviders": {
     "message": "AI providers",
     "description": "sidebar / askAssistant / promptBox / modelSelector: application-owned label or notification."
+  },
+  "app.sidebar.askAssistant.promptBox.modelSelector.modelWithReasoning": {
+    "message": "{model}, reasoning: {reasoning}",
+    "description": "sidebar / askAssistant / promptBox / modelSelector: accessible name of the model picker button showing the model name and its reasoning effort level."
   },
   "app.sidebar.askAssistant.promptBox.modelSelector.noMatchingModelsFound": {
     "message": "No matching models found",

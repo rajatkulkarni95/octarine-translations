@@ -1544,10 +1544,6 @@
     "message": "Kopiuj hasło",
     "sourceHash": "1d22ddeeedb68545fe21f2ab1897270bbe30dde3a04371faf960b014671d731d"
   },
-  "app.breadcrumb.sharePopover.copyProtectedLink": {
-    "message": "Kopiuj chroniony link",
-    "sourceHash": "86c5bc1c4fb11f064bce213c9cf53c3ffcc6e2b27af6447c47f53f54d3ea3d82"
-  },
   "app.breadcrumb.sharePopover.couldnTLoadShareDetails": {
     "message": "Nie udało się wczytać szczegółów udostępniania",
     "sourceHash": "02f9ccfa34e83c9ca84eebba88aa8bc5958af7329b07b246fe2f498a948abe2d"
@@ -1563,10 +1559,6 @@
   "app.breadcrumb.sharePopover.doesNotExpire": {
     "message": "Nie wygasa",
     "sourceHash": "823f92874ad1a2e2c89f890e431962ba0f7adadd10268f85969e1ffcb15e1964"
-  },
-  "app.breadcrumb.sharePopover.doneDismissPassword": {
-    "message": "Gotowe — ukryj hasło",
-    "sourceHash": "16ab8cac052e82d3992e8df96bf53f95c32f0ea56aca635b42f9d2c3ca3a8cff"
   },
   "app.breadcrumb.sharePopover.expired": {
     "message": "Wygasło",
@@ -1636,10 +1628,6 @@
     "message": "Chroń hasłem",
     "sourceHash": "edd0a4d6be4cb4958d77dc34a796b8fef011277ed512d936ed717c8b70b066a3"
   },
-  "app.breadcrumb.sharePopover.protectedLinkCopied": {
-    "message": "Skopiowano chroniony link",
-    "sourceHash": "de7c5d82e4251bef9288819c3c3e9c1bd05b161c701cbb966e39027d32419e24"
-  },
   "app.breadcrumb.sharePopover.protectedLinkCreated": {
     "message": "Utworzono chroniony link",
     "sourceHash": "5bd5fd784eb0d4b75c175591ecfa94770ac15dbdba618ed84b97e56e7f69c523"
@@ -1679,10 +1667,6 @@
   "app.breadcrumb.sharePopover.summary": {
     "message": "Podsumowanie {span}",
     "sourceHash": "1caa1b54e17fed245673cd57a5760e68a09b1a3c4607dd32940c571f15d83603"
-  },
-  "app.breadcrumb.sharePopover.this22CharacterPasswordWasGeneratedSecurelyYou": {
-    "message": "To hasło o długości 22 znaków zostało wygenerowane bezpiecznie. Dopóki notatka pozostaje udostępniona, możesz ponownie skopiować chroniony link.",
-    "sourceHash": "995bc34845b64aed296a1df629758350c6ec52b237e180463a2de1d696e7d90f"
   },
   "app.breadcrumb.sharePopover.tryAgain": {
     "message": "Spróbuj ponownie",

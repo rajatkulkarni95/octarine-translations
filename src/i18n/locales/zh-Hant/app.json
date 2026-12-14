@@ -1541,10 +1541,6 @@
     "message": "複製密碼",
     "sourceHash": "1d22ddeeedb68545fe21f2ab1897270bbe30dde3a04371faf960b014671d731d"
   },
-  "app.breadcrumb.sharePopover.copyProtectedLink": {
-    "message": "複製受密碼保護的連結",
-    "sourceHash": "86c5bc1c4fb11f064bce213c9cf53c3ffcc6e2b27af6447c47f53f54d3ea3d82"
-  },
   "app.breadcrumb.sharePopover.couldnTLoadShareDetails": {
     "message": "無法載入分享詳細資料",
     "sourceHash": "02f9ccfa34e83c9ca84eebba88aa8bc5958af7329b07b246fe2f498a948abe2d"
@@ -1560,10 +1556,6 @@
   "app.breadcrumb.sharePopover.doesNotExpire": {
     "message": "不會過期",
     "sourceHash": "823f92874ad1a2e2c89f890e431962ba0f7adadd10268f85969e1ffcb15e1964"
-  },
-  "app.breadcrumb.sharePopover.doneDismissPassword": {
-    "message": "完成（關閉密碼）",
-    "sourceHash": "16ab8cac052e82d3992e8df96bf53f95c32f0ea56aca635b42f9d2c3ca3a8cff"
   },
   "app.breadcrumb.sharePopover.expired": {
     "message": "已過期",
@@ -1633,10 +1625,6 @@
     "message": "以密碼保護",
     "sourceHash": "edd0a4d6be4cb4958d77dc34a796b8fef011277ed512d936ed717c8b70b066a3"
   },
-  "app.breadcrumb.sharePopover.protectedLinkCopied": {
-    "message": "已複製受保護的連結",
-    "sourceHash": "de7c5d82e4251bef9288819c3c3e9c1bd05b161c701cbb966e39027d32419e24"
-  },
   "app.breadcrumb.sharePopover.protectedLinkCreated": {
     "message": "已建立受保護的連結",
     "sourceHash": "5bd5fd784eb0d4b75c175591ecfa94770ac15dbdba618ed84b97e56e7f69c523"
@@ -1676,10 +1664,6 @@
   "app.breadcrumb.sharePopover.summary": {
     "message": "摘要 {span}",
     "sourceHash": "1caa1b54e17fed245673cd57a5760e68a09b1a3c4607dd32940c571f15d83603"
-  },
-  "app.breadcrumb.sharePopover.this22CharacterPasswordWasGeneratedSecurelyYou": {
-    "message": "這組 22 個字元的密碼已安全產生。只要此筆記仍在分享中，你就可以再次複製受保護的連結。",
-    "sourceHash": "995bc34845b64aed296a1df629758350c6ec52b237e180463a2de1d696e7d90f"
   },
   "app.breadcrumb.sharePopover.tryAgain": {
     "message": "再試一次",
