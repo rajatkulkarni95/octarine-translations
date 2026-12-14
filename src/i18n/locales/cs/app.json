@@ -1273,6 +1273,66 @@
     "message": "Zobrazení",
     "sourceHash": "5126b1b213c24474c38bbff8906a32500f589732a2121caf9419a471b51f15ca"
   },
+  "app.askOctarine.tokenUsage.cacheHit": {
+    "message": "{value} zásahů do mezipaměti",
+    "sourceHash": "5355b818c137a08e2dacb9e71e7e514d7824de89acdcb0c04aade210c09d06fc"
+  },
+  "app.askOctarine.tokenUsage.cacheReads": {
+    "message": "Čtení z mezipaměti",
+    "sourceHash": "3d8f56f56045776659503132a9212c7fb644c3624ed936cb293022da4878584e"
+  },
+  "app.askOctarine.tokenUsage.cacheWrites": {
+    "message": "Zápisy do mezipaměti",
+    "sourceHash": "6cc09d06c4135c67a86eb44bb24447308d433d2bd876bc3483b260f9c850d173"
+  },
+  "app.askOctarine.tokenUsage.cost": {
+    "message": "Náklady",
+    "sourceHash": "832be9f92996c1200b32961c620cfe08b5d2b3f3f5b7d744f3974ae169896dfb"
+  },
+  "app.askOctarine.tokenUsage.details": {
+    "message": "Podrobnosti o využití tokenů",
+    "sourceHash": "16ac9b0bd9d5af3122ea1ba56b0d73eb3009a12db65e6bc76340ba11c7b81f23"
+  },
+  "app.askOctarine.tokenUsage.estimatedApiValue": {
+    "message": "Odhad hodnoty API",
+    "sourceHash": "1f55d434298da6d54bc2f51faedfdd560195b975c64a2e5857b761533d25016f"
+  },
+  "app.askOctarine.tokenUsage.free": {
+    "message": "Zdarma",
+    "sourceHash": "ffb574da5f3056198f30c40f15fa75d282e8406d7d8ee40431fc0d6f09241844"
+  },
+  "app.askOctarine.tokenUsage.input": {
+    "message": "Vstup",
+    "sourceHash": "f730cd4f715bc32100b810a134465aa7097b0e278fb2831b2c8a063132d93f66"
+  },
+  "app.askOctarine.tokenUsage.model": {
+    "message": "Model",
+    "sourceHash": "441d05aafc1fc256d3ed5a32d1939f52156709e735a917fc12f91a0a14784e28"
+  },
+  "app.askOctarine.tokenUsage.output": {
+    "message": "Výstup",
+    "sourceHash": "541e777f17d3973c6f23bb1a83c2f2676d43f640a0d5512869bae065469b006a"
+  },
+  "app.askOctarine.tokenUsage.plan": {
+    "message": "Tarif",
+    "sourceHash": "bba8f765277349a88aecd967bfd573e5240e110010743f649b22b9de0ca393fa"
+  },
+  "app.askOctarine.tokenUsage.reasoning": {
+    "message": "Uvažování",
+    "sourceHash": "5a53b47a61ff5f9d6fdcb01249fead445cb57423b352ef8b84d10c003e61516b"
+  },
+  "app.askOctarine.tokenUsage.tokenTypes": {
+    "message": "Typy tokenů",
+    "sourceHash": "5f2231ed959052838de80ca3fee3614eadb123aa843ec34673ba176d5e44a3e5"
+  },
+  "app.askOctarine.tokenUsage.tokens": {
+    "message": "Tokeny",
+    "sourceHash": "5d609d7517fd7a05504cee215df1a823636bc25b582bf6b7fc5df41c7284fe44"
+  },
+  "app.askOctarine.tokenUsage.unknownCost": {
+    "message": "—",
+    "sourceHash": "00cdba0e2c9d337270b4fad10d1bdd7cbd1678c3c723e3fbf51b302f0990dfd2"
+  },
   "app.askOctarine.writeApprovalDecision.allow": {
     "message": "Povolit",
     "sourceHash": "2361fd8ae5907680d7080dd7dee1617f8a5e38152b46541ea5b16482724c35e9"
