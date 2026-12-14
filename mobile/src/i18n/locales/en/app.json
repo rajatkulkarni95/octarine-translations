@@ -1,0 +1,86 @@
+{
+  "app.database.migratedChat": {
+    "description": "Name given to an Ask Octarine chat that had no title when old chats were upgraded to the current format.",
+    "message": "Migrated Chat"
+  },
+  "app.errorBoundary.componentStack": {
+    "description": "Error screen shown when a page crashes: heading above the technical component stack.",
+    "message": "Component Stack:"
+  },
+  "app.errorBoundary.description": {
+    "description": "Error screen shown when a page crashes: explains the screen.",
+    "message": "An error occurred while rendering this page. The error details are shown below."
+  },
+  "app.errorBoundary.error": {
+    "description": "Error screen shown when a page crashes: heading above the error message.",
+    "message": "Error:"
+  },
+  "app.errorBoundary.reload": {
+    "description": "Error screen shown when a page crashes: button that reloads the app.",
+    "message": "Reload Page"
+  },
+  "app.errorBoundary.title": {
+    "description": "Title of the error screen shown when a page crashes.",
+    "message": "Something went wrong"
+  },
+  "app.home.pinnedNotes": {
+    "description": "Heading of the short list of pinned notes.",
+    "message": "Pinned Notes"
+  },
+  "app.home.recentlyViewed.clear": {
+    "description": "Button beside the Recently Viewed heading that clears the list (asks first).",
+    "message": "Clear"
+  },
+  "app.home.recentlyViewed.clearConfirm.confirm": {
+    "description": "Confirmation dialog for clearing recently viewed notes: the destructive confirm button.",
+    "message": "Clear"
+  },
+  "app.home.recentlyViewed.clearConfirm.description": {
+    "description": "Confirmation dialog for clearing recently viewed notes: explains what happens.",
+    "message": "This removes the list of recently viewed notes. The notes themselves are not affected."
+  },
+  "app.home.recentlyViewed.clearConfirm.title": {
+    "description": "Title of the confirmation dialog for clearing recently viewed notes.",
+    "message": "Clear recently viewed?"
+  },
+  "app.home.recentlyViewed.empty": {
+    "description": "Empty state of the Recently Viewed list when no note has been opened yet.",
+    "message": "Nothing was opened!"
+  },
+  "app.home.recentlyViewed.title": {
+    "description": "Heading of the short list of recently viewed notes.",
+    "message": "Recently Viewed"
+  },
+  "app.notFound.currentRoute": {
+    "description": "Page not found screen: shows the address that has no page. {route} is the app's internal path, shown as code.",
+    "message": "Current route: {route}"
+  },
+  "app.notFound.title": {
+    "description": "Title of the screen shown when the app navigates to an address that has no page.",
+    "message": "Page not found"
+  },
+  "app.sidebar.open": {
+    "description": "Accessible name of the button that opens the sidebar.",
+    "message": "Open sidebar"
+  },
+  "app.widget.today": {
+    "description": "Home Screen widget: title of today's daily note when its date can't be formatted.",
+    "message": "Today"
+  },
+  "app.widget.untitledNote": {
+    "description": "Home Screen widget: stands in for a recent or pinned note whose name can't be read.",
+    "message": "Note"
+  },
+  "app.widget.untitledProject": {
+    "description": "Home Screen Tasks widget: stands in for a project that has no name.",
+    "message": "Untitled project"
+  },
+  "app.widget.untitledSpace": {
+    "description": "Home Screen Tasks widget: stands in for a space that has no name.",
+    "message": "Untitled space"
+  },
+  "app.widget.untitledTask": {
+    "description": "Home Screen Tasks widget: stands in for a task that has no title.",
+    "message": "Untitled task"
+  }
+}

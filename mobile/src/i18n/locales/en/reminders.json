@@ -1,0 +1,46 @@
+{
+  "reminders.pill.accessibilityLabel": {
+    "description": "Accessibility label of the reminder button in a note's header. {when} describes when it fires, e.g. \"Today at 11:06 AM, in 30 min\".",
+    "message": "Reminder: {when}"
+  },
+  "reminders.pill.changeTime": {
+    "description": "Reminder menu in a note's header: reopens Remind me to pick a different time.",
+    "message": "Change time"
+  },
+  "reminders.pill.menuLabel": {
+    "description": "Accessibility label of the reminder button in a note's header; it opens a menu to change or remove the reminder.",
+    "message": "Reminder"
+  },
+  "reminders.pill.remove": {
+    "description": "Reminder menu in a note's header: deletes the reminder (destructive).",
+    "message": "Remove reminder"
+  },
+  "reminders.remindMe.pickDateTime": {
+    "description": "Remind me sheet: last row, which opens the system date and time picker for a custom reminder time. Also its accessibility label.",
+    "message": "Pick a date and time"
+  },
+  "reminders.remindMe.title": {
+    "description": "Title of the Remind me sheet, opened from a note or task to schedule a reminder notification (the note or task title is shown under it). Also the accessibility label of the bell button on a task page that opens it.",
+    "message": "Remind me"
+  },
+  "reminders.toast.later": {
+    "description": "Toast after setting a reminder further out. {when} is the day and time, e.g. \"Tue · 9:00 AM\".",
+    "message": "Reminder {when}"
+  },
+  "reminders.toast.notificationsOff": {
+    "description": "Warning toast when a reminder was set but the system blocks Octarine's notifications.",
+    "message": "Notifications are off for Octarine"
+  },
+  "reminders.toast.openSettings": {
+    "description": "Button on the Notifications are off toast; opens the system notification settings for Octarine.",
+    "message": "Settings"
+  },
+  "reminders.toast.soon": {
+    "description": "Toast after setting a reminder later today. {relative} is how long until it fires, e.g. \"in 30 min\"; {time} is the clock time, e.g. \"11:06 AM\".",
+    "message": "Reminder {relative}, at {time}"
+  },
+  "reminders.toast.undo": {
+    "description": "Button on the toast after setting a reminder; restores the previous reminder or removes the new one.",
+    "message": "Undo"
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "sync.conflict.back": {
+    "description": "Git conflict sheet: accessibility label of the button returning from a note's review to the summary.",
+    "message": "Back"
+  },
+  "sync.conflict.bulk.keepBoth": {
+    "description": "Git conflict sheet: button that keeps both versions of every conflicting note.",
+    "message": "Keep both"
+  },
+  "sync.conflict.bulk.keepBothForAll": {
+    "description": "Git conflict sheet: button that keeps both versions of every conflicting note. {count} is the number of notes.",
+    "message": {
+      "one": "Keep both for all {count}",
+      "other": "Keep both for all {count}"
+    }
+  },
+  "sync.conflict.bulk.keepDevice": {
+    "description": "Git conflict sheet: button that keeps this device's version of every conflicting note. {device} is the device type (iPhone or iPad).",
+    "message": "Keep this {device}’s"
+  },
+  "sync.conflict.bulk.keepDeviceForAll": {
+    "description": "Git conflict sheet: button that keeps this device's version of every conflicting note. {count} is the number of notes. {device} is the device type (iPhone or iPad).",
+    "message": {
+      "one": "Keep this {device}’s for all {count}",
+      "other": "Keep this {device}’s for all {count}"
+    }
+  },
+  "sync.conflict.bulk.keepRemote": {
+    "description": "Git conflict sheet: button that keeps the remote version of every conflicting note.",
+    "message": "Keep remote"
+  },
+  "sync.conflict.bulk.keepRemoteForAll": {
+    "description": "Git conflict sheet: button that keeps the remote version of every conflicting note. {count} is the number of notes.",
+    "message": {
+      "one": "Keep remote for all {count}",
+      "other": "Keep remote for all {count}"
+    }
+  },
+  "sync.conflict.busy": {
+    "description": "Git conflict sheet: toast when another Git operation is running.",
+    "message": "Sync in progress, try again in a moment"
+  },
+  "sync.conflict.choose": {
+    "description": "Git conflict sheet: label above the per-note side picker.",
+    "message": "Choose"
+  },
+  "sync.conflict.chooseSide": {
+    "description": "Git conflict sheet: disabled button shown until a side is picked.",
+    "message": "Choose a side"
+  },
+  "sync.conflict.chooseWhatToKeep": {
+    "description": "Warning toast when a background Git Sync hit an edit conflict that needs the user's choice; tapping it opens Git Sync settings.",
+    "message": "Some notes were edited in two places. Choose what to keep."
+  },
+  "sync.conflict.compare": {
+    "description": "Git conflict sheet: button that opens the side-by-side review; also the review heading for a single note.",
+    "message": "Compare versions"
+  },
+  "sync.conflict.confirm.deleteIt": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note, pull only) that deletes the note.",
+    "message": "Delete it"
+  },
+  "sync.conflict.confirm.deleteItAndSync": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note) that deletes the note and then syncs.",
+    "message": "Delete it and sync"
+  },
+  "sync.conflict.confirm.deleteItNext": {
+    "description": "Git conflict sheet: confirm button in the per-note review that deletes the note and moves to the next note.",
+    "message": "Delete it · Next note"
+  },
+  "sync.conflict.confirm.keepBoth": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note, pull only) that keeps both versions.",
+    "message": "Keep both"
+  },
+  "sync.conflict.confirm.keepBothAndSync": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note) that keeps both versions and then syncs.",
+    "message": "Keep both and sync"
+  },
+  "sync.conflict.confirm.keepBothNext": {
+    "description": "Git conflict sheet: confirm button in the per-note review that keeps both versions and moves to the next note.",
+    "message": "Keep both · Next note"
+  },
+  "sync.conflict.confirm.keepDevice": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note, pull only) that keeps this device's version. {device} is the device type (iPhone or iPad).",
+    "message": "Keep {device}"
+  },
+  "sync.conflict.confirm.keepDeviceAndSync": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note) that keeps this device's version and then syncs. {device} is the device type (iPhone or iPad).",
+    "message": "Keep {device} and sync"
+  },
+  "sync.conflict.confirm.keepDeviceNext": {
+    "description": "Git conflict sheet: confirm button in the per-note review that keeps this device's version and moves to the next note. {device} is the device type (iPhone or iPad).",
+    "message": "Keep {device} · Next note"
+  },
+  "sync.conflict.confirm.keepNote": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note, pull only) that keeps the note.",
+    "message": "Keep note"
+  },
+  "sync.conflict.confirm.keepNoteAndSync": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note) that keeps the note and then syncs.",
+    "message": "Keep note and sync"
+  },
+  "sync.conflict.confirm.keepNoteNext": {
+    "description": "Git conflict sheet: confirm button in the per-note review that keeps the note and moves to the next note.",
+    "message": "Keep note · Next note"
+  },
+  "sync.conflict.confirm.keepRemote": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note, pull only) that keeps the remote version.",
+    "message": "Keep remote"
+  },
+  "sync.conflict.confirm.keepRemoteAndSync": {
+    "description": "Git conflict sheet: confirm button in the per-note review (last note) that keeps the remote version and then syncs.",
+    "message": "Keep remote and sync"
+  },
+  "sync.conflict.confirm.keepRemoteNext": {
+    "description": "Git conflict sheet: confirm button in the per-note review that keeps the remote version and moves to the next note.",
+    "message": "Keep remote · Next note"
+  },
+  "sync.conflict.counts.changed": {
+    "description": "Git conflict sheet: short status beside a side in the note list when lines can't be counted (lowercase).",
+    "message": "changed"
+  },
+  "sync.conflict.counts.deleted": {
+    "description": "Git conflict sheet: short status beside a side in the note list when that side deleted the note (lowercase).",
+    "message": "deleted"
+  },
+  "sync.conflict.description.multiple": {
+    "description": "Git conflict sheet: subtitle when several notes conflict. {device} is the device type (iPhone or iPad).",
+    "message": "These notes changed on this {device} and on the remote. Review each one, or keep one side for all."
+  },
+  "sync.conflict.description.single": {
+    "description": "Git conflict sheet: subtitle when one note conflicts.",
+    "message": "Both versions are safe. Pick the one to keep and Octarine will finish syncing."
+  },
+  "sync.conflict.description.unknown": {
+    "description": "Git conflict sheet: subtitle when the conflicting notes are unknown. {device} is the device type (iPhone or iPad).",
+    "message": "Notes changed on this {device} and on the remote. Pick which side to keep."
+  },
+  "sync.conflict.editedOnDevice": {
+    "description": "Git conflict sheet: summary of this device's version while details load.",
+    "message": "Edited on this device"
+  },
+  "sync.conflict.editedOnRemote": {
+    "description": "Git conflict sheet: summary of the remote version while details load.",
+    "message": "Edited on the remote"
+  },
+  "sync.conflict.keep": {
+    "description": "Git conflict sheet: label above the side picker when the notes are unknown.",
+    "message": "Keep"
+  },
+  "sync.conflict.keepForAll": {
+    "description": "Git conflict sheet: label above the side picker that applies to every note. {count} is the number of notes.",
+    "message": {
+      "one": "Or keep for all {count}",
+      "other": "Or keep for all {count}"
+    }
+  },
+  "sync.conflict.keptBoth.conflicting": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep both versions). Used when the number of notes is unknown.",
+    "message": "Kept both versions of the conflicting notes"
+  },
+  "sync.conflict.keptBoth.note": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep both versions). {note} is the note's name.",
+    "message": "Kept both versions of {note}"
+  },
+  "sync.conflict.keptBoth.notes": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep both versions). {count} is the number of conflicting notes.",
+    "message": {
+      "one": "Kept both versions of {count} note",
+      "other": "Kept both versions of {count} notes"
+    }
+  },
+  "sync.conflict.keptDevice.conflicting": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep this device's version). {device} is the device type (iPhone or iPad). Used when the number of notes is unknown.",
+    "message": "Kept this {device}’s version of the conflicting notes"
+  },
+  "sync.conflict.keptDevice.note": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep this device's version). {device} is the device type (iPhone or iPad); {note} is the note's name.",
+    "message": "Kept this {device}’s version of {note}"
+  },
+  "sync.conflict.keptDevice.notes": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep this device's version). {device} is the device type (iPhone or iPad); {count} is the number of conflicting notes.",
+    "message": {
+      "one": "Kept this {device}’s version of {count} note",
+      "other": "Kept this {device}’s version of {count} notes"
+    }
+  },
+  "sync.conflict.keptRemote.conflicting": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep the remote version). Used when the number of notes is unknown.",
+    "message": "Kept the remote version of the conflicting notes"
+  },
+  "sync.conflict.keptRemote.note": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep the remote version). {note} is the note's name.",
+    "message": "Kept the remote version of {note}"
+  },
+  "sync.conflict.keptRemote.notes": {
+    "description": "Toast after Git Sync automatically resolved an edit conflict using the workspace's \"When notes conflict\" preference (keep the remote version). {count} is the number of conflicting notes.",
+    "message": {
+      "one": "Kept the remote version of {count} note",
+      "other": "Kept the remote version of {count} notes"
+    }
+  },
+  "sync.conflict.label.device": {
+    "description": "Git conflict sheet: heading of this device's version. {device} is the device type (iPhone or iPad).",
+    "message": "This {device}"
+  },
+  "sync.conflict.label.remote": {
+    "description": "Git conflict sheet: heading of the Git remote's version.",
+    "message": "Remote"
+  },
+  "sync.conflict.label.remoteAuthor": {
+    "description": "Git conflict sheet: heading of the Git remote's version. {author} is the commit author's name.",
+    "message": "Remote · {author}"
+  },
+  "sync.conflict.later": {
+    "description": "Git conflict sheet: button that closes the sheet without resolving.",
+    "message": "Decide later"
+  },
+  "sync.conflict.list.remote": {
+    "description": "Git conflict sheet: note list: the remote side followed by its line counts. {counts} is e.g. \"+3 −1\" or \"deleted\".",
+    "message": "Remote {counts}"
+  },
+  "sync.conflict.loading": {
+    "description": "Git conflict sheet: shown while both versions of a note load.",
+    "message": "Loading both versions…"
+  },
+  "sync.conflict.noteProgress": {
+    "description": "Git conflict sheet: review progress. {index} is the current note's position; {count} the number of notes.",
+    "message": {
+      "one": "Note {index} of {count}",
+      "other": "Note {index} of {count}"
+    }
+  },
+  "sync.conflict.option.both": {
+    "description": "Git conflict sheet: choice that keeps both versions.",
+    "message": "Both"
+  },
+  "sync.conflict.option.deleteIt": {
+    "description": "Git conflict sheet: choice when one side deleted the note: accept the deletion.",
+    "message": "Delete it"
+  },
+  "sync.conflict.option.device": {
+    "description": "Git conflict sheet: choice that keeps this device's version. {device} is the device type (iPhone or iPad).",
+    "message": "This {device}"
+  },
+  "sync.conflict.option.keepNote": {
+    "description": "Git conflict sheet: choice when one side deleted the note: keep the note.",
+    "message": "Keep note"
+  },
+  "sync.conflict.option.remote": {
+    "description": "Git conflict sheet: choice that keeps the remote (Git server) version.",
+    "message": "Remote"
+  },
+  "sync.conflict.outcome.bringBack": {
+    "description": "Git conflict sheet: explains keeping a note this device deleted. {note} is the note's name.",
+    "message": "Brings back {note} with the remote edits."
+  },
+  "sync.conflict.outcome.keepBoth": {
+    "description": "Git conflict sheet: explains the Both choice for a note. {device} is the device type (iPhone or iPad).",
+    "message": "The remote version stays on top. Your {device} edits are added below it, so you can tidy up later."
+  },
+  "sync.conflict.outcome.keepBothFile": {
+    "description": "Git conflict sheet: explains the Both choice for a non-text file. {device} is the device type (iPhone or iPad).",
+    "message": "Keeps the remote file and saves this {device}’s copy next to it."
+  },
+  "sync.conflict.outcome.keepDevice": {
+    "description": "Git conflict sheet: explains the This device choice. {device} is the device type (iPhone or iPad).",
+    "message": "Keeps this {device}’s version. The remote edits are replaced."
+  },
+  "sync.conflict.outcome.keepRemote": {
+    "description": "Git conflict sheet: explains the Remote choice. {device} is the device type (iPhone or iPad).",
+    "message": "Keeps the remote version. Your {device} edits are replaced."
+  },
+  "sync.conflict.outcome.removeFromDevice": {
+    "description": "Git conflict sheet: explains accepting the remote's deletion. {note} is the note's name. {device} is the device type (iPhone or iPad).",
+    "message": "Removes {note} from this {device} too."
+  },
+  "sync.conflict.outcome.removeFromRemote": {
+    "description": "Git conflict sheet: explains confirming this device's deletion. {note} is the note's name.",
+    "message": "Removes {note} from the remote too."
+  },
+  "sync.conflict.outcome.restoreOnRemote": {
+    "description": "Git conflict sheet: explains choosing to keep a note the remote deleted. {note} is the note's name. {device} is the device type (iPhone or iPad).",
+    "message": "Restores {note} on the remote with your {device} edits."
+  },
+  "sync.conflict.paused": {
+    "description": "Git conflict sheet: red line above the title. {count} is the number of conflicting notes.",
+    "message": {
+      "one": "Sync paused for {count} note",
+      "other": "Sync paused for {count} notes"
+    }
+  },
+  "sync.conflict.placesDiffer": {
+    "description": "Git conflict sheet: review heading for a single note. {count} is the number of changed spots.",
+    "message": {
+      "one": "{count} place differs",
+      "other": "{count} places differ"
+    }
+  },
+  "sync.conflict.remoteSummaryFrom": {
+    "description": "Git conflict sheet: summary of the remote version. {summary} describes the change (e.g. \"Added 3 lines\"); {author} is the commit author's name.",
+    "message": "{summary} · from {author}"
+  },
+  "sync.conflict.resolvedPull": {
+    "description": "Git conflict sheet: success toast after resolving a conflict from a pull (nothing was pushed).",
+    "message": "Resolved. Nothing was uploaded."
+  },
+  "sync.conflict.resolvedSynced": {
+    "description": "Git conflict sheet: success toast after resolving a conflict and syncing.",
+    "message": "Resolved and synced"
+  },
+  "sync.conflict.resolving": {
+    "description": "Git conflict sheet: loading toast while the chosen resolution is applied.",
+    "message": "Resolving conflicting changes…"
+  },
+  "sync.conflict.reviewEach": {
+    "description": "Git conflict sheet: button that reviews each conflicting note in turn.",
+    "message": "Review one by one"
+  },
+  "sync.conflict.side.added": {
+    "description": "Git conflict sheet: summary of one side's change. {count} is the number of lines added.",
+    "message": {
+      "one": "Added {count} line",
+      "other": "Added {count} lines"
+    }
+  },
+  "sync.conflict.side.addedRemoved": {
+    "description": "Git conflict sheet: summary of one side's change. {count} is the number of lines added; {removed} the number of lines removed.",
+    "message": {
+      "one": "Added {count} line, removed {removed}",
+      "other": "Added {count} lines, removed {removed}"
+    }
+  },
+  "sync.conflict.side.binary": {
+    "description": "Git conflict sheet: shown in a version's card for a non-text file.",
+    "message": "This file can’t be shown as text."
+  },
+  "sync.conflict.side.changedFile": {
+    "description": "Git conflict sheet: summary of one side's change to a non-text file.",
+    "message": "Changed this file"
+  },
+  "sync.conflict.side.changedNote": {
+    "description": "Git conflict sheet: summary of one side's change when the text can't be compared.",
+    "message": "Changed this note"
+  },
+  "sync.conflict.side.deleted": {
+    "description": "Git conflict sheet: summary of one side's change when that side deleted the note.",
+    "message": "Deleted this note"
+  },
+  "sync.conflict.side.formatting": {
+    "description": "Git conflict sheet: summary of one side's change when only whitespace/formatting changed.",
+    "message": "Changed formatting"
+  },
+  "sync.conflict.side.noTextChanges": {
+    "description": "Git conflict sheet: shown in a version's card when only formatting changed.",
+    "message": "No text changes"
+  },
+  "sync.conflict.side.noteDeleted": {
+    "description": "Git conflict sheet: shown in a version's card when that side deleted the note.",
+    "message": "Note deleted"
+  },
+  "sync.conflict.side.removed": {
+    "description": "Git conflict sheet: summary of one side's change. {count} is the number of lines removed.",
+    "message": {
+      "one": "Removed {count} line",
+      "other": "Removed {count} lines"
+    }
+  },
+  "sync.conflict.side.tooLarge": {
+    "description": "Git conflict sheet: shown in a version's card when the note is too large to diff.",
+    "message": "This note is too large to compare here."
+  },
+  "sync.conflict.title": {
+    "description": "Git conflict sheet: title of the sheet shown when notes changed both on this device and on the Git remote.",
+    "message": "Edited in two places"
+  },
+  "sync.dropbox.alsoGit": {
+    "description": "Dropbox sync settings: warning when the workspace also uses Git Sync.",
+    "message": "This workspace also syncs with Git. Using both can bring back notes you deleted through either one."
+  },
+  "sync.dropbox.autoSync": {
+    "description": "Dropbox sync settings: switch that turns on periodic sync.",
+    "message": "Auto sync"
+  },
+  "sync.dropbox.automatic": {
+    "description": "Dropbox sync settings: section heading for automatic sync settings.",
+    "message": "Automatic"
+  },
+  "sync.dropbox.automaticFooter": {
+    "description": "Dropbox sync settings: footer under the Automatic section when auto sync is on.",
+    "message": "Also syncs when you open Octarine and when you leave it."
+  },
+  "sync.dropbox.browser.description": {
+    "description": "Dropbox folder browser: subtitle at the top level of Dropbox.",
+    "message": "Find the folder your notes are in. Folders Octarine already uses show up first."
+  },
+  "sync.dropbox.browser.empty": {
+    "description": "Dropbox folder browser: empty state for a folder with no subfolders.",
+    "message": "No folders in here."
+  },
+  "sync.dropbox.browser.noteCount": {
+    "description": "Dropbox folder browser: detail under an Octarine workspace folder. {count} is its number of notes.",
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    }
+  },
+  "sync.dropbox.browser.noteCountCapped": {
+    "description": "Dropbox folder browser: detail under an Octarine workspace folder when counting stopped early. {count} is the minimum number of notes (\"+\" means more).",
+    "message": {
+      "one": "{count}+ note",
+      "other": "{count}+ notes"
+    }
+  },
+  "sync.dropbox.browser.noteCountCappedEdited": {
+    "description": "Dropbox folder browser: detail under an Octarine workspace folder when counting stopped early. {count} is the minimum number of notes (\"+\" means more); {time} a relative time such as \"3 days ago\".",
+    "message": {
+      "one": "{count}+ note · edited {time}",
+      "other": "{count}+ notes · edited {time}"
+    }
+  },
+  "sync.dropbox.browser.noteCountEdited": {
+    "description": "Dropbox folder browser: detail under an Octarine workspace folder. {count} is its number of notes; {time} a relative time such as \"3 days ago\".",
+    "message": {
+      "one": "{count} note · edited {time}",
+      "other": "{count} notes · edited {time}"
+    }
+  },
+  "sync.dropbox.browser.open": {
+    "description": "Dropbox folder browser: button that uses an existing Octarine workspace folder.",
+    "message": "Open"
+  },
+  "sync.dropbox.browser.otherFolders": {
+    "description": "Dropbox folder browser: section heading above the remaining folders.",
+    "message": "Other folders"
+  },
+  "sync.dropbox.browser.title": {
+    "description": "Dropbox folder browser: title at the top level of Dropbox.",
+    "message": "Choose a folder"
+  },
+  "sync.dropbox.browser.useFolder": {
+    "description": "Dropbox folder browser: footer button that picks the folder being viewed. {folder} is the folder's name.",
+    "message": "Use “{folder}” as a workspace"
+  },
+  "sync.dropbox.browser.workspaceFallback": {
+    "description": "Dropbox folder browser: detail under a folder that holds an Octarine workspace when its note count is unknown.",
+    "message": "Octarine workspace"
+  },
+  "sync.dropbox.browser.workspaces": {
+    "description": "Dropbox folder browser: section heading above folders that already hold an Octarine workspace.",
+    "message": "Octarine workspaces"
+  },
+  "sync.dropbox.complete": {
+    "description": "Dropbox sync settings: toast after a manual sync transferred changes.",
+    "message": "Sync complete"
+  },
+  "sync.dropbox.conflicts": {
+    "description": "Dropbox sync settings: notice after the last sync found edit conflicts. {count} is the number of notes. “conflicted copy” is how the saved copy is labelled in its file name. {device} is the device type (iPhone or iPad).",
+    "message": {
+      "one": "{count} note was edited in two places. Your {device}’s version is saved next to it as a “conflicted copy”.",
+      "other": "{count} notes were edited in two places. Your {device}’s version is saved next to it as a “conflicted copy”."
+    }
+  },
+  "sync.dropbox.connect": {
+    "description": "Dropbox sync settings: button that starts Dropbox sign-in.",
+    "message": "Connect Dropbox"
+  },
+  "sync.dropbox.connecting": {
+    "description": "Dropbox sync settings: button label while the Dropbox sign-in page opens.",
+    "message": "Opening Dropbox…"
+  },
+  "sync.dropbox.disconnect": {
+    "description": "Dropbox sync settings: destructive button that disconnects the Dropbox account.",
+    "message": "Disconnect Dropbox"
+  },
+  "sync.dropbox.disconnectConfirm.confirm": {
+    "description": "Dropbox sync settings: destructive button confirming the disconnect.",
+    "message": "Disconnect"
+  },
+  "sync.dropbox.disconnectConfirm.description": {
+    "description": "Dropbox sync settings: confirmation body. {workspace} is the workspace name. {device} is the device type (iPhone or iPad).",
+    "message": "{workspace} stops syncing. Your notes stay on this {device} and in Dropbox."
+  },
+  "sync.dropbox.disconnectConfirm.title": {
+    "description": "Dropbox sync settings: confirmation title for disconnecting.",
+    "message": "Disconnect Dropbox?"
+  },
+  "sync.dropbox.every": {
+    "description": "Dropbox sync settings: label of the sync interval picker (e.g. Every … 5 minutes).",
+    "message": "Every"
+  },
+  "sync.dropbox.failed": {
+    "description": "Dropbox sync settings: heading of the error box; the error message follows.",
+    "message": "Sync failed"
+  },
+  "sync.dropbox.folder": {
+    "description": "Dropbox sync settings: row showing the synced folder's path; tap to change it.",
+    "message": "Dropbox folder"
+  },
+  "sync.dropbox.folderSection": {
+    "description": "Dropbox sync settings: section heading for the Dropbox folder setting.",
+    "message": "Folder"
+  },
+  "sync.dropbox.icloud.body": {
+    "description": "Dropbox sync settings: explains why Dropbox isn't available for an iCloud workspace. {device} is the device type (iPhone or iPad).",
+    "message": "Dropbox sync works with workspaces stored on this {device}. Create a new workspace on this {device} and connect it to Dropbox."
+  },
+  "sync.dropbox.icloud.title": {
+    "description": "Dropbox sync settings: title when the workspace is stored in iCloud (Dropbox unavailable). {workspace} is its name.",
+    "message": "{workspace} syncs with iCloud"
+  },
+  "sync.dropbox.minutes": {
+    "description": "Dropbox sync settings: sync interval option. {count} is the number of minutes.",
+    "message": {
+      "one": "{count} minute",
+      "other": "{count} minutes"
+    }
+  },
+  "sync.dropbox.notConnected.body": {
+    "description": "Dropbox sync settings: explains Dropbox sync before connecting. {workspace} is the workspace name.",
+    "message": "Keep {workspace} in a Dropbox folder, including templates, recordings and settings. Open the same folder in Octarine on your computer to use it there too."
+  },
+  "sync.dropbox.notConnected.title": {
+    "description": "Dropbox sync settings: title before a Dropbox account is connected.",
+    "message": "Not connected"
+  },
+  "sync.dropbox.notSynced": {
+    "description": "Dropbox sync settings: status line before the first sync.",
+    "message": "Not synced yet"
+  },
+  "sync.dropbox.picker.back": {
+    "description": "Dropbox folder picker in Dropbox settings: accessibility label of the button that goes up to the parent folder.",
+    "message": "Back"
+  },
+  "sync.dropbox.picker.cancel": {
+    "description": "Dropbox folder picker in Dropbox settings: button that closes the picker without choosing.",
+    "message": "Cancel"
+  },
+  "sync.dropbox.picker.create": {
+    "description": "Dropbox folder picker in Dropbox settings: button that creates the named folder and picks it.",
+    "message": "Create"
+  },
+  "sync.dropbox.picker.description": {
+    "description": "Dropbox folder picker in Dropbox settings: explanation under the buttons.",
+    "message": "Pick the folder your notes are in on your computer, or create a new one. Files already in both places are merged. If a note differs, both versions are kept."
+  },
+  "sync.dropbox.picker.empty": {
+    "description": "Dropbox folder picker in Dropbox settings: empty state for a folder with no subfolders.",
+    "message": "No folders here"
+  },
+  "sync.dropbox.picker.folderName": {
+    "description": "Dropbox folder picker in Dropbox settings: placeholder of the new folder name field.",
+    "message": "Folder name"
+  },
+  "sync.dropbox.picker.loading": {
+    "description": "Dropbox folder picker in Dropbox settings: shown while the folder list loads.",
+    "message": "Loading…"
+  },
+  "sync.dropbox.picker.newFolder": {
+    "description": "Dropbox folder picker in Dropbox settings: button that shows the field for naming a new folder.",
+    "message": "New folder"
+  },
+  "sync.dropbox.picker.title": {
+    "description": "Dropbox folder picker in Dropbox settings: heading above the folder list.",
+    "message": "Choose a Dropbox folder"
+  },
+  "sync.dropbox.picker.useFolder": {
+    "description": "Dropbox folder picker in Dropbox settings: button that picks the folder being viewed.",
+    "message": "Use this folder"
+  },
+  "sync.dropbox.skipped": {
+    "description": "Dropbox sync settings: warning toast after syncing. {count} is the number of files skipped; {file} is the first skipped file's path.",
+    "message": {
+      "one": "{count} file couldn’t sync: {file}",
+      "other": "{count} files couldn’t sync: {file}"
+    }
+  },
+  "sync.dropbox.switchFolder.confirm": {
+    "description": "Dropbox sync settings: button confirming the folder switch.",
+    "message": "Switch"
+  },
+  "sync.dropbox.switchFolder.description": {
+    "description": "Dropbox sync settings: confirmation body. {workspace} is the workspace name; {folder} the new Dropbox folder path. {device} is the device type (iPhone or iPad).",
+    "message": "{workspace} will sync with {folder} instead. Nothing is deleted from either folder. Notes already in the new folder are merged with this {device}’s."
+  },
+  "sync.dropbox.switchFolder.title": {
+    "description": "Dropbox sync settings: confirmation title when picking a different Dropbox folder.",
+    "message": "Switch Dropbox folder?"
+  },
+  "sync.dropbox.syncEvery": {
+    "description": "Dropbox sync settings: title of the sync interval picker sheet.",
+    "message": "Sync every"
+  },
+  "sync.dropbox.syncNow": {
+    "description": "Dropbox sync settings: button that syncs immediately.",
+    "message": "Sync now"
+  },
+  "sync.dropbox.synced": {
+    "description": "Dropbox sync settings: status line. {time} is a relative time such as \"5 minutes ago\".",
+    "message": "Synced {time}"
+  },
+  "sync.dropbox.syncing": {
+    "description": "Dropbox sync settings: loading toast, status line and button label while syncing.",
+    "message": "Syncing…"
+  },
+  "sync.dropbox.upToDate": {
+    "description": "Dropbox sync settings: toast when a manual sync found nothing to transfer.",
+    "message": "Already up to date"
+  },
+  "sync.git.access": {
+    "description": "Git Sync settings: section heading for the access token.",
+    "message": "Access"
+  },
+  "sync.git.accessFooter": {
+    "description": "Git Sync settings: footer under the Access section.",
+    "message": "Only needed for private repositories."
+  },
+  "sync.git.autoSync": {
+    "description": "Git Sync settings: switch that turns on periodic sync.",
+    "message": "Auto sync"
+  },
+  "sync.git.automatic": {
+    "description": "Git Sync settings: section heading for automatic sync settings.",
+    "message": "Automatic"
+  },
+  "sync.git.automaticFooter.both": {
+    "description": "Git Sync settings: Automatic section footer when conflicts keep both versions. {device} is the device type (iPhone or iPad).",
+    "message": "Remote first, your {device} edits below it. You’ll see which notes changed."
+  },
+  "sync.git.automaticFooter.mobile": {
+    "description": "Git Sync settings: Automatic section footer when conflicts keep this device's version.",
+    "message": "The remote edits are replaced. You’ll see which notes changed."
+  },
+  "sync.git.automaticFooter.remote": {
+    "description": "Git Sync settings: Automatic section footer when conflicts keep the remote version. {device} is the device type (iPhone or iPad).",
+    "message": "Your {device} edits are replaced. You’ll see which notes changed."
+  },
+  "sync.git.clone": {
+    "description": "Git Sync settings: button that starts creating a workspace from a Git repository.",
+    "message": "Clone into a new workspace"
+  },
+  "sync.git.complete": {
+    "description": "Git Sync settings: toast after a manual sync succeeded.",
+    "message": "Sync complete"
+  },
+  "sync.git.conflictPreference.ask": {
+    "description": "Git Sync settings: When notes conflict option: show the conflict sheet.",
+    "message": "Ask me"
+  },
+  "sync.git.conflictPreference.both": {
+    "description": "Git Sync settings: When notes conflict option: keep both versions.",
+    "message": "Keep both"
+  },
+  "sync.git.conflictPreference.label": {
+    "description": "Git Sync settings: picker for what automatic sync does when a note was edited on both sides.",
+    "message": "When notes conflict"
+  },
+  "sync.git.conflictPreference.mobile": {
+    "description": "Git Sync settings: When notes conflict option: keep this device's version. {device} is the device type (iPhone or iPad).",
+    "message": "Keep this {device}’s"
+  },
+  "sync.git.conflictPreference.remote": {
+    "description": "Git Sync settings: When notes conflict option: keep the remote version.",
+    "message": "Keep the remote’s"
+  },
+  "sync.git.diverged": {
+    "description": "Git Sync settings: error heading when local and remote histories diverged.",
+    "message": "Both sides have new changes"
+  },
+  "sync.git.divergedDetail": {
+    "description": "Git Sync settings: error detail when histories diverged. \"Sync now\" is the sync button.",
+    "message": "Use Sync now to combine them."
+  },
+  "sync.git.divergedToast": {
+    "description": "Git Sync settings: warning toast when a pull can't fast-forward. \"Sync Now\" is the sync button.",
+    "message": "This device and the remote both have new changes. Use Sync Now to combine them."
+  },
+  "sync.git.every": {
+    "description": "Git Sync settings: label of the sync interval picker (e.g. Every … 5 minutes).",
+    "message": "Every"
+  },
+  "sync.git.failed": {
+    "description": "Git Sync settings: error heading; the error message follows.",
+    "message": "Sync failed"
+  },
+  "sync.git.folder.attachments": {
+    "description": "Git Sync settings: switch in What syncs that includes the attachments folder in Git.",
+    "message": "Attachments"
+  },
+  "sync.git.folder.files": {
+    "description": "Git Sync settings: switch in What syncs that includes the files folder (non-note files) in Git.",
+    "message": "Files"
+  },
+  "sync.git.folder.filesDescription": {
+    "description": "Git Sync settings: explains the Files switch in What syncs.",
+    "message": "PDFs, images and other non-note files"
+  },
+  "sync.git.folder.templates": {
+    "description": "Git Sync settings: switch in What syncs that includes the templates folder in Git.",
+    "message": "Templates"
+  },
+  "sync.git.minutes": {
+    "description": "Git Sync settings: sync interval option. {count} is the number of minutes.",
+    "message": {
+      "one": "{count} minute",
+      "other": "{count} minutes"
+    }
+  },
+  "sync.git.notConnected.body": {
+    "description": "Git Sync settings: explains how to set up Git Sync. {workspace} is the workspace name.",
+    "message": "{workspace} isn’t connected to a Git remote. To sync with Git, clone a repository into a new workspace. Any HTTPS Git host works."
+  },
+  "sync.git.notConnected.stepLink": {
+    "description": "Git Sync settings: first item in the You’ll need list. Keep the example URL as is.",
+    "message": "The repository’s HTTPS link, like https://github.com/you/notes.git"
+  },
+  "sync.git.notConnected.stepToken": {
+    "description": "Git Sync settings: second item in the You’ll need list.",
+    "message": "An access token, if the repository is private"
+  },
+  "sync.git.notConnected.title": {
+    "description": "Git Sync settings: title when the workspace has no Git remote.",
+    "message": "Not connected"
+  },
+  "sync.git.notSynced": {
+    "description": "Git Sync settings: status line before the first sync.",
+    "message": "Not synced yet"
+  },
+  "sync.git.otherStorage.body": {
+    "description": "Git Sync settings: explains why Git Sync isn't available. {workspace} is the workspace name. {device} is the device type (iPhone or iPad).",
+    "message": "Git sync works with workspaces stored on this {device}. To use Git, start a new workspace from a repository. {workspace} stays as it is."
+  },
+  "sync.git.otherStorage.title": {
+    "description": "Git Sync settings: title when the workspace is stored in iCloud or Dropbox. {workspace} is its name; {provider} is \"iCloud\" or \"Dropbox\".",
+    "message": "{workspace} syncs with {provider}"
+  },
+  "sync.git.paused": {
+    "description": "Git Sync settings: heading of the conflict notice.",
+    "message": "Sync paused"
+  },
+  "sync.git.pausedDetail": {
+    "description": "Git Sync settings: conflict notice detail. {count} is the number of conflicting notes.",
+    "message": {
+      "one": "{count} note edited in two places",
+      "other": "{count} notes edited in two places"
+    }
+  },
+  "sync.git.pull": {
+    "description": "Git Sync settings: button that fetches remote changes without pushing (Git pull).",
+    "message": "Pull"
+  },
+  "sync.git.pulled": {
+    "description": "Git Sync settings: toast after a pull brought in changes.",
+    "message": "Pulled the latest remote changes"
+  },
+  "sync.git.pulling": {
+    "description": "Git Sync settings: Pull button label while pulling.",
+    "message": "Pulling…"
+  },
+  "sync.git.pullingToast": {
+    "description": "Git Sync settings: loading toast while pulling from the remote.",
+    "message": "Pulling changes..."
+  },
+  "sync.git.remoteLine.branch": {
+    "description": "Git Sync settings: line under the repository name. {branch} is the Git branch.",
+    "message": "{branch} · Remote"
+  },
+  "sync.git.remoteLine.branchHost": {
+    "description": "Git Sync settings: line under the repository name. {branch} is the Git branch; {host} the server, e.g. github.com.",
+    "message": "{branch} · Remote · {host}"
+  },
+  "sync.git.remoteLine.host": {
+    "description": "Git Sync settings: line under the repository name. {host} is the server, e.g. github.com.",
+    "message": "Remote · {host}"
+  },
+  "sync.git.remoteLine.plain": {
+    "description": "Git Sync settings: line under the repository name when branch and host are unknown.",
+    "message": "Remote"
+  },
+  "sync.git.repositoryFallback": {
+    "description": "Git Sync settings: shown in place of the repository name when the remote URL can't be parsed.",
+    "message": "Repository"
+  },
+  "sync.git.reset": {
+    "description": "Git Sync settings: destructive button at the bottom of the page.",
+    "message": "Reset Git sync settings"
+  },
+  "sync.git.resetConfirm.confirm": {
+    "description": "Git Sync settings: destructive button confirming the reset.",
+    "message": "Reset"
+  },
+  "sync.git.resetConfirm.description": {
+    "description": "Git Sync settings: confirmation body for resetting.",
+    "message": "Turns off auto sync and puts these settings back to their defaults. Your notes and the remote stay as they are."
+  },
+  "sync.git.resetConfirm.title": {
+    "description": "Git Sync settings: confirmation title for resetting.",
+    "message": "Reset Git sync settings?"
+  },
+  "sync.git.review": {
+    "description": "Git Sync settings: button in the conflict notice that opens the conflict sheet.",
+    "message": "Review"
+  },
+  "sync.git.syncEvery": {
+    "description": "Git Sync settings: title of the sync interval picker sheet.",
+    "message": "Sync every"
+  },
+  "sync.git.syncNow": {
+    "description": "Git Sync settings: button that commits, pulls and pushes.",
+    "message": "Sync now"
+  },
+  "sync.git.synced": {
+    "description": "Git Sync settings: status line. {time} is a relative time such as \"5 minutes ago\".",
+    "message": "Synced {time}"
+  },
+  "sync.git.syncing": {
+    "description": "Git Sync settings: status line and button label while syncing.",
+    "message": "Syncing…"
+  },
+  "sync.git.syncingToast": {
+    "description": "Git Sync settings: loading toast during a manual sync.",
+    "message": "Syncing..."
+  },
+  "sync.git.token.label": {
+    "description": "Git Sync settings: row that expands the access token fields.",
+    "message": "Access token"
+  },
+  "sync.git.token.newPlaceholder": {
+    "description": "Git Sync settings: placeholder of the token field when replacing a saved token.",
+    "message": "Your new access token"
+  },
+  "sync.git.token.notAdded": {
+    "description": "Git Sync settings: access token status when none is saved.",
+    "message": "Not added"
+  },
+  "sync.git.token.optional": {
+    "description": "Git Sync settings: dimmed marker after the Username label.",
+    "message": "(optional)"
+  },
+  "sync.git.token.placeholder": {
+    "description": "Git Sync settings: placeholder of the token field.",
+    "message": "Your access token"
+  },
+  "sync.git.token.remove": {
+    "description": "Git Sync settings: destructive button that deletes the saved token.",
+    "message": "Remove"
+  },
+  "sync.git.token.removedToast": {
+    "description": "Git Sync settings: toast after removing the access token.",
+    "message": "Access token removed"
+  },
+  "sync.git.token.replace": {
+    "description": "Git Sync settings: button that shows the fields for a new token.",
+    "message": "Replace token"
+  },
+  "sync.git.token.save": {
+    "description": "Git Sync settings: button that saves the access token to the Keychain.",
+    "message": "Save token"
+  },
+  "sync.git.token.saved": {
+    "description": "Git Sync settings: access token status when a token is saved without a username.",
+    "message": "Saved"
+  },
+  "sync.git.token.savedFor": {
+    "description": "Git Sync settings: access token status. {username} is the Git username it was saved with.",
+    "message": "Saved for {username}"
+  },
+  "sync.git.token.savedToast": {
+    "description": "Git Sync settings: toast after saving the access token.",
+    "message": "Access token saved"
+  },
+  "sync.git.token.tokenLabel": {
+    "description": "Git Sync settings: label of the access token field.",
+    "message": "Personal access token"
+  },
+  "sync.git.token.username": {
+    "description": "Git Sync settings: label of the Git username field. {optional} is the dimmed \"(optional)\" marker.",
+    "message": "Username {optional}"
+  },
+  "sync.git.token.usernamePlaceholder": {
+    "description": "Git Sync settings: placeholder of the username field.",
+    "message": "Your Git username"
+  },
+  "sync.git.upToDate": {
+    "description": "Git Sync settings: toast when a pull found no new changes.",
+    "message": "Already up to date"
+  },
+  "sync.git.whatSyncs": {
+    "description": "Git Sync settings: section heading for the folders included in Git.",
+    "message": "What syncs"
+  },
+  "sync.git.youllNeed": {
+    "description": "Git Sync settings: heading above the list of things needed to clone a repository.",
+    "message": "You’ll need"
+  }
+}

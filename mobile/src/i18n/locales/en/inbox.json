@@ -1,0 +1,952 @@
+{
+  "inbox.age.long.days": {
+    "description": "How long an inbox capture has waited, in days. Inserted as {age} into \"Waiting {age}\" and shown alone. {count} is the number of days.",
+    "message": {
+      "one": "{count} day",
+      "other": "{count} days"
+    }
+  },
+  "inbox.age.long.months": {
+    "description": "How long an inbox capture has waited, in months. Inserted as {age} into \"Waiting {age}\" and shown alone. {count} is the number of months.",
+    "message": {
+      "one": "{count} month",
+      "other": "{count} months"
+    }
+  },
+  "inbox.age.long.today": {
+    "description": "How long an inbox capture has waited, when it was captured today. Inserted into sentences such as \"Waiting {age}\"; lowercase in English.",
+    "message": "today"
+  },
+  "inbox.age.long.weeks": {
+    "description": "How long an inbox capture has waited, in weeks. Inserted as {age} into \"Waiting {age}\" and shown alone. {count} is the number of weeks.",
+    "message": {
+      "one": "{count} week",
+      "other": "{count} weeks"
+    }
+  },
+  "inbox.age.long.years": {
+    "description": "How long an inbox capture has waited, in years. Inserted as {age} into \"Waiting {age}\" and shown alone. {count} is the number of years.",
+    "message": {
+      "one": "{count} year",
+      "other": "{count} years"
+    }
+  },
+  "inbox.age.short.days": {
+    "description": "Compact age of an inbox capture in days. Keep it as short as possible. {count} is the number of days.",
+    "message": {
+      "one": "{count}d",
+      "other": "{count}d"
+    }
+  },
+  "inbox.age.short.hours": {
+    "description": "Compact age of an inbox capture in hours. Keep it as short as possible. {count} is the number of hours.",
+    "message": {
+      "one": "{count}h",
+      "other": "{count}h"
+    }
+  },
+  "inbox.age.short.minutes": {
+    "description": "Compact age of an inbox capture in minutes, shown at the right of its row. Keep it as short as possible. {count} is the number of minutes.",
+    "message": {
+      "one": "{count}m",
+      "other": "{count}m"
+    }
+  },
+  "inbox.age.short.months": {
+    "description": "Compact age of an inbox capture in months. Keep it as short as possible. {count} is the number of months.",
+    "message": {
+      "one": "{count}mo",
+      "other": "{count}mo"
+    }
+  },
+  "inbox.age.short.now": {
+    "description": "Compact age of an inbox capture captured less than a minute ago, shown at the right of its row.",
+    "message": "now"
+  },
+  "inbox.age.short.weeks": {
+    "description": "Compact age of an inbox capture in weeks. Keep it as short as possible. {count} is the number of weeks.",
+    "message": {
+      "one": "{count}w",
+      "other": "{count}w"
+    }
+  },
+  "inbox.age.short.years": {
+    "description": "Compact age of an inbox capture in years. Keep it as short as possible. {count} is the number of years.",
+    "message": {
+      "one": "{count}y",
+      "other": "{count}y"
+    }
+  },
+  "inbox.appendNote.append": {
+    "description": "Append to note sheet: confirm button that appends the capture to the selected note.",
+    "message": "Append"
+  },
+  "inbox.appendNote.appending": {
+    "description": "Append to note sheet: confirm button while the capture is being appended.",
+    "message": "Appending..."
+  },
+  "inbox.appendNote.clearSearch": {
+    "description": "Append to note sheet: accessibility label for the button that clears the search field.",
+    "message": "Clear search"
+  },
+  "inbox.appendNote.empty": {
+    "description": "Append to note sheet: shown when the workspace has no notes to append to.",
+    "message": "No notes found"
+  },
+  "inbox.appendNote.noMatches": {
+    "description": "Append to note sheet: shown when no note matches the search. {query} is the text typed.",
+    "message": "No notes match \"{query}\""
+  },
+  "inbox.appendNote.searchPlaceholder": {
+    "description": "Append to note sheet: placeholder of the field that filters notes.",
+    "message": "Search notes..."
+  },
+  "inbox.appendNote.title": {
+    "description": "Title of the sheet for appending an inbox capture to the end of an existing note.",
+    "message": "Append to note"
+  },
+  "inbox.convertNote.backToDetails": {
+    "description": "Convert capture to note sheet: accessibility label for the back button in the folder picker.",
+    "message": "Back to note details"
+  },
+  "inbox.convertNote.create": {
+    "description": "Convert capture to note sheet: confirm button that creates the note.",
+    "message": "Create note"
+  },
+  "inbox.convertNote.creating": {
+    "description": "Convert capture to note sheet: confirm button while the note is being created.",
+    "message": "Creating..."
+  },
+  "inbox.convertNote.noFolderMatches": {
+    "description": "Convert capture to note sheet: shown when no folder matches the search. {query} is the text typed.",
+    "message": "No folders match \"{query}\""
+  },
+  "inbox.convertNote.rootFolder": {
+    "description": "Convert capture to note sheet: the workspace's top-level folder, as a destination choice.",
+    "message": "/ (Root)"
+  },
+  "inbox.convertNote.saveTo": {
+    "description": "Convert capture to note sheet: label above the destination folder, and title of the folder picker.",
+    "message": "Save to"
+  },
+  "inbox.convertNote.searchFolders": {
+    "description": "Convert capture to note sheet: placeholder of the folder picker's search field.",
+    "message": "Search folders..."
+  },
+  "inbox.convertNote.title": {
+    "description": "Title of the sheet that turns an inbox capture into a new note.",
+    "message": "Create note"
+  },
+  "inbox.convertNote.titleLabel": {
+    "description": "Convert capture to note sheet: label above the new note's title field.",
+    "message": "Title"
+  },
+  "inbox.convertNote.titlePlaceholder": {
+    "description": "Convert capture to note sheet: placeholder of the title field.",
+    "message": "Note title"
+  },
+  "inbox.edit.actions.appendToDaily": {
+    "description": "Inbox capture actions sheet: adds the capture to the end of today's daily note. Today's date is shown below it.",
+    "message": "Append to today's daily note"
+  },
+  "inbox.edit.actions.appendToNote": {
+    "description": "Inbox capture actions sheet: adds the capture to the end of an existing note.",
+    "message": "Append to note"
+  },
+  "inbox.edit.actions.changeReminder": {
+    "description": "Inbox capture actions sheet: edits the reminder set on this capture.",
+    "message": "Change reminder"
+  },
+  "inbox.edit.actions.createNote": {
+    "description": "Inbox capture actions sheet: turns the capture into a new note.",
+    "message": "Create new note"
+  },
+  "inbox.edit.actions.delete": {
+    "description": "Inbox capture actions sheet: deletes the capture.",
+    "message": "Delete capture"
+  },
+  "inbox.edit.actions.insights": {
+    "description": "Inbox capture actions sheet: opens the AI chat about this capture.",
+    "message": "Insights"
+  },
+  "inbox.edit.actions.markDone": {
+    "description": "Inbox capture actions sheet: marks a snoozed capture done.",
+    "message": "Mark done"
+  },
+  "inbox.edit.actions.remindMe": {
+    "description": "Inbox capture actions sheet: sets a reminder for this capture.",
+    "message": "Remind me"
+  },
+  "inbox.edit.actions.snooze": {
+    "description": "Inbox capture actions sheet: hides the capture until a chosen time.",
+    "message": "Snooze"
+  },
+  "inbox.edit.actions.tags": {
+    "description": "Inbox capture actions sheet: opens the tag picker. The current tags are shown beside it.",
+    "message": "Tags"
+  },
+  "inbox.edit.appendToDailyFailed": {
+    "description": "Inbox capture screen: error toast when adding the capture to today's daily note failed.",
+    "message": "Couldn't append to daily note"
+  },
+  "inbox.edit.appendToNoteFailed": {
+    "description": "Inbox capture screen: error toast when adding the capture to a note failed.",
+    "message": "Couldn't append to note"
+  },
+  "inbox.edit.appendedToDaily": {
+    "description": "Inbox capture screen: toast after the capture was added to today's daily note.",
+    "message": "Appended to today's daily note"
+  },
+  "inbox.edit.appendedToNote": {
+    "description": "Inbox capture screen: toast after the capture was added to an existing note.",
+    "message": "Appended to note"
+  },
+  "inbox.edit.back": {
+    "description": "Inbox capture screen: accessibility label for the back button.",
+    "message": "Back to inbox"
+  },
+  "inbox.edit.capturedAt": {
+    "description": "Inbox capture screen: when the capture was made, above its title. {date} is a date such as Mar 4; {time} is a time such as 9:30 AM.",
+    "message": "{date}, {time}"
+  },
+  "inbox.edit.createNoteFailed": {
+    "description": "Inbox capture screen: error toast when turning the capture into a note failed.",
+    "message": "Couldn't create note"
+  },
+  "inbox.edit.deleted": {
+    "description": "Inbox capture screen: toast after the capture was deleted.",
+    "message": "Capture deleted"
+  },
+  "inbox.edit.markDone": {
+    "description": "Inbox capture screen: accessibility label for the header button that marks the capture done.",
+    "message": "Mark done"
+  },
+  "inbox.edit.markNotDone": {
+    "description": "Inbox capture screen: accessibility label for the header button that reopens a finished capture.",
+    "message": "Mark not done"
+  },
+  "inbox.edit.moreActions": {
+    "description": "Inbox capture screen: accessibility label for the ••• button that opens the actions sheet.",
+    "message": "More actions"
+  },
+  "inbox.edit.noTags": {
+    "description": "Inbox capture screen: shown in the Tags sheet when no capture tags are set up. \"Settings → Inbox\" is the path to the settings screen.",
+    "message": "No tags configured. Add some in Settings → Inbox."
+  },
+  "inbox.edit.noteCreated": {
+    "description": "Inbox capture screen: toast after the capture was turned into a note.",
+    "message": "Note created"
+  },
+  "inbox.edit.snoozeFailed": {
+    "description": "Inbox capture screen: error toast when snoozing the capture failed.",
+    "message": "Couldn't snooze"
+  },
+  "inbox.edit.snoozeTitle": {
+    "description": "Inbox capture screen: title of the sheet for choosing when the snoozed capture comes back.",
+    "message": "Snooze Until"
+  },
+  "inbox.edit.tagsFailed": {
+    "description": "Inbox capture screen: error toast when changing the capture's tags failed.",
+    "message": "Couldn't update tags"
+  },
+  "inbox.edit.tagsTitle": {
+    "description": "Inbox capture screen: title of the sheet for choosing the capture's tags.",
+    "message": "Tags"
+  },
+  "inbox.edit.titleFailed": {
+    "description": "Inbox capture screen: error toast when saving the capture's title failed.",
+    "message": "Couldn't update title"
+  },
+  "inbox.edit.titlePlaceholder": {
+    "description": "Inbox capture screen: placeholder of the title field.",
+    "message": "No title"
+  },
+  "inbox.edit.untitled": {
+    "description": "Inbox capture screen: name used for a capture with no title, e.g. in the Insights chat header and in reminders.",
+    "message": "Capture"
+  },
+  "inbox.edit.updateFailed": {
+    "description": "Inbox capture screen: error toast when marking the capture done or not done failed.",
+    "message": "Couldn't update capture"
+  },
+  "inbox.edit.wake": {
+    "description": "Inbox capture screen: accessibility label for the header button that brings a snoozed capture back to the inbox.",
+    "message": "Wake capture now"
+  },
+  "inbox.edit.wakeFailed": {
+    "description": "Inbox capture screen: error toast when bringing a snoozed capture back failed.",
+    "message": "Couldn't wake capture"
+  },
+  "inbox.freshStart.andMore": {
+    "description": "Fresh start sheet: last row of the preview list. {count} is how many more captures will move than are listed.",
+    "message": {
+      "one": "and {count} more",
+      "other": "and {count} more"
+    }
+  },
+  "inbox.freshStart.confirm": {
+    "description": "Fresh start sheet: confirm button. {count} is how many captures will move.",
+    "message": {
+      "one": "Move {count} capture to Someday",
+      "other": "Move {count} captures to Someday"
+    }
+  },
+  "inbox.freshStart.description": {
+    "description": "Fresh start sheet: explanation under the title. {days} is the age threshold in days (30).",
+    "message": "Move captures older than {days} days to Someday so your inbox only holds what's current."
+  },
+  "inbox.freshStart.failed": {
+    "description": "Inbox Fresh start: error toast when no capture could be moved.",
+    "message": "Couldn't move captures to Someday"
+  },
+  "inbox.freshStart.moved": {
+    "description": "Inbox Fresh start: toast after old captures were moved to Someday. {count} is how many.",
+    "message": {
+      "one": "Moved {count} capture to Someday",
+      "other": "Moved {count} captures to Someday"
+    }
+  },
+  "inbox.freshStart.moving": {
+    "description": "Fresh start sheet: confirm button while captures are being moved.",
+    "message": "Moving..."
+  },
+  "inbox.freshStart.nothingOld": {
+    "description": "Fresh start sheet: shown when no capture is old enough. {days} is the age threshold in days (30).",
+    "message": "Nothing in your inbox is older than {days} days."
+  },
+  "inbox.freshStart.reassurance": {
+    "description": "Fresh start sheet: reassurance above the confirm button.",
+    "message": "Nothing is deleted. Someday keeps them out of the queue, and you can bring any of them back from the Someday tab."
+  },
+  "inbox.freshStart.title": {
+    "description": "Title of the sheet that moves old inbox captures to Someday in one step.",
+    "message": "Fresh start"
+  },
+  "inbox.freshStart.untitled": {
+    "description": "Fresh start sheet: shown in place of the title of a capture with no text.",
+    "message": "Untitled capture"
+  },
+  "inbox.freshStart.view": {
+    "description": "Inbox Fresh start: action on the toast that opens the Someday tab.",
+    "message": "View"
+  },
+  "inbox.list.emptyCapture": {
+    "description": "Inbox list: shown in place of the title of a capture with no text.",
+    "message": "Empty capture"
+  },
+  "inbox.list.markDone": {
+    "description": "Inbox list: accessibility label for the circle button at the start of a capture's row.",
+    "message": "Mark capture done"
+  },
+  "inbox.list.moreActions": {
+    "description": "Inbox list: screen-reader button on each row that opens the actions sheet (sighted users long-press instead).",
+    "message": "More actions"
+  },
+  "inbox.list.moveBackToInbox": {
+    "description": "Inbox list (Snoozed and Someday tabs): accessibility label for the button that returns a capture to the inbox.",
+    "message": "Move back to inbox"
+  },
+  "inbox.list.reopen": {
+    "description": "Inbox list (Done tab): accessibility label for the check button that reopens a finished capture.",
+    "message": "Reopen capture"
+  },
+  "inbox.list.swipeBackToInbox": {
+    "description": "Inbox list (Snoozed and Someday tabs): label revealed when swiping a capture right to return it to the inbox.",
+    "message": "Back to inbox"
+  },
+  "inbox.list.swipeDone": {
+    "description": "Inbox list: label revealed when swiping a capture right to mark it done.",
+    "message": "Done"
+  },
+  "inbox.list.swipeReopen": {
+    "description": "Inbox list (Done tab): label revealed when swiping a finished capture right to reopen it.",
+    "message": "Reopen"
+  },
+  "inbox.list.swipeSnooze": {
+    "description": "Inbox list: label revealed when swiping a capture left to snooze it. The snooze time is shown below it.",
+    "message": "Snooze"
+  },
+  "inbox.list.weekdayTime": {
+    "description": "Inbox list (Snoozed tab): when a capture wakes up within the week. {weekday} is a short weekday (e.g. Mon); {time} is a time (e.g. 9:00 AM).",
+    "message": "{weekday} {time}"
+  },
+  "inbox.page.appendToDailyFailed": {
+    "description": "Inbox: error toast when adding a capture to today's daily note failed.",
+    "message": "Couldn't append to daily note"
+  },
+  "inbox.page.appendToNoteFailed": {
+    "description": "Inbox: error toast when adding a capture to a note failed.",
+    "message": "Couldn't append to note"
+  },
+  "inbox.page.appendedToDaily": {
+    "description": "Inbox: toast after a capture was added to today's daily note.",
+    "message": "Appended to today's daily note"
+  },
+  "inbox.page.appendedToNote": {
+    "description": "Inbox: toast after a capture was added to an existing note.",
+    "message": "Appended to note"
+  },
+  "inbox.page.capture": {
+    "description": "Inbox header: accessibility label for the + button that opens quick capture.",
+    "message": "Capture new inbox card"
+  },
+  "inbox.page.createNoteFailed": {
+    "description": "Inbox: error toast when turning a capture into a note failed.",
+    "message": "Couldn't create note"
+  },
+  "inbox.page.deleteFailed": {
+    "description": "Inbox: error toast when deleting a capture failed.",
+    "message": "Couldn't delete capture"
+  },
+  "inbox.page.deleted": {
+    "description": "Inbox: toast after a capture was deleted.",
+    "message": "Capture deleted"
+  },
+  "inbox.page.hideSearch": {
+    "description": "Inbox header: accessibility label for the search button while the search field is shown.",
+    "message": "Hide inbox search"
+  },
+  "inbox.page.noteCreated": {
+    "description": "Inbox: toast after a capture was turned into a note.",
+    "message": "Note created"
+  },
+  "inbox.page.search": {
+    "description": "Inbox header: accessibility label for the button that shows the search field.",
+    "message": "Search inbox"
+  },
+  "inbox.page.settings": {
+    "description": "Inbox header: accessibility label for the ••• button that opens the inbox's view settings.",
+    "message": "Inbox settings"
+  },
+  "inbox.page.title": {
+    "description": "Title of the Inbox screen.",
+    "message": "Inbox"
+  },
+  "inbox.row.dailyNote": {
+    "description": "Done list in the inbox: where a finished capture went when it was appended to a daily note. Shown after an arrow.",
+    "message": "Daily note"
+  },
+  "inbox.row.image": {
+    "description": "Inbox row: stands in for a line of a capture that is only an embedded image.",
+    "message": "Image"
+  },
+  "inbox.row.video": {
+    "description": "Inbox row: stands in for a line of a capture that is only an embedded video.",
+    "message": "Video"
+  },
+  "inbox.search.noMatches": {
+    "description": "Inbox search dialog: shown when no capture matches the search.",
+    "message": "No captures match."
+  },
+  "inbox.search.placeholder": {
+    "description": "Inbox search dialog: placeholder of the search field.",
+    "message": "Search captures..."
+  },
+  "inbox.search.prompt": {
+    "description": "Inbox search dialog: hint shown before anything is typed.",
+    "message": "Type to search across all captures."
+  },
+  "inbox.search.untitled": {
+    "description": "Inbox search dialog: shown in place of a capture's text when it is empty.",
+    "message": "Untitled capture"
+  },
+  "inbox.section.last30": {
+    "description": "Inbox list: heading of captures from the past month.",
+    "message": "Last 30 days"
+  },
+  "inbox.section.last7": {
+    "description": "Inbox list: heading of captures from the past week.",
+    "message": "Last 7 days"
+  },
+  "inbox.section.older": {
+    "description": "Inbox list: heading of captures older than 30 days.",
+    "message": "Older"
+  },
+  "inbox.section.pinned": {
+    "description": "Inbox list: heading of pinned captures.",
+    "message": "Pinned"
+  },
+  "inbox.section.today": {
+    "description": "Inbox list: heading of captures from today.",
+    "message": "Today"
+  },
+  "inbox.section.yesterday": {
+    "description": "Inbox list: heading of captures from yesterday.",
+    "message": "Yesterday"
+  },
+  "inbox.settings.addTag": {
+    "description": "Inbox settings: button that shows the field for a new capture tag.",
+    "message": "Add tag"
+  },
+  "inbox.settings.addTagLabel": {
+    "description": "Inbox settings: accessibility label for the + button that saves the new capture tag.",
+    "message": "Add tag"
+  },
+  "inbox.settings.captureTags": {
+    "description": "Inbox settings: heading of the list of tags offered when capturing.",
+    "message": "Capture tags"
+  },
+  "inbox.settings.captureTagsDescription": {
+    "description": "Inbox settings: explains capture tags.",
+    "message": "Offered when you capture something new, so you can sort what's worth keeping."
+  },
+  "inbox.settings.newTagPlaceholder": {
+    "description": "Inbox settings: placeholder of the new capture tag field.",
+    "message": "New tag"
+  },
+  "inbox.settings.noTags": {
+    "description": "Inbox settings: shown when there are no capture tags.",
+    "message": "No tags yet."
+  },
+  "inbox.settings.removeTag": {
+    "description": "Inbox settings: accessibility label for the × on a capture tag. {tag} is the tag name.",
+    "message": "Remove tag {tag}"
+  },
+  "inbox.settings.showWaitingCount": {
+    "description": "Inbox settings: switch that shows how many captures wait on the Inbox tab.",
+    "message": "Show waiting count"
+  },
+  "inbox.settings.showWaitingCountDescription": {
+    "description": "Inbox settings: detail under Show waiting count.",
+    "message": "Snoozed and Someday captures aren't counted."
+  },
+  "inbox.settings.tabBadge": {
+    "description": "Inbox settings: heading of the settings for the count bubble on the Inbox tab.",
+    "message": "Tab badge"
+  },
+  "inbox.settings.tagCount": {
+    "description": "Inbox settings: how many capture tags exist out of the maximum. {count} is the number of tags; {max} is the limit.",
+    "message": {
+      "one": "{count} of {max}",
+      "other": "{count} of {max}"
+    }
+  },
+  "inbox.settings.tagLimit": {
+    "description": "Inbox settings: shown when the maximum number of capture tags is reached.",
+    "message": "That's the most you can have. Remove one to add another."
+  },
+  "inbox.settingsSheet.cleanUp": {
+    "description": "Inbox settings sheet: heading above the Fresh start button.",
+    "message": "Clean up"
+  },
+  "inbox.settingsSheet.freshStart": {
+    "description": "Inbox settings sheet: button that opens the Fresh start sheet (move old captures to Someday).",
+    "message": "Fresh start"
+  },
+  "inbox.settingsSheet.layout": {
+    "description": "Inbox settings sheet: heading of the Stack and List layout choice.",
+    "message": "Layout"
+  },
+  "inbox.settingsSheet.list": {
+    "description": "Inbox settings sheet: layout that shows captures as a list.",
+    "message": "List"
+  },
+  "inbox.settingsSheet.listDescription": {
+    "description": "Inbox settings sheet: detail under the List layout.",
+    "message": "Scan everything"
+  },
+  "inbox.settingsSheet.nothingOlder": {
+    "description": "Inbox settings sheet: detail under Fresh start when no capture is old. {days} is the age threshold in days (30).",
+    "message": "Nothing older than {days} days"
+  },
+  "inbox.settingsSheet.olderCount": {
+    "description": "Inbox settings sheet: detail under Fresh start. {count} is how many captures are older than {days} days (30).",
+    "message": {
+      "one": "{count} older than {days} days",
+      "other": "{count} older than {days} days"
+    }
+  },
+  "inbox.settingsSheet.sortBy": {
+    "description": "Inbox settings sheet: heading of the sort order choices.",
+    "message": "Sort by"
+  },
+  "inbox.settingsSheet.stack": {
+    "description": "Inbox settings sheet: layout that shows captures as a stack of swipeable cards.",
+    "message": "Stack"
+  },
+  "inbox.settingsSheet.stackDescription": {
+    "description": "Inbox settings sheet: detail under the Stack layout.",
+    "message": "Swipe to decide"
+  },
+  "inbox.settingsSheet.title": {
+    "description": "Title of the inbox's view settings sheet.",
+    "message": "Inbox settings"
+  },
+  "inbox.snooze.laterToday": {
+    "description": "Snooze option for an inbox capture: three hours from now. The time is shown next to it.",
+    "message": "Later today"
+  },
+  "inbox.snooze.nextWeek": {
+    "description": "Snooze option for an inbox capture: 9 AM next Monday.",
+    "message": "Next week"
+  },
+  "inbox.snooze.thisEvening": {
+    "description": "Snooze option for an inbox capture: 8 PM today.",
+    "message": "This evening"
+  },
+  "inbox.snooze.thisWeekend": {
+    "description": "Snooze option for an inbox capture: 9 AM next Saturday.",
+    "message": "This weekend"
+  },
+  "inbox.snooze.tomorrowEvening": {
+    "description": "Snooze option for an inbox capture: 8 PM tomorrow, offered after 8 PM.",
+    "message": "Tomorrow evening"
+  },
+  "inbox.snooze.tomorrowMorning": {
+    "description": "Snooze option for an inbox capture: 9 AM tomorrow.",
+    "message": "Tomorrow morning"
+  },
+  "inbox.sort.created": {
+    "description": "Inbox settings: sort order that shows the latest captures first.",
+    "message": "Newest first"
+  },
+  "inbox.sort.createdDescription": {
+    "description": "Inbox settings: explains the Newest first sort order.",
+    "message": "Latest captures on top"
+  },
+  "inbox.sort.oldest": {
+    "description": "Inbox settings: sort order that shows the longest-waiting captures first.",
+    "message": "Oldest first"
+  },
+  "inbox.sort.oldestDescription": {
+    "description": "Inbox settings: explains the Oldest first sort order.",
+    "message": "Recommended. Clear what's waited longest."
+  },
+  "inbox.sort.updated": {
+    "description": "Inbox settings: sort order by when a capture was last edited.",
+    "message": "Recently updated"
+  },
+  "inbox.sort.updatedDescription": {
+    "description": "Inbox settings: explains the Recently updated sort order.",
+    "message": "Most recently edited on top"
+  },
+  "inbox.triage.actions.decide": {
+    "description": "Inbox card stack: bottom button that opens the Decide sheet.",
+    "message": "Decide"
+  },
+  "inbox.triage.actions.decideLabel": {
+    "description": "Inbox card stack: accessibility label for the Decide button, listing what it offers.",
+    "message": "Decide: file, convert, someday or delete"
+  },
+  "inbox.triage.actions.done": {
+    "description": "Inbox card stack: bottom button that marks the top card done.",
+    "message": "Done"
+  },
+  "inbox.triage.actions.doneLabel": {
+    "description": "Inbox card stack: accessibility label for the Done button.",
+    "message": "Mark done"
+  },
+  "inbox.triage.actions.snooze": {
+    "description": "Inbox card stack: bottom button that opens the snooze times.",
+    "message": "Snooze"
+  },
+  "inbox.triage.backInInbox": {
+    "description": "Inbox: toast after a snoozed or Someday capture was returned to the inbox.",
+    "message": "Back in your inbox"
+  },
+  "inbox.triage.card.ago": {
+    "description": "Inbox card: age of a capture. {age} is a compact duration such as \"5m\", \"3h\" or \"2w\".",
+    "message": "{age} ago"
+  },
+  "inbox.triage.card.changeTags": {
+    "description": "Inbox card: accessibility label for the tags chip when the capture has tags. {tags} is a comma-separated list of its tags.",
+    "message": "Change tags, {tags}"
+  },
+  "inbox.triage.card.decide": {
+    "description": "Inbox card: accessibility label for the ••• button that opens the Decide sheet.",
+    "message": "Decide what to do with this capture"
+  },
+  "inbox.triage.card.empty": {
+    "description": "Inbox card: shown in place of the body of a capture with no text.",
+    "message": "Nothing written yet"
+  },
+  "inbox.triage.card.justNow": {
+    "description": "Inbox card: age of a capture made less than a minute ago.",
+    "message": "just now"
+  },
+  "inbox.triage.card.noTitle": {
+    "description": "Inbox card: shown in place of the title of a capture without one.",
+    "message": "No title"
+  },
+  "inbox.triage.card.position": {
+    "description": "Inbox card stack: position counter at the top of the card. {position} is the top card's number; {total} is how many cards there are.",
+    "message": "{position} of {total}"
+  },
+  "inbox.triage.card.positionLabel": {
+    "description": "Inbox card stack: accessibility label for the position counter. {position} is the top card's number; {total} is how many cards there are.",
+    "message": "Capture {position} of {total}"
+  },
+  "inbox.triage.card.setTags": {
+    "description": "Inbox card: accessibility label for the tags chip when the capture has no tags.",
+    "message": "Set tags"
+  },
+  "inbox.triage.card.swipeDone": {
+    "description": "Inbox card: label that appears while swiping a card right to mark it done.",
+    "message": "Done"
+  },
+  "inbox.triage.card.swipeSnooze": {
+    "description": "Inbox card: label that appears while swiping a card left to snooze it. The snooze time is shown below it.",
+    "message": "Snooze"
+  },
+  "inbox.triage.card.tags": {
+    "description": "Inbox card: tags chip label when the capture has no tags.",
+    "message": "Tags"
+  },
+  "inbox.triage.card.waiting": {
+    "description": "Inbox card: tooltip on the age of a capture that has waited over a week. {age} is a duration such as \"2 weeks\".",
+    "message": "Waiting {age}"
+  },
+  "inbox.triage.decide.appendToDaily": {
+    "description": "Decide sheet: adds the capture to the end of today's daily note. Today's date is shown below it.",
+    "message": "Append to today's daily note"
+  },
+  "inbox.triage.decide.appendToNote": {
+    "description": "Decide sheet: adds the capture to the end of an existing note.",
+    "message": "Append to note"
+  },
+  "inbox.triage.decide.appendToNoteDescription": {
+    "description": "Decide sheet: detail under Append to note.",
+    "message": "Add it to something you already have"
+  },
+  "inbox.triage.decide.convert": {
+    "description": "Decide sheet: turns the capture into a new note.",
+    "message": "Convert to note"
+  },
+  "inbox.triage.decide.convertDescription": {
+    "description": "Decide sheet: detail under Convert to note.",
+    "message": "Name it and pick a folder"
+  },
+  "inbox.triage.decide.delete": {
+    "description": "Decide sheet: deletes the capture.",
+    "message": "Delete capture"
+  },
+  "inbox.triage.decide.description": {
+    "description": "Subtitle of the Decide sheet for an inbox capture.",
+    "message": "Every capture ends up somewhere."
+  },
+  "inbox.triage.decide.finished": {
+    "description": "Decide sheet: heading of the options that finish with a capture.",
+    "message": "Finished"
+  },
+  "inbox.triage.decide.keepIt": {
+    "description": "Decide sheet: heading of the options that keep a capture as a note or in one.",
+    "message": "Keep it"
+  },
+  "inbox.triage.decide.markDone": {
+    "description": "Decide sheet: marks the capture done.",
+    "message": "Mark done"
+  },
+  "inbox.triage.decide.moveBack": {
+    "description": "Decide sheet: returns a snoozed or Someday capture to the inbox.",
+    "message": "Move back to inbox"
+  },
+  "inbox.triage.decide.notNow": {
+    "description": "Decide sheet: heading of the options that put a capture off.",
+    "message": "Not now"
+  },
+  "inbox.triage.decide.reopen": {
+    "description": "Decide sheet: reopens a finished capture.",
+    "message": "Reopen"
+  },
+  "inbox.triage.decide.reschedule": {
+    "description": "Decide sheet: changes when an already snoozed capture comes back.",
+    "message": "Reschedule snooze"
+  },
+  "inbox.triage.decide.skip": {
+    "description": "Decide sheet (card stack): moves the card behind the others without deciding.",
+    "message": "Skip for now"
+  },
+  "inbox.triage.decide.skipDescription": {
+    "description": "Decide sheet: detail under Skip for now.",
+    "message": "See it again after the rest"
+  },
+  "inbox.triage.decide.snooze": {
+    "description": "Decide sheet: hides the capture until a chosen time.",
+    "message": "Snooze"
+  },
+  "inbox.triage.decide.snoozeDescription": {
+    "description": "Decide sheet: detail under Snooze.",
+    "message": "Bring it back at a set time"
+  },
+  "inbox.triage.decide.someday": {
+    "description": "Decide sheet: parks the capture with no date.",
+    "message": "Someday"
+  },
+  "inbox.triage.decide.somedayDescription": {
+    "description": "Decide sheet: detail under Someday.",
+    "message": "Park it with no date"
+  },
+  "inbox.triage.decide.title": {
+    "description": "Title of the sheet with everything you can do with an inbox capture.",
+    "message": "Decide"
+  },
+  "inbox.triage.empty.done.body": {
+    "description": "Inbox Done tab: explanation when it is empty.",
+    "message": "Captures you finish, file or append show up here."
+  },
+  "inbox.triage.empty.done.title": {
+    "description": "Inbox Done tab: heading when it is empty.",
+    "message": "Nothing done yet"
+  },
+  "inbox.triage.empty.snoozed.body": {
+    "description": "Inbox Snoozed tab: explanation when it is empty.",
+    "message": "Snoozed captures wait here and return to your inbox on time."
+  },
+  "inbox.triage.empty.snoozed.title": {
+    "description": "Inbox Snoozed tab: heading when it is empty.",
+    "message": "Nothing snoozed"
+  },
+  "inbox.triage.empty.someday.body": {
+    "description": "Inbox Someday tab: explanation when it is empty.",
+    "message": "Ideas with no date go here. Look through them in your weekly review."
+  },
+  "inbox.triage.empty.someday.title": {
+    "description": "Inbox Someday tab: heading when it is empty.",
+    "message": "Nothing parked"
+  },
+  "inbox.triage.health.allFromToday": {
+    "description": "Inbox: status line above the captures when none is older than a day.",
+    "message": "Everything here is from today"
+  },
+  "inbox.triage.health.freshStart": {
+    "description": "Inbox: button that offers to move old captures to Someday.",
+    "message": "Fresh start"
+  },
+  "inbox.triage.health.oldestWaiting": {
+    "description": "Inbox: status line above the captures. {age} is how long the oldest one has waited (e.g. \"3 weeks\"), shown emphasised.",
+    "message": "Oldest waiting {age}"
+  },
+  "inbox.triage.health.staleCount": {
+    "description": "Inbox: appended to the \"Oldest waiting\" status line. {count} is how many captures have waited over a week. Keep the leading dot separator.",
+    "message": {
+      "one": "· {count} stale",
+      "other": "· {count} stale"
+    }
+  },
+  "inbox.triage.loading": {
+    "description": "Inbox: shown while captures load.",
+    "message": "Loading inbox..."
+  },
+  "inbox.triage.markedDone": {
+    "description": "Inbox: toast after a capture was marked done.",
+    "message": "Marked done"
+  },
+  "inbox.triage.mode.active": {
+    "description": "Inbox tabs: captures waiting to be decided.",
+    "message": "Inbox"
+  },
+  "inbox.triage.mode.done": {
+    "description": "Inbox tabs: finished captures.",
+    "message": "Done"
+  },
+  "inbox.triage.mode.snoozed": {
+    "description": "Inbox tabs: captures snoozed until a set time.",
+    "message": "Snoozed"
+  },
+  "inbox.triage.mode.someday": {
+    "description": "Inbox tabs: captures parked with no date.",
+    "message": "Someday"
+  },
+  "inbox.triage.movedToSomeday": {
+    "description": "Inbox: toast after a capture was parked in Someday (the list of captures with no date).",
+    "message": "Moved to Someday"
+  },
+  "inbox.triage.noMatches.body": {
+    "description": "Inbox: hint when no capture matches the search.",
+    "message": "Try a different search term or clear the search field."
+  },
+  "inbox.triage.noMatches.title": {
+    "description": "Inbox: heading when no capture matches the search.",
+    "message": "No matches"
+  },
+  "inbox.triage.reopened": {
+    "description": "Inbox: toast after a finished capture was reopened.",
+    "message": "Reopened"
+  },
+  "inbox.triage.searchPlaceholder": {
+    "description": "Inbox: placeholder of the search field above the captures.",
+    "message": "Search captures..."
+  },
+  "inbox.triage.snoozeDialog.close": {
+    "description": "Accessibility label for the close button of the Snooze Until dialog.",
+    "message": "Close snooze until"
+  },
+  "inbox.triage.snoozeDialog.description": {
+    "description": "Screen-reader description of the Snooze Until dialog.",
+    "message": "Choose snooze until for this inbox capture."
+  },
+  "inbox.triage.snoozeDialog.noDate": {
+    "description": "Snooze Until dialog: detail next to the Someday option.",
+    "message": "No date"
+  },
+  "inbox.triage.snoozeDialog.someday": {
+    "description": "Snooze Until dialog: option that parks the capture with no date.",
+    "message": "Someday"
+  },
+  "inbox.triage.snoozeDialog.title": {
+    "description": "Title of the dialog for choosing when a snoozed inbox capture comes back.",
+    "message": "Snooze Until"
+  },
+  "inbox.triage.snoozedUntil": {
+    "description": "Inbox: toast after a capture was snoozed. {time} is when it returns, e.g. \"Mon 9:00 AM\".",
+    "message": "Snoozed until {time}"
+  },
+  "inbox.triage.tagsDialog.close": {
+    "description": "Accessibility label for the close button of the inbox capture Tags dialog.",
+    "message": "Close tags"
+  },
+  "inbox.triage.tagsDialog.description": {
+    "description": "Screen-reader description of the inbox capture Tags dialog.",
+    "message": "Choose tags for this inbox capture."
+  },
+  "inbox.triage.tagsDialog.empty": {
+    "description": "Inbox capture Tags dialog: shown when no capture tags are set up in Settings.",
+    "message": "No Inbox tags configured."
+  },
+  "inbox.triage.tagsDialog.title": {
+    "description": "Title of the dialog for choosing an inbox capture's tags.",
+    "message": "Tags"
+  },
+  "inbox.triage.undo": {
+    "description": "Inbox: action button on the toast after a decision; reverses it.",
+    "message": "Undo"
+  },
+  "inbox.triage.undoFailed": {
+    "description": "Inbox: error toast when undoing a decision failed.",
+    "message": "Couldn't undo"
+  },
+  "inbox.triage.updateFailed": {
+    "description": "Inbox: error toast when marking, snoozing, parking or reopening a capture failed.",
+    "message": "Couldn't update capture"
+  },
+  "inbox.triage.weekdayTime": {
+    "description": "Inbox: when a snoozed capture comes back, used in the snooze toast and under the swipe-to-snooze label. {weekday} is a short weekday (e.g. Mon); {time} is a time (e.g. 9:00 AM).",
+    "message": "{weekday} {time}"
+  },
+  "inbox.triage.zero.body": {
+    "description": "Inbox zero screen: explanation under the heading.",
+    "message": "Everything you captured has a place. Nothing is waiting on your memory."
+  },
+  "inbox.triage.zero.capture": {
+    "description": "Inbox zero screen: button that opens quick capture.",
+    "message": "Capture a thought"
+  },
+  "inbox.triage.zero.clearedToday": {
+    "description": "Inbox zero screen: statistic. {count} is how many captures were finished today.",
+    "message": {
+      "one": "{count} capture cleared today",
+      "other": "{count} captures cleared today"
+    }
+  },
+  "inbox.triage.zero.snoozedForLater": {
+    "description": "Inbox zero screen: statistic. {count} is how many captures are snoozed.",
+    "message": {
+      "one": "{count} snoozed for later",
+      "other": "{count} snoozed for later"
+    }
+  },
+  "inbox.triage.zero.title": {
+    "description": "Heading of the screen shown when the inbox is empty.",
+    "message": "Inbox zero"
+  }
+}

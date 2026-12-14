@@ -1,0 +1,1294 @@
+{
+  "tasks.activity.activity": {
+    "description": "Task page: heading of the timeline of comments and changes.",
+    "message": "Activity"
+  },
+  "tasks.activity.addComment": {
+    "description": "Task page: placeholder of the comment field.",
+    "message": "Add a comment"
+  },
+  "tasks.activity.all": {
+    "description": "Task page: filter button showing all activity (comments and changes).",
+    "message": "All"
+  },
+  "tasks.activity.archived": {
+    "description": "Task activity: entry for when the task was archived.",
+    "message": "Archived"
+  },
+  "tasks.activity.comments": {
+    "description": "Task page: heading of the comments (when there are no other changes), and the filter showing only comments.",
+    "message": "Comments"
+  },
+  "tasks.activity.commentsCount": {
+    "description": "Task page: filter button showing only comments, with how many there are. {count} is that number.",
+    "message": {
+      "one": "Comments {count}",
+      "other": "Comments {count}"
+    }
+  },
+  "tasks.activity.copied": {
+    "description": "Toast after copying a comment's text.",
+    "message": "Copied"
+  },
+  "tasks.activity.copy": {
+    "description": "Comment menu: copies the comment's text.",
+    "message": "Copy"
+  },
+  "tasks.activity.created": {
+    "description": "Task activity: entry for when the task was created.",
+    "message": "Created"
+  },
+  "tasks.activity.delete": {
+    "description": "Comment menu and delete dialog: deletes the comment (destructive).",
+    "message": "Delete"
+  },
+  "tasks.activity.deleteConfirmDescription": {
+    "description": "Delete comment dialog: explains the effect.",
+    "message": "It's removed from the task's activity on every device."
+  },
+  "tasks.activity.deleteConfirmTitle": {
+    "description": "Title of the dialog confirming a comment's deletion.",
+    "message": "Delete this comment?"
+  },
+  "tasks.activity.deletedProject": {
+    "description": "Task activity: stands in for a project that no longer exists, inside \"Moved to {project}\" or \"Removed from {project}\". Lowercase, mid-sentence.",
+    "message": "a deleted project"
+  },
+  "tasks.activity.dictate": {
+    "description": "Comment field: accessibility label of the microphone button that starts dictation.",
+    "message": "Dictate"
+  },
+  "tasks.activity.edit": {
+    "description": "Comment menu: edits the comment.",
+    "message": "Edit"
+  },
+  "tasks.activity.editedTime": {
+    "description": "Task activity: time of a comment that was edited. {time} is when it was posted, e.g. \"Yesterday · 6:48 PM\".",
+    "message": "{time} · edited"
+  },
+  "tasks.activity.editingComment": {
+    "description": "Task page: shown above the comment field while editing a comment.",
+    "message": "Editing comment"
+  },
+  "tasks.activity.moved": {
+    "description": "Task activity: the task moved to another project. {project} is the project's name, in bold.",
+    "message": "Moved to {project}"
+  },
+  "tasks.activity.movedWithId": {
+    "description": "Task activity: the task moved to another project and got a new ID. {project} is the project's name, in bold; {id} is the new ID, e.g. \"TAM-24\".",
+    "message": "Moved to {project}, now {id}"
+  },
+  "tasks.activity.newComment": {
+    "description": "Task page: shown above the comment field while dictating a new comment.",
+    "message": "New comment"
+  },
+  "tasks.activity.pauseDictation": {
+    "description": "Comment field: accessibility label of the button that pauses dictation.",
+    "message": "Pause dictation"
+  },
+  "tasks.activity.removed": {
+    "description": "Task activity: the task was taken out of a project. {project} is the project's name, in bold.",
+    "message": "Removed from {project}"
+  },
+  "tasks.activity.restored": {
+    "description": "Task activity: entry for when the task was restored from the archive.",
+    "message": "Restored"
+  },
+  "tasks.activity.resumeDictation": {
+    "description": "Comment field: accessibility label of the button that resumes paused dictation.",
+    "message": "Resume dictation"
+  },
+  "tasks.activity.saveComment": {
+    "description": "Comment field: accessibility label of the button that saves an edited comment.",
+    "message": "Save comment"
+  },
+  "tasks.activity.sendComment": {
+    "description": "Comment field: accessibility label of the button that posts a new comment.",
+    "message": "Send comment"
+  },
+  "tasks.activity.stopDictation": {
+    "description": "Comment field: accessibility label of the button that stops dictating.",
+    "message": "Stop dictation"
+  },
+  "tasks.activity.today": {
+    "description": "Task activity: date of an entry made today, e.g. \"Today · 4:12 PM\".",
+    "message": "Today"
+  },
+  "tasks.activity.transcribing": {
+    "description": "Task page: shown above the comment field while dictation is turned into text.",
+    "message": "Transcribing…"
+  },
+  "tasks.activity.yesterday": {
+    "description": "Task activity: date of an entry made yesterday, e.g. \"Yesterday · 6:48 PM\".",
+    "message": "Yesterday"
+  },
+  "tasks.archivedTask": {
+    "description": "Toast after archiving a task. {id} is the task's ID, e.g. \"TAM-24\".",
+    "message": "Archived {id}"
+  },
+  "tasks.board.addTask": {
+    "description": "Board: accessibility label of the + in a column's header. {column} is the column's status name.",
+    "message": "Add task to {column}"
+  },
+  "tasks.board.empty": {
+    "description": "Board: shown in a column with no tasks.",
+    "message": "Nothing here."
+  },
+  "tasks.comment.unknownProject": {
+    "description": "Task comment: stands in for a linked project that no longer exists.",
+    "message": "Unknown project"
+  },
+  "tasks.comment.unknownTask": {
+    "description": "Task comment: stands in for a linked task that no longer exists.",
+    "message": "Unknown task"
+  },
+  "tasks.common.back": {
+    "description": "Tasks pages: accessibility label of the back button in the header.",
+    "message": "Back"
+  },
+  "tasks.common.cancel": {
+    "description": "Tasks: button that closes an editor or stops an action without saving.",
+    "message": "Cancel"
+  },
+  "tasks.common.create": {
+    "description": "Tasks: button that creates a new filter.",
+    "message": "Create"
+  },
+  "tasks.common.description": {
+    "description": "Tasks: heading above a project's description, and accessibility label of the description field in the project and space composers.",
+    "message": "Description"
+  },
+  "tasks.common.done": {
+    "description": "Tasks: row or group heading for finished tasks.",
+    "message": "Done"
+  },
+  "tasks.common.iconAndColour": {
+    "description": "Tasks: accessibility label of the button that opens the icon and colour picker for a filter, project or space.",
+    "message": "Icon and colour"
+  },
+  "tasks.common.noBucket": {
+    "description": "Tasks: option or value meaning the task is in no bucket (Now, Next, … planning buckets).",
+    "message": "No bucket"
+  },
+  "tasks.common.noProject": {
+    "description": "Tasks: option or value meaning the task is not in any project.",
+    "message": "No project"
+  },
+  "tasks.common.noSpace": {
+    "description": "Tasks: option or value meaning the project or task is not in any space.",
+    "message": "No space"
+  },
+  "tasks.common.none": {
+    "description": "Tasks: shown as a property's value when it is unset (no space, no target date, no priority…).",
+    "message": "None"
+  },
+  "tasks.common.save": {
+    "description": "Tasks: button that saves changes to an existing filter.",
+    "message": "Save"
+  },
+  "tasks.common.showLess": {
+    "description": "Tasks: folds a longer list back to its first few items.",
+    "message": "Show less"
+  },
+  "tasks.common.undo": {
+    "description": "Button on a toast in Tasks that reverses what was just done (e.g. archiving a project, space or task).",
+    "message": "Undo"
+  },
+  "tasks.common.yesDelete": {
+    "description": "Confirm button of a delete dialog in Tasks (filter or space).",
+    "message": "Yes, Delete"
+  },
+  "tasks.composer.close": {
+    "description": "Accessibility label of the X button that closes the New task / New project / New space composer without saving.",
+    "message": "Close"
+  },
+  "tasks.conditions.completed.last30Days": {
+    "description": "Chip under a filter: completed within 30 days.",
+    "message": "Completed in the last 30 days"
+  },
+  "tasks.conditions.completed.last7Days": {
+    "description": "Chip under a filter: completed within the last week.",
+    "message": "Completed in the last 7 days"
+  },
+  "tasks.conditions.completed.lastDay": {
+    "description": "Chip under a filter: completed within the last day.",
+    "message": "Completed in the last day"
+  },
+  "tasks.conditions.completed.other": {
+    "description": "Chip under a filter: a completion date condition in desktop's query syntax. {value} is that syntax as written, e.g. \"<14d\".",
+    "message": "Completed {value}"
+  },
+  "tasks.conditions.completed.over30Days": {
+    "description": "Chip under a filter: completed more than 30 days ago.",
+    "message": "Completed over 30 days ago"
+  },
+  "tasks.conditions.created.last30Days": {
+    "description": "Chip under a filter: created within 30 days.",
+    "message": "Created in the last 30 days"
+  },
+  "tasks.conditions.created.last7Days": {
+    "description": "Chip under a filter: created within the last week.",
+    "message": "Created in the last 7 days"
+  },
+  "tasks.conditions.created.lastDay": {
+    "description": "Chip under a filter: created within the last day.",
+    "message": "Created in the last day"
+  },
+  "tasks.conditions.created.other": {
+    "description": "Chip under a filter: a creation date condition in desktop's query syntax. {value} is that syntax as written, e.g. \"<14d\".",
+    "message": "Created {value}"
+  },
+  "tasks.conditions.created.over30Days": {
+    "description": "Chip under a filter: created more than 30 days ago.",
+    "message": "Created over 30 days ago"
+  },
+  "tasks.conditions.due.next30Days": {
+    "description": "Chip under a filter: due within 30 days.",
+    "message": "Due in the next 30 days"
+  },
+  "tasks.conditions.due.next7Days": {
+    "description": "Chip under a filter: due within a week.",
+    "message": "Due in the next 7 days"
+  },
+  "tasks.conditions.due.none": {
+    "description": "Chip under a filter: tasks with no due date.",
+    "message": "No due date"
+  },
+  "tasks.conditions.due.other": {
+    "description": "Chip under a filter: a due date condition written in desktop's query syntax. {value} is that syntax as written, e.g. \"<14d\".",
+    "message": "Due {value}"
+  },
+  "tasks.conditions.due.overdue": {
+    "description": "Chip under a filter: due date has passed.",
+    "message": "Overdue"
+  },
+  "tasks.conditions.due.today": {
+    "description": "Chip under a filter: due today.",
+    "message": "Due today"
+  },
+  "tasks.conditions.everyTask": {
+    "description": "Chip under a filter that has no conditions.",
+    "message": "Every task"
+  },
+  "tasks.conditions.is.archived": {
+    "description": "Chip under a filter describing a condition: archived tasks.",
+    "message": "Archived"
+  },
+  "tasks.conditions.is.closed": {
+    "description": "Chip under a filter describing a condition: finished tasks.",
+    "message": "Done or cancelled"
+  },
+  "tasks.conditions.is.open": {
+    "description": "Chip under a filter describing a condition: open tasks.",
+    "message": "Open"
+  },
+  "tasks.conditions.is.overdue": {
+    "description": "Chip under a filter describing a condition: tasks past their due date.",
+    "message": "Overdue"
+  },
+  "tasks.conditions.is.parent": {
+    "description": "Chip under a filter describing a condition: tasks with subtasks.",
+    "message": "Has subtasks"
+  },
+  "tasks.conditions.is.subtask": {
+    "description": "Chip under a filter describing a condition: tasks that are subtasks.",
+    "message": "Subtasks"
+  },
+  "tasks.conditions.not": {
+    "description": "Chip under a filter: a negated condition. {condition} is the condition, starting lowercase in English, e.g. \"Not overdue\".",
+    "message": "Not {condition}"
+  },
+  "tasks.conditions.or": {
+    "description": "Chip under a filter: joins a condition's values, e.g. \"Now or Next\". {first} may itself be a joined list.",
+    "message": "{first} or {second}"
+  },
+  "tasks.conditions.priority": {
+    "description": "Chip under a filter: a priority condition. {name} is the priority, e.g. \"Urgent\".",
+    "message": "{name} priority"
+  },
+  "tasks.due.from": {
+    "description": "Task row: a task with a start date but no due date. {date} is the start date, e.g. \"Fri\" or \"Dec 12\".",
+    "message": "From {date}"
+  },
+  "tasks.due.today": {
+    "description": "Task rows and pickers: a due or start date that is today.",
+    "message": "Today"
+  },
+  "tasks.due.tomorrow": {
+    "description": "Task rows and pickers: a due or start date that is tomorrow.",
+    "message": "Tomorrow"
+  },
+  "tasks.due.yesterday": {
+    "description": "Task rows and pickers: a due or start date that was yesterday.",
+    "message": "Yesterday"
+  },
+  "tasks.errors.archiveFilter": {
+    "description": "Error toast when deleting (archiving) a filter fails.",
+    "message": "Couldn't archive the filter"
+  },
+  "tasks.errors.archiveProject": {
+    "description": "Error toast when archiving (or restoring) a project fails.",
+    "message": "Couldn't archive the project"
+  },
+  "tasks.errors.archiveSpace": {
+    "description": "Error toast when archiving (or restoring) a space fails.",
+    "message": "Couldn't archive the space"
+  },
+  "tasks.errors.archiveTask": {
+    "description": "Error toast when archiving a task fails.",
+    "message": "Couldn't archive the task"
+  },
+  "tasks.errors.createFilter": {
+    "description": "Error toast when creating a filter fails.",
+    "message": "Couldn't create the filter"
+  },
+  "tasks.errors.createProject": {
+    "description": "Error toast when creating a project fails.",
+    "message": "Couldn't create the project"
+  },
+  "tasks.errors.createSpace": {
+    "description": "Error toast when creating a space fails.",
+    "message": "Couldn't create the space"
+  },
+  "tasks.errors.deleteSpace": {
+    "description": "Error toast when deleting a space fails.",
+    "message": "Couldn't delete the space"
+  },
+  "tasks.errors.filterChanged": {
+    "description": "Error toast when a filter was changed on another device before this save.",
+    "message": "This filter changed elsewhere. Showing the latest."
+  },
+  "tasks.errors.filterExists": {
+    "description": "Error toast when renaming a filter to a name another filter has.",
+    "message": "There's already a filter with that name"
+  },
+  "tasks.errors.projectChanged": {
+    "description": "Error toast when a project was changed on another device before this save.",
+    "message": "This project changed elsewhere. Showing the latest."
+  },
+  "tasks.errors.projectExists": {
+    "description": "Error toast when renaming a project to a name another project has.",
+    "message": "There's already a project with that name"
+  },
+  "tasks.errors.restoreTask": {
+    "description": "Error toast when Undo after archiving a task fails.",
+    "message": "Couldn't restore the task"
+  },
+  "tasks.errors.saveFilter": {
+    "description": "Error toast when saving a filter fails.",
+    "message": "Couldn't save the filter"
+  },
+  "tasks.errors.saveProject": {
+    "description": "Error toast when saving a project fails.",
+    "message": "Couldn't save the project"
+  },
+  "tasks.errors.saveSpace": {
+    "description": "Error toast when saving a space fails.",
+    "message": "Couldn't save the space"
+  },
+  "tasks.errors.saveTask": {
+    "description": "Error toast when saving a task fails.",
+    "message": "Couldn't save the task"
+  },
+  "tasks.errors.spaceChanged": {
+    "description": "Error toast when a space was changed on another device before this save.",
+    "message": "This space changed elsewhere. Showing the latest."
+  },
+  "tasks.errors.spaceExists": {
+    "description": "Error toast when a space (or a new filter) can't be saved because the name is taken.",
+    "message": "There's already a space with that name"
+  },
+  "tasks.errors.taskChanged": {
+    "description": "Error toast when a task was changed on another device before this save; the latest version is shown instead.",
+    "message": "This task changed elsewhere. Showing the latest."
+  },
+  "tasks.field.bucket": {
+    "description": "Tasks: name of the Bucket property (planning buckets such as Now and Next).",
+    "message": "Bucket"
+  },
+  "tasks.field.due": {
+    "description": "Tasks: name of the Due property, as a short row or chip label.",
+    "message": "Due"
+  },
+  "tasks.field.dueDate": {
+    "description": "Tasks: name of the Due date property, used as a chip label, picker title or filter field.",
+    "message": "Due date"
+  },
+  "tasks.field.labels": {
+    "description": "Tasks: name of the Labels property, used as a row label and picker title.",
+    "message": "Labels"
+  },
+  "tasks.field.priority": {
+    "description": "Tasks: name of the Priority property, used as a row label, chip label or picker title.",
+    "message": "Priority"
+  },
+  "tasks.field.project": {
+    "description": "Tasks: name of the Project property, used as a row label, picker title or fallback sheet title.",
+    "message": "Project"
+  },
+  "tasks.field.space": {
+    "description": "Tasks: name of the Space property (a group of projects), used as a row label, picker title or fallback sheet title.",
+    "message": "Space"
+  },
+  "tasks.field.status": {
+    "description": "Tasks: name of the Status property, used as a row label, chip label or picker title.",
+    "message": "Status"
+  },
+  "tasks.field.target": {
+    "description": "Project overview: label of the row with the project's target date (short for Target date).",
+    "message": "Target"
+  },
+  "tasks.field.targetDate": {
+    "description": "Tasks: name of a project's Target date property, used as a chip label and picker title.",
+    "message": "Target date"
+  },
+  "tasks.filter.addCondition": {
+    "description": "Filter editor: button that adds a condition, and the title of the sheet listing the fields.",
+    "message": "Add condition"
+  },
+  "tasks.filter.age.last30Days": {
+    "description": "Filter editor, Completed/Created values: within the last 30 days.",
+    "message": "In the last 30 days"
+  },
+  "tasks.filter.age.last7Days": {
+    "description": "Filter editor, Completed/Created values: within the last week.",
+    "message": "In the last 7 days"
+  },
+  "tasks.filter.age.lastDay": {
+    "description": "Filter editor, Completed/Created values: within the last day.",
+    "message": "In the last day"
+  },
+  "tasks.filter.age.over30Days": {
+    "description": "Filter editor, Completed/Created values: more than 30 days ago.",
+    "message": "Over 30 days ago"
+  },
+  "tasks.filter.copyName": {
+    "description": "Tasks: default name of a filter made with Duplicate. {name} is the original filter's name.",
+    "message": "{name} copy"
+  },
+  "tasks.filter.delete": {
+    "description": "Filter options: deletes the filter after a confirmation (destructive).",
+    "message": "Delete filter"
+  },
+  "tasks.filter.deleteConfirmDescription": {
+    "description": "Delete filter dialog: explains the effect. {name} is the filter's name.",
+    "message": "“{name}” will be removed from Tasks home, on desktop too. Its tasks are not affected."
+  },
+  "tasks.filter.deleteConfirmTitle": {
+    "description": "Title of the dialog confirming a filter's deletion.",
+    "message": "Delete filter?"
+  },
+  "tasks.filter.due.next30Days": {
+    "description": "Filter editor, Due date values: due within 30 days.",
+    "message": "In the next 30 days"
+  },
+  "tasks.filter.due.next7Days": {
+    "description": "Filter editor, Due date values: due within a week.",
+    "message": "In the next 7 days"
+  },
+  "tasks.filter.due.none": {
+    "description": "Filter editor, Due date values: tasks with no due date.",
+    "message": "No due date"
+  },
+  "tasks.filter.due.overdue": {
+    "description": "Filter editor, Due date values: tasks past their due date.",
+    "message": "Overdue"
+  },
+  "tasks.filter.due.today": {
+    "description": "Filter editor, Due date values: due today.",
+    "message": "Today"
+  },
+  "tasks.filter.duplicate": {
+    "description": "Filter options: makes a copy of the filter.",
+    "message": "Duplicate"
+  },
+  "tasks.filter.edit": {
+    "description": "Filter options: opens the filter's editor.",
+    "message": "Edit filter"
+  },
+  "tasks.filter.field.completed": {
+    "description": "Filter editor: field for when a task was completed.",
+    "message": "Completed"
+  },
+  "tasks.filter.field.created": {
+    "description": "Filter editor: field for when a task was created.",
+    "message": "Created"
+  },
+  "tasks.filter.field.is": {
+    "description": "Filter editor: field for what kind of task it is (open, overdue, a subtask, archived…).",
+    "message": "Task"
+  },
+  "tasks.filter.field.label": {
+    "description": "Filter editor: field for a task's labels.",
+    "message": "Label"
+  },
+  "tasks.filter.is": {
+    "description": "Filter editor: comparison between a field and its values, as in \"Status is Todo\". Lowercase, mid-sentence.",
+    "message": "is"
+  },
+  "tasks.filter.is.archived": {
+    "description": "Filter editor, Task values: archived tasks.",
+    "message": "Archived"
+  },
+  "tasks.filter.is.closed": {
+    "description": "Filter editor, Task values: finished tasks.",
+    "message": "Done or cancelled"
+  },
+  "tasks.filter.is.open": {
+    "description": "Filter editor, Task values: tasks not done or cancelled.",
+    "message": "Open"
+  },
+  "tasks.filter.is.overdue": {
+    "description": "Filter editor, Task values: tasks past their due date.",
+    "message": "Overdue"
+  },
+  "tasks.filter.is.parent": {
+    "description": "Filter editor, Task values: tasks that have subtasks.",
+    "message": "A parent of subtasks"
+  },
+  "tasks.filter.is.subtask": {
+    "description": "Filter editor, Task values: tasks that belong to another task.",
+    "message": "A subtask"
+  },
+  "tasks.filter.isNot": {
+    "description": "Filter editor: negated comparison, as in \"Status is not Done\". Lowercase, mid-sentence.",
+    "message": "is not"
+  },
+  "tasks.filter.matchCount": {
+    "description": "Filter editor: how many tasks the filter currently lists. {count} is the number of tasks.",
+    "message": {
+      "one": "{count} task matches.",
+      "other": "{count} tasks match."
+    }
+  },
+  "tasks.filter.matchCountNoConditions": {
+    "description": "Filter editor, when the filter has no conditions: explains it lists everything, then how many tasks that is. {count} is the number of tasks.",
+    "message": {
+      "one": "With no conditions, every task matches. {count} task matches.",
+      "other": "With no conditions, every task matches. {count} tasks match."
+    }
+  },
+  "tasks.filter.namePlaceholder": {
+    "description": "Filter editor: placeholder and accessibility label of the filter's name field.",
+    "message": "Filter name"
+  },
+  "tasks.filter.negatedAccessibility": {
+    "description": "Filter editor: accessibility label of a condition's comparison button while it reads \"is not\"; tapping switches it to \"is\".",
+    "message": "is not. Change to is"
+  },
+  "tasks.filter.new": {
+    "description": "Tasks: title of the editor for a new filter, and the action that opens it.",
+    "message": "New filter"
+  },
+  "tasks.filter.notNegatedAccessibility": {
+    "description": "Filter editor: accessibility label of a condition's comparison button while it reads \"is\"; tapping switches it to \"is not\".",
+    "message": "is. Change to is not"
+  },
+  "tasks.filter.nothingToPick": {
+    "description": "Filter editor: shown in a field's value sheet when there is nothing to choose (e.g. no labels exist).",
+    "message": "Nothing to pick yet."
+  },
+  "tasks.filter.options": {
+    "description": "Accessibility label of the button opening a filter's view options and actions.",
+    "message": "Filter options"
+  },
+  "tasks.filter.or": {
+    "description": "Filter editor: between a condition's values, as in \"Status is Todo or In progress\". Lowercase.",
+    "message": "or"
+  },
+  "tasks.filter.removeCondition": {
+    "description": "Filter editor: accessibility label of the X that removes a condition.",
+    "message": "Remove condition"
+  },
+  "tasks.filter.showTasksWhere": {
+    "description": "Filter editor: heading above the list of conditions (e.g. Status is Todo).",
+    "message": "Show tasks where"
+  },
+  "tasks.filter.words": {
+    "description": "Filter editor: label of a condition that matches words in the task's text.",
+    "message": "Words"
+  },
+  "tasks.home.buckets": {
+    "description": "Tasks home: heading of the buckets section (planning buckets such as Now and Next).",
+    "message": "Buckets"
+  },
+  "tasks.home.emptyDescription": {
+    "description": "Tasks home, before there are any tasks or projects: explanation under the heading.",
+    "message": "Tasks you add here or on desktop show up in this list. Projects keep related ones together."
+  },
+  "tasks.home.emptyTitle": {
+    "description": "Tasks home, before there are any tasks or projects: heading.",
+    "message": "Nothing to do yet"
+  },
+  "tasks.home.hideSpaceProjects": {
+    "description": "Tasks home: accessibility label of the chevron that folds a space. {name} is the space's name.",
+    "message": "Hide {name}'s projects"
+  },
+  "tasks.home.more": {
+    "description": "Tasks home: row that shows the rest of a long list of projects or labels. {count} is how many are hidden.",
+    "message": {
+      "one": "{count} more",
+      "other": "{count} more"
+    }
+  },
+  "tasks.home.new": {
+    "description": "Tasks home: accessibility label of the + that opens a menu to create a task, project, filter or space.",
+    "message": "New"
+  },
+  "tasks.home.newFilterDetail": {
+    "description": "Tasks home, New menu: explains the New filter item.",
+    "message": "Tasks that match a search"
+  },
+  "tasks.home.newProjectDetail": {
+    "description": "Tasks home, New menu: explains the New project item.",
+    "message": "A goal with its own tasks"
+  },
+  "tasks.home.newSpace": {
+    "description": "Tasks home: creates a space (menu item, and accessibility label of the Spaces section's +).",
+    "message": "New space"
+  },
+  "tasks.home.newSpaceDetail": {
+    "description": "Tasks home, New menu: explains the New space item.",
+    "message": "A group of projects"
+  },
+  "tasks.home.readError": {
+    "description": "Tasks home: shown when the tasks can't be loaded. {error} is the system's error message.",
+    "message": "Couldn't read tasks: {error}"
+  },
+  "tasks.home.showSpaceProjects": {
+    "description": "Tasks home: accessibility label of the chevron that unfolds a space. {name} is the space's name.",
+    "message": "Show {name}'s projects"
+  },
+  "tasks.home.spaces": {
+    "description": "Tasks home: heading of the spaces section.",
+    "message": "Spaces"
+  },
+  "tasks.home.title": {
+    "description": "Title of Tasks home.",
+    "message": "Tasks"
+  },
+  "tasks.linkDisplay.accessibilityLabel": {
+    "description": "Settings, Task links group: accessibility label of the pair of options (Short / Large).",
+    "message": "Task links display"
+  },
+  "tasks.linkDisplay.footer": {
+    "description": "Settings, Task links group: footer explaining the choice above it.",
+    "message": "How tasks linked in notes appear."
+  },
+  "tasks.linkDisplay.large": {
+    "description": "Settings, Task links option: links to tasks show the task's title.",
+    "message": "Large"
+  },
+  "tasks.linkDisplay.largeDescription": {
+    "description": "Settings, Task links: explains the Large option.",
+    "message": "The task's title"
+  },
+  "tasks.linkDisplay.previewLead": {
+    "description": "Settings, Task links: sample note text shown before a preview of a task link, as in \"Follow up on [task link]\".",
+    "message": "Follow up on"
+  },
+  "tasks.linkDisplay.previewTitle": {
+    "description": "Settings, Task links: made-up task title used in the link preview when the workspace has no suitable task.",
+    "message": "Draft the launch announcement"
+  },
+  "tasks.linkDisplay.short": {
+    "description": "Settings, Task links option: links to tasks show only the task's ID.",
+    "message": "Short"
+  },
+  "tasks.linkDisplay.shortDescription": {
+    "description": "Settings, Task links: explains the Short option.",
+    "message": "The task's ID"
+  },
+  "tasks.linkDisplay.title": {
+    "description": "Settings: heading of the group choosing how links to tasks look inside notes.",
+    "message": "Task links"
+  },
+  "tasks.list.bucketDeleted": {
+    "description": "Bucket page: shown when the bucket no longer exists.",
+    "message": "This bucket was deleted."
+  },
+  "tasks.list.filterDeleted": {
+    "description": "Filter page: shown when the filter no longer exists.",
+    "message": "This filter was deleted."
+  },
+  "tasks.list.hideDone": {
+    "description": "Task list: folds away the finished tasks shown at the end.",
+    "message": "Hide done"
+  },
+  "tasks.list.labelEmpty": {
+    "description": "Label page: shown when no task carries the label any more.",
+    "message": "No tasks have this label."
+  },
+  "tasks.list.newTaskInGroup": {
+    "description": "Task list: accessibility label of the + beside a group heading. {group} is the group's name, e.g. a status or priority.",
+    "message": "New task in {group}"
+  },
+  "tasks.list.noMatches": {
+    "description": "Task list of a filter, label or bucket: shown when no task matches.",
+    "message": "No tasks match."
+  },
+  "tasks.list.showDone": {
+    "description": "Task list: shows the finished tasks at the end. {count} is how many there are.",
+    "message": {
+      "one": "Show {count} done",
+      "other": "Show {count} done"
+    }
+  },
+  "tasks.loading": {
+    "description": "Accessibility label of the placeholder shown while tasks are first read.",
+    "message": "Loading tasks"
+  },
+  "tasks.newTask": {
+    "description": "Tasks: creates a task (button, menu item or accessibility label of a +).",
+    "message": "New task"
+  },
+  "tasks.peek.noProjects": {
+    "description": "Quick look of a space with no active projects.",
+    "message": "No projects yet"
+  },
+  "tasks.peek.openProject": {
+    "description": "Quick look of a project linked in a note: accessibility label of the button that opens the project's page.",
+    "message": "Open project"
+  },
+  "tasks.peek.openSpace": {
+    "description": "Quick look of a space linked in a note: accessibility label of the button that opens the space's page.",
+    "message": "Open space"
+  },
+  "tasks.peek.openTask": {
+    "description": "Task quick look: accessibility label of the button that opens the task's full page.",
+    "message": "Open task"
+  },
+  "tasks.peek.openTaskCount": {
+    "description": "Quick look of a space: how many unfinished tasks it has. {count} is that number.",
+    "message": {
+      "one": "{count} open task",
+      "other": "{count} open tasks"
+    }
+  },
+  "tasks.peek.projectCount": {
+    "description": "Quick look of a space: how many active projects it has. {count} is that number.",
+    "message": {
+      "one": "{count} project",
+      "other": "{count} projects"
+    }
+  },
+  "tasks.picker.due.nextWeek": {
+    "description": "Due date picker: sets the date to next Monday.",
+    "message": "Next week"
+  },
+  "tasks.picker.due.pickDate": {
+    "description": "Due date picker: row that opens the system date picker.",
+    "message": "Pick a date"
+  },
+  "tasks.picker.due.pickDueDate": {
+    "description": "Due date picker: accessibility label of the system date field.",
+    "message": "Pick a due date"
+  },
+  "tasks.picker.due.remove": {
+    "description": "Due date picker: clears the task's due date (shown in red).",
+    "message": "Remove due date"
+  },
+  "tasks.picker.due.today": {
+    "description": "Due date picker: sets the date to today.",
+    "message": "Today"
+  },
+  "tasks.picker.due.tomorrow": {
+    "description": "Due date picker: sets the date to tomorrow.",
+    "message": "Tomorrow"
+  },
+  "tasks.picker.labels.create": {
+    "description": "Labels picker: row that creates a label from the search text. {name} is what was typed.",
+    "message": "Create “{name}”"
+  },
+  "tasks.picker.labels.searchPlaceholder": {
+    "description": "Labels picker: placeholder and accessibility label of the search field; typing a new name offers to create it.",
+    "message": "Search or create a label"
+  },
+  "tasks.picker.otherProjects": {
+    "description": "Project picker: heading over projects that aren't in any space, shown below the spaces.",
+    "message": "Other"
+  },
+  "tasks.picker.removeTargetDate": {
+    "description": "Target date picker of a project: clears the target date (shown in red).",
+    "message": "Remove target date"
+  },
+  "tasks.picker.spaceOnly": {
+    "description": "Project picker in Quick Capture: beside a space, picking it files the task in the space without a project.",
+    "message": "Space only"
+  },
+  "tasks.priority.high": {
+    "description": "Tasks: second priority level.",
+    "message": "High"
+  },
+  "tasks.priority.low": {
+    "description": "Tasks: lowest priority level.",
+    "message": "Low"
+  },
+  "tasks.priority.medium": {
+    "description": "Tasks: third priority level.",
+    "message": "Medium"
+  },
+  "tasks.priority.none": {
+    "description": "Tasks: priority option and value for a task or project without a priority.",
+    "message": "No priority"
+  },
+  "tasks.priority.urgent": {
+    "description": "Tasks: highest priority level.",
+    "message": "Urgent"
+  },
+  "tasks.progress.done": {
+    "description": "Project overview and quick look: progress line. {completed} is how many tasks are finished; {count} is the total number of tasks.",
+    "message": {
+      "one": "{completed} of {count} task done",
+      "other": "{completed} of {count} tasks done"
+    }
+  },
+  "tasks.progress.noTasks": {
+    "description": "Project overview and quick look: progress line for a project with no tasks.",
+    "message": "No tasks yet"
+  },
+  "tasks.progress.overdue": {
+    "description": "Project overview and quick look: after the progress line, how many tasks are past their due date. {count} is that number.",
+    "message": {
+      "one": "{count} overdue",
+      "other": "{count} overdue"
+    }
+  },
+  "tasks.progress.percentDone": {
+    "description": "Tasks: accessibility label of a project's or task's progress pie. {percent} is a whole number from 0 to 100.",
+    "message": "{percent}% done"
+  },
+  "tasks.project.empty": {
+    "description": "Project page: shown when the project has no tasks.",
+    "message": "No tasks yet. Tap + to add one."
+  },
+  "tasks.project.overview": {
+    "description": "Project page tab (and Tasks home chip) showing a summary rather than the task list.",
+    "message": "Overview"
+  },
+  "tasks.project.progressAccessibility": {
+    "description": "Project page: accessibility label of the progress pie beside the project's name; tapping it opens the Overview tab. {percent} is a whole number from 0 to 100.",
+    "message": "{percent}% done. Show overview"
+  },
+  "tasks.project.tasks": {
+    "description": "Project overview: heading above the project's tasks counted by status.",
+    "message": "Tasks"
+  },
+  "tasks.projectActions.archive": {
+    "description": "Project actions: archives the project.",
+    "message": "Archive project"
+  },
+  "tasks.projectActions.archived": {
+    "description": "Toast after archiving a project. {name} is the project's name.",
+    "message": "Archived {name}"
+  },
+  "tasks.projectActions.edit": {
+    "description": "Project actions: opens the project's editor.",
+    "message": "Edit project"
+  },
+  "tasks.projectActions.menuLabel": {
+    "description": "Accessibility label of the ⋯ button (and its menu) with a project's actions, on the project's page.",
+    "message": "Project actions"
+  },
+  "tasks.projectActions.moveToSpace": {
+    "description": "Project actions: opens the list of spaces to move the project to; also that list's title.",
+    "message": "Move to space"
+  },
+  "tasks.projectActions.pin": {
+    "description": "Project actions: pins the project, so it leads the Pinned section of the Library.",
+    "message": "Pin project"
+  },
+  "tasks.projectActions.unpin": {
+    "description": "Project actions: unpins a pinned project.",
+    "message": "Unpin project"
+  },
+  "tasks.projectComposer.create": {
+    "description": "New project composer: accessibility label of the ✓ button that creates the project.",
+    "message": "Create project"
+  },
+  "tasks.projectComposer.descriptionPlaceholder": {
+    "description": "Project composer: placeholder of the description field.",
+    "message": "Add a description"
+  },
+  "tasks.projectComposer.namePlaceholder": {
+    "description": "Project composer: placeholder and accessibility label of the name field.",
+    "message": "Project name"
+  },
+  "tasks.projectComposer.noSpaceAccessibility": {
+    "description": "Project composer: accessibility label of the space button in the toolbar while no space is chosen.",
+    "message": "Space: none. Change"
+  },
+  "tasks.projectComposer.save": {
+    "description": "Edit project composer: accessibility label of the ✓ button that saves.",
+    "message": "Save project"
+  },
+  "tasks.projectComposer.spaceAccessibility": {
+    "description": "Project composer: accessibility label of the space button in the toolbar. {name} is the chosen space.",
+    "message": "Space: {name}. Change"
+  },
+  "tasks.projectStatus.backlog": {
+    "description": "Tasks: project status for a project not planned yet.",
+    "message": "Backlog"
+  },
+  "tasks.projectStatus.cancelled": {
+    "description": "Tasks: project status for an abandoned project.",
+    "message": "Cancelled"
+  },
+  "tasks.projectStatus.completed": {
+    "description": "Tasks: project status for a finished project.",
+    "message": "Completed"
+  },
+  "tasks.projectStatus.inProgress": {
+    "description": "Tasks: project status for a project being worked on.",
+    "message": "In progress"
+  },
+  "tasks.projectStatus.paused": {
+    "description": "Tasks: project status for a project on hold.",
+    "message": "Paused"
+  },
+  "tasks.projectStatus.planned": {
+    "description": "Tasks: project status for a planned project.",
+    "message": "Planned"
+  },
+  "tasks.quickCapture.destinationAccessibility": {
+    "description": "Quick Capture, Task destination: accessibility label of the button choosing the project. {destination} is the space and project, or \"No project\".",
+    "message": "Destination: {destination}. Change"
+  },
+  "tasks.quickCapture.spaceAndProject": {
+    "description": "Quick Capture, Task destination: accessibility text naming where the task goes. {space} is the space's name, {project} the project's.",
+    "message": "{space}, {project}"
+  },
+  "tasks.row.comments": {
+    "description": "Task row: accessibility label of the comment icon beside the number of comments.",
+    "message": "Comments"
+  },
+  "tasks.row.created": {
+    "description": "Task row: when the task was created. {date} is e.g. \"Today\" or \"Nov 28\".",
+    "message": "Created {date}"
+  },
+  "tasks.search.count.all": {
+    "description": "Tasks search: number of results while showing all tasks. {count} is that number.",
+    "message": {
+      "one": "{count} task",
+      "other": "{count} tasks"
+    }
+  },
+  "tasks.search.count.done": {
+    "description": "Tasks search: number of results while showing finished tasks. {count} is that number.",
+    "message": {
+      "one": "{count} done task",
+      "other": "{count} done tasks"
+    }
+  },
+  "tasks.search.count.open": {
+    "description": "Tasks search: number of results while showing open tasks. {count} is that number.",
+    "message": {
+      "one": "{count} open task",
+      "other": "{count} open tasks"
+    }
+  },
+  "tasks.search.inNotes": {
+    "description": "Tasks search: under a result found in the task's notes rather than its title. {snippet} is the matching stretch of the notes, with the match in bold.",
+    "message": "in notes: “{snippet}”"
+  },
+  "tasks.search.noResults": {
+    "description": "Tasks search: shown when nothing matches. {query} is what was typed.",
+    "message": "No tasks match “{query}”."
+  },
+  "tasks.search.placeholder": {
+    "description": "Tasks: placeholder of the search field, and accessibility label of the button that opens it.",
+    "message": "Search tasks"
+  },
+  "tasks.search.scope.all": {
+    "description": "Tasks search: filter showing all tasks.",
+    "message": "All"
+  },
+  "tasks.search.scope.done": {
+    "description": "Tasks search: filter showing only finished tasks.",
+    "message": "Done"
+  },
+  "tasks.search.scope.open": {
+    "description": "Tasks search: filter showing only unfinished tasks.",
+    "message": "Open"
+  },
+  "tasks.space.gone": {
+    "description": "Space page: shown when the space no longer exists.",
+    "message": "This space was archived or deleted."
+  },
+  "tasks.space.nothingOpen": {
+    "description": "Space page: shown in Up next when the space has no open tasks.",
+    "message": "Nothing open here."
+  },
+  "tasks.space.projects": {
+    "description": "Tasks: heading of a list of projects (in a space, or on Tasks home for projects outside any space).",
+    "message": "Projects"
+  },
+  "tasks.space.showMore": {
+    "description": "Space page: expands Up next to show the rest. {count} is how many more tasks there are.",
+    "message": {
+      "one": "Show {count} more",
+      "other": "Show {count} more"
+    }
+  },
+  "tasks.space.upNext": {
+    "description": "Space page: heading above the most pressing open tasks across the space.",
+    "message": "Up next"
+  },
+  "tasks.spaceActions.archive": {
+    "description": "Space actions menu: archives the space.",
+    "message": "Archive space"
+  },
+  "tasks.spaceActions.archived": {
+    "description": "Toast after archiving a space. {name} is the space's name.",
+    "message": "Archived {name}"
+  },
+  "tasks.spaceActions.delete": {
+    "description": "Space actions menu: deletes the space after a confirmation (destructive).",
+    "message": "Delete space"
+  },
+  "tasks.spaceActions.deleteConfirmTitle": {
+    "description": "Title of the dialog confirming a space's deletion. {name} is the space's name.",
+    "message": "Delete {name} space?"
+  },
+  "tasks.spaceActions.deleteConfirmTitleUnnamed": {
+    "description": "Title of the delete space dialog while its space is not known (as it closes).",
+    "message": "Delete space?"
+  },
+  "tasks.spaceActions.deleteEmpty": {
+    "description": "Delete space dialog, when the space has no projects.",
+    "message": "The space will be permanently deleted. Its tasks stay, outside any space."
+  },
+  "tasks.spaceActions.deleteWithProjects": {
+    "description": "Delete space dialog, when the space has projects. {names} lists their names (e.g. \"Sync, Releases and 2 more\"); {count} is how many projects there are. \"Projects\" is the section of Tasks home for projects outside any space.",
+    "message": {
+      "one": "The space will be permanently deleted. {names} moves to Projects, and their tasks stay.",
+      "other": "The space will be permanently deleted. {names} move to Projects, and their tasks stay."
+    }
+  },
+  "tasks.spaceActions.edit": {
+    "description": "Space actions menu: opens the space's name, icon and description for editing.",
+    "message": "Edit space"
+  },
+  "tasks.spaceActions.insights": {
+    "description": "Space actions menu: opens an AI summary (Insights) of the space.",
+    "message": "Insights"
+  },
+  "tasks.spaceActions.menuLabel": {
+    "description": "Accessibility label of the ⋯ button (and its menu) with a space's actions.",
+    "message": "Space actions"
+  },
+  "tasks.spaceActions.namesAndMore": {
+    "description": "Delete space dialog: the first two project names and how many others there are, used as {names} in the dialog's sentence. {count} is the number of other projects.",
+    "message": {
+      "one": "{first}, {second} and {count} more",
+      "other": "{first}, {second} and {count} more"
+    }
+  },
+  "tasks.spaceActions.newProject": {
+    "description": "Space actions menu: creates a project in this space.",
+    "message": "New project"
+  },
+  "tasks.spaceActions.twoNames": {
+    "description": "Delete space dialog: two project names joined, used as {names} in the dialog's sentence.",
+    "message": "{first} and {second}"
+  },
+  "tasks.spaceComposer.create": {
+    "description": "New space composer: accessibility label of the ✓ button that creates the space.",
+    "message": "Create space"
+  },
+  "tasks.spaceComposer.descriptionPlaceholder": {
+    "description": "Space composer: placeholder of the description field.",
+    "message": "What this space covers"
+  },
+  "tasks.spaceComposer.icon": {
+    "description": "Space composer: text of the toolbar button that opens the icon and colour picker.",
+    "message": "Icon & colour"
+  },
+  "tasks.spaceComposer.iconAccessibility": {
+    "description": "Space composer: accessibility label of the toolbar button that opens the icon and colour picker.",
+    "message": "Icon and colour. Change"
+  },
+  "tasks.spaceComposer.namePlaceholder": {
+    "description": "Space composer: placeholder and accessibility label of the name field.",
+    "message": "Space name"
+  },
+  "tasks.spaceComposer.save": {
+    "description": "Edit space composer: accessibility label of the ✓ button that saves.",
+    "message": "Save space"
+  },
+  "tasks.split.pickProject": {
+    "description": "iPad Tasks split view: shown on the right before a project is picked from the sidebar.",
+    "message": "Pick a project to see its tasks."
+  },
+  "tasks.task.addSubtask": {
+    "description": "Task page and quick look: button that adds a subtask.",
+    "message": "Add subtask"
+  },
+  "tasks.task.archive": {
+    "description": "Task page: accessibility label of the button that archives the task.",
+    "message": "Archive task"
+  },
+  "tasks.task.dueLong": {
+    "description": "Task properties: due date shown with both forms. {relative} is e.g. \"Yesterday\" or \"Fri\"; {date} is the short date, e.g. \"Nov 20\".",
+    "message": "{relative}, {date}"
+  },
+  "tasks.task.gone": {
+    "description": "Task page: shown when the task no longer exists.",
+    "message": "This task was archived or deleted."
+  },
+  "tasks.task.markDone": {
+    "description": "Task: button (and accessibility label of the status circle) that finishes the task.",
+    "message": "Mark as done"
+  },
+  "tasks.task.reopen": {
+    "description": "Task quick look and page: button that reopens a finished task.",
+    "message": "Reopen"
+  },
+  "tasks.task.reopenTask": {
+    "description": "Accessibility label of a finished task's status circle; tapping it reopens the task.",
+    "message": "Reopen task"
+  },
+  "tasks.task.subtaskOf": {
+    "description": "Task page and quick look: precedes the parent task's ID, which opens it, as in \"Subtask of TAM-24\".",
+    "message": "Subtask of"
+  },
+  "tasks.task.subtaskPlaceholder": {
+    "description": "Task page and quick look: placeholder of the new subtask's title field.",
+    "message": "Subtask title"
+  },
+  "tasks.task.subtaskProgress": {
+    "description": "Task page: beside the Subtasks heading, how many subtasks are finished. {done} is that number; {count} is the total.",
+    "message": {
+      "one": "{done} of {count}",
+      "other": "{done} of {count}"
+    }
+  },
+  "tasks.task.subtasks": {
+    "description": "Task page and quick look: heading above the task's subtasks.",
+    "message": "Subtasks"
+  },
+  "tasks.taskComposer.add": {
+    "description": "New task composer: accessibility label of the ✓ button that adds the task.",
+    "message": "Add task"
+  },
+  "tasks.taskComposer.createMore": {
+    "description": "New task composer: switch that keeps the composer open for another task after adding one.",
+    "message": "Create more"
+  },
+  "tasks.taskComposer.created": {
+    "description": "Toast after a task is added. {id} is the task's ID, e.g. \"TAM-24\".",
+    "message": "{id} created"
+  },
+  "tasks.taskComposer.noProjectAccessibility": {
+    "description": "New task composer: accessibility label of the project button in the toolbar while no project is chosen.",
+    "message": "Project: none. Change"
+  },
+  "tasks.taskComposer.notes": {
+    "description": "New task composer: accessibility label of the notes field.",
+    "message": "Notes"
+  },
+  "tasks.taskComposer.notesPlaceholder": {
+    "description": "New task composer: placeholder of the notes field.",
+    "message": "Add notes"
+  },
+  "tasks.taskComposer.open": {
+    "description": "Button on the task created toast; opens the new task.",
+    "message": "Open"
+  },
+  "tasks.taskComposer.projectAccessibility": {
+    "description": "New task composer: accessibility label of the project button in the toolbar. {name} is the chosen project.",
+    "message": "Project: {name}. Change"
+  },
+  "tasks.taskComposer.titlePlaceholder": {
+    "description": "New task composer: placeholder and accessibility label of the title field.",
+    "message": "Task title"
+  },
+  "tasks.view.board": {
+    "description": "View options: shows tasks as a board with a column per status.",
+    "message": "Board"
+  },
+  "tasks.view.field.created": {
+    "description": "View options, On rows: when the task was created.",
+    "message": "Created"
+  },
+  "tasks.view.field.id": {
+    "description": "View options, On rows: the task's ID, e.g. \"TAM-24\".",
+    "message": "ID"
+  },
+  "tasks.view.field.start": {
+    "description": "View options, On rows: the task's start date.",
+    "message": "Start"
+  },
+  "tasks.view.groupBy": {
+    "description": "View options: heading of the grouping choices.",
+    "message": "Group by"
+  },
+  "tasks.view.list": {
+    "description": "View options: shows tasks as a list.",
+    "message": "List"
+  },
+  "tasks.view.onRows": {
+    "description": "View options: heading of the toggles choosing what each task row shows.",
+    "message": "On rows"
+  },
+  "tasks.view.options": {
+    "description": "Tasks: opens the sheet with a list's layout, grouping and sorting choices (menu item and accessibility label).",
+    "message": "View options"
+  },
+  "tasks.view.savedOnDevice": {
+    "description": "View options: footnote saying these choices are remembered for this list, on this device only.",
+    "message": "Saved with this view on this device."
+  },
+  "tasks.view.showDone": {
+    "description": "View options: switch that lists finished tasks with the others.",
+    "message": "Show done tasks"
+  },
+  "tasks.view.sort.aToZ": {
+    "description": "View options, Title sort direction.",
+    "message": "A to Z"
+  },
+  "tasks.view.sort.highestFirst": {
+    "description": "View options, Priority sort direction.",
+    "message": "Highest first"
+  },
+  "tasks.view.sort.lastUpdated": {
+    "description": "View options: sorts tasks by when they last changed.",
+    "message": "Last updated"
+  },
+  "tasks.view.sort.latestFirst": {
+    "description": "View options, Due date sort direction, reversed.",
+    "message": "Latest first"
+  },
+  "tasks.view.sort.lowestFirst": {
+    "description": "View options, Priority sort direction, reversed.",
+    "message": "Lowest first"
+  },
+  "tasks.view.sort.newestFirst": {
+    "description": "View options, Last updated sort direction.",
+    "message": "Newest first"
+  },
+  "tasks.view.sort.oldestFirst": {
+    "description": "View options, Last updated sort direction, reversed.",
+    "message": "Oldest first"
+  },
+  "tasks.view.sort.soonestFirst": {
+    "description": "View options, Due date sort direction.",
+    "message": "Soonest first"
+  },
+  "tasks.view.sort.title": {
+    "description": "View options: sorts tasks alphabetically by title.",
+    "message": "Title"
+  },
+  "tasks.view.sort.zToA": {
+    "description": "View options, Title sort direction, reversed.",
+    "message": "Z to A"
+  },
+  "tasks.view.sortBy": {
+    "description": "View options: heading of the sorting choices.",
+    "message": "Sort by"
+  },
+  "tasks.view.title": {
+    "description": "Title of the sheet with a task list's view options (layout, grouping, sorting).",
+    "message": "View"
+  }
+}

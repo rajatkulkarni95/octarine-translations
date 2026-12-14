@@ -1,0 +1,1204 @@
+{
+  "editor.actions.addProperty": {
+    "description": "Note actions sheet: adds a property (frontmatter field) to the note.",
+    "message": "Add Property"
+  },
+  "editor.actions.backlinks": {
+    "description": "Note actions sheet: lists notes that link to this note; also the title of that list.",
+    "message": "Backlinks"
+  },
+  "editor.actions.changeReminder": {
+    "description": "Note actions sheet: changes the note's existing reminder.",
+    "message": "Change reminder"
+  },
+  "editor.actions.collapseAllHeadings": {
+    "description": "Note actions sheet: collapses every heading section in the note.",
+    "message": "Collapse all headings"
+  },
+  "editor.actions.copy": {
+    "description": "Note actions sheet: opens the copy formats; also the title of that list.",
+    "message": "Copy"
+  },
+  "editor.actions.copyContent": {
+    "description": "Note actions sheet, Copy list: copies the note's Markdown.",
+    "message": "Copy Content"
+  },
+  "editor.actions.copyOctarineUrl": {
+    "description": "Note actions sheet, Copy list: copies a link that opens this note in Octarine. Octarine is the product name.",
+    "message": "Copy Octarine URL"
+  },
+  "editor.actions.copyPlainText": {
+    "description": "Note actions sheet, Copy list: copies the note's text without Markdown formatting.",
+    "message": "Copy as Plain Text"
+  },
+  "editor.actions.copyWithProperties": {
+    "description": "Note actions sheet, Copy list: copies the note's Markdown including its properties (frontmatter).",
+    "message": "Copy with Properties"
+  },
+  "editor.actions.delete": {
+    "description": "Note actions sheet: deletes the note (asks for confirmation).",
+    "message": "Delete"
+  },
+  "editor.actions.deleteConfirm.confirm": {
+    "description": "Confirm button that deletes the note.",
+    "message": "Yes, Delete"
+  },
+  "editor.actions.deleteConfirm.description": {
+    "description": "Body of the confirmation before deleting a note.",
+    "message": "Are you sure you want to delete this file? This action cannot be undone."
+  },
+  "editor.actions.deleteConfirm.title": {
+    "description": "Title of the confirmation before deleting a note. {name} is the note's name.",
+    "message": "Delete {name} note?"
+  },
+  "editor.actions.duplicate": {
+    "description": "Note actions sheet: makes a copy of the note.",
+    "message": "Duplicate"
+  },
+  "editor.actions.expandAllHeadings": {
+    "description": "Note actions sheet: expands every collapsed heading section in the note.",
+    "message": "Expand all headings"
+  },
+  "editor.actions.insights": {
+    "description": "Note actions sheet: opens AI insights about the note.",
+    "message": "Insights"
+  },
+  "editor.actions.keepAtTop": {
+    "description": "Note actions sheet: keeps the note listed first in its folder.",
+    "message": "Keep at top of folder"
+  },
+  "editor.actions.loadingBacklinks": {
+    "description": "Accessibility label for the placeholder shown while backlinks load.",
+    "message": "Loading backlinks"
+  },
+  "editor.actions.makeEditable": {
+    "description": "Note actions sheet: unlocks a read-only note.",
+    "message": "Make note editable"
+  },
+  "editor.actions.makeReadOnly": {
+    "description": "Note actions sheet: locks the note so it can't be edited.",
+    "message": "Make note read-only"
+  },
+  "editor.actions.manageSharing": {
+    "description": "Note actions sheet: shown instead of Share Note when the note is already shared.",
+    "message": "Manage Sharing"
+  },
+  "editor.actions.moveToFolder": {
+    "description": "Note actions sheet: moves the note to another folder; also the title of the folder picker.",
+    "message": "Move to Folder"
+  },
+  "editor.actions.noBacklinks": {
+    "description": "Empty state of the Backlinks list when no other note links to this one.",
+    "message": "No backlinks found"
+  },
+  "editor.actions.noteInfo": {
+    "description": "Note actions sheet: opens statistics about the note (word count, dates).",
+    "message": "Note info"
+  },
+  "editor.actions.outline": {
+    "description": "Note actions sheet: opens the list of the note's headings.",
+    "message": "Outline"
+  },
+  "editor.actions.pin": {
+    "description": "Note actions sheet: pins the note to the Library's pinned list.",
+    "message": "Pin"
+  },
+  "editor.actions.remindMe": {
+    "description": "Note actions sheet: sets a reminder notification for the note.",
+    "message": "Remind me"
+  },
+  "editor.actions.searchingBacklinks": {
+    "description": "Screen-reader text while the Backlinks list is loading.",
+    "message": "Searching for backlinks…"
+  },
+  "editor.actions.shareNote": {
+    "description": "Note actions sheet: publishes or shares the note.",
+    "message": "Share Note"
+  },
+  "editor.actions.shareNoteTitle": {
+    "description": "Title of the note actions sheet while its sharing view first opens.",
+    "message": "Share note"
+  },
+  "editor.actions.stopKeepingAtTop": {
+    "description": "Note actions sheet: stops keeping the note listed first in its folder.",
+    "message": "Stop keeping at top of folder"
+  },
+  "editor.actions.title": {
+    "description": "Title of the note actions sheet opened from the … button at the top of a note.",
+    "message": "Actions"
+  },
+  "editor.actions.unpin": {
+    "description": "Note actions sheet: removes the note from the pinned list.",
+    "message": "Unpin"
+  },
+  "editor.attachFailed": {
+    "description": "Error toast when attaching a photo, camera picture or file to a note fails. {error} is the system's error message.",
+    "message": "Failed to attach: {error}"
+  },
+  "editor.blockPicker.section.blocks": {
+    "description": "Heading in the editor's Insert (+) panel above block types such as divider, table and diagrams.",
+    "message": "Blocks"
+  },
+  "editor.blockPicker.section.callouts": {
+    "description": "Heading in the editor's Insert (+) panel above the callout box styles.",
+    "message": "Callouts"
+  },
+  "editor.blockPicker.section.dateTime": {
+    "description": "Heading in the editor's Insert (+) panel above items that insert dates and times.",
+    "message": "Date & Time"
+  },
+  "editor.blockPicker.section.insert": {
+    "description": "Heading in the editor's Insert (+) panel above images, camera, links and files.",
+    "message": "Insert"
+  },
+  "editor.blockPicker.section.templates": {
+    "description": "Heading in the editor's Insert (+) panel above the workspace's note templates.",
+    "message": "Templates"
+  },
+  "editor.callout.remove": {
+    "description": "Button in the callout type sheet that removes the callout box and keeps its text.",
+    "message": "Remove Callout"
+  },
+  "editor.callout.selectType": {
+    "description": "Title of the sheet opened from a callout's type badge, for changing its style.",
+    "message": "Select Callout Type"
+  },
+  "editor.calloutType.error": {
+    "description": "Name of the Error callout style, shown on the callout's type badge and in the callout style picker.",
+    "message": "Error"
+  },
+  "editor.calloutType.info": {
+    "description": "Name of the Info callout style, shown on the callout's type badge and in the callout style picker.",
+    "message": "Info"
+  },
+  "editor.calloutType.success": {
+    "description": "Name of the Success callout style, shown on the callout's type badge and in the callout style picker.",
+    "message": "Success"
+  },
+  "editor.calloutType.text": {
+    "description": "Callout style picker in the editor: option that turns a callout back into plain text.",
+    "message": "Text"
+  },
+  "editor.calloutType.tip": {
+    "description": "Name of the Tip callout style, shown on the callout's type badge and in the callout style picker.",
+    "message": "Tip"
+  },
+  "editor.calloutType.warning": {
+    "description": "Name of the Warning callout style, shown on the callout's type badge and in the callout style picker.",
+    "message": "Warning"
+  },
+  "editor.codeBlock.changeLanguage": {
+    "description": "Tooltip on the language picker of a Mermaid code block. {language} is the current programming language name.",
+    "message": "{language} — change language"
+  },
+  "editor.codeBlock.collapse": {
+    "description": "Accessibility label for the button that collapses a code block to one line.",
+    "message": "Collapse code block"
+  },
+  "editor.codeBlock.copied": {
+    "description": "Accessibility label for the copy button on a code block right after its contents were copied.",
+    "message": "Copied code"
+  },
+  "editor.codeBlock.copy": {
+    "description": "Accessibility label for the button that copies a code block's contents.",
+    "message": "Copy code"
+  },
+  "editor.codeBlock.languageLabel": {
+    "description": "Accessibility label for a code block's language picker. {language} is the current programming language name.",
+    "message": "Code block language: {language}"
+  },
+  "editor.codeBlock.lineCount": {
+    "description": "Shown next to the language name on a collapsed code block. {count} is the number of lines of code.",
+    "message": {
+      "one": "{count} line",
+      "other": "{count} lines"
+    }
+  },
+  "editor.codeBlock.mermaidCode": {
+    "description": "Switch option on a Mermaid diagram code block that shows its source code.",
+    "message": "Code"
+  },
+  "editor.codeBlock.mermaidEmpty": {
+    "description": "Shown in the preview of an empty Mermaid diagram code block. Mermaid is a product name.",
+    "message": "Add Mermaid code to preview the diagram."
+  },
+  "editor.codeBlock.mermaidPreview": {
+    "description": "Switch option on a Mermaid diagram code block that shows the drawn diagram.",
+    "message": "Preview"
+  },
+  "editor.codeBlock.mermaidView": {
+    "description": "Accessibility label for the Code / Preview switch on a Mermaid diagram code block. Mermaid is a product name.",
+    "message": "Mermaid view"
+  },
+  "editor.dictationDownload.description": {
+    "description": "Body of the Dictation Model Required sheet. {model} is the selected model size name (e.g. \"base\"). Whisper is a product name.",
+    "message": "Voice dictation runs on-device and needs the {model} Whisper model. Head to settings to pick a model size and download it."
+  },
+  "editor.dictationDownload.notNow": {
+    "description": "Button in the Dictation Model Required sheet that dismisses it.",
+    "message": "Not Now"
+  },
+  "editor.dictationDownload.openSettings": {
+    "description": "Button in the Dictation Model Required sheet that opens dictation settings.",
+    "message": "Open Dictation Settings"
+  },
+  "editor.dictationDownload.title": {
+    "description": "Title of the sheet shown when the user starts dictation before downloading a speech model.",
+    "message": "Dictation Model Required"
+  },
+  "editor.docLink.missingNote": {
+    "description": "Tooltip on a wikilink in a note that points to a note that doesn't exist; tapping creates that note.",
+    "message": "Linked Note does not exist. Click to create it."
+  },
+  "editor.embed.collapse": {
+    "description": "Long-press menu on an image or video in a note: shrinks it to a one-line chip.",
+    "message": "Collapse"
+  },
+  "editor.embed.copied": {
+    "description": "Toast after copying an attachment's wikilink from its long-press menu.",
+    "message": "Copied"
+  },
+  "editor.embed.copyWikilink": {
+    "description": "Long-press menu on an image or video in a note: copies a [[wikilink]] to the attachment.",
+    "message": "Copy Wikilink"
+  },
+  "editor.embed.createMediaStack": {
+    "description": "Long-press menu on an image or video in a note: turns it into a Media Stack (a swipeable gallery).",
+    "message": "Create Media Stack"
+  },
+  "editor.embed.delete": {
+    "description": "Long-press menu on an image or video in a note: removes it from the note.",
+    "message": "Delete"
+  },
+  "editor.embed.expand": {
+    "description": "Long-press menu on a collapsed image or video in a note: shows it in full again.",
+    "message": "Expand"
+  },
+  "editor.embed.imageFallback": {
+    "description": "Label of a collapsed image in a note when the image has no name.",
+    "message": "Image"
+  },
+  "editor.embed.missingFile": {
+    "description": "Warning shown in a note where an embedded image or video's file is missing. {name} is the attachment's file name.",
+    "message": "{name} seems to have been deleted."
+  },
+  "editor.embed.videoFallback": {
+    "description": "Label of a collapsed video in a note when the video has no name.",
+    "message": "Video"
+  },
+  "editor.find.close": {
+    "description": "Find-in-note bar: accessibility label for the button that closes it.",
+    "message": "Close find"
+  },
+  "editor.find.next": {
+    "description": "Find-in-note bar: accessibility label for the button that goes to the next match.",
+    "message": "Next result"
+  },
+  "editor.find.noResults": {
+    "description": "Find-in-note bar: shown when the search text isn't in the note.",
+    "message": "No results"
+  },
+  "editor.find.placeholder": {
+    "description": "Placeholder in the find bar for searching within the open note.",
+    "message": "Find in note"
+  },
+  "editor.find.position": {
+    "description": "Find-in-note bar: which match is selected. {position} is the current match number, {count} the number of matches.",
+    "message": {
+      "one": "{position} of {count}",
+      "other": "{position} of {count}"
+    }
+  },
+  "editor.find.previous": {
+    "description": "Find-in-note bar: accessibility label for the button that goes to the previous match.",
+    "message": "Previous result"
+  },
+  "editor.formatPanel.expand": {
+    "description": "Editor styles panel: shown instead of Collapse when the current block is collapsed; expands it.",
+    "message": "Expand"
+  },
+  "editor.header.back": {
+    "description": "Accessibility label for the back button at the top left of an open note.",
+    "message": "Back"
+  },
+  "editor.header.findInNote": {
+    "description": "Accessibility label for the button at the top of an open note that searches within the note.",
+    "message": "Find in note"
+  },
+  "editor.header.moreOptions": {
+    "description": "Accessibility label for the … button at the top of an open note that opens the note's actions.",
+    "message": "More options"
+  },
+  "editor.linkDialog.cancel": {
+    "description": "Edit link dialog: closes it without changes.",
+    "message": "Cancel"
+  },
+  "editor.linkDialog.copy": {
+    "description": "Edit link dialog: accessibility label for the button that copies the link's web address.",
+    "message": "Copy link"
+  },
+  "editor.linkDialog.copyFailed": {
+    "description": "Error toast when copying a link's web address from the Edit link dialog fails.",
+    "message": "Couldn't copy link"
+  },
+  "editor.linkDialog.embed": {
+    "description": "Edit link dialog: accessibility label for the button that turns the link into an embedded preview or video.",
+    "message": "Embed link"
+  },
+  "editor.linkDialog.linkCopied": {
+    "description": "Toast after copying a link's web address from the Edit link dialog.",
+    "message": "Link copied"
+  },
+  "editor.linkDialog.open": {
+    "description": "Edit link dialog: accessibility label for the button that opens the link in the browser.",
+    "message": "Open link"
+  },
+  "editor.linkDialog.remove": {
+    "description": "Edit link dialog: accessibility label for the button that removes the link and keeps its text.",
+    "message": "Remove link"
+  },
+  "editor.linkDialog.save": {
+    "description": "Edit link dialog: applies the link changes.",
+    "message": "Save"
+  },
+  "editor.linkDialog.title": {
+    "description": "Heading of the dialog for editing a web link in a note.",
+    "message": "Edit link"
+  },
+  "editor.linkDialog.titleLabel": {
+    "description": "Edit link dialog: label of the field for the link's visible text.",
+    "message": "Title"
+  },
+  "editor.linkDialog.titlePlaceholder": {
+    "description": "Edit link dialog: placeholder in the field for the link's visible text.",
+    "message": "Link text"
+  },
+  "editor.linkDialog.urlLabel": {
+    "description": "Edit link dialog: label of the field for the link's web address.",
+    "message": "URL"
+  },
+  "editor.linkEmbed.convertToLink": {
+    "description": "Embed options sheet: replaces the link preview or video embed with a plain text link.",
+    "message": "Convert to link"
+  },
+  "editor.linkEmbed.copyFailed": {
+    "description": "Error toast when copying an embedded link's web address fails.",
+    "message": "Couldn't copy link"
+  },
+  "editor.linkEmbed.copyLink": {
+    "description": "Embed options sheet: copies the embedded link's web address.",
+    "message": "Copy link"
+  },
+  "editor.linkEmbed.delete": {
+    "description": "Embed options sheet: removes the link preview or video embed from the note.",
+    "message": "Delete embed"
+  },
+  "editor.linkEmbed.linkCopied": {
+    "description": "Toast after copying an embedded link's web address.",
+    "message": "Link copied"
+  },
+  "editor.linkEmbed.linkOptions": {
+    "description": "Accessibility label for the button that opens the Embed options sheet on a link preview card.",
+    "message": "Link embed options"
+  },
+  "editor.linkEmbed.openInBrowser": {
+    "description": "Accessibility label for the button that opens an embedded YouTube video in the browser.",
+    "message": "Open video in browser"
+  },
+  "editor.linkEmbed.openLink": {
+    "description": "Embed options sheet: opens the embedded link in the browser.",
+    "message": "Open link"
+  },
+  "editor.linkEmbed.options": {
+    "description": "Title of the sheet of actions for a link preview or YouTube video embedded in a note.",
+    "message": "Embed options"
+  },
+  "editor.linkEmbed.pause": {
+    "description": "Accessibility label for the pause button on a YouTube video embedded in a note.",
+    "message": "Pause video"
+  },
+  "editor.linkEmbed.play": {
+    "description": "Accessibility label for the play button on a YouTube video embedded in a note.",
+    "message": "Play video"
+  },
+  "editor.linkEmbed.position": {
+    "description": "Accessibility label for the seek slider on a YouTube video embedded in a note.",
+    "message": "Video position"
+  },
+  "editor.linkEmbed.videoOptions": {
+    "description": "Accessibility label for the button that opens the Embed options sheet on a YouTube video.",
+    "message": "Video embed options"
+  },
+  "editor.linkEmbed.youtubeFallback": {
+    "description": "Accessible title of an embedded YouTube player when the video has no title. YouTube is a product name.",
+    "message": "YouTube video"
+  },
+  "editor.linkedNoteTitle.templatesFolder": {
+    "description": "Folder label shown before a template's name wherever notes are listed or linked (search, wikilinks, lists). Names the workspace's templates folder.",
+    "message": "Templates"
+  },
+  "editor.loading": {
+    "description": "Shown in place of a note while its editor loads.",
+    "message": "Loading editor..."
+  },
+  "editor.mathBlock.done": {
+    "description": "Button that finishes editing a LaTeX math block in a note.",
+    "message": "Done"
+  },
+  "editor.mathBlock.placeholder": {
+    "description": "Placeholder in an empty math block in a note.",
+    "message": "Tap to add math equation"
+  },
+  "editor.mathBlock.renderFailed": {
+    "description": "Shown in place of a math block whose LaTeX can't be rendered.",
+    "message": "Failed to render math"
+  },
+  "editor.mediaStack.addFailed": {
+    "description": "Error toast when adding a photo to a Media Stack fails. {error} is the system's error message.",
+    "message": "Failed to add media: {error}"
+  },
+  "editor.mediaStack.addItems": {
+    "description": "Button in the Workspace Media picker that adds the selected media to the stack. {count} is the number selected.",
+    "message": {
+      "one": "Add {count} item",
+      "other": "Add {count} items"
+    }
+  },
+  "editor.mediaStack.addMedia": {
+    "description": "Button inside an empty Media Stack that opens the Add to Stack sheet.",
+    "message": "Add media"
+  },
+  "editor.mediaStack.addToStack": {
+    "description": "Title of the sheet for choosing where to add images or videos to a Media Stack from.",
+    "message": "Add to Stack"
+  },
+  "editor.mediaStack.addToStackLabel": {
+    "description": "Accessibility label for the + button under a Media Stack.",
+    "message": "Add media to stack"
+  },
+  "editor.mediaStack.close": {
+    "description": "Accessibility label for the button that closes the fullscreen Media Stack viewer.",
+    "message": "Close"
+  },
+  "editor.mediaStack.editTitle": {
+    "description": "Title of the sheet listing a Media Stack's images and videos for reordering or removal.",
+    "message": "Stack Media"
+  },
+  "editor.mediaStack.empty": {
+    "description": "Status line under a Media Stack that has no images or videos yet.",
+    "message": "Empty media stack"
+  },
+  "editor.mediaStack.importing": {
+    "description": "Status line under a Media Stack while a photo is being imported.",
+    "message": "Importing media…"
+  },
+  "editor.mediaStack.itemCount": {
+    "description": "Status line under a Media Stack. {count} is the number of images and videos in it.",
+    "message": {
+      "one": "{count} item",
+      "other": "{count} items"
+    }
+  },
+  "editor.mediaStack.label": {
+    "description": "Accessibility label for a Media Stack (swipeable gallery) in a note. {count} is the number of images and videos in it.",
+    "message": {
+      "one": "Media stack with {count} item",
+      "other": "Media stack with {count} items"
+    }
+  },
+  "editor.mediaStack.moreActions": {
+    "description": "Accessibility label for the … button under a Media Stack that opens its options.",
+    "message": "More media stack actions"
+  },
+  "editor.mediaStack.moveDown": {
+    "description": "Accessibility label in the Stack Media list. {name} is the image or video's title.",
+    "message": "Move {name} down"
+  },
+  "editor.mediaStack.moveUp": {
+    "description": "Accessibility label in the Stack Media list. {name} is the image or video's title.",
+    "message": "Move {name} up"
+  },
+  "editor.mediaStack.noWorkspaceMedia": {
+    "description": "Empty state of the Workspace Media picker for a Media Stack.",
+    "message": "No other images or videos in this workspace."
+  },
+  "editor.mediaStack.open": {
+    "description": "Accessibility label for an image or video in a Media Stack; opens it fullscreen. {name} is the media's title or file name.",
+    "message": "Open {name}"
+  },
+  "editor.mediaStack.photoLibrary": {
+    "description": "Add to Stack sheet: option that picks photos from the device's photo library.",
+    "message": "Photo Library"
+  },
+  "editor.mediaStack.position": {
+    "description": "Fullscreen Media Stack viewer: which item is showing. {position} is the current item number, {count} the number of items in the stack.",
+    "message": {
+      "one": "{position} of {count}",
+      "other": "{position} of {count}"
+    }
+  },
+  "editor.mediaStack.removeConfirm.confirm": {
+    "description": "Confirm button that deletes a Media Stack from a note.",
+    "message": "Remove"
+  },
+  "editor.mediaStack.removeConfirm.description": {
+    "description": "Body of the confirmation before deleting a Media Stack from a note.",
+    "message": "The stack is removed from this note. The media files stay in your workspace."
+  },
+  "editor.mediaStack.removeConfirm.title": {
+    "description": "Title of the confirmation before deleting a Media Stack from a note.",
+    "message": "Remove media stack?"
+  },
+  "editor.mediaStack.removeItem": {
+    "description": "Accessibility label in the Stack Media list. {name} is the image or video's title.",
+    "message": "Remove {name} from stack"
+  },
+  "editor.mediaStack.removeStack": {
+    "description": "Media Stack options: deletes the stack from the note (asks for confirmation).",
+    "message": "Remove Stack"
+  },
+  "editor.mediaStack.reorder": {
+    "description": "Media Stack options: opens the list for reordering or removing the stack's images and videos.",
+    "message": "Reorder or Remove Media"
+  },
+  "editor.mediaStack.selectMedia": {
+    "description": "Disabled button in the Workspace Media picker before any image or video is selected.",
+    "message": "Select media"
+  },
+  "editor.mediaStack.size.long": {
+    "description": "Media Stack options: tallest display size of the stack.",
+    "message": "Long"
+  },
+  "editor.mediaStack.size.medium": {
+    "description": "Media Stack options: medium display size of the stack.",
+    "message": "Medium"
+  },
+  "editor.mediaStack.size.small": {
+    "description": "Media Stack options: smallest display size of the stack.",
+    "message": "Small"
+  },
+  "editor.mediaStack.takePhoto": {
+    "description": "Add to Stack sheet: option that takes a photo with the camera.",
+    "message": "Take Photo"
+  },
+  "editor.mediaStack.title": {
+    "description": "Title of the options sheet for a Media Stack (a swipeable gallery of images and videos in a note).",
+    "message": "Media Stack"
+  },
+  "editor.mediaStack.unstack": {
+    "description": "Media Stack options: replaces the stack with its images and videos as separate embeds.",
+    "message": "Unstack"
+  },
+  "editor.mediaStack.unsupportedFile": {
+    "description": "Error toast when the file picked for a Media Stack isn't an image or video.",
+    "message": "Only images and videos can be added to a stack."
+  },
+  "editor.mediaStack.workspaceMedia": {
+    "description": "Add to Stack sheet: option (and title of the next screen) for picking images and videos already in the workspace.",
+    "message": "Workspace Media"
+  },
+  "editor.mermaid.alt": {
+    "description": "Accessibility description of a Mermaid diagram opened fullscreen. Mermaid is a product name.",
+    "message": "Mermaid diagram"
+  },
+  "editor.mermaid.renderFailed": {
+    "description": "Shown under \"Syntax error in Mermaid diagram:\" when a diagram fails to render without a specific error message.",
+    "message": "Failed to render diagram"
+  },
+  "editor.mermaid.syntaxError": {
+    "description": "Heading above the error message when a Mermaid diagram code block can't be drawn. Mermaid is a product name.",
+    "message": "Syntax error in Mermaid diagram:"
+  },
+  "editor.noteInfo.characters": {
+    "description": "Note info sheet: label for the note's character count.",
+    "message": "Characters"
+  },
+  "editor.noteInfo.created": {
+    "description": "Note info sheet: label for the date the note was created.",
+    "message": "Created"
+  },
+  "editor.noteInfo.lines": {
+    "description": "Note info sheet: label for the note's line count.",
+    "message": "Lines"
+  },
+  "editor.noteInfo.readingTime": {
+    "description": "Note info sheet: label for the estimated time to read the note.",
+    "message": "Reading time"
+  },
+  "editor.noteInfo.readingTimeMinutes": {
+    "description": "Note info sheet: estimated reading time. {count} is the number of minutes (abbreviated).",
+    "message": {
+      "one": "{count} min",
+      "other": "{count} min"
+    }
+  },
+  "editor.noteInfo.readingTimeUnderMinute": {
+    "description": "Note info sheet: reading time when the note takes less than a minute to read.",
+    "message": "< 1 min"
+  },
+  "editor.noteInfo.tasks": {
+    "description": "Note info sheet: label for the note's task progress.",
+    "message": "Tasks"
+  },
+  "editor.noteInfo.tasksDone": {
+    "description": "Note info sheet: task progress. {completed} is the number of completed tasks, {count} the total number of tasks in the note.",
+    "message": {
+      "one": "{completed} of {count} done",
+      "other": "{completed} of {count} done"
+    }
+  },
+  "editor.noteInfo.title": {
+    "description": "Title of the sheet showing statistics about the open note.",
+    "message": "Note info"
+  },
+  "editor.noteInfo.updated": {
+    "description": "Note info sheet: label for the date the note was last modified.",
+    "message": "Updated"
+  },
+  "editor.noteInfo.words": {
+    "description": "Note info sheet: label for the note's word count.",
+    "message": "Words"
+  },
+  "editor.outline.empty": {
+    "description": "Empty state of the note outline (table of contents) when the note has no headings.",
+    "message": "No headers"
+  },
+  "editor.outline.navigationLabel": {
+    "description": "Accessibility label for the list of headings in the Outline sheet.",
+    "message": "Note outline"
+  },
+  "editor.outline.title": {
+    "description": "Title of the sheet listing the note's headings (table of contents).",
+    "message": "Outline"
+  },
+  "editor.slash.attachFile": {
+    "description": "Slash command menu (/) in the editor: attaches a file to the note.",
+    "message": "Attach File"
+  },
+  "editor.slash.currentTime": {
+    "description": "Slash command menu (/) in the editor: inserts the current time as text.",
+    "message": "Current Time"
+  },
+  "editor.slash.dateTime": {
+    "description": "Slash command menu (/) in the editor: inserts the current date and time as text.",
+    "message": "Date & Time"
+  },
+  "editor.slash.insertTemplate": {
+    "description": "Slash command menu (/) in the editor: lists the workspace's templates to insert.",
+    "message": "Insert Template"
+  },
+  "editor.slash.linkTodaysDailyNote": {
+    "description": "Slash command menu (/) in the editor: inserts a link to today's daily note.",
+    "message": "Link Today's Daily Note"
+  },
+  "editor.slash.mediaStack": {
+    "description": "Slash command menu (/) in the editor: inserts a Media Stack, a swipeable gallery of images and videos.",
+    "message": "Media Stack"
+  },
+  "editor.slash.noResults": {
+    "description": "Slash command menu (/) in the editor: shown when nothing matches what was typed after /.",
+    "message": "No commands found"
+  },
+  "editor.slash.search.attach": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "attach",
+    "kind": "keywords"
+  },
+  "editor.slash.search.daily": {
+    "description": "Slash command search synonym (daily note), matched but never shown. Translated text remains searchable alongside English.",
+    "message": "daily",
+    "kind": "keywords"
+  },
+  "editor.slash.search.date": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "date",
+    "kind": "keywords"
+  },
+  "editor.slash.search.dateTime": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "date time",
+    "kind": "keywords"
+  },
+  "editor.slash.search.datetime": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "datetime",
+    "kind": "keywords"
+  },
+  "editor.slash.search.document": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "document",
+    "kind": "keywords"
+  },
+  "editor.slash.search.file": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "file",
+    "kind": "keywords"
+  },
+  "editor.slash.search.gallery": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "gallery",
+    "kind": "keywords"
+  },
+  "editor.slash.search.images": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "images",
+    "kind": "keywords"
+  },
+  "editor.slash.search.insert": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "insert",
+    "kind": "keywords"
+  },
+  "editor.slash.search.link": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "link",
+    "kind": "keywords"
+  },
+  "editor.slash.search.media": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "media",
+    "kind": "keywords"
+  },
+  "editor.slash.search.now": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "now",
+    "kind": "keywords"
+  },
+  "editor.slash.search.photos": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "photos",
+    "kind": "keywords"
+  },
+  "editor.slash.search.stack": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "stack",
+    "kind": "keywords"
+  },
+  "editor.slash.search.template": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "template",
+    "kind": "keywords"
+  },
+  "editor.slash.search.time": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "time",
+    "kind": "keywords"
+  },
+  "editor.slash.search.timestamp": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "timestamp",
+    "kind": "keywords"
+  },
+  "editor.slash.search.today": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "today",
+    "kind": "keywords"
+  },
+  "editor.slash.search.tomorrow": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "tomorrow",
+    "kind": "keywords"
+  },
+  "editor.slash.search.videos": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "videos",
+    "kind": "keywords"
+  },
+  "editor.slash.search.yesterday": {
+    "description": "Slash command search synonym, matched but never shown. Translated text remains searchable alongside English.",
+    "message": "yesterday",
+    "kind": "keywords"
+  },
+  "editor.slash.todaysDate": {
+    "description": "Slash command menu (/) in the editor: inserts today's date as text.",
+    "message": "Today's Date"
+  },
+  "editor.slash.tomorrowsDate": {
+    "description": "Slash command menu (/) in the editor: inserts tomorrow's date as text.",
+    "message": "Tomorrow's Date"
+  },
+  "editor.slash.yesterdaysDate": {
+    "description": "Slash command menu (/) in the editor: inserts yesterday's date as text.",
+    "message": "Yesterday's Date"
+  },
+  "editor.suggestions.notesEmpty": {
+    "description": "Wikilink suggestions ([[) in the editor: shown before anything is typed or when no note matches.",
+    "message": "Type to search notes..."
+  },
+  "editor.suggestions.tagsEmpty": {
+    "description": "Tag suggestions (#) in the editor: shown before anything is typed or when no tag matches.",
+    "message": "Type to search tags..."
+  },
+  "editor.tableMenu.columnLeft": {
+    "description": "Table actions panel: button that inserts a column to the left of the current one.",
+    "message": "Column left"
+  },
+  "editor.tableMenu.columnRight": {
+    "description": "Table actions panel: button that inserts a column to the right of the current one.",
+    "message": "Column right"
+  },
+  "editor.tableMenu.deleteColumn": {
+    "description": "Table actions panel: button that deletes the current column.",
+    "message": "Delete column"
+  },
+  "editor.tableMenu.deleteRow": {
+    "description": "Table actions panel: button that deletes the current row.",
+    "message": "Delete row"
+  },
+  "editor.tableMenu.deleteTable": {
+    "description": "Table actions panel: button that deletes the whole table.",
+    "message": "Delete table"
+  },
+  "editor.tableMenu.insert.columnLeft": {
+    "description": "Accessibility label for the Column left button in the table actions panel.",
+    "message": "Insert column left"
+  },
+  "editor.tableMenu.insert.columnRight": {
+    "description": "Accessibility label for the Column right button in the table actions panel.",
+    "message": "Insert column right"
+  },
+  "editor.tableMenu.insert.rowAbove": {
+    "description": "Accessibility label for the Row above button in the table actions panel.",
+    "message": "Insert row above"
+  },
+  "editor.tableMenu.insert.rowBelow": {
+    "description": "Accessibility label for the Row below button in the table actions panel.",
+    "message": "Insert row below"
+  },
+  "editor.tableMenu.label": {
+    "description": "Accessibility label for the editor toolbar button that opens table actions, and for the panel it opens.",
+    "message": "Table actions"
+  },
+  "editor.tableMenu.rowAbove": {
+    "description": "Table actions panel: button that inserts a row above the current one.",
+    "message": "Row above"
+  },
+  "editor.tableMenu.rowBelow": {
+    "description": "Table actions panel: button that inserts a row below the current one.",
+    "message": "Row below"
+  },
+  "editor.tableToolbox.copyColumn": {
+    "description": "Table column menu: copies the column's cells.",
+    "message": "Copy Column"
+  },
+  "editor.tableToolbox.copyRow": {
+    "description": "Table row menu: copies the row's cells.",
+    "message": "Copy Row"
+  },
+  "editor.tableToolbox.copyTable": {
+    "description": "Table row and column menus: copies the whole table.",
+    "message": "Copy Table"
+  },
+  "editor.tableToolbox.deleteColumn": {
+    "description": "Table column menu: deletes the column.",
+    "message": "Delete Column"
+  },
+  "editor.tableToolbox.deleteRow": {
+    "description": "Table row menu: deletes the row.",
+    "message": "Delete Row"
+  },
+  "editor.tableToolbox.deleteTable": {
+    "description": "Table row and column menus: deletes the whole table.",
+    "message": "Delete Table"
+  },
+  "editor.tableToolbox.insertColumnLeft": {
+    "description": "Table column menu (from a column's handle): inserts a column to the left.",
+    "message": "Insert Column Left"
+  },
+  "editor.tableToolbox.insertColumnRight": {
+    "description": "Table column menu (from a column's handle): inserts a column to the right.",
+    "message": "Insert Column Right"
+  },
+  "editor.tableToolbox.insertRowAbove": {
+    "description": "Table row menu (from a row's handle): inserts a row above.",
+    "message": "Insert Row Above"
+  },
+  "editor.tableToolbox.insertRowBelow": {
+    "description": "Table row menu (from a row's handle): inserts a row below.",
+    "message": "Insert Row Below"
+  },
+  "editor.tableToolbox.moveColumnLeft": {
+    "description": "Table column menu: moves the column one place left.",
+    "message": "Move Column Left"
+  },
+  "editor.tableToolbox.moveColumnRight": {
+    "description": "Table column menu: moves the column one place right.",
+    "message": "Move Column Right"
+  },
+  "editor.tableToolbox.moveRowDown": {
+    "description": "Table row menu: moves the row one place down.",
+    "message": "Move Row Down"
+  },
+  "editor.tableToolbox.moveRowUp": {
+    "description": "Table row menu: moves the row one place up.",
+    "message": "Move Row Up"
+  },
+  "editor.toolbar.createWithAI": {
+    "description": "Tooltip on the editor toolbar's AI writing assistant button when nothing is selected.",
+    "message": "Create with AI"
+  },
+  "editor.toolbar.dictateTooltip": {
+    "description": "Tooltip shown on long-press of the microphone button in the editor toolbar.",
+    "message": "Dictate"
+  },
+  "editor.toolbar.hideKeyboard": {
+    "description": "Tooltip on the editor toolbar button that dismisses the keyboard.",
+    "message": "Hide keyboard"
+  },
+  "editor.toolbar.insertBlockTooltip": {
+    "description": "Tooltip shown on long-press of the + button in the editor toolbar.",
+    "message": "Insert block"
+  },
+  "editor.toolbar.pauseDictation": {
+    "description": "Accessibility label for the editor toolbar button that pauses voice dictation.",
+    "message": "Pause dictation"
+  },
+  "editor.toolbar.resumeDictation": {
+    "description": "Accessibility label for the editor toolbar button that resumes paused voice dictation.",
+    "message": "Resume dictation"
+  },
+  "editor.toolbar.rewriteSelection": {
+    "description": "Tooltip on the editor toolbar's AI writing assistant button when text is selected.",
+    "message": "Rewrite selection"
+  },
+  "editor.toolbar.showKeyboard": {
+    "description": "Tooltip on the editor toolbar button that brings the keyboard back while a panel replaces it.",
+    "message": "Show keyboard"
+  },
+  "editor.toolbarItem.blockPicker": {
+    "description": "Editor toolbar item (shown as \"+\") that opens the panel for inserting blocks.",
+    "message": "Insert"
+  },
+  "editor.toolbarItem.bold": {
+    "description": "Editor styles panel / toolbar item: bold text.",
+    "message": "Bold"
+  },
+  "editor.toolbarItem.bulletList": {
+    "description": "Editor styles panel / toolbar item: turn the line into a bulleted list.",
+    "message": "Bullet list"
+  },
+  "editor.toolbarItem.callout": {
+    "description": "Editor styles panel / toolbar item: turn the block into a callout box.",
+    "message": "Callout"
+  },
+  "editor.toolbarItem.calloutError": {
+    "description": "Editor insert panel / toolbar item: insert an Error callout box.",
+    "message": "Error"
+  },
+  "editor.toolbarItem.calloutInfo": {
+    "description": "Editor insert panel / toolbar item: insert an Info callout box.",
+    "message": "Info"
+  },
+  "editor.toolbarItem.calloutSuccess": {
+    "description": "Editor insert panel / toolbar item: insert a Success callout box.",
+    "message": "Success"
+  },
+  "editor.toolbarItem.calloutTip": {
+    "description": "Editor insert panel / toolbar item: insert a Tip callout box.",
+    "message": "Tip"
+  },
+  "editor.toolbarItem.calloutWarning": {
+    "description": "Editor insert panel / toolbar item: insert a Warning callout box.",
+    "message": "Warning"
+  },
+  "editor.toolbarItem.camera": {
+    "description": "Editor insert panel / toolbar item: take a photo with the camera and insert it.",
+    "message": "Camera"
+  },
+  "editor.toolbarItem.clearFormatting": {
+    "description": "Editor styles panel / toolbar item: remove all formatting from the selection.",
+    "message": "Clear formatting"
+  },
+  "editor.toolbarItem.codeBlock": {
+    "description": "Editor styles panel / toolbar item: turn the block into a code block.",
+    "message": "Code block"
+  },
+  "editor.toolbarItem.collapse": {
+    "description": "Editor styles panel / toolbar item: turn the block into a collapsible section.",
+    "message": "Collapse"
+  },
+  "editor.toolbarItem.currentTime": {
+    "description": "Editor insert panel / toolbar item: insert the current time as text.",
+    "message": "Current Time"
+  },
+  "editor.toolbarItem.dateTime": {
+    "description": "Editor insert panel / toolbar item: insert the current date and time as text.",
+    "message": "Date & Time"
+  },
+  "editor.toolbarItem.dateToday": {
+    "description": "Editor insert panel / toolbar item: insert today's date as text.",
+    "message": "Today's Date"
+  },
+  "editor.toolbarItem.dateTomorrow": {
+    "description": "Editor insert panel / toolbar item: insert tomorrow's date as text.",
+    "message": "Tomorrow"
+  },
+  "editor.toolbarItem.dateYesterday": {
+    "description": "Editor insert panel / toolbar item: insert yesterday's date as text.",
+    "message": "Yesterday"
+  },
+  "editor.toolbarItem.dictation": {
+    "description": "Editor toolbar item that starts voice dictation into the note.",
+    "message": "Dictation"
+  },
+  "editor.toolbarItem.divider": {
+    "description": "Editor insert panel / toolbar item: insert a horizontal divider line.",
+    "message": "Divider"
+  },
+  "editor.toolbarItem.file": {
+    "description": "Editor insert panel / toolbar item: attach a file.",
+    "message": "File"
+  },
+  "editor.toolbarItem.format": {
+    "description": "Editor toolbar item (shown as \"Aa\") that opens the text styles panel.",
+    "message": "Styles"
+  },
+  "editor.toolbarItem.heading1": {
+    "description": "Editor styles panel / toolbar item: turn the line into a level-1 heading.",
+    "message": "Heading 1"
+  },
+  "editor.toolbarItem.heading2": {
+    "description": "Editor styles panel / toolbar item: turn the line into a level-2 heading.",
+    "message": "Heading 2"
+  },
+  "editor.toolbarItem.heading3": {
+    "description": "Editor styles panel / toolbar item: turn the line into a level-3 heading.",
+    "message": "Heading 3"
+  },
+  "editor.toolbarItem.highlight": {
+    "description": "Editor styles panel / toolbar item: highlight text with a background colour.",
+    "message": "Highlight"
+  },
+  "editor.toolbarItem.image": {
+    "description": "Editor insert panel / toolbar item: insert an image from the photo library.",
+    "message": "Image"
+  },
+  "editor.toolbarItem.indent": {
+    "description": "Editor styles panel / toolbar item: increase the list item's indentation.",
+    "message": "Indent"
+  },
+  "editor.toolbarItem.inlineCode": {
+    "description": "Editor styles panel / toolbar item: format text as inline code.",
+    "message": "Inline code"
+  },
+  "editor.toolbarItem.italic": {
+    "description": "Editor styles panel / toolbar item: italic text.",
+    "message": "Italic"
+  },
+  "editor.toolbarItem.linkToday": {
+    "description": "Editor insert panel / toolbar item: insert a link to today's daily note.",
+    "message": "Today's Daily"
+  },
+  "editor.toolbarItem.linkTomorrow": {
+    "description": "Editor insert panel / toolbar item: insert a link to tomorrow's daily note.",
+    "message": "Tomorrow's Daily"
+  },
+  "editor.toolbarItem.linkYesterday": {
+    "description": "Editor insert panel / toolbar item: insert a link to yesterday's daily note.",
+    "message": "Yesterday's Daily"
+  },
+  "editor.toolbarItem.mathBlock": {
+    "description": "Editor insert panel / toolbar item: insert a block for LaTeX math.",
+    "message": "Math Block"
+  },
+  "editor.toolbarItem.mediaStack": {
+    "description": "Editor insert panel / toolbar item: insert a Media Stack, a swipeable gallery of images and videos.",
+    "message": "Media Stack"
+  },
+  "editor.toolbarItem.mermaid": {
+    "description": "Editor insert panel / toolbar item: insert a Mermaid diagram code block. Mermaid is a product name; usually kept in English.",
+    "message": "Mermaid"
+  },
+  "editor.toolbarItem.moveLineDown": {
+    "description": "Editor styles panel / toolbar item: move the current line below the next one.",
+    "message": "Move line down"
+  },
+  "editor.toolbarItem.moveLineUp": {
+    "description": "Editor styles panel / toolbar item: move the current line above the previous one.",
+    "message": "Move line up"
+  },
+  "editor.toolbarItem.orderedList": {
+    "description": "Editor styles panel / toolbar item: turn the line into a numbered list.",
+    "message": "Numbered list"
+  },
+  "editor.toolbarItem.outdent": {
+    "description": "Editor styles panel / toolbar item: decrease the list item's indentation.",
+    "message": "Outdent"
+  },
+  "editor.toolbarItem.quote": {
+    "description": "Editor styles panel / toolbar item: turn the line into a block quote.",
+    "message": "Quote"
+  },
+  "editor.toolbarItem.redo": {
+    "description": "Editor toolbar button (also listed in Settings → Toolbar) that redoes the last undone edit.",
+    "message": "Redo"
+  },
+  "editor.toolbarItem.slashCommand": {
+    "description": "Editor toolbar item that types / to open the slash command menu.",
+    "message": "Slash commands"
+  },
+  "editor.toolbarItem.strike": {
+    "description": "Editor styles panel / toolbar item: strikethrough text.",
+    "message": "Strikethrough"
+  },
+  "editor.toolbarItem.table": {
+    "description": "Editor insert panel / toolbar item: insert a table.",
+    "message": "Table"
+  },
+  "editor.toolbarItem.tag": {
+    "description": "Editor toolbar item that inserts # to start a tag.",
+    "message": "Tag"
+  },
+  "editor.toolbarItem.taskList": {
+    "description": "Editor styles panel / toolbar item: turn the line into a checklist of tasks.",
+    "message": "To-do list"
+  },
+  "editor.toolbarItem.textColor": {
+    "description": "Editor styles panel / toolbar item: change the text colour.",
+    "message": "Text color"
+  },
+  "editor.toolbarItem.undo": {
+    "description": "Editor toolbar button (also listed in Settings → Toolbar) that undoes the last edit.",
+    "message": "Undo"
+  },
+  "editor.toolbarItem.webLink": {
+    "description": "Editor styles panel / toolbar item: add a link to a web address.",
+    "message": "Web link"
+  },
+  "editor.toolbarItem.wikiLink": {
+    "description": "Editor toolbar item that inserts [[ to start a link to another note.",
+    "message": "Wiki link"
+  },
+  "editor.toolbarItem.writingAssistant": {
+    "description": "Editor toolbar item that opens the AI writing assistant.",
+    "message": "Writing assistant"
+  },
+  "editor.toolbarSection.format": {
+    "description": "Settings → Toolbar: heading for items that live in the Styles panel by default. \"Aa\" is the button that opens it.",
+    "message": "Styles (Aa)"
+  },
+  "editor.toolbarSection.insert": {
+    "description": "Settings → Toolbar: heading for items that live in the Insert panel by default. \"+\" is the button that opens it.",
+    "message": "Insert (+)"
+  },
+  "editor.toolbarSection.toolbar": {
+    "description": "Settings → Toolbar: heading for items that live directly in the editor toolbar by default.",
+    "message": "Toolbar"
+  },
+  "editor.touchNavigation.down": {
+    "description": "Accessibility label for the editor toolbar arrow that moves the cursor down one line.",
+    "message": "Move down"
+  },
+  "editor.touchNavigation.left": {
+    "description": "Accessibility label for the editor toolbar arrow that moves the cursor one character left.",
+    "message": "Move left"
+  },
+  "editor.touchNavigation.right": {
+    "description": "Accessibility label for the editor toolbar arrow that moves the cursor one character right.",
+    "message": "Move right"
+  },
+  "editor.touchNavigation.up": {
+    "description": "Accessibility label for the editor toolbar arrow that moves the cursor up one line.",
+    "message": "Move up"
+  }
+}

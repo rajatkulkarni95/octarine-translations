@@ -1,0 +1,202 @@
+{
+  "notifications.daily.body": {
+    "description": "Body of the daily note reminder notification. {date} is the day's weekday, month and day, e.g. \"Monday, November 30\".",
+    "message": "{date} is still empty."
+  },
+  "notifications.daily.title": {
+    "description": "Title of the daily note reminder notification, sent when today's daily note has no text yet.",
+    "message": "Write today's note"
+  },
+  "notifications.day.today": {
+    "description": "Day heading for reminders happening today, in Settings > Notifications > Upcoming and the reminder menu.",
+    "message": "Today"
+  },
+  "notifications.day.tomorrow": {
+    "description": "Day heading for reminders happening tomorrow, in Settings > Notifications > Upcoming and the reminder menu.",
+    "message": "Tomorrow"
+  },
+  "notifications.days.everyDay": {
+    "description": "Settings > Notifications: summary of the daily note reminder days when all seven days are chosen.",
+    "message": "Every day"
+  },
+  "notifications.days.weekdays": {
+    "description": "Settings > Notifications: summary of the daily note reminder days when Monday to Friday are chosen.",
+    "message": "Weekdays"
+  },
+  "notifications.days.weekends": {
+    "description": "Settings > Notifications: summary of the daily note reminder days when Saturday and Sunday are chosen.",
+    "message": "Weekends"
+  },
+  "notifications.due.dueToday": {
+    "description": "Title of the morning notification about tasks due today. {count} is the number of tasks due today.",
+    "message": {
+      "one": "{count} task due today",
+      "other": "{count} tasks due today"
+    }
+  },
+  "notifications.due.list": {
+    "description": "Body of the tasks due notification: the task titles. {titles} is a list of task titles, e.g. \"Ship, Review and 1 more\".",
+    "message": "{titles}."
+  },
+  "notifications.due.listWithOverdue": {
+    "description": "Body of the tasks due today notification when other tasks are also overdue. {titles} is a list of the titles due today; {count} is the number of overdue tasks.",
+    "message": {
+      "one": "{titles}. {count} overdue.",
+      "other": "{titles}. {count} overdue."
+    }
+  },
+  "notifications.due.overdue": {
+    "description": "Title of the morning notification when no task is due today but some are overdue. {count} is the number of overdue tasks.",
+    "message": {
+      "one": "{count} task overdue",
+      "other": "{count} tasks overdue"
+    }
+  },
+  "notifications.in.hours": {
+    "description": "How long until a reminder fires, in whole hours, e.g. \"in 2 hr\". Abbreviated to fit. {count} is the number of hours.",
+    "message": {
+      "one": "in {count} hr",
+      "other": "in {count} hr"
+    }
+  },
+  "notifications.in.hoursMinutes": {
+    "description": "How long until a reminder fires, e.g. \"in 1 hr 15 min\". Abbreviated to fit. {hours} is the number of hours, {minutes} the remaining minutes (1-59).",
+    "message": "in {hours} hr {minutes} min"
+  },
+  "notifications.in.minutes": {
+    "description": "How long until a reminder fires, in minutes, e.g. \"in 30 min\". Abbreviated to fit. {count} is the number of minutes.",
+    "message": {
+      "one": "in {count} min",
+      "other": "in {count} min"
+    }
+  },
+  "notifications.list.more": {
+    "description": "Notification body listing titles of tasks or Inbox captures: the first two, then how many others. {first} and {second} are titles; {count} is the number of remaining items.",
+    "message": {
+      "one": "{first}, {second} and {count} more",
+      "other": "{first}, {second} and {count} more"
+    }
+  },
+  "notifications.list.two": {
+    "description": "Notification body listing exactly two titles of tasks or Inbox captures. {first} and {second} are titles.",
+    "message": "{first} and {second}"
+  },
+  "notifications.preset.in15Minutes": {
+    "description": "Remind me sheet: preset that sets a reminder 15 minutes from now.",
+    "message": "In 15 minutes"
+  },
+  "notifications.preset.in1Hour": {
+    "description": "Remind me sheet: preset that sets a reminder 1 hour from now.",
+    "message": "In 1 hour"
+  },
+  "notifications.preset.in30Minutes": {
+    "description": "Remind me sheet: preset that sets a reminder 30 minutes from now.",
+    "message": "In 30 minutes"
+  },
+  "notifications.preset.in3Hours": {
+    "description": "Remind me sheet: preset that sets a reminder 3 hours from now.",
+    "message": "In 3 hours"
+  },
+  "notifications.preset.nextWeek": {
+    "description": "Remind me sheet: preset that sets a reminder for next Monday morning.",
+    "message": "Next week"
+  },
+  "notifications.preset.thisEvening": {
+    "description": "Remind me sheet: preset that sets a reminder for 8 PM today (offered until 7 PM).",
+    "message": "This evening"
+  },
+  "notifications.preset.tomorrowMorning": {
+    "description": "Remind me sheet: preset that sets a reminder for 9 AM tomorrow.",
+    "message": "Tomorrow morning"
+  },
+  "notifications.reminder.bodyWithSetAt": {
+    "description": "Reminder notification body: what to look at followed by when the reminder was set. {reminder} is a sentence like \"Time to look at “Call with Halden”.\"; {setAt} is a sentence like \"You set this on Monday.\".",
+    "message": "{reminder} {setAt}"
+  },
+  "notifications.reminder.lookAt": {
+    "description": "Reminder notification body: what the reminder is for. {title} is the note or task title.",
+    "message": "Time to look at “{title}”."
+  },
+  "notifications.reminder.lookAtIn": {
+    "description": "Reminder notification body for a task: what to look at and where it lives. {title} is the task title; {place} is its project or space name.",
+    "message": "Time to look at “{title}” in {place}."
+  },
+  "notifications.reminder.lookAtInInbox": {
+    "description": "Reminder notification body for an Inbox capture. {title} is the capture's title.",
+    "message": "Time to look at “{title}” in your Inbox."
+  },
+  "notifications.reminder.setEarlierToday": {
+    "description": "Reminder notification body, second sentence: the reminder was set earlier on the day it fires.",
+    "message": "You set this earlier today."
+  },
+  "notifications.reminder.setOnDate": {
+    "description": "Reminder notification body, second sentence: the reminder was set a week or more before it fires. {date} is a month and day, e.g. \"November 12\".",
+    "message": "You set this on {date}."
+  },
+  "notifications.reminder.setOnWeekday": {
+    "description": "Reminder notification body, second sentence: the reminder was set within the past week. {weekday} is a weekday name, e.g. \"Monday\".",
+    "message": "You set this on {weekday}."
+  },
+  "notifications.reminder.setYesterday": {
+    "description": "Reminder notification body, second sentence: the reminder was set the day before it fires.",
+    "message": "You set this yesterday."
+  },
+  "notifications.reminder.title": {
+    "description": "Title of the notification sent when a reminder on a note, task or Inbox capture fires.",
+    "message": "Reminder"
+  },
+  "notifications.reminder.untitled": {
+    "description": "Reminder notification body: stands in for a note or task that has no title.",
+    "message": "Untitled"
+  },
+  "notifications.reminderAt.day": {
+    "description": "Reminder pill: when a reminder later than tomorrow fires. {day} is a day like \"Wednesday, December 2\"; {time} is a time like \"9:00 AM\".",
+    "message": "{day} at {time}"
+  },
+  "notifications.reminderAt.today": {
+    "description": "Reminder pill: when today's reminder fires. {time} is a time like \"11:06 AM\"; {in} is how long until then, like \"in 30 min\".",
+    "message": "Today at {time}, {in}"
+  },
+  "notifications.reminderAt.tomorrow": {
+    "description": "Reminder pill: when tomorrow's reminder fires. {time} is a time like \"9:00 AM\".",
+    "message": "Tomorrow at {time}"
+  },
+  "notifications.snooze.backFromSnooze": {
+    "description": "Title of the notification sent when a snoozed Inbox capture comes back.",
+    "message": "Back from snooze"
+  },
+  "notifications.snooze.capturesAreBack": {
+    "description": "Title of the notification sent when several snoozed Inbox captures come back at once. {count} is the number of captures.",
+    "message": {
+      "one": "{count} capture is back",
+      "other": "{count} captures are back"
+    }
+  },
+  "notifications.snooze.noTitle": {
+    "description": "Snoozed capture notification: stands in for an Inbox capture that has no title.",
+    "message": "No title"
+  },
+  "notifications.snooze.snoozedOn": {
+    "description": "Snoozed capture notification body: when the capture was snoozed. {weekday} is a weekday name, e.g. \"Friday\".",
+    "message": "Snoozed {weekday}"
+  },
+  "notifications.triage.body": {
+    "description": "Body of the weekly Sunday evening notification asking to sort the Inbox.",
+    "message": "Your Inbox is waiting. A few minutes now keeps the week clear."
+  },
+  "notifications.triage.title": {
+    "description": "Title of the weekly Sunday evening notification. {count} is the number of Inbox captures waiting to be sorted.",
+    "message": {
+      "one": "{count} capture to sort",
+      "other": "{count} captures to sort"
+    }
+  },
+  "notifications.untitledTask": {
+    "description": "Tasks due notification: stands in for a task that has no title.",
+    "message": "Untitled task"
+  },
+  "notifications.upcoming.untitledCapture": {
+    "description": "Settings > Notifications > Upcoming: stands in for a snoozed Inbox capture that has no title or text.",
+    "message": "Capture"
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "workspace.choose.activatedAs": {
+    "description": "Workspaces screen on first launch: line above the title confirming the Octarine Pro license. {email} is the license email address.",
+    "message": "Activated as {email}"
+  },
+  "workspace.choose.description": {
+    "description": "Workspaces screen subtitle when no workspace is open.",
+    "message": "Open one you already have, or start a new one."
+  },
+  "workspace.choose.descriptionOpen": {
+    "description": "Workspaces screen subtitle when a workspace is open. {workspace} is its name.",
+    "message": "{workspace} is open. Switch to another one, or add a new one."
+  },
+  "workspace.choose.found": {
+    "description": "Workspaces screen: detail under Open a workspace. {count} is the number of workspaces found.",
+    "message": {
+      "one": "We found {count} workspace",
+      "other": "We found {count} workspaces"
+    }
+  },
+  "workspace.choose.looking": {
+    "description": "Workspaces screen: detail under Open a workspace while the app scans for existing workspaces.",
+    "message": "Looking in iCloud Drive, this iPhone and Dropbox"
+  },
+  "workspace.choose.lookupFailed": {
+    "description": "Workspaces screen: detail under Open a workspace when scanning for workspaces failed.",
+    "message": "Couldn’t look for workspaces"
+  },
+  "workspace.choose.new": {
+    "description": "Workspaces screen option that starts creating a new workspace.",
+    "message": "New workspace"
+  },
+  "workspace.choose.newDetail": {
+    "description": "Workspaces screen: detail under New workspace.",
+    "message": "Start fresh, or bring in your notes"
+  },
+  "workspace.choose.none": {
+    "description": "Workspaces screen: detail under Open a workspace when none were found.",
+    "message": "No workspaces yet"
+  },
+  "workspace.choose.openOneOf": {
+    "description": "Workspaces screen: detail under Switch workspace. {count} is the number of workspaces available.",
+    "message": {
+      "one": "Open one of your {count} workspace",
+      "other": "Open one of your {count} workspaces"
+    }
+  },
+  "workspace.choose.title": {
+    "description": "Title of the Workspaces screen (switch to or add a workspace).",
+    "message": "Workspaces"
+  },
+  "workspace.color.green": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Green"
+  },
+  "workspace.color.indigo": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Indigo"
+  },
+  "workspace.color.label": {
+    "description": "Accessibility label of the workspace color picker.",
+    "message": "Workspace color"
+  },
+  "workspace.color.lime": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Lime"
+  },
+  "workspace.color.magenta": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Magenta"
+  },
+  "workspace.color.orange": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Orange"
+  },
+  "workspace.color.pink": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Pink"
+  },
+  "workspace.color.purple": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Purple"
+  },
+  "workspace.color.red": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Red"
+  },
+  "workspace.color.silver": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Silver"
+  },
+  "workspace.color.skyBlue": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Sky Blue"
+  },
+  "workspace.color.teal": {
+    "description": "Name of a workspace color in the color picker (accessibility label / menu option).",
+    "message": "Teal"
+  },
+  "workspace.create.cloneFailed": {
+    "description": "Create workspace flow: error when cloning failed without a message.",
+    "message": "Couldn’t clone the repository."
+  },
+  "workspace.create.cloneProgress.body": {
+    "description": "Create workspace flow: progress body while cloning. {repository} is the repository's name. {device} is the device type (iPhone or iPad).",
+    "message": "Copying {repository} and its history to this {device}. Keep Octarine open until it’s done."
+  },
+  "workspace.create.cloneProgress.bodyUnnamed": {
+    "description": "Create workspace flow: progress body while cloning when the repository name is unknown. {device} is the device type (iPhone or iPad).",
+    "message": "Copying the repository and its history to this {device}. Keep Octarine open until it’s done."
+  },
+  "workspace.create.cloneProgress.title": {
+    "description": "Create workspace flow: progress title while cloning a Git repository.",
+    "message": "Cloning notes"
+  },
+  "workspace.create.dropboxChoice.connectedAs": {
+    "description": "Create workspace flow: line above the title. {email} is the Dropbox account's email.",
+    "message": "Dropbox connected as {email}"
+  },
+  "workspace.create.dropboxChoice.description": {
+    "description": "Create workspace flow: subtitle after connecting Dropbox.",
+    "message": "Start an empty workspace, or open a folder of notes from Dropbox, like the one Octarine uses on your computer."
+  },
+  "workspace.create.dropboxChoice.new": {
+    "description": "Create workspace flow: option that creates an empty workspace in Dropbox.",
+    "message": "Start a new workspace"
+  },
+  "workspace.create.dropboxChoice.newDetail": {
+    "description": "Create workspace flow: detail under Start a new workspace; \"Dropbox › Octarine\" is the folder path.",
+    "message": "Goes in Dropbox › Octarine"
+  },
+  "workspace.create.dropboxChoice.open": {
+    "description": "Create workspace flow: option that opens an existing Dropbox folder.",
+    "message": "Open a Dropbox folder"
+  },
+  "workspace.create.dropboxChoice.openDetail": {
+    "description": "Create workspace flow: detail under Open a Dropbox folder.",
+    "message": "Notes you already keep there"
+  },
+  "workspace.create.dropboxChoice.switchAccount": {
+    "description": "Create workspace flow: button that signs out and back in to Dropbox.",
+    "message": "Use a different Dropbox account"
+  },
+  "workspace.create.dropboxChoice.title": {
+    "description": "Create workspace flow: title after connecting Dropbox.",
+    "message": "New or existing notes?"
+  },
+  "workspace.create.dropboxConnect.connect": {
+    "description": "Create workspace flow: button (and screen title) that starts Dropbox sign-in.",
+    "message": "Connect Dropbox"
+  },
+  "workspace.create.dropboxConnect.connecting": {
+    "description": "Create workspace flow: button label while the Dropbox sign-in page opens.",
+    "message": "Opening Dropbox…"
+  },
+  "workspace.create.dropboxConnect.description": {
+    "description": "Create workspace flow: subtitle of the Dropbox sign-in step.",
+    "message": "Octarine keeps this workspace in a Dropbox folder, so the same notes open on your computer."
+  },
+  "workspace.create.dropboxConnect.note": {
+    "description": "Create workspace flow: note above the Connect Dropbox button.",
+    "message": "Octarine only syncs the folder you choose."
+  },
+  "workspace.create.dropboxConnect.step1": {
+    "description": "Create workspace flow: first Dropbox sign-in step.",
+    "message": "Dropbox opens in Safari. Sign in and allow Octarine."
+  },
+  "workspace.create.dropboxConnect.step2": {
+    "description": "Create workspace flow: second Dropbox sign-in step.",
+    "message": "You come straight back here."
+  },
+  "workspace.create.dropboxConnect.step3New": {
+    "description": "Create workspace flow: last Dropbox sign-in step when starting a workspace.",
+    "message": "Start a new workspace, or open notes you already have in Dropbox."
+  },
+  "workspace.create.dropboxConnect.step3Open": {
+    "description": "Create workspace flow: last Dropbox sign-in step when opening existing notes.",
+    "message": "Pick the folder your notes are in."
+  },
+  "workspace.create.dropboxConnect.stepsTitle": {
+    "description": "Create workspace flow: heading of the Dropbox sign-in steps.",
+    "message": "What happens next"
+  },
+  "workspace.create.dropboxConnect.title": {
+    "description": "Create workspace flow: title of the Dropbox sign-in step.",
+    "message": "Connect Dropbox"
+  },
+  "workspace.create.dropboxProgress.newBody": {
+    "description": "Create workspace flow: progress body while uploading a new workspace to Dropbox.",
+    "message": "Saving your new workspace to Dropbox."
+  },
+  "workspace.create.dropboxProgress.newTitle": {
+    "description": "Create workspace flow: progress title while creating a new Dropbox workspace. {workspace} is the workspace name.",
+    "message": "Setting up {workspace}"
+  },
+  "workspace.create.dropboxProgress.openingBody": {
+    "description": "Create workspace flow: progress body while downloading notes from Dropbox. {device} is the device type (iPhone or iPad).",
+    "message": "Copying your notes from Dropbox to this {device}. Keep Octarine open until it’s done."
+  },
+  "workspace.create.dropboxProgress.openingTitle": {
+    "description": "Create workspace flow: progress title while opening an existing Dropbox folder. {workspace} is the workspace name.",
+    "message": "Bringing in {workspace}"
+  },
+  "workspace.create.gitAuth.clone": {
+    "description": "Create workspace flow: main button on the private repository step.",
+    "message": "Clone repository"
+  },
+  "workspace.create.gitAuth.description": {
+    "description": "Create workspace flow: subtitle of the private repository step. {device} is the device type (iPhone or iPad).",
+    "message": "Add your username and an access token that can read and write the repository. It stays in this {device}’s Keychain."
+  },
+  "workspace.create.gitAuth.failed": {
+    "description": "Create workspace flow: error on the private repository screen when the token was rejected.",
+    "message": "Those credentials didn’t work. Check the username and token."
+  },
+  "workspace.create.gitAuth.help": {
+    "description": "Create workspace flow: button opening documentation about access tokens.",
+    "message": "How to make a token"
+  },
+  "workspace.create.gitAuth.title": {
+    "description": "Create workspace flow: title when the repository needs credentials.",
+    "message": "This one’s private"
+  },
+  "workspace.create.gitAuth.token": {
+    "description": "Create workspace flow: label of the access token field.",
+    "message": "Token"
+  },
+  "workspace.create.gitAuth.tokenPlaceholder": {
+    "description": "Create workspace flow: placeholder of the access token field.",
+    "message": "Access token"
+  },
+  "workspace.create.gitAuth.username": {
+    "description": "Create workspace flow: label of the Git username field.",
+    "message": "Username"
+  },
+  "workspace.create.gitAuth.usernamePlaceholder": {
+    "description": "Create workspace flow: placeholder of the Git username field.",
+    "message": "Optional"
+  },
+  "workspace.create.gitLink.continue": {
+    "description": "Create workspace flow: main button on the repository link step.",
+    "message": "Continue"
+  },
+  "workspace.create.gitLink.description": {
+    "description": "Create workspace flow: subtitle of the repository link step.",
+    "message": "Paste the HTTPS link you’d use to clone it. Any Git host works."
+  },
+  "workspace.create.gitLink.label": {
+    "description": "Create workspace flow: accessibility label of the repository URL field.",
+    "message": "Repository link"
+  },
+  "workspace.create.gitLink.pathFallback": {
+    "description": "Create workspace flow: last segment of the folder path preview before a repository link is typed; display only.",
+    "message": "repository"
+  },
+  "workspace.create.gitLink.savedCredentials": {
+    "description": "Create workspace flow: note when Git credentials are already saved.",
+    "message": "Your saved Git credentials will be used."
+  },
+  "workspace.create.icloudOff.checkAgain": {
+    "description": "Create workspace flow: button that rechecks whether iCloud Drive is on.",
+    "message": "Check again"
+  },
+  "workspace.create.icloudOff.description": {
+    "description": "Create workspace flow: explains that iCloud Drive is off. {device} is the device type (iPhone or iPad).",
+    "message": "Octarine can’t reach iCloud Drive on this {device}, so there’s nowhere to keep the workspace yet."
+  },
+  "workspace.create.icloudOff.step1": {
+    "description": "Create workspace flow: first step in iOS Settings. Use the iOS Settings wording in your language.",
+    "message": "Tap your name, then iCloud."
+  },
+  "workspace.create.icloudOff.step2": {
+    "description": "Create workspace flow: second step in iOS Settings. Use the iOS Settings wording in your language. {device} is the device type (iPhone or iPad).",
+    "message": "Tap Drive and turn on Sync this {device}."
+  },
+  "workspace.create.icloudOff.step3": {
+    "description": "Create workspace flow: last step for turning on iCloud Drive.",
+    "message": "Come back here. Octarine checks again on its own."
+  },
+  "workspace.create.icloudOff.stepsTitle": {
+    "description": "Create workspace flow: heading of the steps for turning on iCloud Drive in iOS Settings.",
+    "message": "In the Settings app"
+  },
+  "workspace.create.icloudOff.stillOff": {
+    "description": "Create workspace flow: error toast when the recheck finds iCloud Drive still off.",
+    "message": "iCloud Drive still isn’t available."
+  },
+  "workspace.create.icloudOff.title": {
+    "description": "Create workspace flow: title when iCloud Drive is off.",
+    "message": "Turn on iCloud Drive"
+  },
+  "workspace.create.icloudOff.useDevice": {
+    "description": "Create workspace flow: button that stores the workspace on the device instead of iCloud. {device} is the device type (iPhone or iPad).",
+    "message": "Keep it on this {device} instead"
+  },
+  "workspace.create.location.clone": {
+    "description": "Create workspace flow: option (and screen title) for creating a workspace from a Git repository.",
+    "message": "Clone a repository"
+  },
+  "workspace.create.location.cloneDetail": {
+    "description": "Create workspace flow: detail under Clone a repository.",
+    "message": "Keep its history and sync it"
+  },
+  "workspace.create.location.description": {
+    "description": "Create workspace flow: subtitle of the storage location step.",
+    "message": "Your notes are plain Markdown files in a folder. Pick where that folder goes."
+  },
+  "workspace.create.location.device": {
+    "description": "Create workspace flow: option that stores the workspace only on this device. {device} is the device type (iPhone or iPad).",
+    "message": "This {device}"
+  },
+  "workspace.create.location.deviceDetail": {
+    "description": "Create workspace flow: detail under the This device option.",
+    "message": "Stays here. Nothing syncs"
+  },
+  "workspace.create.location.dropboxDetail": {
+    "description": "Create workspace flow: detail under the Dropbox option.",
+    "message": "Syncs with any computer"
+  },
+  "workspace.create.location.existing": {
+    "description": "Create workspace flow: section heading above the open-folder and clone options.",
+    "message": "Already keep notes somewhere?"
+  },
+  "workspace.create.location.icloudDetail": {
+    "description": "Create workspace flow: detail under the iCloud Drive option.",
+    "message": "Syncs with your Apple devices"
+  },
+  "workspace.create.location.openFolder": {
+    "description": "Create workspace flow: option that links an existing folder from the Files app.",
+    "message": "Open a folder"
+  },
+  "workspace.create.location.openFolderDetail": {
+    "description": "Create workspace flow: detail under Open a folder. {device} is the device type (iPhone or iPad).",
+    "message": "In iCloud Drive or on this {device}"
+  },
+  "workspace.create.location.title": {
+    "description": "Create workspace flow: title of the storage location step.",
+    "message": "Where should it live?"
+  },
+  "workspace.create.name.create": {
+    "description": "Create workspace flow: main button on the name step.",
+    "message": "Create workspace"
+  },
+  "workspace.create.name.creating": {
+    "description": "Create workspace flow: main button label while the workspace is created.",
+    "message": "Creating…"
+  },
+  "workspace.create.name.deviceDescription": {
+    "description": "Create workspace flow: name step subtitle for an on-device workspace. {device} is the device type (iPhone or iPad).",
+    "message": "It becomes a folder on this {device}. You can turn on sync later in Settings."
+  },
+  "workspace.create.name.dropboxDescription": {
+    "description": "Create workspace flow: name step subtitle for a Dropbox workspace.",
+    "message": "It becomes a folder, so you can find it later in Dropbox."
+  },
+  "workspace.create.name.icloudDescription": {
+    "description": "Create workspace flow: name step subtitle for an iCloud workspace.",
+    "message": "It becomes a folder in iCloud Drive, and shows up in Octarine on your Mac."
+  },
+  "workspace.create.name.pathFallback": {
+    "description": "Create workspace flow: last segment of the folder path preview before a name is typed; display only.",
+    "message": "Workspace"
+  },
+  "workspace.create.name.title": {
+    "description": "Create workspace flow: title of the name step.",
+    "message": "Name your workspace"
+  },
+  "workspace.create.onMyDevice": {
+    "description": "Create workspace flow: first segment of the folder path preview for a workspace on the device; matches the Files app's location name (use the localized Files name). {device} is the device type (iPhone or iPad).",
+    "message": "On My {device}"
+  },
+  "workspace.create.progress.back": {
+    "description": "Create workspace flow: button that leaves the failed setup.",
+    "message": "Back"
+  },
+  "workspace.create.progress.connecting": {
+    "description": "Create workspace flow: clone progress label while connecting to the Git server.",
+    "message": "Connecting"
+  },
+  "workspace.create.progress.downloading": {
+    "description": "Create workspace flow: clone progress label while Git objects download.",
+    "message": "Downloading"
+  },
+  "workspace.create.progress.fallbackTitle": {
+    "description": "Create workspace flow: progress title fallback.",
+    "message": "Setting up"
+  },
+  "workspace.create.progress.files": {
+    "description": "Create workspace flow: progress label/detail. {done} is how many files are done; {count} the total.",
+    "message": {
+      "one": "{done} of {count} file",
+      "other": "{done} of {count} files"
+    }
+  },
+  "workspace.create.progress.gettingReady": {
+    "description": "Create workspace flow: progress label before transfer starts.",
+    "message": "Getting ready"
+  },
+  "workspace.create.progress.indexing": {
+    "description": "Create workspace flow: progress label while the app indexes the new workspace's notes.",
+    "message": "Indexing notes"
+  },
+  "workspace.create.progress.objects": {
+    "description": "Create workspace flow: clone progress detail. {done} is the Git objects received; {count} the total; {size} the downloaded size, e.g. 3.2 MB.",
+    "message": {
+      "one": "{done} of {count} object · {size}",
+      "other": "{done} of {count} objects · {size}"
+    }
+  },
+  "workspace.create.progress.resolving": {
+    "description": "Create workspace flow: clone progress label during Git's delta resolution phase.",
+    "message": "Resolving changes"
+  },
+  "workspace.create.progress.tryAgain": {
+    "description": "Create workspace flow: button after setup failed.",
+    "message": "Try again"
+  },
+  "workspace.create.progress.uploading": {
+    "description": "Create workspace flow: progress label while uploading to Dropbox.",
+    "message": "Uploading"
+  },
+  "workspace.create.progress.writing": {
+    "description": "Create workspace flow: clone progress label while files are checked out.",
+    "message": "Writing files"
+  },
+  "workspace.deleted.confirm": {
+    "description": "Only button of the deleted-workspace alert; removes the workspace from the app.",
+    "message": "I understand"
+  },
+  "workspace.deleted.description": {
+    "description": "Body of the deleted-workspace alert. {path} is the folder path the workspace used to live at.",
+    "message": "The workspace at {path} has been deleted from the file system, making it unusable in Octarine.\n\nOnce you continue, Octarine will clean up its settings and remove it from the list of workspaces."
+  },
+  "workspace.deleted.descriptionUnknownPath": {
+    "description": "Body of the deleted-workspace alert when the workspace's previous folder path is unknown.",
+    "message": "The workspace at its previous location has been deleted from the file system, making it unusable in Octarine.\n\nOnce you continue, Octarine will clean up its settings and remove it from the list of workspaces."
+  },
+  "workspace.deleted.title": {
+    "description": "Title of the alert shown when the open workspace's folder was deleted from the device.",
+    "message": "Workspace doesn't exist anymore"
+  },
+  "workspace.edit.nameLabel": {
+    "description": "Edit Workspace sheet: label above the workspace name field.",
+    "message": "Name"
+  },
+  "workspace.edit.renameHint": {
+    "description": "Edit Workspace sheet: note under the name field. {folder} is the workspace's folder name on disk, shown in bold.",
+    "message": "Renaming only updates the label in Octarine. Your folder on disk stays named {folder}."
+  },
+  "workspace.edit.save": {
+    "description": "Edit Workspace sheet: button that saves the new name and color.",
+    "message": "Save"
+  },
+  "workspace.edit.title": {
+    "description": "Title of the sheet for renaming a workspace and changing its color.",
+    "message": "Edit Workspace"
+  },
+  "workspace.folderContents.folderCount": {
+    "description": "Folder count inserted as {folders} in sentences about a folder’s contents (welcome screen, Open folder screen). {count} is the number of folders.",
+    "message": {
+      "one": "{count} folder",
+      "other": "{count} folders"
+    }
+  },
+  "workspace.folderContents.noteCount": {
+    "description": "Note count inserted as {notes} in sentences about a folder’s contents (welcome screen, Open folder screen). {count} is the number of notes.",
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    }
+  },
+  "workspace.folderContents.notes": {
+    "description": "Open folder screen: what the picked folder holds when it has no subfolders. {count} is the number of notes.",
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    }
+  },
+  "workspace.folderContents.notesEdited": {
+    "description": "Open folder screen: contents of an existing Octarine workspace folder without subfolders. {count} is the number of notes; {time} is a relative time such as \"3 days ago\".",
+    "message": {
+      "one": "{count} note · edited {time}",
+      "other": "{count} notes · edited {time}"
+    }
+  },
+  "workspace.folderContents.notesInFolders": {
+    "description": "Open folder screen: what the picked folder holds. {notes} is a note count such as \"12 notes\"; {folders} is a folder count such as \"3 folders\".",
+    "message": "{notes} in {folders}"
+  },
+  "workspace.folderContents.notesInFoldersEdited": {
+    "description": "Open folder screen: contents of an existing Octarine workspace folder. {notes} is a note count such as \"12 notes\"; {folders} a folder count such as \"3 folders\"; {time} a relative time such as \"3 days ago\".",
+    "message": "{notes} in {folders} · edited {time}"
+  },
+  "workspace.folderPicker.failed.title": {
+    "description": "Alert title when inspecting a picked folder failed; the system error follows as the body.",
+    "message": "Can’t open this folder"
+  },
+  "workspace.folderPicker.notWritable.description": {
+    "description": "Alert body after picking a folder the app can't write to. {device} is the device type (iPhone or iPad).",
+    "message": "Octarine couldn’t write to it. Pick a folder in iCloud Drive or on this {device}."
+  },
+  "workspace.folderPicker.notWritable.title": {
+    "description": "Alert title after picking a folder the app can't write to.",
+    "message": "Can’t save notes in this folder"
+  },
+  "workspace.folderPicker.octarineRoot.description": {
+    "description": "Alert body after picking the app's own top-level Octarine folder.",
+    "message": "Each workspace is a folder inside it. Pick one of those, or another folder."
+  },
+  "workspace.folderPicker.octarineRoot.title": {
+    "description": "Alert title after picking the app's own top-level Octarine folder instead of a workspace folder.",
+    "message": "That’s the Octarine folder"
+  },
+  "workspace.folderPicker.pickAnother": {
+    "description": "Button in the folder problem alerts that reopens the Files folder picker.",
+    "message": "Pick Another"
+  },
+  "workspace.folderPicker.unsupported.description": {
+    "description": "Alert body after picking an unsupported folder. {device} is the device type (iPhone or iPad).",
+    "message": "Octarine can open folders in iCloud Drive or on this {device}."
+  },
+  "workspace.folderPicker.unsupported.title": {
+    "description": "Alert title after picking a folder from an unsupported provider in the Files picker.",
+    "message": "Can’t open this folder yet"
+  },
+  "workspace.genericError": {
+    "description": "Fallback error message when opening or picking a folder failed without a specific error.",
+    "message": "Something went wrong."
+  },
+  "workspace.name.label": {
+    "description": "Accessibility label and placeholder of the workspace name field (create workspace and Edit Workspace sheet).",
+    "message": "Workspace name"
+  },
+  "workspace.name.placeholder": {
+    "description": "Example workspace name shown as the placeholder of the name field when creating a workspace. Only a hint; never saved.",
+    "message": "Personal"
+  },
+  "workspace.openFolder.download.description": {
+    "description": "Open folder screen, downloading step. {device} is the device type (iPhone or iPad).",
+    "message": "Some notes are only in iCloud, not on this {device} yet. Octarine is downloading them so search and links work."
+  },
+  "workspace.openFolder.download.openNow": {
+    "description": "Open folder screen, downloading step: button that opens the workspace while iCloud keeps downloading notes.",
+    "message": "Open now, keep downloading"
+  },
+  "workspace.openFolder.download.progress": {
+    "description": "Open folder screen, downloading progress label. {done} is how many notes are downloaded; {count} is the total number of notes.",
+    "message": {
+      "one": "{done} of {count} note",
+      "other": "{done} of {count} notes"
+    }
+  },
+  "workspace.openFolder.download.title": {
+    "description": "Open folder screen, downloading step title. {workspace} is the new workspace's name.",
+    "message": "Opening {workspace}"
+  },
+  "workspace.openFolder.existing": {
+    "description": "Open folder screen: line above the title when the picked folder was already set up by Octarine (e.g. on a Mac).",
+    "message": "Already an Octarine workspace"
+  },
+  "workspace.openFolder.existingDescription": {
+    "description": "Open folder screen subtitle when the folder is already an Octarine workspace.",
+    "message": "Its settings, views and tasks come with it, so it looks the same as on your Mac."
+  },
+  "workspace.openFolder.hiddenFolder": {
+    "description": "Open folder screen: note that a hidden settings folder will be created. \".octarine\" is a folder name; keep it as is.",
+    "message": "Adds a hidden .octarine folder for settings, like Octarine on your Mac"
+  },
+  "workspace.openFolder.newDescription": {
+    "description": "Open folder screen subtitle when the folder is new to Octarine.",
+    "message": "Octarine works on these notes right where they are. Nothing is copied or moved."
+  },
+  "workspace.openFolder.open": {
+    "description": "Open folder screen: main button that opens the picked folder as a workspace.",
+    "message": "Open workspace"
+  },
+  "workspace.openFolder.opening": {
+    "description": "Open folder screen: main button label while the folder is being set up as a workspace.",
+    "message": "Opening…"
+  },
+  "workspace.openFolder.title": {
+    "description": "Open folder screen title. {folder} is the picked folder's name.",
+    "message": "Open “{folder}”"
+  },
+  "workspace.picker.lookupFailed": {
+    "description": "Workspace picker subtitle when scanning for workspaces failed. {error} is the system error message.",
+    "message": "Couldn’t look for workspaces. {error}"
+  },
+  "workspace.picker.missingHelp": {
+    "description": "Workspace picker footer link to documentation explaining which folders the app scans for workspaces.",
+    "message": "Missing one? See where Octarine looks"
+  },
+  "workspace.picker.noteCount": {
+    "description": "Workspace picker row detail. {count} is the number of notes in the workspace.",
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    }
+  },
+  "workspace.picker.noteCountEdited": {
+    "description": "Workspace picker row detail. {count} is the number of notes; {time} is a relative time such as \"3 days ago\".",
+    "message": {
+      "one": "{count} note · edited {time}",
+      "other": "{count} notes · edited {time}"
+    }
+  },
+  "workspace.picker.unreachable": {
+    "description": "Workspace picker row detail for a linked folder the app can't access. {place} describes where the folder is (e.g. \"On My iPhone\").",
+    "message": "Can’t reach {place}"
+  },
+  "workspace.progress.failed": {
+    "description": "Heading of the error box shown when creating, cloning or downloading a workspace fails; the error details follow below it.",
+    "message": "That didn’t work"
+  },
+  "workspace.sidebar.close": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): accessibility label of the close button.",
+    "message": "Close sidebar"
+  },
+  "workspace.sidebar.createNote": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): accessibility label of the + button beside the Notes heading.",
+    "message": "Create note"
+  },
+  "workspace.sidebar.emptyFolder": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): shown inside an expanded folder that has no items.",
+    "message": "Empty folder"
+  },
+  "workspace.sidebar.files": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): accessibility label of the scrolling file list.",
+    "message": "Workspace files"
+  },
+  "workspace.sidebar.keptAtTop": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): accessibility label of the icon on a note pinned to the top of its folder.",
+    "message": "Kept at top of folder"
+  },
+  "workspace.sidebar.loading": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): shown while the file tree loads.",
+    "message": "Loading files…"
+  },
+  "workspace.sidebar.noNotes": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): empty state when the workspace has no notes.",
+    "message": "No notes yet."
+  },
+  "workspace.sidebar.notes": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): section heading for the workspace's notes and folders.",
+    "message": "Notes"
+  },
+  "workspace.sidebar.openDaily": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): accessibility label of the button opening today's daily note (\"Daily Desk\").",
+    "message": "Open today's Daily Desk note"
+  },
+  "workspace.sidebar.openLibrary": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): accessibility label of the button opening the Library.",
+    "message": "Open Library"
+  },
+  "workspace.sidebar.openSettings": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): accessibility label of the button opening settings.",
+    "message": "Open Settings"
+  },
+  "workspace.sidebar.pinned": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): section heading for pinned projects.",
+    "message": "Pinned"
+  },
+  "workspace.sidebar.title": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): screen-reader title of the sidebar panel.",
+    "message": "Workspace sidebar"
+  },
+  "workspace.sidebar.workspaceFallback": {
+    "description": "Workspace sidebar (iPad/large-screen file tree): shown in place of the workspace name when it has none.",
+    "message": "Workspace"
+  },
+  "workspace.switch.currentOpen": {
+    "description": "Subtitle of the Switch workspace screen. {workspace} is the name of the currently open workspace.",
+    "message": "{workspace} is open now."
+  },
+  "workspace.switch.foundDescription": {
+    "description": "Subtitle of the Open a workspace screen, above workspaces discovered in the app's iCloud/local Octarine folders.",
+    "message": "We found these in your Octarine folders."
+  },
+  "workspace.switch.openTitle": {
+    "description": "Title of the workspace picker screen when no workspace is currently open.",
+    "message": "Open a workspace"
+  },
+  "workspace.switch.title": {
+    "description": "Title of the workspace picker screen when opened from an existing workspace.",
+    "message": "Switch workspace"
+  },
+  "workspace.switcher.manage": {
+    "description": "Workspace switcher sheet: button opening the Workspaces screen to add or manage workspaces.",
+    "message": "Manage"
+  },
+  "workspace.switcher.noMatch": {
+    "description": "Workspace switcher sheet: empty state when no workspace name matches the search. {query} is the typed text.",
+    "message": "No workspace called “{query}”"
+  },
+  "workspace.switcher.open": {
+    "description": "Workspace switcher sheet: tag on the row of the workspace that is currently open (status, not an action).",
+    "message": "Open"
+  },
+  "workspace.switcher.search": {
+    "description": "Workspace switcher sheet: placeholder of the search field filtering workspaces by name.",
+    "message": "Find a workspace"
+  },
+  "workspace.unreachable.description": {
+    "description": "Can't reach folder screen subtitle. {place} is the folder's last known location, e.g. \"On My iPhone › Notes\".",
+    "message": "It was in {place}. It may have been moved or deleted."
+  },
+  "workspace.unreachable.descriptionICloud": {
+    "description": "Can't reach folder screen subtitle for a folder in iCloud Drive. {place} is the folder's last known location, e.g. \"iCloud Drive › Notes\"; {device} is the device type (iPhone or iPad).",
+    "message": "It was in {place}. It may have been moved or deleted, or iCloud Drive is signed out on this {device}."
+  },
+  "workspace.unreachable.eyebrow": {
+    "description": "Can't reach folder screen: warning line above the title.",
+    "message": "Can’t reach this folder"
+  },
+  "workspace.unreachable.find": {
+    "description": "Can't reach folder screen option that re-picks the folder in the Files app.",
+    "message": "Find the folder"
+  },
+  "workspace.unreachable.findDetail": {
+    "description": "Can't reach folder screen: detail under Find the folder. \"Files\" is the iOS Files app.",
+    "message": "Pick it again in Files"
+  },
+  "workspace.unreachable.remove": {
+    "description": "Can't reach folder screen option that removes the workspace from the app's list (the folder is kept).",
+    "message": "Remove from list"
+  },
+  "workspace.unreachable.removeConfirm.confirm": {
+    "description": "Destructive button of the remove-from-list confirmation.",
+    "message": "Yes, Remove"
+  },
+  "workspace.unreachable.removeConfirm.description": {
+    "description": "Body of the remove-from-list confirmation. {place} is where the folder lives, e.g. \"iCloud Drive\" or \"On My iPhone\". \"Open a folder\" is the name of the option for linking a folder.",
+    "message": "The folder stays in {place}. You can open it again with Open a folder."
+  },
+  "workspace.unreachable.removeConfirm.title": {
+    "description": "Title of the confirmation for removing an unreachable linked folder from the workspace list. {workspace} is the workspace name.",
+    "message": "Remove {workspace} from the list?"
+  },
+  "workspace.unreachable.removeDetail": {
+    "description": "Can't reach folder screen: detail under Remove from list. {place} is where the folder lives, e.g. \"iCloud Drive\".",
+    "message": "Your notes stay in {place}"
+  },
+  "workspace.unreachable.title": {
+    "description": "Can't reach folder screen title. {workspace} is the workspace name.",
+    "message": "Can’t open {workspace}"
+  },
+  "workspace.unreachable.tryAgain": {
+    "description": "Can't reach folder screen: main button that retries access to a linked folder.",
+    "message": "Try again"
+  },
+  "workspace.unreachable.trying": {
+    "description": "Can't reach folder screen: main button label while retrying access to a linked folder.",
+    "message": "Trying…"
+  },
+  "workspace.welcome.start": {
+    "description": "Main button on the welcome screen; opens the new workspace.",
+    "message": "Start writing"
+  },
+  "workspace.welcome.storage.dropbox": {
+    "description": "Welcome screen after creating a workspace synced with Dropbox: explains where notes are saved.",
+    "message": "Every note is a plain Markdown file, saved to Dropbox."
+  },
+  "workspace.welcome.storage.icloud": {
+    "description": "Welcome screen after creating a workspace stored in iCloud Drive: explains where notes are saved.",
+    "message": "Every note is a plain Markdown file, saved to iCloud Drive."
+  },
+  "workspace.welcome.storage.linked": {
+    "description": "Welcome screen after linking an existing folder from Files. {place} is the folder's location, e.g. \"iCloud Drive › Notes\".",
+    "message": "Your notes stay right where they are, in {place}. Nothing was copied or moved."
+  },
+  "workspace.welcome.storage.phone": {
+    "description": "Welcome screen after creating a workspace stored on the device: explains where notes are saved.",
+    "message": "Every note is a plain Markdown file, saved on this iPhone."
+  },
+  "workspace.welcome.title": {
+    "description": "Heading of the welcome screen shown once after creating a workspace. {workspace} is the workspace name, shown highlighted on its own line.",
+    "message": "Welcome to {workspace}"
+  },
+  "workspace.welcome.tour.askOctarine.description": {
+    "description": "Welcome screen tour: what Ask Octarine (the AI chat) does.",
+    "message": "Ask questions about anything you’ve written."
+  },
+  "workspace.welcome.tour.askOctarine.title": {
+    "description": "Welcome screen tour item naming the AI chat. Product name; usually kept in English.",
+    "message": "Ask Octarine"
+  },
+  "workspace.welcome.tour.inbox.description": {
+    "description": "Welcome screen tour: what the Inbox is for.",
+    "message": "Jot something down now and sort it into a note later."
+  },
+  "workspace.welcome.tour.inbox.title": {
+    "description": "Welcome screen tour item naming the Inbox tab. Should match the Inbox tab name.",
+    "message": "Inbox"
+  },
+  "workspace.welcome.tour.library.description": {
+    "description": "Welcome screen tour: what the Library tab holds in a new workspace.",
+    "message": "Your notes and folders. Today’s daily note is already waiting."
+  },
+  "workspace.welcome.tour.library.linked": {
+    "description": "Welcome screen tour, linked folder: what the Library tab holds when the folder's contents are unknown. \"Files\" is the iOS Files app.",
+    "message": "Your notes and folders, just as they are in Files."
+  },
+  "workspace.welcome.tour.library.linkedNotes": {
+    "description": "Welcome screen tour, linked folder without subfolders. {count} is the number of notes found. \"Files\" is the iOS Files app.",
+    "message": {
+      "one": "Your {count} note, just as they are in Files.",
+      "other": "Your {count} notes, just as they are in Files."
+    }
+  },
+  "workspace.welcome.tour.library.linkedNotesAndFolders": {
+    "description": "Welcome screen tour, linked folder with subfolders. {notes} is a note count such as \"12 notes\"; {folders} is a folder count such as \"3 folders\". \"Files\" is the iOS Files app.",
+    "message": "Your {notes} and {folders}, just as they are in Files."
+  },
+  "workspace.welcome.tour.library.title": {
+    "description": "Welcome screen tour item naming the Library tab (the workspace's notes and folders). Should match the Library tab name.",
+    "message": "Library"
+  }
+}

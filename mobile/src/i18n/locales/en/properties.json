@@ -1,0 +1,181 @@
+{
+  "properties.add": {
+    "description": "Properties panel header button that adds a new property.",
+    "message": "Add"
+  },
+  "properties.addProperty": {
+    "description": "Button at the bottom of the properties panel that adds a new property.",
+    "message": "Add property"
+  },
+  "properties.createNamed": {
+    "description": "Property name suggestions: shown when the typed name doesn't exist yet. {name} is the typed property name.",
+    "message": "Create \"{name}\""
+  },
+  "properties.empty.editable": {
+    "description": "Properties panel empty state when the note has no properties and can be edited.",
+    "message": "Add a property to reuse note metadata."
+  },
+  "properties.empty.readOnly": {
+    "description": "Properties panel empty state when the note has no properties and is read-only.",
+    "message": "This note does not have any visible properties."
+  },
+  "properties.error.exists": {
+    "description": "Error when renaming or adding a property to a name the note already has.",
+    "message": "Property already exists."
+  },
+  "properties.error.invalidNumber": {
+    "description": "Error when a Number property's value isn't a number.",
+    "message": "Invalid number."
+  },
+  "properties.error.reservedName": {
+    "description": "Error under a property name the app uses internally and can't be used.",
+    "message": "Reserved property name."
+  },
+  "properties.keyPlaceholder": {
+    "description": "Placeholder in the name field of a new property.",
+    "message": "Property"
+  },
+  "properties.locked": {
+    "description": "Properties panel: shown when the note is read-only.",
+    "message": "This note is locked. Properties are read-only."
+  },
+  "properties.noteType.label": {
+    "description": "Properties panel: label of the row showing the note's type (a template-like category such as Meeting or Book).",
+    "message": "Type"
+  },
+  "properties.noteType.noType": {
+    "description": "Note type picker option that removes the note's type.",
+    "message": "No type"
+  },
+  "properties.noteType.none": {
+    "description": "Properties panel: shown in the Type row when the note has no type.",
+    "message": "None"
+  },
+  "properties.noteType.picker": {
+    "description": "Accessibility label for the picker that changes the note's type.",
+    "message": "Note type"
+  },
+  "properties.noteType.unknown": {
+    "description": "Properties panel: shown when the note's type isn't in the workspace's synced note types.",
+    "message": "Unknown type"
+  },
+  "properties.page.back": {
+    "description": "Accessibility label for the back button when viewing the notes that have one property.",
+    "message": "Back to properties"
+  },
+  "properties.page.empty": {
+    "description": "Properties screen and Switch property sheet: shown when there are no properties to list.",
+    "message": "No properties found."
+  },
+  "properties.page.filterPlaceholder": {
+    "description": "Placeholder in the search field on the Properties screen.",
+    "message": "Filter properties..."
+  },
+  "properties.page.noMatches": {
+    "description": "Properties screen: shown when no property matches the search text.",
+    "message": "No properties match your search."
+  },
+  "properties.page.searchPlaceholder": {
+    "description": "Placeholder in the search field of the Switch property sheet.",
+    "message": "Search properties..."
+  },
+  "properties.page.switchTitle": {
+    "description": "Title of the sheet for jumping to another property's notes on the Properties screen.",
+    "message": "Switch property"
+  },
+  "properties.page.title": {
+    "description": "Title of the Properties screen, which lists every property (frontmatter field) used in the workspace.",
+    "message": "Properties"
+  },
+  "properties.remove": {
+    "description": "Accessibility label for the button that removes a property from the note.",
+    "message": "Remove property"
+  },
+  "properties.suggestionsEmpty": {
+    "description": "Property name suggestions: shown before anything is typed.",
+    "message": "Type to create or reuse a property"
+  },
+  "properties.summary.count": {
+    "description": "Collapsed properties line above a note. {count} is the number of properties (frontmatter fields) the note has.",
+    "message": {
+      "one": "{count} property",
+      "other": "{count} properties"
+    }
+  },
+  "properties.summary.undo": {
+    "description": "Accessibility label and tooltip for the button that undoes the last property edit on a note.",
+    "message": "Undo property change"
+  },
+  "properties.title": {
+    "description": "Heading of the note's properties (frontmatter fields) panel.",
+    "message": "Properties"
+  },
+  "properties.type.checkbox": {
+    "description": "Property type picker option: an on/off value.",
+    "message": "Checkbox"
+  },
+  "properties.type.date": {
+    "description": "Property type picker option: a date.",
+    "message": "Date"
+  },
+  "properties.type.dateTime": {
+    "description": "Property type picker option: a date with a time.",
+    "message": "Date & Time"
+  },
+  "properties.type.files": {
+    "description": "Property type picker option: a list of attached files.",
+    "message": "Files"
+  },
+  "properties.type.list": {
+    "description": "Property type picker option: a list of text values.",
+    "message": "List"
+  },
+  "properties.type.number": {
+    "description": "Property type picker option: a number.",
+    "message": "Number"
+  },
+  "properties.type.tags": {
+    "description": "Property type picker option: the note's tags.",
+    "message": "Tags"
+  },
+  "properties.type.text": {
+    "description": "Property type picker option: a single line of text. Display name only; the stored type stays the same.",
+    "message": "Text"
+  },
+  "properties.typePicker": {
+    "description": "Accessibility label for the icon button that changes a property's type.",
+    "message": "Property type"
+  },
+  "properties.value.addPlaceholder": {
+    "description": "Placeholder in the input for adding another value to a list or tags property.",
+    "message": "Add"
+  },
+  "properties.value.empty": {
+    "description": "Read-only properties: shown for a property with no value.",
+    "message": "Empty"
+  },
+  "properties.value.no": {
+    "description": "Editable checkbox property value when unchecked; tapping toggles it.",
+    "message": "No"
+  },
+  "properties.value.nonePlaceholder": {
+    "description": "Placeholder in an empty property value field.",
+    "message": "None"
+  },
+  "properties.value.off": {
+    "description": "Read-only properties: value of an unchecked checkbox property.",
+    "message": "Off"
+  },
+  "properties.value.on": {
+    "description": "Read-only properties: value of a checked checkbox property.",
+    "message": "On"
+  },
+  "properties.value.removeItem": {
+    "description": "Accessibility label for the × on a value of a list or tags property. {item} is the value.",
+    "message": "Remove {item}"
+  },
+  "properties.value.yes": {
+    "description": "Editable checkbox property value when checked; tapping toggles it.",
+    "message": "Yes"
+  }
+}

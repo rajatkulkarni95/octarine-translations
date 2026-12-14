@@ -1,0 +1,286 @@
+{
+  "search.commandBar.date": {
+    "description": "Command bar: heading above the result that opens the daily note for a date typed in the query.",
+    "message": "Date"
+  },
+  "search.commandBar.empty": {
+    "description": "Command bar: hint shown before anything is typed when there is nothing recent to show.",
+    "message": "Search for notes, tasks, dates or actions."
+  },
+  "search.commandBar.files": {
+    "description": "Command bar: heading above notes whose names match the query.",
+    "message": "Files"
+  },
+  "search.commandBar.filterPlaceholder": {
+    "description": "Command bar: placeholder in the query field while a submenu of options is open.",
+    "message": "Filter options..."
+  },
+  "search.commandBar.inNotes": {
+    "description": "Command bar: heading above notes whose text matches the query.",
+    "message": "In notes"
+  },
+  "search.commandBar.noOptions": {
+    "description": "Command bar: shown when the filter matches none of a submenu's options.",
+    "message": "No options found"
+  },
+  "search.commandBar.noResults": {
+    "description": "Command bar: shown when the query matches nothing.",
+    "message": "No results found"
+  },
+  "search.commandBar.placeholder": {
+    "description": "Command bar: placeholder in the query field.",
+    "message": "Search notes, tasks, actions..."
+  },
+  "search.commandBar.projects": {
+    "description": "Command bar: heading above matching Tasks projects.",
+    "message": "Projects"
+  },
+  "search.commandBar.recent": {
+    "description": "Command bar: heading above recently opened notes, tasks, projects and spaces, shown before anything is typed.",
+    "message": "Recent"
+  },
+  "search.commandBar.seeAll": {
+    "description": "Command bar: button below the text matches that opens the full Search screen with the same query.",
+    "message": "See all matches in Search"
+  },
+  "search.commandBar.seeAllCount": {
+    "description": "Command bar: button below the text matches that opens the full Search screen with the same query. {count} is the total number of matches.",
+    "message": {
+      "one": "See all {count} match in Search",
+      "other": "See all {count} matches in Search"
+    }
+  },
+  "search.commandBar.settings": {
+    "description": "Command bar: heading above settings that match the query.",
+    "message": "Settings"
+  },
+  "search.commandBar.spaces": {
+    "description": "Command bar: heading above matching Tasks spaces (groups of projects).",
+    "message": "Spaces"
+  },
+  "search.commandBar.tasks": {
+    "description": "Command bar: heading above matching tasks.",
+    "message": "Tasks"
+  },
+  "search.result.moreInNote": {
+    "description": "Search results: button under a note's snippets that opens the note at its next match. {count} is how many more matches the note has.",
+    "message": {
+      "one": "{count} more in this note",
+      "other": "{count} more in this note"
+    }
+  },
+  "search.result.templates": {
+    "description": "Search and command bar results: shown beside a note template's name, where a note shows its folder.",
+    "message": "Templates"
+  },
+  "search.summary.noResults": {
+    "description": "Search: shown under the query when it matches nothing.",
+    "message": "No results found"
+  },
+  "search.summary.resultFiles": {
+    "description": "Search results summary: the number of files the matches were found in, inserted as {files} into \"{number} results found in {files}.\". {count} is the number of files.",
+    "message": {
+      "one": "{count} file",
+      "other": "{count} files"
+    }
+  },
+  "search.summary.results": {
+    "description": "Search results summary. {number} is the number of matches (shown emphasized; {count} is the same number); {files} is the number of files, e.g. \"3 files\".",
+    "message": {
+      "one": "{number} result found in {files}.",
+      "other": "{number} results found in {files}."
+    }
+  },
+  "search.summary.titleMatches": {
+    "description": "Search results summary when only note names match. {number} is the number of names that match (shown emphasized; {count} is the same number).",
+    "message": {
+      "one": "{number} match found in file name.",
+      "other": "{number} matches found in file names."
+    }
+  },
+  "search.summary.titleMatchesAlso": {
+    "description": "Search results summary, second line after the text matches. {number} is the number of note names that match (shown emphasized; {count} is the same number).",
+    "message": {
+      "one": "{number} match in file name.",
+      "other": "{number} matches in file names."
+    }
+  },
+  "search.workspace.clearRecent": {
+    "description": "Search screen: button that clears the recent searches list.",
+    "message": "Clear"
+  },
+  "search.workspace.close": {
+    "description": "Search screen: accessibility label for the button that closes search.",
+    "message": "Close search"
+  },
+  "search.workspace.editQuery": {
+    "description": "Search screen, recent searches: accessibility label for the button that puts a past search back into the field to refine it. {query} is the past search text.",
+    "message": "Edit “{query}”"
+  },
+  "search.workspace.excludeScope": {
+    "description": "Search options sheet, Scope: switch that searches everywhere except the chosen scope chip.",
+    "message": "Exclude selected scope"
+  },
+  "search.workspace.excludeScopeDescription": {
+    "description": "Search options sheet: explains the Exclude selected scope switch. The chips are All, Notes, Daily, Inbox and Templates above the results.",
+    "message": "Search everywhere but the chosen chip"
+  },
+  "search.workspace.excludedScope": {
+    "description": "Search screen: scope chip label while that scope is excluded. {scope} is the chip's name, e.g. Daily.",
+    "message": "Not {scope}"
+  },
+  "search.workspace.matchCase": {
+    "description": "Search options sheet, Matching: switch for case-sensitive search.",
+    "message": "Match case"
+  },
+  "search.workspace.matchCaseDescription": {
+    "description": "Search options sheet: explains the Match case switch.",
+    "message": "Respect uppercase and lowercase"
+  },
+  "search.workspace.matchCount": {
+    "description": "Search screen: total number of matches, shown after the number of notes (e.g. \"4 notes · 9 matches\").",
+    "message": {
+      "one": "{count} match",
+      "other": "{count} matches"
+    }
+  },
+  "search.workspace.matching": {
+    "description": "Search options sheet: heading above the case, whole word and regular expression switches.",
+    "message": "Matching"
+  },
+  "search.workspace.noResults": {
+    "description": "Search screen: shown above the results when the query matches nothing.",
+    "message": "No results"
+  },
+  "search.workspace.noteCount": {
+    "description": "Search screen: number of notes that match the query (e.g. \"4 notes · 9 matches\").",
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    }
+  },
+  "search.workspace.options": {
+    "description": "Search screen: title of the options sheet, and accessibility label for the button that opens it.",
+    "message": "Search options"
+  },
+  "search.workspace.placeholder": {
+    "description": "Search screen: placeholder in the search field.",
+    "message": "Search notes"
+  },
+  "search.workspace.recentSearches": {
+    "description": "Search screen: heading above past searches, shown before anything is typed.",
+    "message": "Recent searches"
+  },
+  "search.workspace.recentlyViewed": {
+    "description": "Search screen: heading above recently opened notes, shown before anything is typed.",
+    "message": "Recently viewed"
+  },
+  "search.workspace.regex": {
+    "description": "Search options sheet, Matching: switch that treats the query as a regular expression.",
+    "message": "Regular expression"
+  },
+  "search.workspace.regexDescription": {
+    "description": "Search options sheet: explains the Regular expression switch.",
+    "message": "Interpret the query as a pattern"
+  },
+  "search.workspace.reset": {
+    "description": "Search options sheet: button that resets the options to their defaults.",
+    "message": "Reset options"
+  },
+  "search.workspace.scope": {
+    "description": "Search options sheet: heading above the scope options.",
+    "message": "Scope"
+  },
+  "search.workspace.scope.all": {
+    "description": "Search screen scope chip: search the whole workspace.",
+    "message": "All"
+  },
+  "search.workspace.scope.daily": {
+    "description": "Search screen scope chip: search only daily notes.",
+    "message": "Daily"
+  },
+  "search.workspace.scope.inbox": {
+    "description": "Search screen scope chip: search only inbox captures.",
+    "message": "Inbox"
+  },
+  "search.workspace.scope.notes": {
+    "description": "Search screen scope chip: search only notes in Library folders.",
+    "message": "Notes"
+  },
+  "search.workspace.scope.templates": {
+    "description": "Search screen scope chip: search only note templates.",
+    "message": "Templates"
+  },
+  "search.workspace.searching": {
+    "description": "Search screen: shown above the results while searching.",
+    "message": "Searching…"
+  },
+  "search.workspace.sort.aToZ": {
+    "description": "Search options sheet, Sort by Title: current direction, alphabetical.",
+    "message": "A to Z"
+  },
+  "search.workspace.sort.created": {
+    "description": "Search options sheet, Sort by: sort by creation date.",
+    "message": "Created"
+  },
+  "search.workspace.sort.lastEdited": {
+    "description": "Search options sheet, Sort by: sort by last edited date.",
+    "message": "Last edited"
+  },
+  "search.workspace.sort.newestFirst": {
+    "description": "Search options sheet, Sort by a date: current direction, newest first.",
+    "message": "Newest first"
+  },
+  "search.workspace.sort.oldestFirst": {
+    "description": "Search options sheet, Sort by a date: current direction, oldest first.",
+    "message": "Oldest first"
+  },
+  "search.workspace.sort.title": {
+    "description": "Search options sheet, Sort by: sort by note title.",
+    "message": "Title"
+  },
+  "search.workspace.sort.zToA": {
+    "description": "Search options sheet, Sort by Title: current direction, reverse alphabetical.",
+    "message": "Z to A"
+  },
+  "search.workspace.sortBy": {
+    "description": "Search options sheet: heading above the sort fields.",
+    "message": "Sort by"
+  },
+  "search.workspace.sortSummary.createdAsc": {
+    "description": "Search screen: button above the results showing the current sort (oldest created first); opens the options.",
+    "message": "Oldest created"
+  },
+  "search.workspace.sortSummary.createdDesc": {
+    "description": "Search screen: button above the results showing the current sort (newest created first); opens the options.",
+    "message": "Recently created"
+  },
+  "search.workspace.sortSummary.modifiedAsc": {
+    "description": "Search screen: button above the results showing the current sort (least recently edited first); opens the options.",
+    "message": "Least recently edited"
+  },
+  "search.workspace.sortSummary.modifiedDesc": {
+    "description": "Search screen: button above the results showing the current sort (most recently edited first); opens the options.",
+    "message": "Recently edited"
+  },
+  "search.workspace.sortSummary.titleAsc": {
+    "description": "Search screen: button above the results showing the current sort (title, alphabetical); opens the options.",
+    "message": "Title A–Z"
+  },
+  "search.workspace.sortSummary.titleDesc": {
+    "description": "Search screen: button above the results showing the current sort (title, reverse alphabetical); opens the options.",
+    "message": "Title Z–A"
+  },
+  "search.workspace.titleOnly": {
+    "description": "Search screen: checkbox chip that limits the search to note titles.",
+    "message": "Title only"
+  },
+  "search.workspace.wholeWords": {
+    "description": "Search options sheet, Matching: switch that matches whole words only.",
+    "message": "Whole words"
+  },
+  "search.workspace.wholeWordsDescription": {
+    "description": "Search options sheet: explains the Whole words switch.",
+    "message": "Skip partial word matches"
+  }
+}

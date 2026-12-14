@@ -1,0 +1,156 @@
+{
+  "help.gettingAround.back.body": {
+    "description": "Getting around help sheet: where the swipe-back gesture starts.",
+    "message": "From the left edge of the screen."
+  },
+  "help.gettingAround.back.title": {
+    "description": "Getting around help sheet: gesture hint title.",
+    "message": "Swipe from the edge to go back"
+  },
+  "help.gettingAround.description": {
+    "description": "Subtitle of the Getting around help sheet.",
+    "message": "Gestures that work all over the app."
+  },
+  "help.gettingAround.jump.body": {
+    "description": "Getting around help sheet: explains the pull-down quick find.",
+    "message": "Open any note or command from the top."
+  },
+  "help.gettingAround.jump.title": {
+    "description": "Getting around help sheet: gesture hint title about pulling down to open quick find.",
+    "message": "Pull down to jump anywhere"
+  },
+  "help.gettingAround.longPress.body": {
+    "description": "Getting around help sheet: actions available by long-pressing a note.",
+    "message": "Remind me, pin, rename, move or delete."
+  },
+  "help.gettingAround.longPress.title": {
+    "description": "Getting around help sheet: gesture hint title.",
+    "message": "Long-press for more"
+  },
+  "help.gettingAround.pin.body": {
+    "description": "Getting around help sheet: explains pinned notes.",
+    "message": "It stays above the sort in its folder."
+  },
+  "help.gettingAround.pin.title": {
+    "description": "Getting around help sheet: hint title about pinning a note.",
+    "message": "Keep a note at top"
+  },
+  "help.gettingAround.remind.body": {
+    "description": "Getting around help sheet: \"Upcoming\" is the screen listing reminders.",
+    "message": "Upcoming lists every reminder you set."
+  },
+  "help.gettingAround.remind.title": {
+    "description": "Getting around help sheet: hint title naming the Remind me action.",
+    "message": "Remind me"
+  },
+  "help.gettingAround.title": {
+    "description": "Title of the gestures help sheet shown on the Library's first visit.",
+    "message": "Getting around"
+  },
+  "help.inbox.description": {
+    "description": "Subtitle of the Inbox help sheet.",
+    "message": "Capture first, decide later."
+  },
+  "help.inbox.file.body": {
+    "description": "Inbox help sheet: filing options. \"today\" is today's daily note; \"Someday\" is the list for later.",
+    "message": "Make it a note, add it to today, or park it in Someday."
+  },
+  "help.inbox.file.title": {
+    "description": "Inbox help sheet: hint title about tapping an item to file it.",
+    "message": "Tap to give it a home"
+  },
+  "help.inbox.finish.body": {
+    "description": "Inbox help sheet: explains the swipe-right gesture. The toast is the brief notification that appears afterwards.",
+    "message": "Marks it done. Undo is in the toast."
+  },
+  "help.inbox.finish.title": {
+    "description": "Inbox help sheet: gesture hint title. Swiping an inbox item right marks it done.",
+    "message": "Swipe right to finish"
+  },
+  "help.inbox.freshStart.body": {
+    "description": "Inbox help sheet: explains Fresh start. {count} is the age in days; \"Someday\" is the list for later.",
+    "message": {
+      "one": "Moves captures older than {count} day to Someday in one go.",
+      "other": "Moves captures older than {count} days to Someday in one go."
+    }
+  },
+  "help.inbox.freshStart.title": {
+    "description": "Inbox help sheet: name of the action that clears out old captures at once.",
+    "message": "Fresh start"
+  },
+  "help.inbox.snooze.body": {
+    "description": "Inbox help sheet: explains what snoozing an inbox item does.",
+    "message": "It comes back tomorrow morning."
+  },
+  "help.inbox.snooze.title": {
+    "description": "Inbox help sheet: gesture hint title.",
+    "message": "Swipe left to snooze"
+  },
+  "help.inbox.stale.body": {
+    "description": "Inbox help sheet: explains that old inbox captures are highlighted. {count} is the number of days.",
+    "message": {
+      "one": "Captures older than {count} day get flagged.",
+      "other": "Captures older than {count} days get flagged."
+    }
+  },
+  "help.inbox.stale.bodyWeek": {
+    "description": "Inbox help sheet: explains that old inbox captures are highlighted after a week.",
+    "message": "Captures older than a week get flagged."
+  },
+  "help.inbox.stale.title": {
+    "description": "Inbox help sheet: hint title about old captures being flagged.",
+    "message": "Nothing waits forever"
+  },
+  "help.inbox.title": {
+    "description": "Title of the Inbox help sheet shown on the first visit.",
+    "message": "How Inbox works"
+  },
+  "help.tasks.board.body": {
+    "description": "Tasks help sheet: explains the board view. \"⋯\" is the project's more menu button.",
+    "message": "One status per column. Board is in a project's ⋯."
+  },
+  "help.tasks.board.title": {
+    "description": "Tasks help sheet: hint title about the board (kanban) view.",
+    "message": "Swipe the board sideways"
+  },
+  "help.tasks.buckets.body": {
+    "description": "Tasks help sheet: lists the task buckets (Now, Later, Icebox); translate them as the bucket names appear in the app.",
+    "message": "Now, Later, Icebox. One per task."
+  },
+  "help.tasks.buckets.title": {
+    "description": "Tasks help sheet: hint title explaining task buckets.",
+    "message": "Buckets are your lanes"
+  },
+  "help.tasks.description": {
+    "description": "Subtitle of the Tasks help sheet.",
+    "message": "Tasks live in projects. Spaces hold projects."
+  },
+  "help.tasks.finish.body": {
+    "description": "Tasks help sheet: explains how to reopen a finished task.",
+    "message": "Tap it again to reopen the task."
+  },
+  "help.tasks.finish.title": {
+    "description": "Tasks help sheet: hint title about the checkbox circle beside a task.",
+    "message": "Tap the circle to finish"
+  },
+  "help.tasks.peek.body": {
+    "description": "Tasks help sheet: explains the long-press peek preview.",
+    "message": "Opens it without leaving the list."
+  },
+  "help.tasks.peek.title": {
+    "description": "Tasks help sheet: gesture hint title.",
+    "message": "Long-press to peek"
+  },
+  "help.tasks.spaces.body": {
+    "description": "Tasks help sheet: hint body about spaces.",
+    "message": "Long-press a space for its menu."
+  },
+  "help.tasks.spaces.title": {
+    "description": "Tasks help sheet: hint title explaining spaces.",
+    "message": "Spaces group projects"
+  },
+  "help.tasks.title": {
+    "description": "Title of the Tasks help sheet shown on the first visit.",
+    "message": "How Tasks works"
+  }
+}
