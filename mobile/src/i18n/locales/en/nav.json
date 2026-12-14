@@ -1,0 +1,96 @@
+{
+  "nav.customize.fourthTab": {
+    "description": "Customize navigation sheet: switch that puts a fourth tab in the bottom bar.",
+    "message": "Fourth tab"
+  },
+  "nav.customize.fourthTabDescription": {
+    "description": "Customize navigation sheet: explains the Fourth tab switch. \"More\" is the menu holding the remaining items.",
+    "message": "Off keeps 3 tabs in the bar; the rest go in More."
+  },
+  "nav.customize.hidden": {
+    "description": "Customize navigation sheet: heading above the items hidden from navigation.",
+    "message": "Hidden"
+  },
+  "nav.customize.minimumVisible": {
+    "description": "Customize navigation sheet: shown when no more items can be hidden. {count} is the minimum number of visible items.",
+    "message": {
+      "one": "At least {count} item must be visible",
+      "other": "At least {count} items must be visible"
+    }
+  },
+  "nav.customize.title": {
+    "description": "Title of the sheet for reordering and hiding bottom navigation items.",
+    "message": "Customize"
+  },
+  "nav.customizeNavigation": {
+    "description": "Accessibility label for the button in the More menu that opens the Customize navigation sheet.",
+    "message": "Customize navigation"
+  },
+  "nav.item.askOctarine": {
+    "description": "Bottom navigation item for the AI chat. Product name; usually kept in English.",
+    "message": "Ask Octarine"
+  },
+  "nav.item.attachments": {
+    "description": "Bottom navigation item listing files attached to notes.",
+    "message": "Attachments"
+  },
+  "nav.item.inbox": {
+    "description": "Bottom navigation item for the inbox of quick captures waiting to be filed.",
+    "message": "Inbox"
+  },
+  "nav.item.library": {
+    "description": "Bottom navigation item for the workspace's folders and notes.",
+    "message": "Library"
+  },
+  "nav.item.minutes": {
+    "description": "Bottom navigation item for voice recordings and their transcripts (meeting minutes).",
+    "message": "Minutes"
+  },
+  "nav.item.properties": {
+    "description": "Bottom navigation item listing note properties (frontmatter fields).",
+    "message": "Properties"
+  },
+  "nav.item.search": {
+    "description": "Bottom navigation item that opens search.",
+    "message": "Search"
+  },
+  "nav.item.settings": {
+    "description": "Bottom navigation item that opens settings.",
+    "message": "Settings"
+  },
+  "nav.item.tags": {
+    "description": "Bottom navigation item listing #tags used in notes.",
+    "message": "Tags"
+  },
+  "nav.item.tasks": {
+    "description": "Bottom navigation item for tasks and projects.",
+    "message": "Tasks"
+  },
+  "nav.item.templates": {
+    "description": "Bottom navigation item listing note templates.",
+    "message": "Templates"
+  },
+  "nav.itemWaiting": {
+    "description": "Accessibility label for a navigation tab with a badge. {item} is the tab name (e.g. Inbox); {count} is how many items wait in it.",
+    "message": {
+      "one": "{item}, {count} waiting",
+      "other": "{item}, {count} waiting"
+    }
+  },
+  "nav.quickCapture": {
+    "description": "Accessibility label for the bottom bar button that captures a quick note into the inbox.",
+    "message": "Quick capture to inbox"
+  },
+  "nav.sendFeedback": {
+    "description": "More menu button that opens a way to send feedback about the app.",
+    "message": "Send feedback"
+  },
+  "nav.switchWorkspace": {
+    "description": "Accessibility label for the More menu button that opens the workspace switcher. {workspace} is the current workspace's name.",
+    "message": "Switch workspace from {workspace}"
+  },
+  "nav.workspaceFallback": {
+    "description": "Shown in place of the current workspace's name when it has none.",
+    "message": "Workspace"
+  }
+}

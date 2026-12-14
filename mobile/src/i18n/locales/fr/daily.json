@@ -1,0 +1,170 @@
+{
+  "daily.calendar.cancelSearch": {
+    "message": "Annuler",
+    "sourceHash": "fc0be8a9dc439721c0ebb4a6cafc41d08b789a4faae157f257b036882349e1b1"
+  },
+  "daily.calendar.chooseMonth": {
+    "message": "Choisir un mois",
+    "sourceHash": "1b0ebb164686bd434844dca8f492175162b040a8b116da5038c4a40548f40403"
+  },
+  "daily.calendar.close": {
+    "message": "Fermer le calendrier",
+    "sourceHash": "cb2698cd09dff8c83c574531dff3df114c8b37eef626d316a703db1114b8dcae"
+  },
+  "daily.calendar.createDailyNote": {
+    "message": "Créer une note du jour",
+    "sourceHash": "657de7d6767d1e8b15f3f6f7cba00701b630a1dd3918d0214eaf1a895691b293"
+  },
+  "daily.calendar.createWeeklyNote": {
+    "message": "Créer une note de la semaine",
+    "sourceHash": "47d6a937d64718db7c52c0a2a5dad6bfe80b0e891895cf10657db9f41189849c"
+  },
+  "daily.calendar.dayDetail": {
+    "message": "{date} · {distance}",
+    "sourceHash": "5bec8a7a55a270e6031d68f063d41c46ad8646a903e81b9a733cffc4af35ff3f"
+  },
+  "daily.calendar.daysAgo": {
+    "message": {
+      "one": "Il y a {count} jour",
+      "many": "Il y a {count} jours",
+      "other": "Il y a {count} jours"
+    },
+    "sourceHash": "87359b7863d87484b09c5b44a874ab3390435b665d53a20634620a2d1d59cd4c"
+  },
+  "daily.calendar.description": {
+    "message": "Choisissez un jour pour afficher sa note du jour.",
+    "sourceHash": "3da99b9fea49a91c0e90b6086c47df2fb9e28ddf1b6aee0d1333b326c00ad23d"
+  },
+  "daily.calendar.emptyDay": {
+    "message": "Rien d'écrit pour ce jour.",
+    "sourceHash": "bf69b5ec6433c5e9c08735c9f2ae61464515ea272a66a1d26d607ce09ab9086c"
+  },
+  "daily.calendar.emptyWeek": {
+    "message": "Rien d'écrit pour cette semaine.",
+    "sourceHash": "ca804f442bfeab053699d3bd481d820b7d83d21f60d1fdf2bebd7817302ec3cf"
+  },
+  "daily.calendar.goToToday": {
+    "message": "Aller à aujourd'hui",
+    "sourceHash": "efadbc0c017cdf59461afa770e9d73bdca731474f68ec49b30a29fe7c497743e"
+  },
+  "daily.calendar.inDays": {
+    "message": {
+      "one": "dans {count} jour",
+      "many": "dans {count} jours",
+      "other": "dans {count} jours"
+    },
+    "sourceHash": "64b4d2c68bef48e5f49f6f2eeeee721ddefc3d8cd5b6eb101c72418ac13b3c09"
+  },
+  "daily.calendar.jumpToDate": {
+    "message": "Aller à une date",
+    "sourceHash": "45f1d6ae4e9ab4154d7c272bfcd019bf40abf732e02c2e3d02e9a6a99ea24b9c"
+  },
+  "daily.calendar.jumpToDatePlaceholder": {
+    "message": "Aller à une date…",
+    "sourceHash": "785faf643e259090b4566364aa4bd3af685d3ef024c10dfbe827f8c3ae975d0d"
+  },
+  "daily.calendar.openDailyNote": {
+    "message": "Ouvrir la note du jour",
+    "sourceHash": "0428c878f063a4f89f4bf57634c362df1a985b7db1fc47afa508402bcc660802"
+  },
+  "daily.calendar.openWeeklyNote": {
+    "message": "Ouvrir la note de la semaine",
+    "sourceHash": "50af443719b3a06aeee4dcce446cdd6ce406d447b49eee7d07d4d7d57ca48373"
+  },
+  "daily.calendar.previewWeek": {
+    "message": "Aperçu de la semaine {number}",
+    "sourceHash": "4180e6b359bcaf78050768c0cfbd690e141c7e00c460755bc9d134aaa8594f5b"
+  },
+  "daily.calendar.showDays": {
+    "message": "Afficher les jours",
+    "sourceHash": "0e53cffc38a7dc9e002e7b5c64faca9d1afca5d9cdd672ff671a19bcae86f3e6"
+  },
+  "daily.calendar.title": {
+    "message": "Calendrier des notes du jour",
+    "sourceHash": "49e9cef3a7acf4af8b87bdda1e2b81b353d7f17242c035ee776c10c466921597"
+  },
+  "daily.calendar.today": {
+    "message": "Aujourd’hui",
+    "sourceHash": "ca82dc642b6c96578732c740d7b920ed510aa593426e72d9dc8d810bda58008e"
+  },
+  "daily.calendar.tomorrow": {
+    "message": "Demain",
+    "sourceHash": "f2098def96972e025e183e40641ba0728c4bb178c629c2c205ff755d75afdd24"
+  },
+  "daily.calendar.week": {
+    "message": "Semaine {number}",
+    "sourceHash": "d228bf0e4b193cd26990bac224997292293060463e0a470f0e6c6eb13bb7a4d3"
+  },
+  "daily.calendar.weekRange": {
+    "message": "{start} – {end}",
+    "sourceHash": "acf6a99007c2f1fcb9c531eaa4f41dc399909b3c74015128e5a248a24980d849"
+  },
+  "daily.calendar.yesterday": {
+    "message": "Hier",
+    "sourceHash": "000c7a8f9451d83799272ffc3c63ea21584a59ea71487c3b2a607a13c2ead829"
+  },
+  "daily.navigator.open": {
+    "message": "Ouvrir le calendrier",
+    "sourceHash": "66d4a6eb8196e6f96b5089f4de1200c65e2360e3c50928520574c13a66d5a72a"
+  },
+  "daily.taskMigration.cancel": {
+    "message": "Annuler",
+    "sourceHash": "a5e28ec66ae801f3f770f053724da36545aee53d0ccc32b5e692909f8b8e6a64"
+  },
+  "daily.taskMigration.dismiss": {
+    "message": "Fermer le rappel de migration des tâches",
+    "sourceHash": "1f500f48279a409a3b2d0126b3690b9539682aeae3a5a4313ee4995b62fb21a5"
+  },
+  "daily.taskMigration.failed": {
+    "message": "Impossible de migrer les tâches",
+    "sourceHash": "cc72c7be1d94b9cc212f785d72e201664dab0bbb2e1ba57d5701b70040544492"
+  },
+  "daily.taskMigration.from": {
+    "message": "Depuis {date}",
+    "sourceHash": "c1e9cdde971fd7ecfe9a781de91193148641b04c48c9cbe22831b8dbdca2cbba"
+  },
+  "daily.taskMigration.migrate": {
+    "message": "Migrer vers aujourd'hui",
+    "sourceHash": "18849556c821d26ef2badc29573a79f29c7d55b123467fdfa5c68921bde6becf"
+  },
+  "daily.taskMigration.migrated": {
+    "message": "Tâches migrées vers aujourd'hui",
+    "sourceHash": "fdee7f9417029b0415cd54aff05cca05f92828dfa8f8add1a661ec03f53ca605"
+  },
+  "daily.taskMigration.migrating": {
+    "message": "Migration en cours…",
+    "sourceHash": "c9cfb3a3f86013db90561c45b44b17ccc7c78a8f40ddc7763276db9871cbbca3"
+  },
+  "daily.taskMigration.review": {
+    "message": "Examiner les tâches à migrer",
+    "sourceHash": "7b4dff3782d54e90a634082906076985ef5c61040d2dbeef0c6b3467ff057b80"
+  },
+  "daily.taskMigration.title": {
+    "message": "Migrer les tâches depuis {date}",
+    "sourceHash": "8bd99a98afc319c93058320f6b21a70fcb91ead7d4ce5436d15a475f0fc87659"
+  },
+  "daily.taskMigration.today": {
+    "message": "Aujourd’hui",
+    "sourceHash": "0f097f1d70f6c78532d73780cf277015b3ded411c5f828004d65a863e72eb8f9"
+  },
+  "daily.taskMigration.unfinished": {
+    "message": {
+      "one": "{count} tâche non terminée",
+      "many": "{count} tâches non terminées",
+      "other": "{count} tâches non terminées"
+    },
+    "sourceHash": "a99e4ae3acd7540b8a9fce99eb1d1f23c87118fed39d3bab7cc5a5cc9d6c5e7e"
+  },
+  "daily.taskMigration.viewSource": {
+    "message": "Voir la source",
+    "sourceHash": "dcb89fddf4ede56374636fe763341e52d28cfa5d1372ff8453fae15e2f719bdb"
+  },
+  "daily.taskMigration.yesterday": {
+    "message": "Hier",
+    "sourceHash": "dad7d78fe263636938f20341c9f6dd2ac6c63f1db709ab4ff6902c639a28a736"
+  },
+  "daily.todayShortcut.open": {
+    "message": "Ouvrir la note du jour d'aujourd'hui, {weekday} {date}",
+    "sourceHash": "3e9e552cf901324981315e62c313449911f313409844555680c43326ddb97519"
+  }
+}

@@ -45,7 +45,7 @@ jobs:
       - name: English and scripts come from the app
         run: |
           base=$(git merge-base upstream/base HEAD)
-          changed=$(git diff --name-only "$base" HEAD -- src/i18n/locales/en scripts .github package.json pnpm-lock.yaml)
+          changed=$(git diff --name-only "$base" HEAD -- src/i18n/locales/en scripts mobile/src/i18n/locales/en mobile/scripts .github package.json pnpm-lock.yaml)
           if [ -n "$changed" ]; then
             echo "$changed"
             echo "::error::English copy and the scripts are synced from the Octarine app; changes here would be overwritten. To suggest different English wording, open an issue instead."
@@ -57,24 +57,31 @@ jobs:
         run: |
           node scripts/i18n.mjs stamp --base upstream/base
           node scripts/i18n.mjs format
+          if [ -d mobile ]; then
+            node mobile/scripts/i18n.mjs stamp --base upstream/base
+            node mobile/scripts/i18n.mjs format
+          fi
 
       - name: Push the stamps (branches in this repository)
         if: env.SAME_REPO == 'true'
         run: |
-          if git diff --quiet -- src/i18n/locales; then exit 0; fi
+          if git diff --quiet -- src/i18n/locales mobile/src/i18n/locales; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/i18n/locales
+          if [ -d mobile ]; then git add mobile/src/i18n/locales; fi
           git commit -m "Stamp edited translations"
           git push origin "HEAD:${HEAD_REF}"
 
       - name: Ask for the stamps (forks)
         if: env.SAME_REPO != 'true'
         run: |
-          if git diff --quiet -- src/i18n/locales; then exit 0; fi
-          git diff --stat -- src/i18n/locales
+          if git diff --quiet -- src/i18n/locales mobile/src/i18n/locales; then exit 0; fi
+          git diff --stat -- src/i18n/locales mobile/src/i18n/locales
           echo "::error::Some translations need their sourceHash filled in. You don't have to do anything: a maintainer will push the fix to your branch. To do it yourself, see 'Checks' in TRANSLATING.md."
           exit 1
 
       - name: Validate
-        run: node scripts/i18n.mjs check
+        run: |
+          node scripts/i18n.mjs check
+          if [ -d mobile ]; then node mobile/scripts/i18n.mjs check; fi

@@ -1,0 +1,1190 @@
+{
+  "editor.actions.addProperty": {
+    "message": "Ajouter une propriété",
+    "sourceHash": "f685a4f4e262f7c46b08c3e836d6779d23378c989b0b1df099c285a02427abf3"
+  },
+  "editor.actions.backlinks": {
+    "message": "Rétroliens",
+    "sourceHash": "3f4ff21ab2f3029c02693d5bd492b83ff6e4d351a6786277b6b6f338bdfe5a28"
+  },
+  "editor.actions.changeReminder": {
+    "message": "Modifier le rappel",
+    "sourceHash": "027770d4523f174248a88b2b1c1d75626a5ba3e7a5f67930b5e2132615e17ab0"
+  },
+  "editor.actions.collapseAllHeadings": {
+    "message": "Replier tous les titres",
+    "sourceHash": "a412875efb7e22156cd11f70aa7e6dbf4cdc4b24bbe4a63589b98a534fe52158"
+  },
+  "editor.actions.copy": {
+    "message": "Copier",
+    "sourceHash": "be89afbf10a460c2e23e681bab1012fbba4518ecf1684477ded64beceb1f1b69"
+  },
+  "editor.actions.copyContent": {
+    "message": "Copier le contenu",
+    "sourceHash": "e87e995b09558625f3238db9b8a8111f916a85f1ceb320ed001400f245c5c505"
+  },
+  "editor.actions.copyOctarineUrl": {
+    "message": "Copier l’URL Octarine",
+    "sourceHash": "6190db623f06e9d0374c50471d61d36fc22355d7d5d0ae7ddf83ac223b18fe30"
+  },
+  "editor.actions.copyPlainText": {
+    "message": "Copier en texte brut",
+    "sourceHash": "06d7fc2ba4650bf12aa52f96c49bbd02d6514be2fbf153a5a9c0284f9f15f53d"
+  },
+  "editor.actions.copyWithProperties": {
+    "message": "Copier avec les propriétés",
+    "sourceHash": "51560f3ae0ffdf8a805a791313b3f7f2f9c426c22222a3c0f39f9dce60b4043c"
+  },
+  "editor.actions.delete": {
+    "message": "Supprimer",
+    "sourceHash": "88c52e9ebe59ab739ddefd276d86fd93419054f06a21633bb1cb87780e34aac9"
+  },
+  "editor.actions.deleteConfirm.confirm": {
+    "message": "Oui, supprimer",
+    "sourceHash": "57a615fed5fe5507cf059570cff906c2405687dc9d12db982dbbed1609b6edac"
+  },
+  "editor.actions.deleteConfirm.description": {
+    "message": "Voulez-vous vraiment supprimer ce fichier ? Cette action est irréversible.",
+    "sourceHash": "87d7ddc6023efb1ca7d9704128ed36143dbf70400190e7cd258b975be2618085"
+  },
+  "editor.actions.deleteConfirm.title": {
+    "message": "Supprimer la note {name} ?",
+    "sourceHash": "e244a6ae20383a551cab410d1a6193a5526ffec6c4f30c1536638753556dbc3c"
+  },
+  "editor.actions.duplicate": {
+    "message": "Dupliquer",
+    "sourceHash": "39779d98f28311872e22a04849ca85bf21920101cf47937361e918d611f79e8e"
+  },
+  "editor.actions.expandAllHeadings": {
+    "message": "Déplier tous les titres",
+    "sourceHash": "cceacca033af5a1659ce7b963363d207d9071f7ca3238aa9abd354d9c2dce2f9"
+  },
+  "editor.actions.insights": {
+    "message": "Analyses",
+    "sourceHash": "857fd1e50bc6f5ccc9c62f38013fb58686a5a8404156fe641712dc7923f7e3e0"
+  },
+  "editor.actions.keepAtTop": {
+    "message": "Garder en haut du dossier",
+    "sourceHash": "0413866aaeb731f0e4b898291b244f02eaf6a57f7d955c4ef31398267370a56f"
+  },
+  "editor.actions.loadingBacklinks": {
+    "message": "Chargement des rétroliens",
+    "sourceHash": "8bd5cee4ef245cd985693f1df7c61144cd89bf1044434181a321b7bdfeb8dbc3"
+  },
+  "editor.actions.makeEditable": {
+    "message": "Rendre la note modifiable",
+    "sourceHash": "8fd7ecacb5a2aac05ed68cc28e4605e0c13245ccbddfb54bbdaf5d352e8ed59f"
+  },
+  "editor.actions.makeReadOnly": {
+    "message": "Rendre la note en lecture seule",
+    "sourceHash": "2e9bca6e998ef2c1c6e491fb8f33b6d924415c1d26fe1dafc2949c4ac9f58fd6"
+  },
+  "editor.actions.manageSharing": {
+    "message": "Gérer le partage",
+    "sourceHash": "383078bfabd8685a8def1b7a2175980112aef93dcbbfcc39f1395b018ce463e4"
+  },
+  "editor.actions.moveToFolder": {
+    "message": "Déplacer vers un dossier",
+    "sourceHash": "7c3149946055f82d8692c54d8dc309aaca31ed6035deb9531651f3bcdec00f01"
+  },
+  "editor.actions.noBacklinks": {
+    "message": "Aucun rétrolien trouvé",
+    "sourceHash": "da627747cfdc16df6ee4f1cbdf1ebc804ef73be5dad73ae78f5e8d2dec4949ec"
+  },
+  "editor.actions.noteInfo": {
+    "message": "Infos sur la note",
+    "sourceHash": "adfc97a31e6e45e80fac932071b35648eaeca629e346df42554720355fccda68"
+  },
+  "editor.actions.outline": {
+    "message": "Plan",
+    "sourceHash": "8692566a5b60510a7b85ba90ba360b44002cc6689a6aa157cc2b24f935f2c2a5"
+  },
+  "editor.actions.pin": {
+    "message": "Épingler",
+    "sourceHash": "0f08ab8a17db1895a162df0e3040f06e17186fdbd5c86f20a8712e6504dbc6ec"
+  },
+  "editor.actions.remindMe": {
+    "message": "Me rappeler",
+    "sourceHash": "37df9923ddd2444c75eb11c78fcdb347e8188c6526453d82e6ffe71c17fdd2e6"
+  },
+  "editor.actions.searchingBacklinks": {
+    "message": "Recherche de rétroliens…",
+    "sourceHash": "b894b8ae637c4e0f82a3bcf1dc39e4d810944a453b5c043980a35b7b926b2dda"
+  },
+  "editor.actions.shareNote": {
+    "message": "Partager la note",
+    "sourceHash": "901035f665b21ce20a4339b6ba88a2a72890aca7ed80cb902e279d3e09113493"
+  },
+  "editor.actions.shareNoteTitle": {
+    "message": "Partager la note",
+    "sourceHash": "62cfd2935caf1bcd74072d2b96a8ac25f19210b22b48dd11245c22184a2ebfcc"
+  },
+  "editor.actions.stopKeepingAtTop": {
+    "message": "Ne plus garder en haut du dossier",
+    "sourceHash": "5b6eb1bba7dc4cf0cf8c957432791cf1b81da56464475510a9ca60d9f46b6943"
+  },
+  "editor.actions.title": {
+    "message": "Actions",
+    "sourceHash": "a0f4deccfee6089974a380ca697699e530bb0f9b88d912516eddb98015a7ff06"
+  },
+  "editor.actions.unpin": {
+    "message": "Désépingler",
+    "sourceHash": "45611a7c4bb8072bf8d266a5fcb0ec8aec7b3ca70681d8f8ade50e93375c20bb"
+  },
+  "editor.attachFailed": {
+    "message": "Échec de l’ajout : {error}",
+    "sourceHash": "a6224bc845624ed1e11fd2f6044214267f0231716bcbebbd9fe937278691b987"
+  },
+  "editor.blockPicker.section.blocks": {
+    "message": "Blocs",
+    "sourceHash": "50c4a7244813175bba0384f6749e323ab4b57fbed602b9f17e4e98987d0ecbf6"
+  },
+  "editor.blockPicker.section.callouts": {
+    "message": "Encadrés",
+    "sourceHash": "195280b8dbda4619408ed028ec8482fa1f97b57a82a87979a94fe2e47d8c86c0"
+  },
+  "editor.blockPicker.section.dateTime": {
+    "message": "Date et heure",
+    "sourceHash": "59e6764b8f12531f9cd6f0f87e005c44edaf6621eb22461d0e3296129d179e5a"
+  },
+  "editor.blockPicker.section.insert": {
+    "message": "Insérer",
+    "sourceHash": "bdcae5afa3248ac06967cb5f12817ad7942951482a0178a350c320ba275c1db1"
+  },
+  "editor.blockPicker.section.templates": {
+    "message": "Modèles",
+    "sourceHash": "e0bd80db71bbacb109df2397b9dcad66a094b02cee66030273857c12b4e10196"
+  },
+  "editor.callout.remove": {
+    "message": "Supprimer l’encadré",
+    "sourceHash": "de778fc63ad512cd6a90e54c9a8539d244f3f323cab0f3c3678e640d76f79b04"
+  },
+  "editor.callout.selectType": {
+    "message": "Choisir le type d’encadré",
+    "sourceHash": "d53b327fbab3c2a9751a3c89fd248216e0e80bad035646171efc7966fc149e1e"
+  },
+  "editor.calloutType.error": {
+    "message": "Erreur",
+    "sourceHash": "7d59aace98fdc84f3614bf491c364b51f599876aefd7f22d84294fbbe4b0f79e"
+  },
+  "editor.calloutType.info": {
+    "message": "Info",
+    "sourceHash": "40f20dd0b28adfe69b823b91b15cf8d537a761a88b9e415c6f14159cfd3d4490"
+  },
+  "editor.calloutType.success": {
+    "message": "Succès",
+    "sourceHash": "bc53f0c1a9578ec25ff03eab17092b0564a23fd26190300238737bf68c0995a1"
+  },
+  "editor.calloutType.text": {
+    "message": "Texte",
+    "sourceHash": "9ef0115fdfe5ab0a91a191617cee25cef9d0400604dace5a98a479cc4683a151"
+  },
+  "editor.calloutType.tip": {
+    "message": "Astuce",
+    "sourceHash": "5988a766a6207ca8baf096882cbd9fe8f13c8defbbefc7aeac7504c63fff1191"
+  },
+  "editor.calloutType.warning": {
+    "message": "Avertissement",
+    "sourceHash": "9709b1eea8ab869b2c1da1098fa31b266e37ab0ba2572345a7ccf60d9faa5bbe"
+  },
+  "editor.codeBlock.changeLanguage": {
+    "message": "{language} — changer de langage",
+    "sourceHash": "be3f73d2f07c53c9118e204ea90dacd35efa45f59424d8118d54a2c569fe88ca"
+  },
+  "editor.codeBlock.collapse": {
+    "message": "Réduire le bloc de code",
+    "sourceHash": "cb1e9fa680239f4d668aad03ae92b4eef6f7e42845669241080c9fdf0829f552"
+  },
+  "editor.codeBlock.copied": {
+    "message": "Code copié",
+    "sourceHash": "ab96ad54d056662e3fc4da8a876bb4dd42dcd9cd720aed510bf277be339f6ebe"
+  },
+  "editor.codeBlock.copy": {
+    "message": "Copier le code",
+    "sourceHash": "c5a5c5aeff6e1c6980f25b5b3094a40213a7503dbe08c04824fcd192f439beb8"
+  },
+  "editor.codeBlock.languageLabel": {
+    "message": "Langage du bloc de code : {language}",
+    "sourceHash": "31e0434800f0711051032cb31ac1090e81a3dc4fd3747b701b0eb96e1b0c249c"
+  },
+  "editor.codeBlock.lineCount": {
+    "message": {
+      "one": "{count} ligne",
+      "many": "{count} de lignes",
+      "other": "{count} lignes"
+    },
+    "sourceHash": "c3389af6c5a265683145001b5d03ff9a41160da1acb0cd023988c1938d68ec95"
+  },
+  "editor.codeBlock.mermaidCode": {
+    "message": "Code",
+    "sourceHash": "cd61a0c38d90b825af38af21f823b069734cb82e39c8ada3f39472a588bf525c"
+  },
+  "editor.codeBlock.mermaidEmpty": {
+    "message": "Ajoutez du code Mermaid pour afficher l’aperçu du diagramme.",
+    "sourceHash": "71b3e07e305bd346cce7a1ac86a1ad5d27fa9eb82b169d7bbab01bdef287bde9"
+  },
+  "editor.codeBlock.mermaidPreview": {
+    "message": "Aperçu",
+    "sourceHash": "786aba4b8dfe2a5c453aadeb5e46ae8675849f1db2dd33ddad10c4b58408e9fc"
+  },
+  "editor.codeBlock.mermaidView": {
+    "message": "Affichage Mermaid",
+    "sourceHash": "666548c83b490019c94cbf3abf3d093191891c7c161cb1e4cc2c4b44271f3444"
+  },
+  "editor.dictationDownload.description": {
+    "message": "La dictée vocale fonctionne sur l’appareil et nécessite le modèle Whisper {model}. Ouvrez les réglages pour choisir la taille du modèle et le télécharger.",
+    "sourceHash": "af99bbbbe116f548c2b098fd9ce18565ca18cba248b197c0510b217100519c54"
+  },
+  "editor.dictationDownload.notNow": {
+    "message": "Pas maintenant",
+    "sourceHash": "2aa4a37a7d5d46fe94fe8eab0fd4d5e185fbefb5afba0c2017a47b00f4b06d80"
+  },
+  "editor.dictationDownload.openSettings": {
+    "message": "Ouvrir les réglages de dictée",
+    "sourceHash": "15145dde41c2a475ec6e7eead03cdd9b0a562189379c8ad504fdb1910aba2504"
+  },
+  "editor.dictationDownload.title": {
+    "message": "Modèle de dictée requis",
+    "sourceHash": "64f44604c2bc7feeec615808bc3093586c760ec95e396f4cf9dcf791f3443017"
+  },
+  "editor.docLink.missingNote": {
+    "message": "La note liée n’existe pas. Cliquez pour la créer.",
+    "sourceHash": "b5e1c85809bf9705db174fbbbd0d3418edbc0edbdbc263942724f2dc83c0962f"
+  },
+  "editor.embed.collapse": {
+    "message": "Réduire",
+    "sourceHash": "bb1fd6375228a6d965e642203c15e5628ae3ebe59ce10293a0203129e344f933"
+  },
+  "editor.embed.copied": {
+    "message": "Copié",
+    "sourceHash": "e6df9313a2a7cf5c331d970b5015cf89e25aa53fbd5e244069dea8316394717e"
+  },
+  "editor.embed.copyWikilink": {
+    "message": "Copier le Wikilink",
+    "sourceHash": "46145c2eafd1766cf6f49c70b33131f6f77a1f065ef1fb6ecc77b700c664dc98"
+  },
+  "editor.embed.createMediaStack": {
+    "message": "Créer une pile de médias",
+    "sourceHash": "f8a9540d7b3693071d4bba09018ffb4b5b185f5c98088b4b5b577d5c5e3087e3"
+  },
+  "editor.embed.delete": {
+    "message": "Supprimer",
+    "sourceHash": "2f45b19a69d7986a39cf0f9bd5f607d1862ffdaf765b5595bae7360dbf2e0bcf"
+  },
+  "editor.embed.expand": {
+    "message": "Développer",
+    "sourceHash": "fdd42150e5d33e2db7c6c6216dbf17a3b30555961487c1566c298fe90607d9fa"
+  },
+  "editor.embed.imageFallback": {
+    "message": "Image",
+    "sourceHash": "896f1c91c8a76d12e1f7c1c41ce69ffba470c802d87c4a3d57f011b6aa4c0437"
+  },
+  "editor.embed.missingFile": {
+    "message": "{name} semble avoir été supprimé.",
+    "sourceHash": "8010ee4031d52a0dcd9fc2ffd7022bd3b40b51f4691afa06ab37d7af1f37ca9a"
+  },
+  "editor.embed.videoFallback": {
+    "message": "Vidéo",
+    "sourceHash": "4c34783800a63eedc6c2ecc175193c80f1d142668c2aa8784999a9f44fd0fe1a"
+  },
+  "editor.find.close": {
+    "message": "Fermer la recherche",
+    "sourceHash": "bce5d674317a3b9f7e974a0144a0dba1237f6fed725beb079a1b53c258c30930"
+  },
+  "editor.find.next": {
+    "message": "Résultat suivant",
+    "sourceHash": "4acc1d9cab5d081682bd71d3511ba6b980fbb91e28a141402e0c06a9b71952fb"
+  },
+  "editor.find.noResults": {
+    "message": "Aucun résultat",
+    "sourceHash": "ebd47bf50690ff129ceac441e6ae6fd8ce555334a5a9df1e83c4467c303ddbf4"
+  },
+  "editor.find.placeholder": {
+    "message": "Rechercher dans la note",
+    "sourceHash": "1f9eef6509a3058d4d95ba92d1b4cfe350932935c53b5ed7c06959d83239d6ea"
+  },
+  "editor.find.position": {
+    "message": {
+      "one": "{position} sur {count}",
+      "many": "{position} sur {count}",
+      "other": "{position} sur {count}"
+    },
+    "sourceHash": "6258074c75e9603b52809dd67f00ea9fd711a6e4b52ac6f3639baa440e00163d"
+  },
+  "editor.find.previous": {
+    "message": "Résultat précédent",
+    "sourceHash": "86a94e1a0a2ab230a13e5484cc6b3d0b79da2f2be222d33d5dcf9188ed3d31d2"
+  },
+  "editor.formatPanel.expand": {
+    "message": "Développer",
+    "sourceHash": "587f934b23dd84f3365605fddc7419c8d0f14ba104d0711ed0a4721b200e4d49"
+  },
+  "editor.header.back": {
+    "message": "Retour",
+    "sourceHash": "c2e44242671e758e98a909a99e97499cbc1cca9a2ec28d665779781de0945bef"
+  },
+  "editor.header.findInNote": {
+    "message": "Rechercher dans la note",
+    "sourceHash": "fcf823d2e3bbba52ca1b7bb2ec5852b547f0ab8d61b25c4e9cf672caeb002706"
+  },
+  "editor.header.moreOptions": {
+    "message": "Plus d’options",
+    "sourceHash": "0306cd909ba1a211dfe28cb33aabad05b3be63791051202db7f5b818a99c7cb0"
+  },
+  "editor.linkDialog.cancel": {
+    "message": "Annuler",
+    "sourceHash": "bf7d5e31394db4710a8e0ccabbb3bb8670aca25d83ed89c4ac5dac8aa2605973"
+  },
+  "editor.linkDialog.copy": {
+    "message": "Copier le lien",
+    "sourceHash": "2e1412a5cf6a4e0c3d019833ed127a3c2622a44a176d7c8e83d3b9a16594c481"
+  },
+  "editor.linkDialog.copyFailed": {
+    "message": "Impossible de copier le lien",
+    "sourceHash": "ddef02b70e519c7683756d318bd8337da0977cd85baca77fda807a45643f02b4"
+  },
+  "editor.linkDialog.embed": {
+    "message": "Intégrer le lien",
+    "sourceHash": "d3405223b3e039336ad1a3b1e647634db30ede668d1cfca2ac8a577e5efda36e"
+  },
+  "editor.linkDialog.linkCopied": {
+    "message": "Lien copié",
+    "sourceHash": "155d4ffa387b89841a165d70a1119cff7c6599e267c4f3108ae8063e1e526669"
+  },
+  "editor.linkDialog.open": {
+    "message": "Ouvrir le lien",
+    "sourceHash": "35cacf3d8a65b6c78905322ef7b1da24116078fa11e1d9ac97b0611b171c9bff"
+  },
+  "editor.linkDialog.remove": {
+    "message": "Supprimer le lien",
+    "sourceHash": "1f815269063b80eb62cd6c559a79853ed1218701e048a2ee31f39a1fc20d1340"
+  },
+  "editor.linkDialog.save": {
+    "message": "Enregistrer",
+    "sourceHash": "ef1252fd62b004dcfc5e583ff2b892307e27239b1d413f5b2b6ae538b7996936"
+  },
+  "editor.linkDialog.title": {
+    "message": "Modifier le lien",
+    "sourceHash": "a230de5827f8367990509f3d83031acc0376be0aa2809d27f726b39e803331a5"
+  },
+  "editor.linkDialog.titleLabel": {
+    "message": "Titre",
+    "sourceHash": "a5f87f4cb12d0bdb0cf11e09dde593fe010a6d71e2a712f629d84e8c8ec85343"
+  },
+  "editor.linkDialog.titlePlaceholder": {
+    "message": "Texte du lien",
+    "sourceHash": "0979afec657eb17005542c24fdac7bf22240bdf8cb20ec87656742bd425a84c9"
+  },
+  "editor.linkDialog.urlLabel": {
+    "message": "URL",
+    "sourceHash": "c0a50f3cede896ff8ae266c85116973eb25ff7814a5971b1559702b9bd2f2a2e"
+  },
+  "editor.linkEmbed.convertToLink": {
+    "message": "Convertir en lien",
+    "sourceHash": "979aaf435e37bb6c73411b71ba990e88d092766ea44cfea429d16743b590ec7a"
+  },
+  "editor.linkEmbed.copyFailed": {
+    "message": "Impossible de copier le lien",
+    "sourceHash": "441b072893fe05e04de9a1e640c38c69165ce533dd18824345ff577576d2e47c"
+  },
+  "editor.linkEmbed.copyLink": {
+    "message": "Copier le lien",
+    "sourceHash": "425057e5de66339013416c27ded6c8c4b1eb208ae598ec3f160c19715fab4a35"
+  },
+  "editor.linkEmbed.delete": {
+    "message": "Supprimer l’intégration",
+    "sourceHash": "b40de421a883db90c9079d39bf314fed17df0ac8e93bdf62f9ccec58762818e1"
+  },
+  "editor.linkEmbed.linkCopied": {
+    "message": "Lien copié",
+    "sourceHash": "98f5cf707728bb69a86f63725e17c1881df6894cf8eaa44e41299952a9897feb"
+  },
+  "editor.linkEmbed.linkOptions": {
+    "message": "Options de l’intégration du lien",
+    "sourceHash": "fb9a89599c4e3062de7c135dfa0b17a154a30adf2ee57705e82836b9a2d47713"
+  },
+  "editor.linkEmbed.openInBrowser": {
+    "message": "Ouvrir la vidéo dans le navigateur",
+    "sourceHash": "5d87c6afe4f01611bdee9dfb0fee75c7f8a920fd26be1dc8998e9bcb83d8d551"
+  },
+  "editor.linkEmbed.openLink": {
+    "message": "Ouvrir le lien",
+    "sourceHash": "acc2e63a3537f5cd45fbca277b8c9084868ea7b9a1c03abd882a35b589c629ed"
+  },
+  "editor.linkEmbed.options": {
+    "message": "Options d’intégration",
+    "sourceHash": "9e5bdda5c1b29ca9d0cefcd4623362eb97cbabbd9fe7926c1b6818bd8acf68f6"
+  },
+  "editor.linkEmbed.pause": {
+    "message": "Mettre la vidéo en pause",
+    "sourceHash": "338928cff1d5b39a0ee6c15076e47828a99def52379f46a8c34eaf18058da777"
+  },
+  "editor.linkEmbed.play": {
+    "message": "Lire la vidéo",
+    "sourceHash": "40e78d30f31f61b024679ad0b7f894468aa0269503e61aa8b7bcb1ab4619e734"
+  },
+  "editor.linkEmbed.position": {
+    "message": "Position de la vidéo",
+    "sourceHash": "47bd85be7acdd788a44d7457bd17e029c180e658ca123815911bed30b999a018"
+  },
+  "editor.linkEmbed.videoOptions": {
+    "message": "Options d’intégration vidéo",
+    "sourceHash": "4406374a451f5bb48dd18a6fbec3fac23c7ce9f876e5e7b12d8784e198703da1"
+  },
+  "editor.linkEmbed.youtubeFallback": {
+    "message": "Vidéo YouTube",
+    "sourceHash": "9a80b257d8543eb14076b60768e50b59f8268b0aa21304ea672cb864d5143759"
+  },
+  "editor.linkedNoteTitle.templatesFolder": {
+    "message": "Modèles",
+    "sourceHash": "eeb4834ba4e079e49e21fe81b60a24f0f8d1cc304d63060b8b71ca6de1f45c13"
+  },
+  "editor.loading": {
+    "message": "Chargement de l’éditeur...",
+    "sourceHash": "323f5e3e5a8e3083278fb49aa2ca0020c546e19d2a0bbaf7535e59bbf9021b9e"
+  },
+  "editor.mathBlock.done": {
+    "message": "Terminé",
+    "sourceHash": "45bf0f9b56c261b02465c771731eec4406b0979fef32ccbaacb48e0ca50948e8"
+  },
+  "editor.mathBlock.placeholder": {
+    "message": "Touchez pour ajouter une équation",
+    "sourceHash": "58e4c7ffba7fb0a5609b28459636584a4133444204534839634409d38a15964f"
+  },
+  "editor.mathBlock.renderFailed": {
+    "message": "Échec du rendu mathématique",
+    "sourceHash": "ac2c8e972c3e8b6884fd93fab94a554ad774ae130c5cc1fb674987181560d676"
+  },
+  "editor.mediaStack.addFailed": {
+    "message": "Échec de l’ajout du média : {error}",
+    "sourceHash": "df804ed88fa66c1889c9458e5b7a8abc2d6ec7faa377380826704b33d7c68f73"
+  },
+  "editor.mediaStack.addItems": {
+    "message": {
+      "one": "Ajouter {count} élément",
+      "many": "Ajouter {count} éléments",
+      "other": "Ajouter {count} éléments"
+    },
+    "sourceHash": "807277cc8d0ca141779e663504b9aeba948453c7bc00560df0205c44a6a8d28f"
+  },
+  "editor.mediaStack.addMedia": {
+    "message": "Ajouter un média",
+    "sourceHash": "f36b707095f70c51ae87af0be7077138721cf33e85ce9025919a522e06eb516c"
+  },
+  "editor.mediaStack.addToStack": {
+    "message": "Ajouter à la pile",
+    "sourceHash": "92d4533d40ef82a86e4706bc330da038f7aa6b181ddaa17fb0c7f4a08fce9ab3"
+  },
+  "editor.mediaStack.addToStackLabel": {
+    "message": "Ajouter un média à la pile",
+    "sourceHash": "ae69b780b53dc0d929b3040cbf0e3c6b527d4a00ff3be9c1c7ab94decb9f627a"
+  },
+  "editor.mediaStack.close": {
+    "message": "Fermer",
+    "sourceHash": "f8d7f0e1428883a80c99831fda37bc4d99d8fd25e4dfd875a0eda5e99be3b0ce"
+  },
+  "editor.mediaStack.editTitle": {
+    "message": "Pile de médias",
+    "sourceHash": "0b821e17f2b9626461693f858901a6d4ba19772a1d108694c2d23159e340d315"
+  },
+  "editor.mediaStack.empty": {
+    "message": "Vider la pile de médias",
+    "sourceHash": "dc0398944e519d3e7bb84bea78693f5b4842c901722529654ee006a757db70bd"
+  },
+  "editor.mediaStack.importing": {
+    "message": "Importation du média…",
+    "sourceHash": "9cd680279172cfc778af064732a83a47e993f9da0954465fa9b4c80a1716ad55"
+  },
+  "editor.mediaStack.itemCount": {
+    "message": {
+      "one": "{count} élément",
+      "many": "{count} éléments",
+      "other": "{count} éléments"
+    },
+    "sourceHash": "7880ea2e7e302c208eca587c8a0f55bd437ef9c1631b5b68b219ead5f3574c5a"
+  },
+  "editor.mediaStack.label": {
+    "message": {
+      "one": "Pile de médias avec {count} élément",
+      "many": "Pile de médias avec {count} éléments",
+      "other": "Pile de médias avec {count} éléments"
+    },
+    "sourceHash": "bc6529b9465626a94675ddcee611a9baf4adc3c8486b93e8c9840bf48be62d6f"
+  },
+  "editor.mediaStack.moreActions": {
+    "message": "Autres actions de la pile de médias",
+    "sourceHash": "22f29e5a4760cf98547e480f480f3da1d16dea9b2c45001b35de130a3566217d"
+  },
+  "editor.mediaStack.moveDown": {
+    "message": "Descendre {name}",
+    "sourceHash": "b71f3d1b7477b0e351264ba4e46eecd58750fc03e79f1a8e7639a148b862ba02"
+  },
+  "editor.mediaStack.moveUp": {
+    "message": "Monter {name}",
+    "sourceHash": "e973ee7ada2374e02f4be9ba9c0f01fdb0cb52ae065b875aeca2027808233f0b"
+  },
+  "editor.mediaStack.noWorkspaceMedia": {
+    "message": "Aucune autre image ou vidéo dans cet espace de travail.",
+    "sourceHash": "7e697167be99f6a4cc16fb002741548f037f1a6de649f360dc80efe229d7054a"
+  },
+  "editor.mediaStack.open": {
+    "message": "Ouvrir {name}",
+    "sourceHash": "4d8c36fb1e0ad270720d76a815db50ee895524f19a4e919f029e9d7c5ab22a0a"
+  },
+  "editor.mediaStack.photoLibrary": {
+    "message": "Photothèque",
+    "sourceHash": "74cdeb73611edc5144fce56ce66f7f6cb6ac586de5b92e5778fd034931377fa7"
+  },
+  "editor.mediaStack.position": {
+    "message": {
+      "one": "{position} sur {count}",
+      "many": "{position} sur {count}",
+      "other": "{position} sur {count}"
+    },
+    "sourceHash": "70c9d56f0d4cd441faa4ca009829b8b57691f4fb8a2f0a0a186e6d5076b0d5ee"
+  },
+  "editor.mediaStack.removeConfirm.confirm": {
+    "message": "Supprimer",
+    "sourceHash": "3cbf74c7b00b12e5867ae11415477e813bd3f645021847866a9b6a039e41be5e"
+  },
+  "editor.mediaStack.removeConfirm.description": {
+    "message": "La pile sera retirée de cette note. Les fichiers multimédias restent dans votre espace de travail.",
+    "sourceHash": "132471f592f670fef118aa87ed079f89fca7063aa65d250a5f97666166abc984"
+  },
+  "editor.mediaStack.removeConfirm.title": {
+    "message": "Retirer la pile de médias ?",
+    "sourceHash": "bc7819947491a9d7dc8f92f02e439f2089ff97d01168a367b9fbf12d7ac2ba4a"
+  },
+  "editor.mediaStack.removeItem": {
+    "message": "Retirer {name} de la pile",
+    "sourceHash": "a42cf0a3a9eaba0e01bbeadffef507137151ea0ae0c21cbecf68d641cef1d4e4"
+  },
+  "editor.mediaStack.removeStack": {
+    "message": "Supprimer la pile",
+    "sourceHash": "d3a518fda8f623898c9051b9415b3abbd89b4a9e620237b0d9c460832992d6dd"
+  },
+  "editor.mediaStack.reorder": {
+    "message": "Réorganiser ou retirer les médias",
+    "sourceHash": "208f0371672fc9d4db2f5288b97b1b409354f0130e38d8f7e5792d97986e2c72"
+  },
+  "editor.mediaStack.selectMedia": {
+    "message": "Sélectionner des médias",
+    "sourceHash": "596e47eaf2c64a7f649ca791edef395f961bdbe0cf9a9a5b8aff092d02af9e1a"
+  },
+  "editor.mediaStack.size.long": {
+    "message": "Grande",
+    "sourceHash": "20f3e4ab667efd5a0b2670281b45fd6461cf5f1d8510f0e3a79d60a464ab9781"
+  },
+  "editor.mediaStack.size.medium": {
+    "message": "Moyenne",
+    "sourceHash": "21229b4fb3ae1c744a0ed79305d0f80ab8b7fec35046905ef42b7dee2b292efb"
+  },
+  "editor.mediaStack.size.small": {
+    "message": "Petite",
+    "sourceHash": "e8f32d829fe77e2bc2a68535ef4931090ef7b23f9a9784c2000a0ffe4ac5effd"
+  },
+  "editor.mediaStack.takePhoto": {
+    "message": "Prendre une photo",
+    "sourceHash": "e04917f4f04c1b76bb86138b3cfba7a43646378914e27713455a99c2921650ef"
+  },
+  "editor.mediaStack.title": {
+    "message": "Pile de médias",
+    "sourceHash": "6f38848a9482e4bab1998ac0c7a558c79eb66980584f711d15cb8665c03f68dc"
+  },
+  "editor.mediaStack.unstack": {
+    "message": "Dissocier la pile",
+    "sourceHash": "6792bd9f0ad80fded3db2f017284020537d4d375e7cda4b191a6da3fd7c8fbc3"
+  },
+  "editor.mediaStack.unsupportedFile": {
+    "message": "Seules les images et vidéos peuvent être ajoutées à une pile.",
+    "sourceHash": "4ebbb2723f9f2cde9db774e90358994bc6a754178478d620c75b1c0c7eedbcaa"
+  },
+  "editor.mediaStack.workspaceMedia": {
+    "message": "Médias de l’espace de travail",
+    "sourceHash": "00502ad3f07f0a07069b1a33df0014b911b1cb8d30eb15e890f3c6c9e556dd57"
+  },
+  "editor.mermaid.alt": {
+    "message": "Diagramme Mermaid",
+    "sourceHash": "5f835fd718ec065f143e610d6a54310082300385b8bbe180ecb327fbb62d3459"
+  },
+  "editor.mermaid.renderFailed": {
+    "message": "Échec du rendu du diagramme",
+    "sourceHash": "c5dbf68d028f12433a849080517ff4b6a785420f316377b799365ae246da348e"
+  },
+  "editor.mermaid.syntaxError": {
+    "message": "Erreur de syntaxe dans le diagramme Mermaid :",
+    "sourceHash": "07be9fb3934de9e94920e0e32b44196e1f772ab5c1abd22fc6481ee2a6355314"
+  },
+  "editor.noteInfo.characters": {
+    "message": "Caractères",
+    "sourceHash": "7ecc3c05d7d07140c90c01f3199d0dce8533a848ea1dc53cc272356feca32579"
+  },
+  "editor.noteInfo.created": {
+    "message": "Créée",
+    "sourceHash": "d9f16d93cbe1c958c14776c7e2b4b3c81b04a95e6c98d37f127c486dc9798e10"
+  },
+  "editor.noteInfo.lines": {
+    "message": "Lignes",
+    "sourceHash": "e43c9b01a99d3dbbcfb6898e60206c9eb96ae50b303de3d6d657b882785f5a19"
+  },
+  "editor.noteInfo.readingTime": {
+    "message": "Temps de lecture",
+    "sourceHash": "9516b18d678992605f35912176c5635334a7f9ed7793a8f55d685cfc881b398b"
+  },
+  "editor.noteInfo.readingTimeMinutes": {
+    "message": {
+      "one": "{count} min",
+      "many": "{count} min",
+      "other": "{count} min"
+    },
+    "sourceHash": "f73ca5cfcf526df43a55bd738a2935f098d19cc72a39f1446b9f89000d296af0"
+  },
+  "editor.noteInfo.readingTimeUnderMinute": {
+    "message": "< 1 min",
+    "sourceHash": "d1087d53089d1ecaf4470d1e97e0ba808fcb859c3785e829d1c1da30cda06947"
+  },
+  "editor.noteInfo.tasks": {
+    "message": "Tâches",
+    "sourceHash": "c0e41ec3acfa0fb83cdeacc3f6619c01637ee40b81adf2a327c0071962e5177d"
+  },
+  "editor.noteInfo.tasksDone": {
+    "message": {
+      "one": "{completed} sur {count} tâche terminée",
+      "many": "{completed} sur {count} tâches terminées",
+      "other": "{completed} sur {count} tâches terminées"
+    },
+    "sourceHash": "dc1ecee9f2c3a290f115f5e38b31f8325059fa13b4fc727b9107e4f751cf9dbd"
+  },
+  "editor.noteInfo.title": {
+    "message": "Infos sur la note",
+    "sourceHash": "acc7c9cb3360c53edb1203a2688d4198ee13453c22cdb2f00c3591015abb0b05"
+  },
+  "editor.noteInfo.updated": {
+    "message": "Modifiée",
+    "sourceHash": "ee901dcdd29f2a661d3a23447abf5d1f183b94b1c0ebe26fdc562e0b5eb4ab97"
+  },
+  "editor.noteInfo.words": {
+    "message": "Mots",
+    "sourceHash": "f0c0686f114562e338449c4b077b323413cc611f33144c00386ee8ad95ed628b"
+  },
+  "editor.outline.empty": {
+    "message": "Aucun titre",
+    "sourceHash": "195d91b315d4662e4c8e1b123d5d769f3282ad9da40da129a7685bb23954dd70"
+  },
+  "editor.outline.navigationLabel": {
+    "message": "Plan de la note",
+    "sourceHash": "f38990eb437c10370a8657c779934bc413a7f5d598a163f6a789262aa834d67d"
+  },
+  "editor.outline.title": {
+    "message": "Plan",
+    "sourceHash": "350e5bf105fd542eb3fa4e933de5ce2423ef24e08aa63b9d15c1cd74f9acc070"
+  },
+  "editor.slash.attachFile": {
+    "message": "Joindre un fichier",
+    "sourceHash": "ab34b41e54b386d9d40dc5ca7bc89e96178fd98d6edd3c7bd502ce85030f3568"
+  },
+  "editor.slash.currentTime": {
+    "message": "Heure actuelle",
+    "sourceHash": "d2abb8e10a02de9a5db9df752acdd9a8b3d284e1740054d9b387ad2d4a7854ef"
+  },
+  "editor.slash.dateTime": {
+    "message": "Date et heure",
+    "sourceHash": "e7212b38a78089c279e47c211be4777df7875838cf8f40c710df108ddddf9147"
+  },
+  "editor.slash.insertTemplate": {
+    "message": "Insérer un modèle",
+    "sourceHash": "5fadabb088b79dd6612e269848d0f8c76f5b1c6987ac4a5eba653e78149f7544"
+  },
+  "editor.slash.linkTodaysDailyNote": {
+    "message": "Lier la note du jour",
+    "sourceHash": "8d4890910f43b329bda659285b09a650858de0973e38dd38de05995f6475ec53"
+  },
+  "editor.slash.mediaStack": {
+    "message": "Pile de médias",
+    "sourceHash": "8e7fd7c3af5aeba459aa29283a5e5f46ddc17a0de10c0935ac1b1ce2b65c8d34"
+  },
+  "editor.slash.noResults": {
+    "message": "Aucune commande trouvée",
+    "sourceHash": "22eedf3116106ab8d9cd3192b215aad9df22bdb8df12ef2d5ca0edc9653ed8f7"
+  },
+  "editor.slash.search.attach": {
+    "message": "joindre, pièce jointe, ajouter, fichier",
+    "sourceHash": "b062da4d2463d1c60d2d05195f1390c0ea95bc2cd894f9aa9b3f05082953ef12"
+  },
+  "editor.slash.search.daily": {
+    "message": "quotidien, journalier, du jour, aujourd’hui",
+    "sourceHash": "9f9f7688f932d635c14daee3256b4651dce97ed01bff61fbb3d18873cf2ab76a"
+  },
+  "editor.slash.search.date": {
+    "message": "date, jour, calendrier",
+    "sourceHash": "a419c32ccaf597619f412909dcc3d2d45663230ab3d0c588d8fcc55dc36c1c82"
+  },
+  "editor.slash.search.dateTime": {
+    "message": "date, heure, horodatage, date et heure",
+    "sourceHash": "96cddfe15f9ce37589be14fd208aa9d49418d7c9e5f3ce391070f87ae76a1ca1"
+  },
+  "editor.slash.search.datetime": {
+    "message": "date et heure, horodatage, heure",
+    "sourceHash": "8373020cc6d5d608732e215560c4472d370bca299a495dffcf0f745cb6c5a709"
+  },
+  "editor.slash.search.document": {
+    "message": "document, page, fichier",
+    "sourceHash": "58d93006fb29ace9f4b3c2f29d54f694069ab4b4b4d7df69198b03942bdb6f49"
+  },
+  "editor.slash.search.file": {
+    "message": "fichier, pièce jointe, document",
+    "sourceHash": "c8f78cb71a5e14a918f8f80165f39403caea068270e4a7cbd2cff5d798a58dc5"
+  },
+  "editor.slash.search.gallery": {
+    "message": "galerie, images, photographies",
+    "sourceHash": "7135fee2fe404174f3ab48cce60b558d875a2988026734ceed19c0db34348eca"
+  },
+  "editor.slash.search.images": {
+    "message": "photos, illustrations, visuels, figures, clichés, galerie",
+    "sourceHash": "6562c1fdb1c5917ea6dcbcd6615f6ed085f974d51b1692b7719cd082ae04c314"
+  },
+  "editor.slash.search.insert": {
+    "message": "insérer, ajouter, coller",
+    "sourceHash": "88b119a98c5051d66f5a92ac754a9d664870e839fe6a797c4a4815e32cc2ac19"
+  },
+  "editor.slash.search.link": {
+    "message": "lien, hyperlien, adresse web, lier, URL",
+    "sourceHash": "1abc5ebfe84e8640543283f78137aa109f957c3c29e04000a539755506cc28b7"
+  },
+  "editor.slash.search.media": {
+    "message": "médias, fichiers, multimédia, pièce jointe, contenu",
+    "sourceHash": "b1c028355bc869aaee2a8654623eaddeaf24e22314b6bb87fb9def7b90d893d4"
+  },
+  "editor.slash.search.now": {
+    "message": "maintenant, aujourd'hui, actuel, immédiat, tout de suite",
+    "sourceHash": "644922b7d164af4e1f545e502afbdbaa7a86164e7224e35fd534a79cd6361f0c"
+  },
+  "editor.slash.search.photos": {
+    "message": "images, photographies, galerie",
+    "sourceHash": "8e70dcbd07c5d426a8a80412ac0fb676fdb6aac79551fb41172c0fc3bd560540"
+  },
+  "editor.slash.search.stack": {
+    "message": "pile, empilement, colonne, groupe, regrouper",
+    "sourceHash": "e662ba5c89d43b2b994e8c679d21fdc8035e0ef637aa0902f6ae13ca9ef3d51d"
+  },
+  "editor.slash.search.template": {
+    "message": "modèle, gabarit, trame, squelette, préréglage",
+    "sourceHash": "7bd7c944d9de72f80bce6af3905cc9d6a0adc90cd2d31230e874751623482067"
+  },
+  "editor.slash.search.time": {
+    "message": "heure, horaire, date, maintenant, minutes",
+    "sourceHash": "dbbb81bde7d6145ecc71461a886a0fb345e00d2c6c04a2ed110de0406a851007"
+  },
+  "editor.slash.search.timestamp": {
+    "message": "horodatage, date et heure, heure, date, marque temporelle, horodateur",
+    "sourceHash": "e4564183f6fa9ac35be9a90da4e5342ad192653a54b956e210e850356f4ffeaf"
+  },
+  "editor.slash.search.today": {
+    "message": "aujourd'hui, jour, date du jour, maintenant, auj",
+    "sourceHash": "ba28e38089bbef71c25bd87d10fb6faf45ae7282f752e913449b939ec258de50"
+  },
+  "editor.slash.search.tomorrow": {
+    "message": "demain, lendemain, jour suivant, prochain jour, échéance demain",
+    "sourceHash": "870702fb0c9daf20b5720c41d09730b4718784b55a7d718ea4395976758de3a8"
+  },
+  "editor.slash.search.videos": {
+    "message": "vidéos, films, clips, séquences, enregistrements vidéo",
+    "sourceHash": "b90cd8b0077783f72116beaa431d6167895ac3e963458b2fd2c17407bab678f3"
+  },
+  "editor.slash.search.yesterday": {
+    "message": "hier, veille, jour précédent",
+    "sourceHash": "70db6f68434d35349b0bbf01ed44c82f41c83a21ba1e147260885fe5003b7314"
+  },
+  "editor.slash.todaysDate": {
+    "message": "Date du jour",
+    "sourceHash": "b40e94fc19c5075eab780d150d603f5e0ac843850544c7a679af6c043b6d3e31"
+  },
+  "editor.slash.tomorrowsDate": {
+    "message": "Date de demain",
+    "sourceHash": "8de5b8c634363060ae860f6a991a799afafdaeb43520c90d03de966be676846b"
+  },
+  "editor.slash.yesterdaysDate": {
+    "message": "Date d’hier",
+    "sourceHash": "b8ffe363c4f27f8221f37ae420775a92ccbf134a695ae92953c763954d65e541"
+  },
+  "editor.suggestions.notesEmpty": {
+    "message": "Saisissez pour rechercher des notes...",
+    "sourceHash": "2f09d4ea33126dfac88f5683d18b77d4b6c8926d0ece01e27f74dda0e0dbd139"
+  },
+  "editor.suggestions.tagsEmpty": {
+    "message": "Saisissez pour rechercher des tags...",
+    "sourceHash": "2fa604fb9d67d10ebdec506bf38b3cff22fd85c843204cbe07af06d6a4f1d2bf"
+  },
+  "editor.tableMenu.columnLeft": {
+    "message": "Colonne à gauche",
+    "sourceHash": "9df365750883a6ce7944ff02cea885d97cfdf5a4ac0eb7c03407535a2ccf34e8"
+  },
+  "editor.tableMenu.columnRight": {
+    "message": "Colonne à droite",
+    "sourceHash": "6ae4a8a6a063215a7b7c4c69aedbe1ae7985b67a07cd01ce0f9c7ff2c937fce9"
+  },
+  "editor.tableMenu.deleteColumn": {
+    "message": "Supprimer la colonne",
+    "sourceHash": "97810e04689e6ed91579e077ac4df3e98ca03b2c9a2724b00aa53e1bfa958b01"
+  },
+  "editor.tableMenu.deleteRow": {
+    "message": "Supprimer la ligne",
+    "sourceHash": "6a4607a4dc4a7cd47785823c67660f3cbd26c23e9ecee14eae25955c92d2e3c7"
+  },
+  "editor.tableMenu.deleteTable": {
+    "message": "Supprimer le tableau",
+    "sourceHash": "2d80096e7a711807c5075cc133099ca80addad2d9f8a022b0ec18a8f127625af"
+  },
+  "editor.tableMenu.insert.columnLeft": {
+    "message": "Insérer une colonne à gauche",
+    "sourceHash": "3072092810bc4ab923802b7b96aae341acc1ec12086ab15a4ac4df010eca646c"
+  },
+  "editor.tableMenu.insert.columnRight": {
+    "message": "Insérer une colonne à droite",
+    "sourceHash": "854671fb1aa49aec7a8e3e2cad2cc315fbdb33f84e362fab1229f77222fcc87f"
+  },
+  "editor.tableMenu.insert.rowAbove": {
+    "message": "Insérer une ligne au-dessus",
+    "sourceHash": "ade161c6c076471d830912117135501fa62e62afdee5ca2995b350946760401c"
+  },
+  "editor.tableMenu.insert.rowBelow": {
+    "message": "Insérer une ligne en dessous",
+    "sourceHash": "3099eec945a258a960ad486c6abeec3d5d5bcc9f806ffd1c8907b17c956854bc"
+  },
+  "editor.tableMenu.label": {
+    "message": "Actions du tableau",
+    "sourceHash": "bb6594b852f779863dd5b8a39165a71a7dc08c054579cc9e064ead0d47056479"
+  },
+  "editor.tableMenu.rowAbove": {
+    "message": "Ligne au-dessus",
+    "sourceHash": "21e23da0ef27ceacaa31ea9eca09331d31c37ef49801639f9b9437721d4584fe"
+  },
+  "editor.tableMenu.rowBelow": {
+    "message": "Ligne en dessous",
+    "sourceHash": "0302eda3ad63500f9d35ba71e73d95231f997dca3a263dbcfd410f63395b894e"
+  },
+  "editor.tableToolbox.copyColumn": {
+    "message": "Copier la colonne",
+    "sourceHash": "2582cab5d96d4445f7294ea3fa8c8a497e08a6fc3c50b4bc3c574019680819a0"
+  },
+  "editor.tableToolbox.copyRow": {
+    "message": "Copier la ligne",
+    "sourceHash": "746b061d4614ae828db0862b6f2a7533fae839a44052f03ca6f1e63673ac31b7"
+  },
+  "editor.tableToolbox.copyTable": {
+    "message": "Copier le tableau",
+    "sourceHash": "c49f129f7f793acab1d087a42d10557e359218f628267e8484904ddb6f5de09c"
+  },
+  "editor.tableToolbox.deleteColumn": {
+    "message": "Supprimer la colonne",
+    "sourceHash": "4543cf252f658f8a3f7bbe7b776cca745318a6d7ec78b376a5efa63dfc81fde7"
+  },
+  "editor.tableToolbox.deleteRow": {
+    "message": "Supprimer la ligne",
+    "sourceHash": "8dad0ef266bf8b303107b27178ff0d0b819908db92445cb830fbefa1ba78f4cd"
+  },
+  "editor.tableToolbox.deleteTable": {
+    "message": "Supprimer le tableau",
+    "sourceHash": "3f220d50abecd0b641e7263217f3f62cb02a0896f4c994a073dee5e736afbc60"
+  },
+  "editor.tableToolbox.insertColumnLeft": {
+    "message": "Insérer une colonne à gauche",
+    "sourceHash": "896df9ca2aec2422bd3f00f4e7396c92b64b434d2024d5814bb82d2d63c5ce33"
+  },
+  "editor.tableToolbox.insertColumnRight": {
+    "message": "Insérer une colonne à droite",
+    "sourceHash": "3d152c74330f456634058636a29a5bc07ea192763189b1c0f3f92e76b09aaf3d"
+  },
+  "editor.tableToolbox.insertRowAbove": {
+    "message": "Insérer une ligne au-dessus",
+    "sourceHash": "9b217158cf641d83b6bda93944d9032ae89f754b556a673954afe395c1e842ac"
+  },
+  "editor.tableToolbox.insertRowBelow": {
+    "message": "Insérer une ligne en dessous",
+    "sourceHash": "08cb5f4ef02e87d11cf75e64ea339bafdb89f80c518da1e60a286d1d0275248c"
+  },
+  "editor.tableToolbox.moveColumnLeft": {
+    "message": "Déplacer la colonne vers la gauche",
+    "sourceHash": "889ca670435339e2aca03baea2b3679b655c32009feb99ef43c4cac0526f7c8b"
+  },
+  "editor.tableToolbox.moveColumnRight": {
+    "message": "Déplacer la colonne vers la droite",
+    "sourceHash": "965e11b2bca3aa48c84ed45ca57e477f1fa46e10984f64e2c67f6368af9ecd64"
+  },
+  "editor.tableToolbox.moveRowDown": {
+    "message": "Déplacer la ligne vers le bas",
+    "sourceHash": "a77aaf2e1ff4edeb692e8fb360c82dd8e51fe78accc307ded258af0563353034"
+  },
+  "editor.tableToolbox.moveRowUp": {
+    "message": "Déplacer la ligne vers le haut",
+    "sourceHash": "063df5d71dfa00fec2643a9d2a19983059ff9bc275e855eee9e2f1cf0ba5cdcd"
+  },
+  "editor.toolbar.createWithAI": {
+    "message": "Créer avec l’IA",
+    "sourceHash": "b556a04a5ee8bd3b22798bd4a09a6a88f25b6d78727812d4824625cc9347d5e3"
+  },
+  "editor.toolbar.dictateTooltip": {
+    "message": "Dictée",
+    "sourceHash": "63071bb8d2e16c3d2a9927864a6145285aad96eb927336bcc6b40741f08b3724"
+  },
+  "editor.toolbar.hideKeyboard": {
+    "message": "Masquer le clavier",
+    "sourceHash": "1db767117a1f557eb514931bed2c8acd6fe1c39f88c50ba4d8e39fea4b5dbe03"
+  },
+  "editor.toolbar.insertBlockTooltip": {
+    "message": "Insérer un bloc",
+    "sourceHash": "be07aad24754b54c3354a07478cc83c8cdaa39dc8922060b410a575a3b164dbd"
+  },
+  "editor.toolbar.pauseDictation": {
+    "message": "Suspendre la dictée",
+    "sourceHash": "bc2b71efa97b25e5f2d261ef9d1d19d2eeaeeec563c0a30f27ca0a668596b9f6"
+  },
+  "editor.toolbar.resumeDictation": {
+    "message": "Reprendre la dictée",
+    "sourceHash": "09f6a34ac6e7b9ad6b43fc9898ebf7d4df06d6d2d23a2a7f2770eb78ef0b0e97"
+  },
+  "editor.toolbar.rewriteSelection": {
+    "message": "Réécrire la sélection",
+    "sourceHash": "f605182dae59b234070318b1bd158c89ffb70c10e743d33075a43ee26d814926"
+  },
+  "editor.toolbar.showKeyboard": {
+    "message": "Afficher le clavier",
+    "sourceHash": "21eb26740c7009506828276fc306021ae24d29bb1ab9aa081a44c7760f1d4605"
+  },
+  "editor.toolbarItem.blockPicker": {
+    "message": "Insérer",
+    "sourceHash": "c75c4d936d61090499f5b2b87e9521e1948c32d10d9da215f9f3117240463870"
+  },
+  "editor.toolbarItem.bold": {
+    "message": "Gras",
+    "sourceHash": "82742b8b455a3aefe44b5f25fa218192e99a7db1b18b2fc6b9cd3b9d7df881d0"
+  },
+  "editor.toolbarItem.bulletList": {
+    "message": "Liste à puces",
+    "sourceHash": "39b2a183fc1a225cc60ae6231f2460ba154ca31a0ed73d835c6af76fd8876501"
+  },
+  "editor.toolbarItem.callout": {
+    "message": "Encadré",
+    "sourceHash": "d8e8893e61522942772bbf77fbf3fea1e9abb90adf856781f973e7beefb9a925"
+  },
+  "editor.toolbarItem.calloutError": {
+    "message": "Erreur",
+    "sourceHash": "6252b536d175cdad02f0446e1062e6488070804f0de546c94cfe162f39d3d01a"
+  },
+  "editor.toolbarItem.calloutInfo": {
+    "message": "Info",
+    "sourceHash": "647fb8869bdd4d1e836cc0f7b4b8393b737c9f987d03f29c13dfdf6752363aaf"
+  },
+  "editor.toolbarItem.calloutSuccess": {
+    "message": "Succès",
+    "sourceHash": "882c2c7e205543ebe10f62768621da88b2dc5b3567f458688ccbbd9d69fc8dcd"
+  },
+  "editor.toolbarItem.calloutTip": {
+    "message": "Astuce",
+    "sourceHash": "d47f874d7ca50dc447572ce21a8149e3d257e320dd0e6f5cda9f27069b156abe"
+  },
+  "editor.toolbarItem.calloutWarning": {
+    "message": "Avertissement",
+    "sourceHash": "433f68b5030c76f40ac9f419d4bb9ce58ba297c684988a29ba4dc6f70bb6052c"
+  },
+  "editor.toolbarItem.camera": {
+    "message": "Appareil photo",
+    "sourceHash": "e3af583eab8a57920b0673441266f21399d7559ceb53ef033ee854b08e772f6c"
+  },
+  "editor.toolbarItem.clearFormatting": {
+    "message": "Effacer la mise en forme",
+    "sourceHash": "7e4a01c9e5d2bed22bab82ae8ee49f56ed3edf9c86ff5203d1eea7b3772942ac"
+  },
+  "editor.toolbarItem.codeBlock": {
+    "message": "Bloc de code",
+    "sourceHash": "7f844b19895a7d2c711dfbb12ae0368b1c931343feb2d963c1e71775ff496ac8"
+  },
+  "editor.toolbarItem.collapse": {
+    "message": "Réduire",
+    "sourceHash": "80499eaf86d9a24b01bce1cfe8499112b2c9ee1e61ac970504e9267455aeb1e6"
+  },
+  "editor.toolbarItem.currentTime": {
+    "message": "Heure actuelle",
+    "sourceHash": "fc88c8c4d9d69b0b1c2a5dc75360095a9f4b60addcf046ec83180c48f3210b24"
+  },
+  "editor.toolbarItem.dateTime": {
+    "message": "Date et heure",
+    "sourceHash": "df857a42b2835b34b912dfc88320e94a585cbf40703ff27249c58ec639e38b54"
+  },
+  "editor.toolbarItem.dateToday": {
+    "message": "Date du jour",
+    "sourceHash": "81d010fb89191b1e79d68526ff7ee19153e41c4cd0cad5840ebc95b0b1e3a882"
+  },
+  "editor.toolbarItem.dateTomorrow": {
+    "message": "Demain",
+    "sourceHash": "4bec78341f4a8c99011dda1a1c94ffc96be2e4c42247ad567f5a67fdf678cfeb"
+  },
+  "editor.toolbarItem.dateYesterday": {
+    "message": "Hier",
+    "sourceHash": "b0d9a9c7d717308d848d6f6d2ea579e2200077e4e4639db02ee586452a856f4d"
+  },
+  "editor.toolbarItem.dictation": {
+    "message": "Dictée",
+    "sourceHash": "2f1e8da6916d905bbf12bf5b81ee0a3107b495b46109e077ffaa89b6e87c92d0"
+  },
+  "editor.toolbarItem.divider": {
+    "message": "Séparateur",
+    "sourceHash": "0dbe1845fd1a1fa2de761a5356c8aff41404b70d6db5e33c65439b68a585fe4f"
+  },
+  "editor.toolbarItem.file": {
+    "message": "Classer",
+    "sourceHash": "1d1094126b75e279cb81748a842d629aae6c97f85999da6bf19c161e421d5c65"
+  },
+  "editor.toolbarItem.format": {
+    "message": "Styles",
+    "sourceHash": "cab7139029807242925b5afa7ab833a2985420b5302a5293c51640307cde68e6"
+  },
+  "editor.toolbarItem.heading1": {
+    "message": "Titre 1",
+    "sourceHash": "f77840ce0d261f8f297ee43612e83f663954d25cd46fd608fe32e80730450e63"
+  },
+  "editor.toolbarItem.heading2": {
+    "message": "Titre 2",
+    "sourceHash": "a2170908d4f6ffdb2611c604a07697c5fa3cdb4ca7f4f8dea7dfab0ea442c769"
+  },
+  "editor.toolbarItem.heading3": {
+    "message": "Titre 3",
+    "sourceHash": "3889ba9a5d0a5791800164f4613edceddf88ef0ea3419a602cd36b6c18c420b9"
+  },
+  "editor.toolbarItem.highlight": {
+    "message": "Surligner",
+    "sourceHash": "5f9c85193ff81b6ce6c36a8ac6f0db608daadb50a042b87e5f794301a85584af"
+  },
+  "editor.toolbarItem.image": {
+    "message": "Image",
+    "sourceHash": "df898f9bc4181f76963126e87759a68849bb89c6a23ecf89d199643946d21661"
+  },
+  "editor.toolbarItem.indent": {
+    "message": "Augmenter le retrait",
+    "sourceHash": "8481eaf99409406939bdbbc930fb6d223ad2ef4af51deabbccf4cd26b568afd9"
+  },
+  "editor.toolbarItem.inlineCode": {
+    "message": "Code en ligne",
+    "sourceHash": "8dddd82c747ad9dae514161bcad64e437e241e8abecb01399869b6c967a7a1c3"
+  },
+  "editor.toolbarItem.italic": {
+    "message": "Italique",
+    "sourceHash": "14836ecbe20a686f899b1da6c114901ba079a62501fd119fa9b66f59023db109"
+  },
+  "editor.toolbarItem.linkToday": {
+    "message": "Note d’aujourd’hui",
+    "sourceHash": "63898d09ccb0d34db87738cf4e8c48807c040f010bd27c27f4bcdc555fee29d0"
+  },
+  "editor.toolbarItem.linkTomorrow": {
+    "message": "Note de demain",
+    "sourceHash": "e73084444ede1f183ff19eef2adc96ac41e35181c6ea74c4c9860c5d49b50ce0"
+  },
+  "editor.toolbarItem.linkYesterday": {
+    "message": "Note d’hier",
+    "sourceHash": "cbd2bfcca685c2d631b38a5a17447585ecafdc1db151f957ee5557dbd8ada3d9"
+  },
+  "editor.toolbarItem.mathBlock": {
+    "message": "Bloc mathématique",
+    "sourceHash": "5263f0a0dd9c2a56fde3cd52eea26c83748cb1c0a7f792ef399b608a83cf5101"
+  },
+  "editor.toolbarItem.mediaStack": {
+    "message": "Pile de médias",
+    "sourceHash": "2a18186b3f8473a0109058a65e8ad46bafa01daee5c35a20ab682b3c7769f2db"
+  },
+  "editor.toolbarItem.mermaid": {
+    "message": "Mermaid",
+    "sourceHash": "d38dd5c29e35c6a09fa32e3d81c700086476fe11d7963e20224c58bf9e558a7e"
+  },
+  "editor.toolbarItem.moveLineDown": {
+    "message": "Descendre la ligne",
+    "sourceHash": "1f25de9eb88eb21b003ec0baba56c5f2579136307213ea3c1fcacfcf63e4275f"
+  },
+  "editor.toolbarItem.moveLineUp": {
+    "message": "Monter la ligne",
+    "sourceHash": "2dbbe86df2577b02ac02688a02d9ec234757c62cbc43f3b4b9db5d0a19e2bbc8"
+  },
+  "editor.toolbarItem.orderedList": {
+    "message": "Liste numérotée",
+    "sourceHash": "944f499f4f5fcf39487ed9612c81c00aef61c4907ab976c5a38d6f2b839e9f46"
+  },
+  "editor.toolbarItem.outdent": {
+    "message": "Diminuer le retrait",
+    "sourceHash": "d152589141d91a7bb00cff0daaf13a721b7c4ffa6836a84d81308ea53999be17"
+  },
+  "editor.toolbarItem.quote": {
+    "message": "Citation",
+    "sourceHash": "2fbbd338a315cccc09712bb3eb7dcd9dd7beecba91b9007c33d390de686b2d0d"
+  },
+  "editor.toolbarItem.redo": {
+    "message": "Rétablir",
+    "sourceHash": "1437b6d1323a02850308f1a79f2b381326446d57841996883ec7019beebd3243"
+  },
+  "editor.toolbarItem.slashCommand": {
+    "message": "Commandes slash",
+    "sourceHash": "b130d11cbf6580df350c54ba125b0c61115ce80140aa61fe6be3cd180c2a4908"
+  },
+  "editor.toolbarItem.strike": {
+    "message": "Barré",
+    "sourceHash": "0d40c08095388a8d46e79d288f855cab7206f5cb5d38cd9199ff1847297ba764"
+  },
+  "editor.toolbarItem.table": {
+    "message": "Tableau",
+    "sourceHash": "bed925894858dabf8985e73e87265ff3213481de5f3cc73a44bf8f270bad90f8"
+  },
+  "editor.toolbarItem.tag": {
+    "message": "Tag",
+    "sourceHash": "0a5469c4f40eee340cb20638091c981c92aaa0c2f7fe8b924f52eaadefffd254"
+  },
+  "editor.toolbarItem.taskList": {
+    "message": "Liste de tâches",
+    "sourceHash": "5bb0fbf4b091cc187e1b677f0f1d7aac2d9bf5c069de09a08d1d6afbda014f15"
+  },
+  "editor.toolbarItem.textColor": {
+    "message": "Couleur du texte",
+    "sourceHash": "99a4de20583d6cf4c1b4b3b631039bd54a167652de4304804e53fb47ecaf7f3b"
+  },
+  "editor.toolbarItem.undo": {
+    "message": "Annuler",
+    "sourceHash": "5032809971735d5d8fc4510faef16b798b574512bc6fb7c265535dedc29b781b"
+  },
+  "editor.toolbarItem.webLink": {
+    "message": "Lien web",
+    "sourceHash": "fbd41b417f551d1b6cef69c914129be894f22c0ad1d4b0601a81ab4392b4fc68"
+  },
+  "editor.toolbarItem.wikiLink": {
+    "message": "Lien wiki",
+    "sourceHash": "a6d7431d746ac066cc25b63baf1121fc492ecae9833667cfb35b81ea7bda0fc0"
+  },
+  "editor.toolbarItem.writingAssistant": {
+    "message": "Assistant d’écriture",
+    "sourceHash": "e2c37c25014af6dbc303e6bd7c8d6dce763934a0aeba0e6e6804a0fa24b37c6f"
+  },
+  "editor.toolbarSection.format": {
+    "message": "Styles (Aa)",
+    "sourceHash": "265f0e7b777f0b72b562de5c42a16d0799086530212962457bb79ce28b8f3552"
+  },
+  "editor.toolbarSection.insert": {
+    "message": "Insérer (+)",
+    "sourceHash": "f43f020d9c2e365efc2fbd8b62dc7a8351abcfb1fb1e000ddeb753488a2fc721"
+  },
+  "editor.toolbarSection.toolbar": {
+    "message": "Barre d’outils",
+    "sourceHash": "086b552d3689c73c81a98e1724170575a77558cc5343cbc6088408604d377cc5"
+  },
+  "editor.touchNavigation.down": {
+    "message": "Descendre",
+    "sourceHash": "fd08d75d1fdf7bcc53ffb38c7ec7aebc9395b8ec7400fa76e23798e92b7891b5"
+  },
+  "editor.touchNavigation.left": {
+    "message": "Déplacer à gauche",
+    "sourceHash": "6ed0af2a0aa71887f6fe987a33bce6a95f782bcd2b4d8b96a89415bdaa2f5750"
+  },
+  "editor.touchNavigation.right": {
+    "message": "Déplacer à droite",
+    "sourceHash": "db65f52db523b8d35322554c77847fd3ca8220abffe81402f1eb247e3dd5594d"
+  },
+  "editor.touchNavigation.up": {
+    "message": "Monter",
+    "sourceHash": "61b48fdb452a599811b4e43a12beaa70670fb94eec9002af6265268a02708f63"
+  }
+}

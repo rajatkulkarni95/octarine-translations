@@ -1,0 +1,14 @@
+{
+  "native.permission.camera": {
+    "description": "iOS permission prompt for the camera, shown by the system the first time the app takes a photo. Written from the user's point of view: what is used and why.",
+    "message": "Octarine uses the camera to capture photos and attach them to your notes."
+  },
+  "native.permission.localNetwork": {
+    "description": "iOS permission prompt for local network access. Needed only to reach an AI provider running on the user's own network.",
+    "message": "Octarine uses local network access to connect to custom AI providers."
+  },
+  "native.permission.microphone": {
+    "description": "iOS permission prompt for the microphone, shown the first time someone records a voice note.",
+    "message": "Octarine uses the microphone to record voice notes and dictation, transcribed on your device."
+  }
+}

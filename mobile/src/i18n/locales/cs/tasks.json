@@ -1,0 +1,1326 @@
+{
+  "tasks.activity.activity": {
+    "message": "Aktivita",
+    "sourceHash": "b461a19e1f7e5368e32c69feb8cd4c3bc91b1acd9d7dc85c15533956b8ef67e4"
+  },
+  "tasks.activity.addComment": {
+    "message": "Přidat komentář",
+    "sourceHash": "79b7a02872ca0a68c7db0ea175fb43729bcf2735ea5eaba080716bafd666a64c"
+  },
+  "tasks.activity.all": {
+    "message": "Vše",
+    "sourceHash": "49499dabf10595b728ac4a798ac0b8e5961c88204cff8466a7a7fff8e8455c49"
+  },
+  "tasks.activity.archived": {
+    "message": "Archivováno",
+    "sourceHash": "bbb294bf5ad7fe07bfe64ad7ed4e9e690bdebf24d36535a37f3cb1b62a0aaf58"
+  },
+  "tasks.activity.comments": {
+    "message": "Komentáře",
+    "sourceHash": "858b6b4ff9467728f04940b01440cd24f5de18fafad7a65befdb68573cfc7c06"
+  },
+  "tasks.activity.commentsCount": {
+    "message": {
+      "one": "Komentář {count}",
+      "few": "Komentáře {count}",
+      "many": "Komentářů {count}",
+      "other": "Komentářů {count}"
+    },
+    "sourceHash": "81aa1f68821e2f3280e4f2f8cc1dbcd4b888a93ad793b2aa70209f424626681d"
+  },
+  "tasks.activity.copied": {
+    "message": "Zkopírováno",
+    "sourceHash": "b691cbd4a36b400590ee7cd96f74675f52b19710373e7e565d540b3e5b1c4014"
+  },
+  "tasks.activity.copy": {
+    "message": "Kopírovat",
+    "sourceHash": "107d9446f5e4e3cecbfe6285dd07e15405b9d6a291331d3722e33dec0429a80b"
+  },
+  "tasks.activity.created": {
+    "message": "Vytvořeno",
+    "sourceHash": "190c565dbb1782b889dc74eb335429c9d509b13ad65573007bb7b15c3b363142"
+  },
+  "tasks.activity.delete": {
+    "message": "Smazat",
+    "sourceHash": "1ea1181be2adc804d0ea948f37bf70107943c46916941a2243b6014ddc98c9d1"
+  },
+  "tasks.activity.deleteConfirmDescription": {
+    "message": "Bude odstraněn z aktivity úkolu na všech zařízeních.",
+    "sourceHash": "e4efde2300b1cc03b623b12b371434db963d8f4fdbfa203fb3caaa331e227425"
+  },
+  "tasks.activity.deleteConfirmTitle": {
+    "message": "Smazat tento komentář?",
+    "sourceHash": "afbc7a47a813dd13b6dbd4cfcfa5faf2ed64b94e590188a7aa97fe5f27d56fc9"
+  },
+  "tasks.activity.deletedProject": {
+    "message": "smazaný projekt",
+    "sourceHash": "0c0b6cd4efe5b22f4a16af30e46c4c0da9ba52be3a888796cc7abb44aebebc22"
+  },
+  "tasks.activity.dictate": {
+    "message": "Diktovat",
+    "sourceHash": "8b72291214a9eaa547276019988b732e88a95059b736000b1ef3970839d652c8"
+  },
+  "tasks.activity.edit": {
+    "message": "Upravit",
+    "sourceHash": "2bfc0f46710a1d4400de68c9f09c997adf8da57161425bbb1d8a354320aba30f"
+  },
+  "tasks.activity.editedTime": {
+    "message": "{time} · upraveno",
+    "sourceHash": "7823c9930ba0e033414efbdb49357f12b2e707cb4e27fb643f732133cc0ca81e"
+  },
+  "tasks.activity.editingComment": {
+    "message": "Úprava komentáře",
+    "sourceHash": "12279ba855a67032060b2ad0a4dd06b9d848de87505e499ef2954d91771a2c9d"
+  },
+  "tasks.activity.moved": {
+    "message": "Přesunuto do {project}",
+    "sourceHash": "0254063d20efcc1c56db296bc21afac7ad87ffdec7b1834bf7a9026ac626387d"
+  },
+  "tasks.activity.movedWithId": {
+    "message": "Přesunuto do {project}, nyní {id}",
+    "sourceHash": "0e0cfa3781bac213db3c331adcd43853209ebe7332c2b8c6bd77bd40d9c7208b"
+  },
+  "tasks.activity.newComment": {
+    "message": "Nový komentář",
+    "sourceHash": "5fc5a75c403e4912f4d5c5f7a9217f190144cfe88d540785455216fa7a043388"
+  },
+  "tasks.activity.pauseDictation": {
+    "message": "Pozastavit diktování",
+    "sourceHash": "ffecab006107e5b3e387aaf4bca0d01bf5f569a3c12390c363971fd1618520e4"
+  },
+  "tasks.activity.removed": {
+    "message": "Odebráno z {project}",
+    "sourceHash": "79575e6881c7dd17bee563204386684102b5373a679815ad2a977de7d25f5ed8"
+  },
+  "tasks.activity.restored": {
+    "message": "Obnoveno",
+    "sourceHash": "533eab86811b5c4bdfa729e47d3afc3ec44cae8447a09c9d99ba8809650251e0"
+  },
+  "tasks.activity.resumeDictation": {
+    "message": "Pokračovat v diktování",
+    "sourceHash": "324c5d70d872e8501ac881cb257652c52bfa6f8b9b852661047265c02c8d00de"
+  },
+  "tasks.activity.saveComment": {
+    "message": "Uložit komentář",
+    "sourceHash": "92fdb586592dd56cd39f9a4fe6556fd5859ee2ae84c54421ab874f34ab2d12b5"
+  },
+  "tasks.activity.sendComment": {
+    "message": "Odeslat komentář",
+    "sourceHash": "f53d7d69dcb6553154895506deccf11c0080fa9272a70d6416419efd2129cd72"
+  },
+  "tasks.activity.stopDictation": {
+    "message": "Zastavit diktování",
+    "sourceHash": "db5cccbe9a46a2c8a38a71ddd3c143c071d47ada957989d2fec5bbebab657a1b"
+  },
+  "tasks.activity.today": {
+    "message": "Dnes",
+    "sourceHash": "524ef654686cb012671fdc272d567032d0decb4b9c6333d293e7663ddfc07e86"
+  },
+  "tasks.activity.transcribing": {
+    "message": "Přepisování…",
+    "sourceHash": "3dcd3fbc06dc1126853c723ff5a0fac0085e77e6f862c868c47ae0410075dbde"
+  },
+  "tasks.activity.yesterday": {
+    "message": "Včera",
+    "sourceHash": "33f2794f26a096bf7f219fd7f5fb1fde9d2639db92a3d1d4fcc0ecc9633b9d38"
+  },
+  "tasks.archivedTask": {
+    "message": "Archivováno {id}",
+    "sourceHash": "04f5fd84d6b8b83dc804a247f888be51714def3c227c6a708f30045e4c1fe9b9"
+  },
+  "tasks.board.addTask": {
+    "message": "Přidat úkol do {column}",
+    "sourceHash": "3c4fdd70068a42416ddf9d424f9c056efb5f4ef363966b66f29e24ea43971cac"
+  },
+  "tasks.board.empty": {
+    "message": "Nic tu není.",
+    "sourceHash": "59f25b18207f6c575f482f8d2ec17aa621dd10d141265601e755256449007a23"
+  },
+  "tasks.comment.unknownProject": {
+    "message": "Neznámý projekt",
+    "sourceHash": "f70baa287e2932275596a8ebb69db7b5403e8ea8ab1723ecea4e5d7122b22c1b"
+  },
+  "tasks.comment.unknownTask": {
+    "message": "Neznámý úkol",
+    "sourceHash": "ebc156e5bfdc503a0886f0f845ec4ff212858e2d4e00d333aaf794e268f6250d"
+  },
+  "tasks.common.back": {
+    "message": "Zpět",
+    "sourceHash": "71027ea1b6a1233ef620d10fcecf58755580af4968170eebd8fc016ef31ca9d9"
+  },
+  "tasks.common.cancel": {
+    "message": "Zrušit",
+    "sourceHash": "0aefcb9d062221677ceee07930fa49ed10f6a585d65a367581f6f9f00e8b0e4f"
+  },
+  "tasks.common.create": {
+    "message": "Vytvořit",
+    "sourceHash": "94e529cd1587739dbf53b73fc9ce5abdee196a7d038e8725903e421de8cc6349"
+  },
+  "tasks.common.description": {
+    "message": "Popis",
+    "sourceHash": "8bb4515d1d0a0c7410879b05e404130aa0351c5ac57a4e99f839921a3abcf1d5"
+  },
+  "tasks.common.done": {
+    "message": "Hotovo",
+    "sourceHash": "bb9bc57d65b8bf311ebeaf421e1006236ec0ac920ac05808b7fd3b4cccc7652a"
+  },
+  "tasks.common.iconAndColour": {
+    "message": "Ikona a barva",
+    "sourceHash": "b21b2cff64eb55338d9cc26cdaec38de1c9df43d02a2925d43a88e8d166d0e37"
+  },
+  "tasks.common.noBucket": {
+    "message": "Bez sloupce",
+    "sourceHash": "08c2eb22661a5a86d306700c1ac1149ba78b61cae297a7b0a9ffa57c1ad19ba0"
+  },
+  "tasks.common.noProject": {
+    "message": "Bez projektu",
+    "sourceHash": "52ac3cf641058575c30800ccc09ed61152f7279332c159fb90af86c3458f1b96"
+  },
+  "tasks.common.noSpace": {
+    "message": "Bez oblasti",
+    "sourceHash": "c266d656e868cabae85b4130feb8ccdd7701c65c1d13af702b22e4e9b0877c91"
+  },
+  "tasks.common.none": {
+    "message": "Žádné",
+    "sourceHash": "3f697c8aef4262a08707fb8a0dc0d0ae722dab23b3e4a6357a687eeedaef03d2"
+  },
+  "tasks.common.save": {
+    "message": "Uložit",
+    "sourceHash": "d36e7c328b980a6f085940e3ec5b4519792a4a10b46c024806f1631891e499d6"
+  },
+  "tasks.common.showLess": {
+    "message": "Zobrazit méně",
+    "sourceHash": "e1f3db8fcc1f3747826ccf3354a70dcdf76d31e2b2a741fb63ff37c50f98d7fd"
+  },
+  "tasks.common.undo": {
+    "message": "Zpět",
+    "sourceHash": "8a98cd1502b824151a081f782272ceb4581fd313213dce919ef4891eb79b7fdc"
+  },
+  "tasks.common.yesDelete": {
+    "message": "Ano, smazat",
+    "sourceHash": "602358cb67f199b653001efd8609a0f5debfaa23597bb3ff468cabf79043dcc7"
+  },
+  "tasks.composer.close": {
+    "message": "Zavřít",
+    "sourceHash": "eda29ee4ece6c637b354d4dae62079dec859995fc5b6fd31769a13c31c5659d6"
+  },
+  "tasks.conditions.completed.last30Days": {
+    "message": "Dokončeno za posledních 30 dnů",
+    "sourceHash": "35b408025f447d88bb3c90ebe6aaf39a3c9e988535ed4543e10738dc895cbce5"
+  },
+  "tasks.conditions.completed.last7Days": {
+    "message": "Dokončeno za posledních 7 dnů",
+    "sourceHash": "be1249b2a003bf76a00773333f4c65f861cac30620be5c450a5c7a302fb9d89b"
+  },
+  "tasks.conditions.completed.lastDay": {
+    "message": "Dokončeno za poslední den",
+    "sourceHash": "cdc0663ba5843b93467ecafb472d67d4cb0ca8dceebf96b88482c2b065f0e93c"
+  },
+  "tasks.conditions.completed.other": {
+    "message": "Dokončeno {value}",
+    "sourceHash": "2b769714cbfc914dfe6bfc71a24ec94db5b7d0c821952c69d382ef5ebf86fe45"
+  },
+  "tasks.conditions.completed.over30Days": {
+    "message": "Dokončeno před více než 30 dny",
+    "sourceHash": "9c9f00ea83bd68bfb669d71566e29a21275c0ff2139d3c06e034230f6648190f"
+  },
+  "tasks.conditions.created.last30Days": {
+    "message": "Vytvořeno za posledních 30 dnů",
+    "sourceHash": "6b1e8bccc3b805860ae9e96523b136a03fc26356664be644da2d707279d1ff28"
+  },
+  "tasks.conditions.created.last7Days": {
+    "message": "Vytvořeno za posledních 7 dnů",
+    "sourceHash": "fbd0d5f0107d0488583fa5d89e76eab3bed2c2e79dec205e467e0e022e098902"
+  },
+  "tasks.conditions.created.lastDay": {
+    "message": "Vytvořeno za poslední den",
+    "sourceHash": "22a8cd6162b541a1052008270e83da62a9adc0ad0ca12fb2f24055dae2b97153"
+  },
+  "tasks.conditions.created.other": {
+    "message": "Vytvořeno {value}",
+    "sourceHash": "0bca3b15abcfd603db6ae2a54c513a677fa03f200b3306127d02821106471360"
+  },
+  "tasks.conditions.created.over30Days": {
+    "message": "Vytvořeno před více než 30 dny",
+    "sourceHash": "10695c71b624a27b826a54f5102cba69a16ea16307653ca78fa9e27cc6462b57"
+  },
+  "tasks.conditions.due.next30Days": {
+    "message": "Termín v následujících 30 dnech",
+    "sourceHash": "ada69c5582c52e978c6f6d7b538393dde4515e1e3e394be8f8218885fe5a358e"
+  },
+  "tasks.conditions.due.next7Days": {
+    "message": "Termín v následujících 7 dnech",
+    "sourceHash": "984429016b780cbf04efcc1b144a9dd52a4641242c336a0bf54a8487264b46ef"
+  },
+  "tasks.conditions.due.none": {
+    "message": "Bez termínu",
+    "sourceHash": "9a24d176456ec0c7f5f3ac427a16a9ee3fe25270039e9b8bfaa3f0d5464e6387"
+  },
+  "tasks.conditions.due.other": {
+    "message": "Termín {value}",
+    "sourceHash": "5b37f75c10521f1e84bbd9b2c2e80b9b124d6bd5c6198327c4b8c33b64223305"
+  },
+  "tasks.conditions.due.overdue": {
+    "message": "Po termínu",
+    "sourceHash": "434d79b898eb4503294210404eebf44862877e51b3c4872e1a1e615f49351342"
+  },
+  "tasks.conditions.due.today": {
+    "message": "Termín dnes",
+    "sourceHash": "ed824633ff6540a18c5dc13e575a757a46082ddfc73063d14e96f1dca0e29405"
+  },
+  "tasks.conditions.everyTask": {
+    "message": "Každý úkol",
+    "sourceHash": "e4e70d04d43ebd3b0d4d9e4433f34cc242e38707613d160ca91dbdd939706a16"
+  },
+  "tasks.conditions.is.archived": {
+    "message": "Archivováno",
+    "sourceHash": "d8be208638c3bfb1241dc1f3c44649c6136fabde5e9121dcd563a4cd12ea34c8"
+  },
+  "tasks.conditions.is.closed": {
+    "message": "Hotovo nebo zrušeno",
+    "sourceHash": "5612b5fac6229f892b50fc723daef6e1e676cdec2ad70255ee986bc603987d6c"
+  },
+  "tasks.conditions.is.open": {
+    "message": "Otevřít",
+    "sourceHash": "7bbebca804757bb952a718119972dfb0f5f1a4c1313a18c241dbd01c2cb11b76"
+  },
+  "tasks.conditions.is.overdue": {
+    "message": "Po termínu",
+    "sourceHash": "213f1c1076d8d2e5f4245cb6446eb76b751e0ad5fd4203db9276fc235c93302c"
+  },
+  "tasks.conditions.is.parent": {
+    "message": "Má podúkoly",
+    "sourceHash": "0bd9a5b53a16625225f8ad5bc53ea449309e34137d310c6f244341b74ebc038c"
+  },
+  "tasks.conditions.is.subtask": {
+    "message": "Podúkoly",
+    "sourceHash": "22c575c69f9c8f04486795f8bddeb97997678325cfdecf42cd3daeec3600da2f"
+  },
+  "tasks.conditions.not": {
+    "message": "Není {condition}",
+    "sourceHash": "bd2af792b4158d3128cf739496a0c83010c4e15e41329fab5a87e56fe2cd9e88"
+  },
+  "tasks.conditions.or": {
+    "message": "{first} nebo {second}",
+    "sourceHash": "de7dbd87375068867745329d4733714d3ea29a83c3c2a33beac6952a2ac008c6"
+  },
+  "tasks.conditions.priority": {
+    "message": "Priorita: {name}",
+    "sourceHash": "8945c5dd50673e4be6ee88ade7aae1699b5465777487e7e641cebab52f274b63"
+  },
+  "tasks.due.from": {
+    "message": "Od {date}",
+    "sourceHash": "3506beca25c95cc14f1c34d8b27d00371e230ecd59443e6c4cc0b29b59ac53dc"
+  },
+  "tasks.due.today": {
+    "message": "Dnes",
+    "sourceHash": "5642d0e5127a0fc58bf2d2f5ac463f9954142f8e353491b4009cc981baa05b85"
+  },
+  "tasks.due.tomorrow": {
+    "message": "Zítra",
+    "sourceHash": "b2a18bad9904f4945035b0d62b96b9dad064b3c5918526e8b31f8a45e6078cbf"
+  },
+  "tasks.due.yesterday": {
+    "message": "Včera",
+    "sourceHash": "1e193065f44192e0acea7fa69570030a69a3aece27d74d33552a478f5e0a854b"
+  },
+  "tasks.errors.archiveFilter": {
+    "message": "Filtr se nepodařilo archivovat",
+    "sourceHash": "da7380eb3ed13cc6cfd0a4430b660125b810c6489dadf384f3296191d0003d9e"
+  },
+  "tasks.errors.archiveProject": {
+    "message": "Projekt se nepodařilo archivovat",
+    "sourceHash": "81de16c475292d43199fc77297f0cf0be94559b8977ac58af2f7ae48721e004b"
+  },
+  "tasks.errors.archiveSpace": {
+    "message": "Oblast se nepodařilo archivovat",
+    "sourceHash": "14a0af8cec0d42ad75a2bab547b9a7b2e48c78f6727ab1c17e65f44594cbd650"
+  },
+  "tasks.errors.archiveTask": {
+    "message": "Úkol se nepodařilo archivovat",
+    "sourceHash": "e35c60353df47525563bc11fbe8dabb3297135f0dbf870fd4683110436c00520"
+  },
+  "tasks.errors.createFilter": {
+    "message": "Filtr se nepodařilo vytvořit",
+    "sourceHash": "f3ada2bf61a2b4e2c5893bd049c489c95c5e58d4b4114b4faec850103baa4e26"
+  },
+  "tasks.errors.createProject": {
+    "message": "Projekt se nepodařilo vytvořit",
+    "sourceHash": "c5522664ca31bcc9a0479b587d7b62b5d2ab1a6c7cca480652e68106467cc304"
+  },
+  "tasks.errors.createSpace": {
+    "message": "Oblast se nepodařilo vytvořit",
+    "sourceHash": "2e0ac94b70c8d19726956afc307d0fcdc0b7578d023f95ea1851d1825866726d"
+  },
+  "tasks.errors.deleteSpace": {
+    "message": "Oblast se nepodařilo smazat",
+    "sourceHash": "8e5147d5729dc0796fa4db8b17c70b0f558234376be256ca205fed37156265dd"
+  },
+  "tasks.errors.filterChanged": {
+    "message": "Tento filtr byl změněn jinde. Zobrazuje se nejnovější verze.",
+    "sourceHash": "d6543eb625e8d04f427af49c8c06f4afdf2b8a4aebb31bd65d67872a8297b5e9"
+  },
+  "tasks.errors.filterExists": {
+    "message": "Filtr s tímto názvem již existuje",
+    "sourceHash": "c427012aa315b540581518c4cf642aa204e4defdb7f83e44d44925e6b4db126a"
+  },
+  "tasks.errors.projectChanged": {
+    "message": "Tento projekt byl změněn jinde. Zobrazuje se nejnovější verze.",
+    "sourceHash": "0bb486a3ab7cd88a6c090a8fe9c375eabeaecb136b73fd8026f2a0d2cd28df53"
+  },
+  "tasks.errors.projectExists": {
+    "message": "Projekt s tímto názvem již existuje",
+    "sourceHash": "ff539c813e76049c06fbed750a61a361f736d0d1d97f0fd26cc457d2e53e7d6d"
+  },
+  "tasks.errors.restoreTask": {
+    "message": "Úkol se nepodařilo obnovit",
+    "sourceHash": "e9daafd53760247fd8fbfb90a44b6d4617d10a8bc97361641521c383a3c43f50"
+  },
+  "tasks.errors.saveFilter": {
+    "message": "Filtr se nepodařilo uložit",
+    "sourceHash": "bb0a12899e8fe1b7bde779325066a109ef0d1af96b05b85fdfd4b1f00d244198"
+  },
+  "tasks.errors.saveProject": {
+    "message": "Projekt se nepodařilo uložit",
+    "sourceHash": "f177fe2e8579ccce36b2972f6b71e34edf71987679653e12af3e7ace6e30513e"
+  },
+  "tasks.errors.saveSpace": {
+    "message": "Oblast se nepodařilo uložit",
+    "sourceHash": "3245f7579bad01cb44afb0e8ff6093c13dc16850a8783eee0cdb7b4c5b4672cd"
+  },
+  "tasks.errors.saveTask": {
+    "message": "Úkol se nepodařilo uložit",
+    "sourceHash": "f78620fd171033047f4ca0179c10e34b4e16e888f08a34e4eed8ae09b5043c00"
+  },
+  "tasks.errors.spaceChanged": {
+    "message": "Tato oblast byla změněna jinde. Zobrazuje se nejnovější verze.",
+    "sourceHash": "f996e5fc6c6971feba198b39b3c420c9f73a694fa7859ed78705bd6992623cc9"
+  },
+  "tasks.errors.spaceExists": {
+    "message": "Oblast s tímto názvem již existuje",
+    "sourceHash": "7d4ac9945ee4ca26fa0d6e10d06796e6119bbd068453ec5b4beb1b7045239ed3"
+  },
+  "tasks.errors.taskChanged": {
+    "message": "Tento úkol byl změněn jinde. Zobrazuje se nejnovější verze.",
+    "sourceHash": "e1d2de0076a735f36587d9f759f1f0a4ea66727a2d20f0978096fb466e7b8e6d"
+  },
+  "tasks.field.bucket": {
+    "message": "Sloupec",
+    "sourceHash": "1c16f50ebd7345c4109da939d439b4921bb7433b9f9b21b948425d5e986335d8"
+  },
+  "tasks.field.due": {
+    "message": "Termín",
+    "sourceHash": "d2b573e5f75d7c20aeab2a9155799a533aebe96601830a10451de4e010741a3d"
+  },
+  "tasks.field.dueDate": {
+    "message": "Termín",
+    "sourceHash": "3fadde2b5bd3549bbc1a018ec81855f1557bae6730bd2fc187fe90dc5ea3e8ab"
+  },
+  "tasks.field.labels": {
+    "message": "Označení",
+    "sourceHash": "81d065bbd47f03ac05959e776d25b381180125cb3ded136f8c61a6c1935b86c7"
+  },
+  "tasks.field.priority": {
+    "message": "Priorita",
+    "sourceHash": "95db1fbf6c9bc6c368b07b27dc5de5d989d6e27dbc6a8dbfd51fe46f36c8346a"
+  },
+  "tasks.field.project": {
+    "message": "Projekt",
+    "sourceHash": "c52ba24825853cbe155b5828642e21da262307b0c3d5d82366bdd5bb53eac8b6"
+  },
+  "tasks.field.space": {
+    "message": "Oblast",
+    "sourceHash": "52c2c027a79062c5fd37cecf6b73cb1cb1a0366dcd4e8f4e8305cfc8c203693f"
+  },
+  "tasks.field.status": {
+    "message": "Stav",
+    "sourceHash": "c1247c88f8cad1d4f16c0d827c89127ef66fcd460ed879cc56a507621ac97acf"
+  },
+  "tasks.field.target": {
+    "message": "Cíl",
+    "sourceHash": "f6975af104bde73e05b70fdd64e9c8bddb3ab004dc73fa6e7d52906a06e175a2"
+  },
+  "tasks.field.targetDate": {
+    "message": "Cílový termín",
+    "sourceHash": "9bb82313b09fe4264ca18301bb1a92c6a978eab3180340dfb871fcf9fe9505a9"
+  },
+  "tasks.filter.addCondition": {
+    "message": "Přidat podmínku",
+    "sourceHash": "74b70135a795dd55fdb1c6a498837fead848882fd483237e3ca9728aaaea09ab"
+  },
+  "tasks.filter.age.last30Days": {
+    "message": "Za posledních 30 dní",
+    "sourceHash": "9c24957ae955193e0ee0f1edc0f18ca9d1389937bd2032be3ce28244fea849d4"
+  },
+  "tasks.filter.age.last7Days": {
+    "message": "Za posledních 7 dní",
+    "sourceHash": "eef3316f7e723b2c234f5e0cc295af9933798dca1d7df09fc75e4cbe615c07b9"
+  },
+  "tasks.filter.age.lastDay": {
+    "message": "Za poslední den",
+    "sourceHash": "4109e9649c3ff8aa71d95a7e67772ffd4527cac241ee1e4e12141f32b9b782d3"
+  },
+  "tasks.filter.age.over30Days": {
+    "message": "Před více než 30 dny",
+    "sourceHash": "6ef974a013caa3fbc80a1c60b21281d4129131502051d52b4905be6657bbea23"
+  },
+  "tasks.filter.copyName": {
+    "message": "{name} (kopie)",
+    "sourceHash": "537e9ed960e89da831f2fbc8fcc6a779d97d359fa23ddaf87302f9b4468b9cbd"
+  },
+  "tasks.filter.delete": {
+    "message": "Smazat filtr",
+    "sourceHash": "6358055b1a80c2a8221250aeb7a9bf5db007b691ace9c8c88d0841ae6d4e9735"
+  },
+  "tasks.filter.deleteConfirmDescription": {
+    "message": "„{name}“ se odebere z domovské obrazovky Úkolů, a to i na počítači. Jeho úkoly nebudou nijak ovlivněny.",
+    "sourceHash": "13f8ff055a770ff3d7eb01a82f43d8aa98b2a508fa1588270405f325bd09b2ff"
+  },
+  "tasks.filter.deleteConfirmTitle": {
+    "message": "Smazat filtr?",
+    "sourceHash": "c2431743f7fbcccb185cfb0e80314ae18a17f37f06cb7b0e3b27ec68deb95d5d"
+  },
+  "tasks.filter.due.next30Days": {
+    "message": "Během následujících 30 dní",
+    "sourceHash": "5904e30d7adda6f3c56f299e93a4c7efb237d168704fff85f3805bd9b01f7e4d"
+  },
+  "tasks.filter.due.next7Days": {
+    "message": "Během následujících 7 dní",
+    "sourceHash": "09939a9e94809b9873f79a8e088027cbba38888114ae3cdf0860543993ff1d36"
+  },
+  "tasks.filter.due.none": {
+    "message": "Bez termínu",
+    "sourceHash": "28a5baec896dc7fd7195ec867e237c12c8b5cc305e51db920976b014c189c19d"
+  },
+  "tasks.filter.due.overdue": {
+    "message": "Po termínu",
+    "sourceHash": "3acb3642297d8bfdc410b35c2b266e4223d177bdf6b6c51be87975c77210962f"
+  },
+  "tasks.filter.due.today": {
+    "message": "Dnes",
+    "sourceHash": "d4c09ccd177dc5cec70aca1ed372b915c71525b776abcc3dcdfda862e89f2036"
+  },
+  "tasks.filter.duplicate": {
+    "message": "Duplikovat",
+    "sourceHash": "4d001cab7f8d37a9fedbfdae98fcf012ba43f6b303a38d84ddd2c7f026797029"
+  },
+  "tasks.filter.edit": {
+    "message": "Upravit filtr",
+    "sourceHash": "968a96b27170d7434545bdb475d3fbc57c7f5839eff606beb09591baa84cd145"
+  },
+  "tasks.filter.field.completed": {
+    "message": "Dokončeno",
+    "sourceHash": "8cac942e1a93729cb0007b706c0808f2be9096b2241078d0d59bda0639ebf1a6"
+  },
+  "tasks.filter.field.created": {
+    "message": "Vytvořeno",
+    "sourceHash": "e16473ebfcaf0a668fa4eb82dbf4ac3259e04a6682b9928adb8d57f97ae5cddd"
+  },
+  "tasks.filter.field.is": {
+    "message": "Úkol",
+    "sourceHash": "912f18f025709bcd3f4e8f6d8f784e70cfd20be6db94dd74cae65ea8d90c8e3f"
+  },
+  "tasks.filter.field.label": {
+    "message": "Označení",
+    "sourceHash": "83c4323e4e5d7ad5ad38bd18d4e215f3b14147bd41b5118973ecb8dc18943970"
+  },
+  "tasks.filter.is": {
+    "message": "je",
+    "sourceHash": "c931337f62d4537c225cbfae4c853826edda0dd5bf511df0418ddb788d2328a0"
+  },
+  "tasks.filter.is.archived": {
+    "message": "Archivováno",
+    "sourceHash": "004eefa209d98e832dc2a5069755bd112709dc46ed031cc3459cc07595588296"
+  },
+  "tasks.filter.is.closed": {
+    "message": "Hotovo nebo zrušeno",
+    "sourceHash": "4eda03af331b672449f42e8ecd0e2cce94945bd8296dd1a0282f5fe9baffadad"
+  },
+  "tasks.filter.is.open": {
+    "message": "Otevřít",
+    "sourceHash": "01fc95a42c6db0147d381361539f83206109a457085f9c46647b21bfda44426b"
+  },
+  "tasks.filter.is.overdue": {
+    "message": "Po termínu",
+    "sourceHash": "73dc78d5337db808e86ac03b9e5604325e96a523ac24660123159cbc4d385cce"
+  },
+  "tasks.filter.is.parent": {
+    "message": "Nadřazený úkol s podúkoly",
+    "sourceHash": "42159c8186286a0429f1f0b4efd09bf741146ac18ac449e376fb7077e21eed34"
+  },
+  "tasks.filter.is.subtask": {
+    "message": "Podúkol",
+    "sourceHash": "0fcd762c3e84616b97c432c6108b62824f67e5f8c707061bd0494b679eb42ae4"
+  },
+  "tasks.filter.isNot": {
+    "message": "není",
+    "sourceHash": "ead95fd11b359fad048f9430fa8ddfbe3ff3d83dd914a901e1621dad3ad539d7"
+  },
+  "tasks.filter.matchCount": {
+    "message": {
+      "one": "{count} úkol odpovídá.",
+      "few": "{count} úkoly odpovídají.",
+      "many": "{count} úkolů odpovídá.",
+      "other": "{count} úkolů odpovídá."
+    },
+    "sourceHash": "bcb11641cc9e4aec97060fa2d605f721ed1bc9d3163abc747a6eea9a4e40c675"
+  },
+  "tasks.filter.matchCountNoConditions": {
+    "message": {
+      "one": "Bez podmínek odpovídají všechny úkoly. {count} úkol odpovídá.",
+      "few": "Bez podmínek odpovídají všechny úkoly. {count} úkoly odpovídají.",
+      "many": "Bez podmínek odpovídají všechny úkoly. {count} úkolů odpovídá.",
+      "other": "Bez podmínek odpovídají všechny úkoly. {count} úkolů odpovídá."
+    },
+    "sourceHash": "89f1f9ac190b1bdaa38d4abd4d93e5224f0076ff75b75477a5a1629ef98ee2e2"
+  },
+  "tasks.filter.namePlaceholder": {
+    "message": "Název filtru",
+    "sourceHash": "8dcf45ab71d0769ab48962c35a39bc1e53c4dd0d5a3a945e83b13f410023d464"
+  },
+  "tasks.filter.negatedAccessibility": {
+    "message": "není. Změnit na je",
+    "sourceHash": "5cabed242d58497bc413b5b009b0dfffd6210b558cda924f1debbc455d4a5d47"
+  },
+  "tasks.filter.new": {
+    "message": "Nový filtr",
+    "sourceHash": "a2513001cdd113dbb154ccb9d5efa6de919993fa891524c9f477511ea0c0ab6f"
+  },
+  "tasks.filter.notNegatedAccessibility": {
+    "message": "je. Změnit na není",
+    "sourceHash": "a88074627dc64a4a22133c2d0fe4063d7e04a4fb95795b1fd5cb178fc55ef379"
+  },
+  "tasks.filter.nothingToPick": {
+    "message": "Zatím není z čeho vybírat.",
+    "sourceHash": "b38172f26da3bda4619b7326c1cae2377ddcd04c4bb5c947aa1ca92c45887036"
+  },
+  "tasks.filter.options": {
+    "message": "Možnosti filtru",
+    "sourceHash": "df0ff619756b65a7d2a19a603bdb2dc8a9e27ed1dcfefa70ae69c6adee91d10d"
+  },
+  "tasks.filter.or": {
+    "message": "nebo",
+    "sourceHash": "c0a94c56633ed59d44ef11a504b358d3c2d2159b73ede134a7a4b064deced35f"
+  },
+  "tasks.filter.removeCondition": {
+    "message": "Odebrat podmínku",
+    "sourceHash": "61b9c68ef3b4bd3053bc2819fcd75c91708212948be62686160a77787bd4653f"
+  },
+  "tasks.filter.showTasksWhere": {
+    "message": "Zobrazit úkoly, kde",
+    "sourceHash": "29fc76695075a1ef7dc0598eaceaaf78e1866bc9a3d8c2c3c422a09209dda555"
+  },
+  "tasks.filter.words": {
+    "message": "Slova",
+    "sourceHash": "60ba20dc7f534dc29fdef9850ef0ab04625ba040f5dc64130b49203c8c41539f"
+  },
+  "tasks.home.buckets": {
+    "message": "Sloupce",
+    "sourceHash": "e8762a686bdb7bc7e3555aeef6cc4c6fb9e6b8577f84b66c2d4c5daae50a52f7"
+  },
+  "tasks.home.emptyDescription": {
+    "message": "Úkoly, které sem přidáte nebo je přidáte na počítači, se zobrazí v tomto seznamu. Projekty seskupují související úkoly.",
+    "sourceHash": "21ffb2ca1ab1c9d21ba1ae2ba36b048d887319f5e061d4e085f93bfc52c47afe"
+  },
+  "tasks.home.emptyTitle": {
+    "message": "Zatím nic k vyřízení",
+    "sourceHash": "354757cac3de2e974262ed08e9b70452393a9e5f25da1348831d221335f555dd"
+  },
+  "tasks.home.hideSpaceProjects": {
+    "message": "Skrýt projekty oblasti {name}",
+    "sourceHash": "dbe10cfc6b49d27cb58109e5db3d81d9ee7dae035dff85d2ff73b5bac2e8e4f0"
+  },
+  "tasks.home.more": {
+    "message": {
+      "one": "{count} další",
+      "few": "{count} další",
+      "many": "{count} dalších",
+      "other": "{count} dalších"
+    },
+    "sourceHash": "13006ff0ad9e71e322f12660c8ca4bfe65a1d18acf911955f7aaf08d1e969656"
+  },
+  "tasks.home.new": {
+    "message": "Nový",
+    "sourceHash": "d4607dd5c38a3524a028b0b2cfe615aff783c5814b20cbd5324d6d8ae4125c04"
+  },
+  "tasks.home.newFilterDetail": {
+    "message": "Úkoly odpovídající hledání",
+    "sourceHash": "c11922bd23cd268260bbc3c189cf64a7f340b7939404c6ff9af3e52ad05c5b99"
+  },
+  "tasks.home.newProjectDetail": {
+    "message": "Cíl s vlastními úkoly",
+    "sourceHash": "2e4a276c46636ff129daefa1fdf1839302bd1e43fa79b774d97466cd82dc0a2c"
+  },
+  "tasks.home.newSpace": {
+    "message": "Nová oblast",
+    "sourceHash": "77e52692913501f5b08944a8d26fad3e392c82ad2e04cdf137384b504775ca96"
+  },
+  "tasks.home.newSpaceDetail": {
+    "message": "Skupina projektů",
+    "sourceHash": "d1547a00ee150122bed4e5c5be1be3236507db086848fe2c722311b2f7894b67"
+  },
+  "tasks.home.readError": {
+    "message": "Úkoly se nepodařilo načíst: {error}",
+    "sourceHash": "d2b84a0d96a1772929f470c576c0b365838dd87e1a441d2e8ea3594e6bd8edcb"
+  },
+  "tasks.home.showSpaceProjects": {
+    "message": "Zobrazit projekty oblasti {name}",
+    "sourceHash": "547f29dd8dacf7345fbf7d345c4c3fee53e2bbbef57cc30556de2b5c3c29a0f0"
+  },
+  "tasks.home.spaces": {
+    "message": "Oblasti",
+    "sourceHash": "a2e5f9d8d638b79a73cbe692e614a3d96f73680e16233f31edf6a8eb6b0620bf"
+  },
+  "tasks.home.title": {
+    "message": "Úkoly",
+    "sourceHash": "729ba6e854b813c52d384be8db9b20ae92a7955be6ad75aa0977d4971c68dae3"
+  },
+  "tasks.linkDisplay.accessibilityLabel": {
+    "message": "Zobrazení odkazů na úkoly",
+    "sourceHash": "8d561c0c07c8526d1e9eae52034a1b7e95361c3c8028a50b21e7975dfed3e99a"
+  },
+  "tasks.linkDisplay.footer": {
+    "message": "Jak se zobrazují úkoly propojené v poznámkách.",
+    "sourceHash": "866c1baf08652cc7c5c71fe21e0f34e08e628a1fa95eba85d6c877b3dac05351"
+  },
+  "tasks.linkDisplay.large": {
+    "message": "Velká",
+    "sourceHash": "650f4423d46394d9e74d98fe55efb72ff6845e010d5c6171df5ae991d73945bc"
+  },
+  "tasks.linkDisplay.largeDescription": {
+    "message": "Název úkolu",
+    "sourceHash": "b447f9a83675637d8d81bf2a74624d751794223b6c8a49359ebd5c4fd5564936"
+  },
+  "tasks.linkDisplay.previewLead": {
+    "message": "Navázat dne",
+    "sourceHash": "7f93d07a17d3758c483259e696c0afb33a28566f87bebeae151d4be5fcdc8974"
+  },
+  "tasks.linkDisplay.previewTitle": {
+    "message": "Připravit koncept oznámení o spuštění",
+    "sourceHash": "72ec93499fb10963986c9d0cde615ce27ffe127e974641894d28efb26f2958cc"
+  },
+  "tasks.linkDisplay.short": {
+    "message": "Krátký",
+    "sourceHash": "877296e93764bc0a09354c567cdfb484cbdec7f149bce9960d6ea2b65088c53e"
+  },
+  "tasks.linkDisplay.shortDescription": {
+    "message": "ID úkolu",
+    "sourceHash": "7a89a63b6de2ecd7affea020820e27038c7af7e058070900cede3433ef825c38"
+  },
+  "tasks.linkDisplay.title": {
+    "message": "Odkazy na úkoly",
+    "sourceHash": "474b342a57f3d1d34dc2e11682763ab3f8c52823d7300625c5ced8c14073152a"
+  },
+  "tasks.list.bucketDeleted": {
+    "message": "Tento sloupec byl smazán.",
+    "sourceHash": "2178cf1abcb1eae02774b22e72bab3bd5a226ec1f2de5d20a25de97262fbf1d5"
+  },
+  "tasks.list.filterDeleted": {
+    "message": "Tento filtr byl smazán.",
+    "sourceHash": "1ddef7eeb5e3ae2c7309e41c3940c20bdf4b436e38d9e10ee57c77341981b324"
+  },
+  "tasks.list.hideDone": {
+    "message": "Skrýt hotové",
+    "sourceHash": "58cf6eeace8f3c0c98a6b0129217aca0c4654a8feb6376f6ec224b685779969f"
+  },
+  "tasks.list.labelEmpty": {
+    "message": "Žádné úkoly nemají toto označení.",
+    "sourceHash": "c46600ef470af25f406f3f4ff1d7f8c2931652dcc9220d73d86c5dac72bef95f"
+  },
+  "tasks.list.newTaskInGroup": {
+    "message": "Nový úkol ve skupině {group}",
+    "sourceHash": "d9fcc2b9cf7b7676f30f6de0218d0c2d3bb2fe42e8825d68edcd7b1b4ed3e562"
+  },
+  "tasks.list.noMatches": {
+    "message": "Žádné úkoly neodpovídají.",
+    "sourceHash": "6983418972f499d05024155ad9f76af061ea0ba8423e7cd5edf1f4f1a4aee039"
+  },
+  "tasks.list.showDone": {
+    "message": {
+      "one": "Zobrazit {count} hotový",
+      "few": "Zobrazit {count} hotové",
+      "many": "Zobrazit {count} hotových",
+      "other": "Zobrazit {count} hotových"
+    },
+    "sourceHash": "e5ce009b6a386b5df753f05e97644ab29d9bce0165387de4732610fe72fcf499"
+  },
+  "tasks.loading": {
+    "message": "Načítání úkolů",
+    "sourceHash": "c2c4f2ab7e9dc90d9e84fb7409f5e2826757afa05069d06dda4d17f29b6c89b1"
+  },
+  "tasks.newTask": {
+    "message": "Nový úkol",
+    "sourceHash": "ac34b4419861dc657fcbc94d43e0a95b79fb7c32acda488161b37bcc2801a837"
+  },
+  "tasks.peek.noProjects": {
+    "message": "Zatím žádné projekty",
+    "sourceHash": "4126f62f078e255bbbd8fd6bd6c2cf2d15009829ed3aead2195428843a287e77"
+  },
+  "tasks.peek.openProject": {
+    "message": "Otevřít projekt",
+    "sourceHash": "21cdf4e737950f4907c9019d06d0f039211ae9671766cbb696b2befaced58bbf"
+  },
+  "tasks.peek.openSpace": {
+    "message": "Otevřít oblast",
+    "sourceHash": "3ad88fb375c63d0fe000174e043fa6f9a6c84e4b5fbb08b12880997e1649ceb9"
+  },
+  "tasks.peek.openTask": {
+    "message": "Otevřít úkol",
+    "sourceHash": "e839ecb155f480d0c945594db3b741f063e12bc41dd8ed78b73f7908b9e59b57"
+  },
+  "tasks.peek.openTaskCount": {
+    "message": {
+      "one": "{count} otevřený úkol",
+      "few": "{count} otevřené úkoly",
+      "many": "{count} otevřených úkolů",
+      "other": "{count} otevřených úkolů"
+    },
+    "sourceHash": "496dea0709eb284c4934f7fc022d65340f3e3dbbeac304e803681260a55a7cfe"
+  },
+  "tasks.peek.projectCount": {
+    "message": {
+      "one": "{count} projekt",
+      "few": "{count} projekty",
+      "many": "{count} projektů",
+      "other": "{count} projektů"
+    },
+    "sourceHash": "3fab1f012a541f4829b29b75fea50d969fb1afb03559961dbe912502f358cc87"
+  },
+  "tasks.picker.due.nextWeek": {
+    "message": "Příští týden",
+    "sourceHash": "d6279ebdc848b8abc26c12ff41408a714765861b99a732317b5b7bdad48d10b6"
+  },
+  "tasks.picker.due.pickDate": {
+    "message": "Vybrat datum",
+    "sourceHash": "f8dedc2890f260ac60c5155f69707091aa3f7a2e427c36bcb7ff84235183faf0"
+  },
+  "tasks.picker.due.pickDueDate": {
+    "message": "Vybrat termín",
+    "sourceHash": "606713b83f21e3d788f649bd93d4547dca0cdc20bf6b799f1652a4b5bf1e4ae8"
+  },
+  "tasks.picker.due.remove": {
+    "message": "Odstranit termín",
+    "sourceHash": "1f06a3aff940731b77a2960b6f26f2f14ee2a2c46be8f68dc8d9a8c44f96b262"
+  },
+  "tasks.picker.due.today": {
+    "message": "Dnes",
+    "sourceHash": "27dc4e670fcedbc62cad0f5b65fd31bffaab776a863a49901b3ccf76f4a8b175"
+  },
+  "tasks.picker.due.tomorrow": {
+    "message": "Zítra",
+    "sourceHash": "c1178dd6c6fa9e8d44c82644350cbb7bfb8f660b30eaee80272cd0339d4212f8"
+  },
+  "tasks.picker.labels.create": {
+    "message": "Vytvořit „{name}“",
+    "sourceHash": "21365c503d644eef024976771ed403babc6f47d5d116ec82b3aa660cf1170a20"
+  },
+  "tasks.picker.labels.searchPlaceholder": {
+    "message": "Hledat nebo vytvořit označení",
+    "sourceHash": "0c7f8c888f4e3c83b417ae61fd3b450edd4510a0737b51a3527846c91c6fc5bf"
+  },
+  "tasks.picker.otherProjects": {
+    "message": "Ostatní",
+    "sourceHash": "198bee4a0956adc3214a033d7c56d6e03b469a5158f5842bbc1bfe80ee8bad51"
+  },
+  "tasks.picker.removeTargetDate": {
+    "message": "Odebrat cílové datum",
+    "sourceHash": "d0d40b60f992ac943169cdc8362612317cbcb31615709785d15ef4833e6aea95"
+  },
+  "tasks.picker.spaceOnly": {
+    "message": "Pouze oblast",
+    "sourceHash": "1fd8b2be20f6b70c32889f284b37af04565b5ebb3abb608921c38fb9178f7284"
+  },
+  "tasks.priority.high": {
+    "message": "Vysoká",
+    "sourceHash": "2195895016c255402a1b4028528821a27665f44665c18c4969bff14c29c01f4e"
+  },
+  "tasks.priority.low": {
+    "message": "Nízká",
+    "sourceHash": "1f1746278e09d2c5cdc50afc3d6d30e3892678578ed8b5ed93cc90d91f99e0f1"
+  },
+  "tasks.priority.medium": {
+    "message": "Střední",
+    "sourceHash": "475089c3541dfc4d15b80aeaf2b507dc416968614aa842e1eb8042c1fbf9744c"
+  },
+  "tasks.priority.none": {
+    "message": "Bez priority",
+    "sourceHash": "51829a5bd12c5887b5928d832016a7af65cd2074778acead7a26f4aa27c741bf"
+  },
+  "tasks.priority.urgent": {
+    "message": "Naléhavá",
+    "sourceHash": "2c23193fad0e9ed5cced66b5645fa284f682533addd8192a95b912b0fb2aa59e"
+  },
+  "tasks.progress.done": {
+    "message": {
+      "one": "{completed} z {count} úkolu hotovo",
+      "few": "{completed} z {count} úkolů hotovo",
+      "many": "{completed} z {count} úkolů hotovo",
+      "other": "{completed} z {count} úkolů hotovo"
+    },
+    "sourceHash": "22b1d79ff622379b172b29ffb97c2068dbf629343adff52957145f226c62d04f"
+  },
+  "tasks.progress.noTasks": {
+    "message": "Zatím žádné úkoly",
+    "sourceHash": "747645c2f962a1401163ea5cf683b415a14fe9878715314aac2f562fc5bf0de7"
+  },
+  "tasks.progress.overdue": {
+    "message": {
+      "one": "{count} po termínu",
+      "few": "{count} po termínu",
+      "many": "{count} po termínu",
+      "other": "{count} po termínu"
+    },
+    "sourceHash": "b0402041438370e4836faa4d959afeafb542a611a8104e1dbd61f54380080295"
+  },
+  "tasks.progress.percentDone": {
+    "message": "{percent} % hotovo",
+    "sourceHash": "72f54c1c9a73efcb4fb7dca6a3a554fcf848ec78af4b99248c3ba10168194153"
+  },
+  "tasks.project.empty": {
+    "message": "Zatím žádné úkoly. Klepnutím na + přidejte první.",
+    "sourceHash": "f0dbddd8ea8ab89475305d2ba241649ccc02729d511c719001055c74dfaa48e8"
+  },
+  "tasks.project.overview": {
+    "message": "Přehled",
+    "sourceHash": "f0a4518cdeec0a85374cc6fab30307a16d4edb16ad5cf563f98f3add32d7f2ec"
+  },
+  "tasks.project.progressAccessibility": {
+    "message": "{percent} % hotovo. Zobrazit přehled",
+    "sourceHash": "12528835155fea383f0936b8b1c502d8d7779568c808b271553192f4448b6140"
+  },
+  "tasks.project.tasks": {
+    "message": "Úkoly",
+    "sourceHash": "ff79c30636765f644598df26d11d1874fe52f8ac435aae9c8291a324348356f3"
+  },
+  "tasks.projectActions.archive": {
+    "message": "Archivovat projekt",
+    "sourceHash": "3679003e8044287984f6683191e85e8751a242c956cadc631221917b74011864"
+  },
+  "tasks.projectActions.archived": {
+    "message": "Archivováno: {name}",
+    "sourceHash": "fb2592d8b4c6f0863016374a1cdf5c9860d9ba2591fd3fcdcb43b5304e044bde"
+  },
+  "tasks.projectActions.edit": {
+    "message": "Upravit projekt",
+    "sourceHash": "c4b6decffdd0b78fb633ef56090876ca1f96fee288f51ac0fd3b97bd784e0738"
+  },
+  "tasks.projectActions.menuLabel": {
+    "message": "Akce projektu",
+    "sourceHash": "29458f8de6dbd4facc794c95c541824012270f3efae6f1036c1d8ded92f7cd5d"
+  },
+  "tasks.projectActions.moveToSpace": {
+    "message": "Přesunout do oblasti",
+    "sourceHash": "a4a53a310d35463a26cfc2dd2e95a9e74349db3f164750de6b9df114304415b2"
+  },
+  "tasks.projectActions.pin": {
+    "message": "Připnout projekt",
+    "sourceHash": "b082e638c3a61857f31c6c47fc97db57e765342a47b39293061fb59db4b31ff0"
+  },
+  "tasks.projectActions.unpin": {
+    "message": "Odepnout projekt",
+    "sourceHash": "daccb93c3953b7378335e3a5d9fb07bd57b789287eb036c867b0837bc9125fba"
+  },
+  "tasks.projectComposer.create": {
+    "message": "Vytvořit projekt",
+    "sourceHash": "ce7637af5446da041947638927cd4079e8dc5b7294bad3f206dd5d50009f388e"
+  },
+  "tasks.projectComposer.descriptionPlaceholder": {
+    "message": "Přidat popis",
+    "sourceHash": "ac6a1ead3322f2c8815d73342db2bc753c6f203776a6a32766b1c3e90570c287"
+  },
+  "tasks.projectComposer.namePlaceholder": {
+    "message": "Název projektu",
+    "sourceHash": "ff7830ee4c19c7f6b230a75e6fcf8612efb25e93cb6bb743ea15bf679a553723"
+  },
+  "tasks.projectComposer.noSpaceAccessibility": {
+    "message": "Oblast: žádná. Změnit",
+    "sourceHash": "a6cada96d4a1f45ca321cc31f04ac9946b83ae59a937357d352063ccebb9dd82"
+  },
+  "tasks.projectComposer.save": {
+    "message": "Uložit projekt",
+    "sourceHash": "a0b50723c99e9468c8b80fb0b59076a2df881a314990bc0858e692253bff8dec"
+  },
+  "tasks.projectComposer.spaceAccessibility": {
+    "message": "Oblast: {name}. Změnit",
+    "sourceHash": "1ff869a149c027ad4ec4ec6aa2ac6cee7e88ee0422302a2f725e99cf38da86a8"
+  },
+  "tasks.projectStatus.backlog": {
+    "message": "Backlog",
+    "sourceHash": "d0f6d688dd1f203d2197c4df61cee6582c7d2f2297c7c432ae360f7b70092d65"
+  },
+  "tasks.projectStatus.cancelled": {
+    "message": "Zrušeno",
+    "sourceHash": "21bebea4c85d3bb6c25f3c01c9dfbbf81bacfddadf5f5fd138a642ba67b3817f"
+  },
+  "tasks.projectStatus.completed": {
+    "message": "Dokončeno",
+    "sourceHash": "7b8a6e9bc8efd0797fe2d4f6bb2b2aff4ad3cc461c2bd807ae25aaa81c4c1860"
+  },
+  "tasks.projectStatus.inProgress": {
+    "message": "Probíhá",
+    "sourceHash": "6d1e8804290715152e5635e504614c4b0f918b8bf390ab4b183027cf4c0b545f"
+  },
+  "tasks.projectStatus.paused": {
+    "message": "Pozastaveno",
+    "sourceHash": "89dc0512fcb7ecf9ccc103b8d2c6eae454128fee833fe7891cdd432f89caa0e0"
+  },
+  "tasks.projectStatus.planned": {
+    "message": "Plánováno",
+    "sourceHash": "c895bc9431112b759908dc8292b4e5c814bd0267f48bbb312f1e9633a1c8b4ae"
+  },
+  "tasks.quickCapture.destinationAccessibility": {
+    "message": "Cíl: {destination}. Změnit",
+    "sourceHash": "1ef797b7d89cba94f947f750f049cf3279fc85ea7843ff172eafb27a0e7fe33c"
+  },
+  "tasks.quickCapture.spaceAndProject": {
+    "message": "{space}, {project}",
+    "sourceHash": "e03c960a0620811c4651765bd4e19996328436aa60a68bb462196ad23407b9a3"
+  },
+  "tasks.row.comments": {
+    "message": "Komentáře",
+    "sourceHash": "20f6f97bbb3c49e7de6b1098ac3de0a46ffc0031fb6dfa24a8ef89f49f419698"
+  },
+  "tasks.row.created": {
+    "message": "Vytvořeno {date}",
+    "sourceHash": "d63a5861f5dae44acafc1e449fe1270c1bc14f037e4157e3cc294581d81fdb42"
+  },
+  "tasks.search.count.all": {
+    "message": {
+      "one": "{count} úkol",
+      "few": "{count} úkoly",
+      "many": "{count} úkolů",
+      "other": "{count} úkolů"
+    },
+    "sourceHash": "12909518d76034c731ee6ceaf2e4a155de5c8a3585da08e374d105b171c197c7"
+  },
+  "tasks.search.count.done": {
+    "message": {
+      "one": "{count} hotový úkol",
+      "few": "{count} hotové úkoly",
+      "many": "{count} hotových úkolů",
+      "other": "{count} hotových úkolů"
+    },
+    "sourceHash": "69d6f2d7a7dcb0f3eb174a987aabfffe4d7b22bf1b0ae46e6d28d47218b70d8f"
+  },
+  "tasks.search.count.open": {
+    "message": {
+      "one": "{count} otevřený úkol",
+      "few": "{count} otevřené úkoly",
+      "many": "{count} otevřených úkolů",
+      "other": "{count} otevřených úkolů"
+    },
+    "sourceHash": "ca55c1b98fc2e85f4f92d129cf87f91361f34dd8ceb907959cf9a00ed3b026a4"
+  },
+  "tasks.search.inNotes": {
+    "message": "v poznámkách: „{snippet}“",
+    "sourceHash": "c9618d8f797e3899a19989175811f3809746e2de5b7d53f490bb5e75f847a188"
+  },
+  "tasks.search.noResults": {
+    "message": "Žádné úkoly neodpovídají „{query}“.",
+    "sourceHash": "544b11c403f443dca8721a68cc14abf880167d0414c6490f3acb2f55c6090577"
+  },
+  "tasks.search.placeholder": {
+    "message": "Hledat úkoly",
+    "sourceHash": "5063934b27c5696ce2d9d98ea7009c8a065e106aaddf363a0c58f29fb52fd3b2"
+  },
+  "tasks.search.scope.all": {
+    "message": "Vše",
+    "sourceHash": "175ba265d6102424c19de459f57d0ac2269539f942b202384f2dbaa185572a9a"
+  },
+  "tasks.search.scope.done": {
+    "message": "Hotovo",
+    "sourceHash": "a3528029680f506b311c52eddf1512bc3a032637cc6d7958ed71bb84a3c14eee"
+  },
+  "tasks.search.scope.open": {
+    "message": "Otevřít",
+    "sourceHash": "75321358a9bc2af8a20611e46038eb666d0cac9bcc5d246086a62c24eed6d0b5"
+  },
+  "tasks.space.gone": {
+    "message": "Tato oblast byla archivována nebo smazána.",
+    "sourceHash": "b1e9caf5731345426f63c023fe2f4ba76568b9870f5422526b448288837f90df"
+  },
+  "tasks.space.nothingOpen": {
+    "message": "Žádné otevřené úkoly.",
+    "sourceHash": "10d523a79a7567d19743b5f20bd501bef360329d415c21d8470c55927ef28cdc"
+  },
+  "tasks.space.projects": {
+    "message": "Projekty",
+    "sourceHash": "82cfd786f94f445e05eefbafd54e64516a9813ae5afb51ff1d9592697c0820f2"
+  },
+  "tasks.space.showMore": {
+    "message": {
+      "one": "Zobrazit ještě {count}",
+      "few": "Zobrazit ještě {count}",
+      "many": "Zobrazit ještě {count}",
+      "other": "Zobrazit ještě {count}"
+    },
+    "sourceHash": "051a16ac1d305c7d23cba3793bbf72dca2279a1b953a9b5c3694ca521805e626"
+  },
+  "tasks.space.upNext": {
+    "message": "Příště na řadě",
+    "sourceHash": "f7aa335455a76efabbd5714724ad9878060e823348385c236a8501458aac50ad"
+  },
+  "tasks.spaceActions.archive": {
+    "message": "Archivovat oblast",
+    "sourceHash": "9521559d57bd8a54aa4f91a5baeb8f59a0ec6ae0644c2c04761d3986da40b947"
+  },
+  "tasks.spaceActions.archived": {
+    "message": "Archivováno: {name}",
+    "sourceHash": "46543383d1bfcd4d7d7ec1c91698f224cd3157fc73a1dbd2856b730c5e650c83"
+  },
+  "tasks.spaceActions.delete": {
+    "message": "Smazat oblast",
+    "sourceHash": "7fee6750887c757c8c01346210fe8849274ba9bf050dedc0c5d8f26a11f4435a"
+  },
+  "tasks.spaceActions.deleteConfirmTitle": {
+    "message": "Smazat oblast {name}?",
+    "sourceHash": "682c3f74dc13627b3b3c50be1e4d18c46850cea146968914748ef5aca9d5176c"
+  },
+  "tasks.spaceActions.deleteConfirmTitleUnnamed": {
+    "message": "Smazat oblast?",
+    "sourceHash": "0512eb5fd21feec23d8cfdbcb8c4b5389048a82770e3f6158d1772116d332ff2"
+  },
+  "tasks.spaceActions.deleteEmpty": {
+    "message": "Oblast bude trvale smazána. Její úkoly zůstanou mimo jakoukoli oblast.",
+    "sourceHash": "a0ca6daecc8358ea42849a23a2dd2b1db6c30ea4bcd0ef58c647411325841faa"
+  },
+  "tasks.spaceActions.deleteWithProjects": {
+    "message": {
+      "one": "Oblast bude trvale smazána. {names} přejde do Projektů a jejich úkoly zůstanou.",
+      "few": "Oblast bude trvale smazána. {names} přejdou do Projektů a jejich úkoly zůstanou.",
+      "many": "Oblast bude trvale smazána. {names} přejdou do Projektů a jejich úkoly zůstanou.",
+      "other": "Oblast bude trvale smazána. {names} přejdou do Projektů a jejich úkoly zůstanou."
+    },
+    "sourceHash": "36c5e18c479eb02db0c0215162d17832fabc4aaec444e5d62b121d113b1e9506"
+  },
+  "tasks.spaceActions.edit": {
+    "message": "Upravit oblast",
+    "sourceHash": "3832e460a6217537a8fa5afa5be28dc2af1ece78e1d50f50636a04ab8b629337"
+  },
+  "tasks.spaceActions.insights": {
+    "message": "Přehled",
+    "sourceHash": "36ee663094bc562c157bf06160d65c9359797031042d571157274c4f6294d5a8"
+  },
+  "tasks.spaceActions.menuLabel": {
+    "message": "Akce oblasti",
+    "sourceHash": "8cfb34787bd65447201d4424599d273afe19351ff0b3101606f9ec46b6ad4f7c"
+  },
+  "tasks.spaceActions.namesAndMore": {
+    "message": {
+      "one": "{first}, {second} a ještě {count} další",
+      "few": "{first}, {second} a ještě {count} další",
+      "many": "{first}, {second} a ještě {count} dalších",
+      "other": "{first}, {second} a ještě {count} dalších"
+    },
+    "sourceHash": "f30b4d341c116333ea36f1fb11fe5928c171b6ba976529e89d27ad40b38f1a44"
+  },
+  "tasks.spaceActions.newProject": {
+    "message": "Nový projekt",
+    "sourceHash": "b019f61cfea218f81f312a0e0ff10507b6c0a56e13b9e4f61a7d2ca6361b59f2"
+  },
+  "tasks.spaceActions.twoNames": {
+    "message": "{first} a {second}",
+    "sourceHash": "1fb09514a8f9911da94bf954525ada243c84c8f923b03c327c717fa34efa0f5f"
+  },
+  "tasks.spaceComposer.create": {
+    "message": "Vytvořit oblast",
+    "sourceHash": "f97aa926a2ca21e4a9bb089b1a3ce1aaebd446a93945853c01dc4f6e1da5756e"
+  },
+  "tasks.spaceComposer.descriptionPlaceholder": {
+    "message": "Čemu se tato oblast věnuje",
+    "sourceHash": "3909a93509e225019ee9c5ab68d7037f05a3891a7c75fb1aa096a753a3b8262b"
+  },
+  "tasks.spaceComposer.icon": {
+    "message": "Ikona a barva",
+    "sourceHash": "c04c41d20c0395f4349f4d42627af3ec1acc9cb2e1d3bedfc4a539af85830d3f"
+  },
+  "tasks.spaceComposer.iconAccessibility": {
+    "message": "Ikona a barva. Změnit",
+    "sourceHash": "a4994e8ffaab4596c2617d4ccd5660d95265324f579d5f2b177455518ba73693"
+  },
+  "tasks.spaceComposer.namePlaceholder": {
+    "message": "Název oblasti",
+    "sourceHash": "4e668d741597b332e7f42bca18b88e1b4a1b162acaa04cfe61fa1183178a56bc"
+  },
+  "tasks.spaceComposer.save": {
+    "message": "Uložit oblast",
+    "sourceHash": "cb57abc06f7484c8549c008c8933eaec71be6fd166ed934621e8ec115b519033"
+  },
+  "tasks.split.pickProject": {
+    "message": "Vyberte projekt, abyste viděli jeho úkoly.",
+    "sourceHash": "9a8e38c7bd5115a069c5180241799f839c756d326ac11186c6248de973c4c6f6"
+  },
+  "tasks.task.addSubtask": {
+    "message": "Přidat podúkol",
+    "sourceHash": "91f643e3037578b52abac57524f96cd983d3ed7d36ec34ecbd131875aed7fcbe"
+  },
+  "tasks.task.archive": {
+    "message": "Archivovat úkol",
+    "sourceHash": "eb4d93281cda0317ba398097576980c95e037fee00420e2ba613d8d6363c1c4b"
+  },
+  "tasks.task.dueLong": {
+    "message": "{relative}, {date}",
+    "sourceHash": "524738bf72b40a7b287d52d9be10effa54dc245707e98a86e9726f33a73d9ada"
+  },
+  "tasks.task.gone": {
+    "message": "Tento úkol byl archivován nebo smazán.",
+    "sourceHash": "ae6c645786caad6b9ee639da63805c6e1487baf83332a7c25a0c27bb4769e740"
+  },
+  "tasks.task.markDone": {
+    "message": "Označit jako hotové",
+    "sourceHash": "44f437604117ae15d7c3b7c36eba55e894a45804033d3e0b20cd560ad33c9e8a"
+  },
+  "tasks.task.reopen": {
+    "message": "Znovu otevřít",
+    "sourceHash": "41e46b722929b2465409d274fe7d578b009dcd96a89d0f6a14676ec514f15c9b"
+  },
+  "tasks.task.reopenTask": {
+    "message": "Znovu otevřít úkol",
+    "sourceHash": "cd8a07feb33fd7e7e3fb652eb89333f9f913d069de2cfa645ce305f321680fe4"
+  },
+  "tasks.task.subtaskOf": {
+    "message": "Podúkol úkolu",
+    "sourceHash": "6598a425715bf1a95dad948e3bc79229476bfb0d4a75dc75a09c12431131c29b"
+  },
+  "tasks.task.subtaskPlaceholder": {
+    "message": "Název podúkolu",
+    "sourceHash": "7e6fd50bae491c931153abbcf998a4d1cf9f88e70d043906da6aa93ec606f7c0"
+  },
+  "tasks.task.subtaskProgress": {
+    "message": {
+      "one": "{done} z {count}",
+      "few": "{done} z {count}",
+      "many": "{done} z {count}",
+      "other": "{done} z {count}"
+    },
+    "sourceHash": "13899bca0d18ac1d7614d50ff812246484528fb028ecf950ba1ca25cead26b24"
+  },
+  "tasks.task.subtasks": {
+    "message": "Podúkoly",
+    "sourceHash": "439e110d39828ff39b7f79d703b4fc43763882493ce93d04733fc39a6d4d7316"
+  },
+  "tasks.taskComposer.add": {
+    "message": "Přidat úkol",
+    "sourceHash": "f86c10951f032736ad672eea2dc2fe9478eb7d4e3dd5b99432dc7a8ac4e073fe"
+  },
+  "tasks.taskComposer.createMore": {
+    "message": "Vytvořit další",
+    "sourceHash": "918853249f13a5093c00feb923a2942612abc196b8cd6d489daadb5ac427d0d6"
+  },
+  "tasks.taskComposer.created": {
+    "message": "{id} vytvořen",
+    "sourceHash": "f8968c8c0c8662516aafe2de9461f892b15dd39b82b3fdd4f62767c5183188f8"
+  },
+  "tasks.taskComposer.noProjectAccessibility": {
+    "message": "Projekt: žádný. Změnit",
+    "sourceHash": "4b36c5bd9595b8225e5802560a0c15a0d28157567a4742452abd8b03a37d9159"
+  },
+  "tasks.taskComposer.notes": {
+    "message": "Poznámky",
+    "sourceHash": "a8eae0b70af28d24efc156c1e3602f6e6677ff4b27054e54326a8c01d9f4f13c"
+  },
+  "tasks.taskComposer.notesPlaceholder": {
+    "message": "Přidat poznámky",
+    "sourceHash": "fd7a7c0ad58b71851a41a6acaee77310da97601d0e42ebf9c514cd4ea5db7c0c"
+  },
+  "tasks.taskComposer.open": {
+    "message": "Otevřít",
+    "sourceHash": "bb1b30c0c3464b4930869cb6d024e57c291c216e4a19375b26eca51b6e02d780"
+  },
+  "tasks.taskComposer.projectAccessibility": {
+    "message": "Projekt: {name}. Změnit",
+    "sourceHash": "513d899882146f52a9a47b55ba13bd3e6ec5dfec0167ea906a2c3999c0ed7a9c"
+  },
+  "tasks.taskComposer.titlePlaceholder": {
+    "message": "Název úkolu",
+    "sourceHash": "e5cc7d8ca2c49a6edfbfaee3e94d97c6b446ab1104fb3380a2a87c6536d3b5ea"
+  },
+  "tasks.view.board": {
+    "message": "Nástěnka",
+    "sourceHash": "ea60546d12fd9d2bdb25d0acf86bcdeb444095e8915a6b383f9dc9fc04f341b1"
+  },
+  "tasks.view.field.created": {
+    "message": "Vytvořeno",
+    "sourceHash": "da24f31fe10d4a95bdad26e211161137b5b2ffcccb4d8798ee89db74379444af"
+  },
+  "tasks.view.field.id": {
+    "message": "ID",
+    "sourceHash": "b18ec0359edd8554b16c582cdf75b1ac7249e9a04e2689b0a5ca5387b4707420"
+  },
+  "tasks.view.field.start": {
+    "message": "Začátek",
+    "sourceHash": "fd29cf7ba312729958c50852b3a1c37cf5e778fd58e7bf4eea93c8bd15d64a62"
+  },
+  "tasks.view.groupBy": {
+    "message": "Seskupit podle",
+    "sourceHash": "0c87e32c492bec3bef87adfafc90861fb073a1358b4dfc245a165f1fbc7b6220"
+  },
+  "tasks.view.list": {
+    "message": "Seznam",
+    "sourceHash": "31da551a904261d74cc3f81353d8528743d0b28999f816cf65250b721055a51b"
+  },
+  "tasks.view.onRows": {
+    "message": "Na řádcích",
+    "sourceHash": "df5ebf2a2a085d57cbb8b1d2bdc7766d8703032d037efae6aeeef59ba173ff7f"
+  },
+  "tasks.view.options": {
+    "message": "Možnosti zobrazení",
+    "sourceHash": "60e051a0852aa583d283c243843cfb9350d93bbb3d31178800df32a96f0c4efc"
+  },
+  "tasks.view.savedOnDevice": {
+    "message": "Uloženo s tímto zobrazením na tomto zařízení.",
+    "sourceHash": "5ae49990c85c201ea349ac995421306a0f325f768c79a08c7243b21e19ea701f"
+  },
+  "tasks.view.showDone": {
+    "message": "Zobrazit hotové úkoly",
+    "sourceHash": "e8766b0d446ffd6cf414d46ac6a6133e0b56b8c2562f3b4b228b1f55ed23e388"
+  },
+  "tasks.view.sort.aToZ": {
+    "message": "A až Z",
+    "sourceHash": "3aee5843a2b4a313cc5660b258ff719b77e2f0fd27eb73cfe8e4d20747f2297f"
+  },
+  "tasks.view.sort.highestFirst": {
+    "message": "Nejvyšší první",
+    "sourceHash": "97b782fa6e969d74a98bcb7a02ac852c4f1cb975f6a77dc3ca44c9bdbbb0893d"
+  },
+  "tasks.view.sort.lastUpdated": {
+    "message": "Naposledy upraveno",
+    "sourceHash": "ed5a2a8ba273dc39c3b5b6972d03af1a1c1c94d9d2f272b7547ca7c727e676d8"
+  },
+  "tasks.view.sort.latestFirst": {
+    "message": "Nejnovější první",
+    "sourceHash": "a6b7668e063dfce0c17461614e9cb4e96fbfdef855dbf3e1a8b26e503bfdc134"
+  },
+  "tasks.view.sort.lowestFirst": {
+    "message": "Nejnižší první",
+    "sourceHash": "ca6a3eb860fb3c96391de83ed7e64a3df3197d1f6552facd255431db6c89e60f"
+  },
+  "tasks.view.sort.newestFirst": {
+    "message": "Nejnovější první",
+    "sourceHash": "a97d3e10772ade67c08ea22c9c267b2493ba151b95113d37ba81b40f0a51b23b"
+  },
+  "tasks.view.sort.oldestFirst": {
+    "message": "Nejstarší první",
+    "sourceHash": "e28dea34638d0eac899366cb9f745cf47404900a30e592c06113efd9bea65543"
+  },
+  "tasks.view.sort.soonestFirst": {
+    "message": "Nejbližší první",
+    "sourceHash": "016050d0f896ebb0feb77fad9139d8a91dd460bdc826a020b47458ad0a0b5328"
+  },
+  "tasks.view.sort.title": {
+    "message": "Název",
+    "sourceHash": "01e8324ac1f2d632c7752bcc0c0ba37aa068b428d836ad74f1126dce06a8d10d"
+  },
+  "tasks.view.sort.zToA": {
+    "message": "Z až A",
+    "sourceHash": "6cef8c5580052258843d4bc1466cd2f50e5b03fe2e2d56a80961f73ef6cb2af1"
+  },
+  "tasks.view.sortBy": {
+    "message": "Řadit podle",
+    "sourceHash": "9440c6a6d638d84cca1bb4541c1e6389a80a0dee79226b1247e3b1f53cb9f5b3"
+  },
+  "tasks.view.title": {
+    "message": "Zobrazení",
+    "sourceHash": "dd9bf50d2743a220eeb5d8c2a7981b39e2d7171b150acc5a20a4312331e7fba0"
+  }
+}

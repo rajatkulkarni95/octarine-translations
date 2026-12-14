@@ -14,6 +14,7 @@ on:
     types: [opened, synchronize, reopened, ready_for_review]
     paths:
       - "src/i18n/locales/**"
+      - "mobile/src/i18n/locales/**"
       - "src/i18n/glossary/**"
 
 permissions:
@@ -36,7 +37,7 @@ jobs:
             const locales = new Set();
             for (const { filename } of files) {
               const match =
-                filename.match(/^src\/i18n\/locales\/([^/]+)\//) ??
+                filename.match(/^(?:mobile\/)?src\/i18n\/locales\/([^/]+)\//) ??
                 filename.match(/^src\/i18n\/glossary\/([^/]+)\.json$/);
               if (match && match[1] !== "en") locales.add(match[1]);
             }

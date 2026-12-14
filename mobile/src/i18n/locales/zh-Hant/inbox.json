@@ -1,0 +1,934 @@
+{
+  "inbox.age.long.days": {
+    "message": {
+      "other": "{count} 天"
+    },
+    "sourceHash": "4fefcba0643b8a941b51b2d8e5b20637269c2053381129c0d9e1916abc706323"
+  },
+  "inbox.age.long.months": {
+    "message": {
+      "other": "{count} 個月"
+    },
+    "sourceHash": "99cc31b9b7185d1bca8de9a4e5465c3555059a3c19c22458dbf2674abb6656b4"
+  },
+  "inbox.age.long.today": {
+    "message": "今天",
+    "sourceHash": "de6fe23db047d925faa1f6abf1dd81ae3e7bec04822bd053f1b0a5cbc01aacaf"
+  },
+  "inbox.age.long.weeks": {
+    "message": {
+      "other": "{count} 週"
+    },
+    "sourceHash": "c4edce60df09c998a1cd249cde5c79ed2ea31ca7338ca57ee27e6a25c7d32d64"
+  },
+  "inbox.age.long.years": {
+    "message": {
+      "other": "{count} 年"
+    },
+    "sourceHash": "2c6d2367168513ceac4a92e05138ef9984d9a1670488a4d1a7443dee50dd3052"
+  },
+  "inbox.age.short.days": {
+    "message": {
+      "other": "{count} 天"
+    },
+    "sourceHash": "a97cd1e592581d52edcba3e8f230d281772e1800da9954332e3f1093ecb5915d"
+  },
+  "inbox.age.short.hours": {
+    "message": {
+      "other": "{count} 小時"
+    },
+    "sourceHash": "0260fced7d6345c98837ac08355c0f34f5e523ff09f1d1758678628be305d89b"
+  },
+  "inbox.age.short.minutes": {
+    "message": {
+      "other": "{count} 分"
+    },
+    "sourceHash": "d01198e7e12af7aac72e414fa297849cdb5bcb4d482742a1b9aeaeeea3ac8c22"
+  },
+  "inbox.age.short.months": {
+    "message": {
+      "other": "{count}月"
+    },
+    "sourceHash": "a49abaf071bc18fca29156b00d35238a29baec5e4ba396dd4aee4b8024a52b22"
+  },
+  "inbox.age.short.now": {
+    "message": "剛剛",
+    "sourceHash": "38bdc84ff863ed196aeb60e92b5451f0089ce0cd0f31f201a0fc47c7007a5812"
+  },
+  "inbox.age.short.weeks": {
+    "message": {
+      "other": "{count} 週"
+    },
+    "sourceHash": "a5d30d4138d26da59f03547d852ba9f6fb6008875c487a3e936ca16827b4ed38"
+  },
+  "inbox.age.short.years": {
+    "message": {
+      "other": "{count}年"
+    },
+    "sourceHash": "1441d9273a210903d3292106665cab71269e1f6b2b249ef0261f92193e23d2e6"
+  },
+  "inbox.appendNote.append": {
+    "message": "附加",
+    "sourceHash": "81255d0a7ef19d7ab15b7a23b1d05d0f22b736bf9e51949acb9bb8c053db0f49"
+  },
+  "inbox.appendNote.appending": {
+    "message": "附加中...",
+    "sourceHash": "06ac3121facf9a7de43db4163d7bb12947be50b224ca74f68279211720df75f3"
+  },
+  "inbox.appendNote.clearSearch": {
+    "message": "清除搜尋",
+    "sourceHash": "31cc5955f4bf9fe6df9bfc3731cc1253a380d107b7f874db5a91adad40d63693"
+  },
+  "inbox.appendNote.empty": {
+    "message": "找不到筆記",
+    "sourceHash": "142f39725a243ff5b0bed47fb483db93ae605d7830605a68b3201742e766a3b0"
+  },
+  "inbox.appendNote.noMatches": {
+    "message": "沒有符合「{query}」的筆記",
+    "sourceHash": "6473359ede82fd4aff3d7388c8043ce5cd7dcfd8498b62a92e7f3ae9aca87772"
+  },
+  "inbox.appendNote.searchPlaceholder": {
+    "message": "搜尋筆記…",
+    "sourceHash": "b795cabc5e2f9d6a1d6fcf24f280edb1e8fd56613dafc30402771b7f603fb650"
+  },
+  "inbox.appendNote.title": {
+    "message": "附加到筆記",
+    "sourceHash": "a4d9f5093d97dc054a4ba6bdfc9a2376a208c455bf3fb5fdafa4d987376eadff"
+  },
+  "inbox.convertNote.backToDetails": {
+    "message": "返回筆記詳細資訊",
+    "sourceHash": "e16bcd3aeb64674c973dcca13c1e21f98bfc75829114a2c76056c694bf40d1c8"
+  },
+  "inbox.convertNote.create": {
+    "message": "建立筆記",
+    "sourceHash": "6e71fe7e4377341efe8c0bc759ee00f42177cdc38db98edcacd607c92432989b"
+  },
+  "inbox.convertNote.creating": {
+    "message": "建立中...",
+    "sourceHash": "564d2b32cbffebcc19ee46ab9a94254a8d90c881af67831ead75d91826813e33"
+  },
+  "inbox.convertNote.noFolderMatches": {
+    "message": "沒有符合「{query}」的資料夾",
+    "sourceHash": "20f4e94ad595a4b485839244620805d0c8d8e465333b59e1273493f4b34e64c3"
+  },
+  "inbox.convertNote.rootFolder": {
+    "message": "/（根目錄）",
+    "sourceHash": "0e6452b338ad0aea3082095ec9e6278a00ab440f4c77983ddca14add38a623ef"
+  },
+  "inbox.convertNote.saveTo": {
+    "message": "儲存到",
+    "sourceHash": "d4c85b28143b358f75b4f7deaaa753dc3806f39178918b191db9c0155f0976f9"
+  },
+  "inbox.convertNote.searchFolders": {
+    "message": "搜尋資料夾…",
+    "sourceHash": "c03d505e90adcdf155056575e0f763083cc9ba80d3abb4a650c18127e97e5fe0"
+  },
+  "inbox.convertNote.title": {
+    "message": "建立筆記",
+    "sourceHash": "64f6afb2e6fca2ca305b21eb692c6e31cd602c10a16c3cf7d4fc73df5a490e2f"
+  },
+  "inbox.convertNote.titleLabel": {
+    "message": "標題",
+    "sourceHash": "e7bd8ef0afce0e1030f35b401b510b5b8beaecc033d7355b86a01e20332a5e22"
+  },
+  "inbox.convertNote.titlePlaceholder": {
+    "message": "筆記標題",
+    "sourceHash": "43ee65e43ac8b2b36c8b243ee08e404d3c86633a4feb9843cee82d38309cddff"
+  },
+  "inbox.edit.actions.appendToDaily": {
+    "message": "附加到今日的每日筆記",
+    "sourceHash": "a48534a7c7df201bd654b5d0f55d1aba2de12e51137938dac3c3b3a582189c11"
+  },
+  "inbox.edit.actions.appendToNote": {
+    "message": "附加到筆記",
+    "sourceHash": "f86d17db2b5725d5d9efa3c4271fb5e7c06255303b3d0c126ba120bcd12eb0a8"
+  },
+  "inbox.edit.actions.changeReminder": {
+    "message": "變更提醒",
+    "sourceHash": "5e698e866dff7efd13996955facb97f3483cc87c60e594d71709d6fa1f8cae31"
+  },
+  "inbox.edit.actions.createNote": {
+    "message": "建立新筆記",
+    "sourceHash": "d9609e6c1e4c1e9ceb1473d52ec5dde0669c8e89f31f1b789ddef63eb9a20656"
+  },
+  "inbox.edit.actions.delete": {
+    "message": "刪除速記",
+    "sourceHash": "9089b3028b59d416962610aa8dbd7920ca8c10828a9877c37cd566fd7d80bac7"
+  },
+  "inbox.edit.actions.insights": {
+    "message": "洞察",
+    "sourceHash": "7a5e575cb2e3fb48d359ee51599aef7d29c49a1ee7ea47a3eba20a540ed54fec"
+  },
+  "inbox.edit.actions.markDone": {
+    "message": "標示為完成",
+    "sourceHash": "ce36057b32dd258283ac72092744aac3486500eb0aef32d16933f362fe20067d"
+  },
+  "inbox.edit.actions.remindMe": {
+    "message": "提醒我",
+    "sourceHash": "69143c333cbe84a4edf3fc2a5456511a6ccfdd799512473934e92207ad872798"
+  },
+  "inbox.edit.actions.snooze": {
+    "message": "稍後處理",
+    "sourceHash": "ed6cfc10c4098dad319d418d635ba08d50c89af4651acddca146b87003f4eac4"
+  },
+  "inbox.edit.actions.tags": {
+    "message": "標籤",
+    "sourceHash": "3c8c52da78e7c1eed3c487885ae47a3e15efb8e156ec4806a8ccfed3e5e83ff5"
+  },
+  "inbox.edit.appendToDailyFailed": {
+    "message": "無法附加到每日筆記",
+    "sourceHash": "020efc30a1595ecf839989ba0a9f64ba72ad85d2949636cc06ff9781e6697203"
+  },
+  "inbox.edit.appendToNoteFailed": {
+    "message": "無法附加到筆記",
+    "sourceHash": "b7b59d2abf489c13e0d633daccc8cb2d659072710ba3c5cee60b1bbbf6feeba6"
+  },
+  "inbox.edit.appendedToDaily": {
+    "message": "已附加到今日的每日筆記",
+    "sourceHash": "623be37de52fc3531fa0026eca7211531f6d526ac71a11a04b115aefbc06d1ff"
+  },
+  "inbox.edit.appendedToNote": {
+    "message": "已附加到筆記",
+    "sourceHash": "a4c9d1f8b8b22b373b2d3b8f721938e71d9f5e47d47344cc37474ef16e1156e4"
+  },
+  "inbox.edit.back": {
+    "message": "返回收件匣",
+    "sourceHash": "6a716a7c4ada1b1f3f3f7b93efebba5c86670597c80f7c964d30fe0c2e095e22"
+  },
+  "inbox.edit.capturedAt": {
+    "message": "{date}, {time}",
+    "sourceHash": "71a00d610921bc899df9180507f45bd5213c00b4cbee9e3710f928c1a020e3e8"
+  },
+  "inbox.edit.createNoteFailed": {
+    "message": "無法建立筆記",
+    "sourceHash": "1c2e80d701bb879c376ec84b6dbebff5d08cc515639985e1a2d31b686f801fe3"
+  },
+  "inbox.edit.deleted": {
+    "message": "速記已刪除",
+    "sourceHash": "60bdebe40096347bedfc2ce6f818045cbca95a77ddd1f3c0ec967a06922cf959"
+  },
+  "inbox.edit.markDone": {
+    "message": "標示為完成",
+    "sourceHash": "d996393a696cdb4c61696e1e4fd2f6add450af69f3216b0e5437a70d0f216e38"
+  },
+  "inbox.edit.markNotDone": {
+    "message": "標示為未完成",
+    "sourceHash": "78eccfb97be1a342aa2168d5cb5d7f6178b6a3a4a39ff16b26a3d4c8c54f770f"
+  },
+  "inbox.edit.moreActions": {
+    "message": "更多動作",
+    "sourceHash": "dace2e740410709b036971c00d636784e53c3f1bdfb1f4b680bcdbc73355cbf4"
+  },
+  "inbox.edit.noTags": {
+    "message": "尚未設定任何標籤。可在「設定 → 收件匣」中新增。",
+    "sourceHash": "341ba5afa371fe680f637f37cf776ea6a671aa5dd594addb59217101d6dfef58"
+  },
+  "inbox.edit.noteCreated": {
+    "message": "已建立筆記",
+    "sourceHash": "9c910bcf9933c795795e9ffd39c3c0a2e2b86b4ed429056587b1385f160f8485"
+  },
+  "inbox.edit.snoozeFailed": {
+    "message": "無法稍後處理",
+    "sourceHash": "e9f9b4b91296150dcd1af6d09a719a3ae5e02459650c606a0dd4299a5e4dbbd0"
+  },
+  "inbox.edit.snoozeTitle": {
+    "message": "稍後處理至",
+    "sourceHash": "c637a3308bc9596ac2eb6e77b9b55e55541a9b2f4f9e1a7996705a009b6d9acf"
+  },
+  "inbox.edit.tagsFailed": {
+    "message": "無法更新標籤",
+    "sourceHash": "cafc9ca610f6ffc99b7abd4432d072913dc0169d12aef6220f01adc74a4f5c74"
+  },
+  "inbox.edit.tagsTitle": {
+    "message": "標籤",
+    "sourceHash": "42b84ab41ee927e9c3ad68f8a1c935be8dd2aee9df2e76c83319479aca6b29fe"
+  },
+  "inbox.edit.titleFailed": {
+    "message": "無法更新標題",
+    "sourceHash": "0af82b5c3a57402c3aaf4e86f09d19c2add98d217e1014b15bd496f9bb43c04a"
+  },
+  "inbox.edit.titlePlaceholder": {
+    "message": "無標題",
+    "sourceHash": "c623f68376809134a97a3b653c9658eb76eaf51d7c3b3e3c455fe5640d21d26b"
+  },
+  "inbox.edit.untitled": {
+    "message": "記錄",
+    "sourceHash": "87567146e674a767be8d922341e06da239dce0ef68532f07c9d0570bc31c0732"
+  },
+  "inbox.edit.updateFailed": {
+    "message": "無法更新速記",
+    "sourceHash": "6c119ba2d3cdb5d28ffcb8e9f266765b128a4e79ff34e44ea0908f03c384deea"
+  },
+  "inbox.edit.wake": {
+    "message": "立即喚醒速記",
+    "sourceHash": "c1c244d8f3d75ddcbbf3aae427c38d4ff737292923940e68fb92f358c1ef41a4"
+  },
+  "inbox.edit.wakeFailed": {
+    "message": "無法喚醒速記",
+    "sourceHash": "bf3d95624960f092f45b960fa68a81bf88e3f1a2fe1613bea65829e0baafe4a8"
+  },
+  "inbox.freshStart.andMore": {
+    "message": {
+      "other": "以及另外 {count} 則"
+    },
+    "sourceHash": "1bd0af624a3d33ac11c2420968fc819d282a71cf08146448f658aecd4d56a230"
+  },
+  "inbox.freshStart.confirm": {
+    "message": {
+      "other": "將 {count} 則速記移至以後再說"
+    },
+    "sourceHash": "c713119e7b4a9ce29a09fa1df97308e881af695d46ebdb4c4e65aecdc018e1ef"
+  },
+  "inbox.freshStart.description": {
+    "message": "將超過 {days} 天的速記移至以後再說，讓收件匣只保留目前需要的項目。",
+    "sourceHash": "c339f4ed0ed4d9d37a005fc88ac5bc72a75255890e5998c0e0a20298cb6010c6"
+  },
+  "inbox.freshStart.failed": {
+    "message": "無法將速記移至以後再說",
+    "sourceHash": "9d348938a18ed71eac72adaaa050165fe4225543f30b999f4fe4c508bd7a65e6"
+  },
+  "inbox.freshStart.moved": {
+    "message": {
+      "other": "已將 {count} 則速記移至以後再說"
+    },
+    "sourceHash": "371f8cddcf098b034a53092bb9d18fba59faf9d3d2a9399f5f4c1011b465a4ac"
+  },
+  "inbox.freshStart.moving": {
+    "message": "移動中...",
+    "sourceHash": "893c3f14c724b3850c1cfd841ee82ecbaa9ff3da681cf8e5c56ada58cebf66c5"
+  },
+  "inbox.freshStart.nothingOld": {
+    "message": "收件匣中沒有超過 {days} 天的速記。",
+    "sourceHash": "eef726e3efe1a2ca05ac5d948c73f43d33bcca0b53ff29416402eea76ca283e1"
+  },
+  "inbox.freshStart.reassurance": {
+    "message": "不會刪除任何內容。以後再說會將它們移出待辦佇列，你可以隨時從「以後再說」分頁取回。",
+    "sourceHash": "22b9b6fc7a91f2bfb182b267601adfd732bc6731b1817c272166f7a273f6347a"
+  },
+  "inbox.freshStart.title": {
+    "message": "清理舊項目",
+    "sourceHash": "f3b66ab44fcb247305718097be3f1704584781c06dce8ee4de1f3dcd533f8326"
+  },
+  "inbox.freshStart.untitled": {
+    "message": "未命名速記",
+    "sourceHash": "61e99edade55c7cf641f30345341c9ec409cf70f987c6b7903846ae0b2b85971"
+  },
+  "inbox.freshStart.view": {
+    "message": "檢視",
+    "sourceHash": "ed27d51c588ab140f0926a52cf583223d7b0c8fcde1521fbe0be43b3a4694c19"
+  },
+  "inbox.list.emptyCapture": {
+    "message": "空白速記",
+    "sourceHash": "768eff7bc0fff070850c5bd71d4e543c7f254c5217451bbb5a22ce253855eec7"
+  },
+  "inbox.list.markDone": {
+    "message": "將速記標示為完成",
+    "sourceHash": "34ad6e0c27ddb712bd35381b41e110d64c2f8278edcb9e555e92c14e84ae6d06"
+  },
+  "inbox.list.moreActions": {
+    "message": "更多動作",
+    "sourceHash": "3b802fd3a02a792d6869d10ad7acc3cccf9c9d21caf9c147d13bfd5d1ecbae6e"
+  },
+  "inbox.list.moveBackToInbox": {
+    "message": "移回收件匣",
+    "sourceHash": "7edbb02ce562f149fc95b385ff8f614b8e2ea750ab234ae3186fda88761778be"
+  },
+  "inbox.list.reopen": {
+    "message": "重新開啟速記",
+    "sourceHash": "9295d10828ecb89d8c699277f9aed7a527bae2c492ba73cbcbdb66541c67b8b3"
+  },
+  "inbox.list.swipeBackToInbox": {
+    "message": "返回收件匣",
+    "sourceHash": "38a946b4d601a2b1466fd7255cd0c788fa6c4d36b273ba5c079d45f4c6086aed"
+  },
+  "inbox.list.swipeDone": {
+    "message": "完成",
+    "sourceHash": "d3014365a07113bcae1b9f0289f8222efb08c01474b3e84bedf7ec318aa2632e"
+  },
+  "inbox.list.swipeReopen": {
+    "message": "重新開啟",
+    "sourceHash": "486fd809814f4baa98010349ce4144763c39745b154dda1ec5c5fa7e3ef6f2a4"
+  },
+  "inbox.list.swipeSnooze": {
+    "message": "稍後處理",
+    "sourceHash": "fd14cd8830e0bb4d20c4af0c5d78d5de7945b8e4a1c9b680f0b5d12787e2da36"
+  },
+  "inbox.list.weekdayTime": {
+    "message": "{weekday} {time}",
+    "sourceHash": "fca63491246e639bafe48ec2a6b4dfdcffa71c6d3249ef0e46e8a3b485b7fbb3"
+  },
+  "inbox.page.appendToDailyFailed": {
+    "message": "無法加入每日筆記",
+    "sourceHash": "b6f7e76e7c268682aa5cd1f308d7ee9275588a3094691b0fa5240fe135eeffd7"
+  },
+  "inbox.page.appendToNoteFailed": {
+    "message": "無法加入筆記",
+    "sourceHash": "2141a1e7ef4403583822ab170cca1e14bcecb453d7bd2648babf32717f0df3d8"
+  },
+  "inbox.page.appendedToDaily": {
+    "message": "已附加到今日的每日筆記",
+    "sourceHash": "4a8bf9be6e39496df5b201e777feb6cf50823062deee6e1ff59fb5563aac17b2"
+  },
+  "inbox.page.appendedToNote": {
+    "message": "已附加到筆記",
+    "sourceHash": "9a38ccfbade311cbad6a87e156ded00bb024a56624a340e6c40d3738bb123ddb"
+  },
+  "inbox.page.capture": {
+    "message": "新增速記",
+    "sourceHash": "a2665cf81d545dbdd155c9ca1bcce441954718721443686cf853e8752d4be78d"
+  },
+  "inbox.page.createNoteFailed": {
+    "message": "無法建立筆記",
+    "sourceHash": "395081017169c136165a268975393e8a8f1cdea159db0892894ffae8870a329b"
+  },
+  "inbox.page.deleteFailed": {
+    "message": "無法刪除速記",
+    "sourceHash": "0eca71e4ba71d1cfad01cc2cb6d56b56a64b07ee28db0a44943dab777e8a047f"
+  },
+  "inbox.page.deleted": {
+    "message": "速記已刪除",
+    "sourceHash": "48c5a033697a52de1ddf09ac2eb6fe4d80cb8f8188c0a7bcc22d7b91be4bb81e"
+  },
+  "inbox.page.hideSearch": {
+    "message": "隱藏收件匣搜尋",
+    "sourceHash": "217e4feaf229c55559f4e5f5ac88259053ff04a52eafbcca92290e293f9f0943"
+  },
+  "inbox.page.noteCreated": {
+    "message": "已建立筆記",
+    "sourceHash": "4dbf0848f5f9f397de2601916212340d9dbd297d88847a125757fe954949d896"
+  },
+  "inbox.page.search": {
+    "message": "搜尋收件匣",
+    "sourceHash": "9a6963ef642110901f2a77ade63c472c508c7d091119499aa5d7de4dfee7e25e"
+  },
+  "inbox.page.settings": {
+    "message": "收件匣設定",
+    "sourceHash": "3e7fd491c0d9c66c5c63be6139d5d18e63d87cc5d4cb4e1f2fe3f57bfde4e256"
+  },
+  "inbox.page.title": {
+    "message": "收件匣",
+    "sourceHash": "6b64dc7393b408b48e04814f703ea160e0caf2c3a70fda52f7bd1b743703d391"
+  },
+  "inbox.row.dailyNote": {
+    "message": "每日筆記",
+    "sourceHash": "a4140cee9c128d6a561b9cbb2f6e8518192205dd7f93dae75683af7e4f158699"
+  },
+  "inbox.row.image": {
+    "message": "圖片",
+    "sourceHash": "6337e66c327f72893aadb6c655eeea2e01638fe5479c35aaea7c01216eabf18d"
+  },
+  "inbox.row.video": {
+    "message": "影片",
+    "sourceHash": "138203c8c70cdb81ee7e02f3aeb32637c926ae0cb0d5cfece609c7a547b9cf59"
+  },
+  "inbox.search.noMatches": {
+    "message": "沒有符合的速記。",
+    "sourceHash": "580a6fb8aaeb494214c85a54decd26d085f14e306b908a6bb1f4b7ea4a16f040"
+  },
+  "inbox.search.placeholder": {
+    "message": "搜尋速記...",
+    "sourceHash": "deeaaa779e8b7e1bc12a962e34a9acb69809a1fcdb8919996b1bf92079ce6d94"
+  },
+  "inbox.search.prompt": {
+    "message": "輸入文字以搜尋所有速記。",
+    "sourceHash": "c5881511d9781284aa24f207a18822487def3c59c923705b33b919f8fd34d3b1"
+  },
+  "inbox.search.untitled": {
+    "message": "未命名速記",
+    "sourceHash": "ddc3fd99c3974b63ddb06874f7bdb878cf94811948632f6fcb48160f167619a3"
+  },
+  "inbox.section.last30": {
+    "message": "過去 30 天",
+    "sourceHash": "43f97b2b06527bd3dde8cdac517bd13dd6f7ad2adfc379ec3d84545ed92afd9b"
+  },
+  "inbox.section.last7": {
+    "message": "過去 7 天",
+    "sourceHash": "518cdec0a1165174bc149cf90142b1b03b821ddd8c5aa5b9bfc473beed8dcd90"
+  },
+  "inbox.section.older": {
+    "message": "較舊",
+    "sourceHash": "443bf7d63b88301f34b11dcd7b2de1798357f079f671dfbdffbfcb2c18051011"
+  },
+  "inbox.section.pinned": {
+    "message": "釘選",
+    "sourceHash": "01516968a172c2243e4c3aeb9ba4d7bb352e1f5ce4a280271a2f5213256bb8e9"
+  },
+  "inbox.section.today": {
+    "message": "今天",
+    "sourceHash": "a7e8a771ff47a59b60ae778d598a4296ba89e098a8a965bd0b31659c15167f0a"
+  },
+  "inbox.section.yesterday": {
+    "message": "昨天",
+    "sourceHash": "1c8d491711df1256b4592ad2c8a552f9b89e883c21156c7bf2bd61b205189974"
+  },
+  "inbox.settings.addTag": {
+    "message": "新增標籤",
+    "sourceHash": "49809b0840eb8b8838a23e817901b21f64ae761856b167ceb5a2ecfea6450769"
+  },
+  "inbox.settings.addTagLabel": {
+    "message": "新增標籤",
+    "sourceHash": "71bf3835dd54f93e50e11de8841efec0e8028b20768ae16fc99ecd2946e024a9"
+  },
+  "inbox.settings.captureTags": {
+    "message": "速記標籤",
+    "sourceHash": "43c0e4151cb4b30b0f6c92a49df2dd16e01cd09a6fa6bc0505d3a53f4897feba"
+  },
+  "inbox.settings.captureTagsDescription": {
+    "message": "新增速記時提供，方便你挑出值得保留的內容。",
+    "sourceHash": "62a4c7378486a1cc58d506cb4a4d2718e8d270f0f3444ebd2c108b83f6127a1c"
+  },
+  "inbox.settings.newTagPlaceholder": {
+    "message": "新標籤",
+    "sourceHash": "5fd95ca00f42125921e804190d517922fb5833d8c39ab66b800b705e1de72ce9"
+  },
+  "inbox.settings.noTags": {
+    "message": "尚無標籤。",
+    "sourceHash": "6ad79f93c392242469b572c3cd814e31ba9ec50b9110d7e0fdf8abc9b6606062"
+  },
+  "inbox.settings.removeTag": {
+    "message": "移除標籤 {tag}",
+    "sourceHash": "4794b869e7de196fa65be566747bdece3697cf2925453589c4c4c1edb6647ef6"
+  },
+  "inbox.settings.showWaitingCount": {
+    "message": "顯示等待數量",
+    "sourceHash": "c775a239003d51d1f6e964e1d4eec3e8be1ab3dfdc77139c6a232b7b7732c761"
+  },
+  "inbox.settings.showWaitingCountDescription": {
+    "message": "已稍後處理和以後再說的速記不計入。",
+    "sourceHash": "8b0d66277b7f979620166acc989db182d83c4f06042045b9752b9b799d9cdc2c"
+  },
+  "inbox.settings.tabBadge": {
+    "message": "分頁徽章",
+    "sourceHash": "f0c8c6d7939fcc6b7315c2e205d9d89bf24c3f4dd2f103c43064484de923c5c5"
+  },
+  "inbox.settings.tagCount": {
+    "message": {
+      "other": "{count} / {max}"
+    },
+    "sourceHash": "fe98bbe65788906ca92cb991b649915631c3329688156ccad1c68a35df03b6f7"
+  },
+  "inbox.settings.tagLimit": {
+    "message": "已達上限。請先移除一個再新增。",
+    "sourceHash": "a53d3bc7d09bde232927774a910c677b55adc86fb6d1d97ee7bd244dfcf91794"
+  },
+  "inbox.settingsSheet.cleanUp": {
+    "message": "清理",
+    "sourceHash": "630cb2aaaaf48ee7fe68c3fdfc4be7f8d574a8d8c6d267e6d9dd3dda5ca26188"
+  },
+  "inbox.settingsSheet.freshStart": {
+    "message": "清理舊項目",
+    "sourceHash": "ab551d7d4f39c387ad417e7731c09f1745e6d1b6549419eaeb1fe280614d1f19"
+  },
+  "inbox.settingsSheet.layout": {
+    "message": "版面配置",
+    "sourceHash": "900b866a8aeec209644eb4cadbb0f89bf2c63589bd6c0ae9d75658edfd03478b"
+  },
+  "inbox.settingsSheet.list": {
+    "message": "清單",
+    "sourceHash": "d18d0fe10adda9618a35b48bd234e9be09f5a3d38a47f912869cc5ccaf053d4e"
+  },
+  "inbox.settingsSheet.listDescription": {
+    "message": "掃描所有項目",
+    "sourceHash": "6f841d0125a90db8945c7ce86c48b978fda9f46fea4de6dd13963c74db934e68"
+  },
+  "inbox.settingsSheet.nothingOlder": {
+    "message": "沒有超過 {days} 天的速記",
+    "sourceHash": "d780d4f303bdb90594fabe9ebf8e029eb64ff690aa231477d27694d86fd7fddc"
+  },
+  "inbox.settingsSheet.olderCount": {
+    "message": {
+      "other": "{count} 則超過 {days} 天"
+    },
+    "sourceHash": "cf83dfa1e9de264c2268085833da6e04bb8856dbad8cb4b83a4291d552f943a2"
+  },
+  "inbox.settingsSheet.sortBy": {
+    "message": "排序方式",
+    "sourceHash": "7ee4df24a4463e44c369417710ea23b350bccfa8f7f7b1cf95351338a4a457e7"
+  },
+  "inbox.settingsSheet.stack": {
+    "message": "堆疊",
+    "sourceHash": "e566e70cf1660877c3725c057f2c8fa427c4ff2a698434f346904ce47728633b"
+  },
+  "inbox.settingsSheet.stackDescription": {
+    "message": "滑動即可決定",
+    "sourceHash": "5bef5ff8a3972117b8c0cf64eeda3e6a628556f2c722aeb3818206237bc4f0f0"
+  },
+  "inbox.settingsSheet.title": {
+    "message": "收件匣設定",
+    "sourceHash": "3c3b872372d4fc731e546f82fdc25f02725dbdc3b7198fe75cc07f09d00a00ed"
+  },
+  "inbox.snooze.laterToday": {
+    "message": "今天稍晚",
+    "sourceHash": "31efe7b4b01db62e0dae2d3666f1bd91e60b2fb81a5d590075217bfba0551235"
+  },
+  "inbox.snooze.nextWeek": {
+    "message": "下週",
+    "sourceHash": "1a80e1bd7789eb5b306787adc60182909619ce95df95981dda930a12f39d5770"
+  },
+  "inbox.snooze.thisEvening": {
+    "message": "今晚",
+    "sourceHash": "7d6c5481ba4bcb52af65573d801f872cc8ff06f39e047b0efab5c1591e64dd53"
+  },
+  "inbox.snooze.thisWeekend": {
+    "message": "本週末",
+    "sourceHash": "f47315e7b1bc65a8a7100f8d02ff71ac0135dc8a5fb3505e88e6c17a21ead598"
+  },
+  "inbox.snooze.tomorrowEvening": {
+    "message": "明晚",
+    "sourceHash": "ad178267f20b964ed492fd834bf5b5fdcba5b417201264fdc4b51db6b85dce8b"
+  },
+  "inbox.snooze.tomorrowMorning": {
+    "message": "明天早上",
+    "sourceHash": "47a8d33b201e1f9fb8a3f9c1d4dfc8587cd8f1564b2b4132888383a85986ca61"
+  },
+  "inbox.sort.created": {
+    "message": "最新在前",
+    "sourceHash": "dc647bae194c9792eab09d09a5699b7becd392415b1f4373f91fd486771a800d"
+  },
+  "inbox.sort.createdDescription": {
+    "message": "最新的速記排在最上方",
+    "sourceHash": "f7421d51f86019cc9e4e9c9a890c8cd27f5e5fa0eeace201e14da52c6fd4e3d1"
+  },
+  "inbox.sort.oldest": {
+    "message": "最舊在前",
+    "sourceHash": "99f087e60d447708b3496a2338881d6b48334c9a3bdae5021458ea37b4d0c95a"
+  },
+  "inbox.sort.oldestDescription": {
+    "message": "建議選項。優先處理等最久的速記。",
+    "sourceHash": "5e980094daafebb40d921efa1f8f6a537dc59cc9584be7709f4e9bfc1c0d4291"
+  },
+  "inbox.sort.updated": {
+    "message": "最近更新",
+    "sourceHash": "a7f53db1f48281081603b3eaf6cd945a6d216938d889eeaeb9f23877c9b3b08b"
+  },
+  "inbox.sort.updatedDescription": {
+    "message": "最近編輯的排在最上方",
+    "sourceHash": "5571387ec89407b9a342193294759a4889a374de66783a90a1ff3dc4c575f5fe"
+  },
+  "inbox.triage.actions.decide": {
+    "message": "決定",
+    "sourceHash": "14f1c5a4c1214c36b0d5be6ef3600d86f0e19a76a5496baba61e585286418f2b"
+  },
+  "inbox.triage.actions.decideLabel": {
+    "message": "決定：歸入、轉為筆記、以後再說或刪除",
+    "sourceHash": "ce49726e8047bcf70b76f118e5ed183d620401118bc30651f4ced43042ddb7d7"
+  },
+  "inbox.triage.actions.done": {
+    "message": "完成",
+    "sourceHash": "d27169859bc7961ba6423bc3bf7a7a372bd54ddb6c92d947c69961a831e571d8"
+  },
+  "inbox.triage.actions.doneLabel": {
+    "message": "標為完成",
+    "sourceHash": "b3e408e777009216a22684a584883758ab4bc656a492cece162b35875bd185cf"
+  },
+  "inbox.triage.actions.snooze": {
+    "message": "稍後處理",
+    "sourceHash": "64d30b31f54065ec0ce10c98cc1800a46ac3b65558ad14590c8ccdfa926a01d6"
+  },
+  "inbox.triage.backInInbox": {
+    "message": "已移回收件匣",
+    "sourceHash": "5e185164c6c4d74f7559d6de758d11442fff8bc95216559d16350618a1ca469d"
+  },
+  "inbox.triage.card.ago": {
+    "message": "{age}前",
+    "sourceHash": "0aa510a99e7228a49f126178c203e908908cab23bf1a8dc7376698148e9a7bdd"
+  },
+  "inbox.triage.card.changeTags": {
+    "message": "變更標籤，{tags}",
+    "sourceHash": "65b5eb7ca0b13c8b65ead2b5726033e7d406e62744f6c035f8a1a9c65e4df20b"
+  },
+  "inbox.triage.card.decide": {
+    "message": "決定如何處理此速記",
+    "sourceHash": "5f7dd8c58a979fbda5ea3ec6031c753832fa63527ca8ed7d218d91fc204f627a"
+  },
+  "inbox.triage.card.empty": {
+    "message": "尚未寫入內容",
+    "sourceHash": "8e273346d82f92d83dd529b37b48a0a3fbfc9cd9f2b05022430ffc27203a757d"
+  },
+  "inbox.triage.card.justNow": {
+    "message": "剛剛",
+    "sourceHash": "cb81154860f0279d011351a04ba4703b15430092030746c7d576ebf64a7bf10d"
+  },
+  "inbox.triage.card.noTitle": {
+    "message": "無標題",
+    "sourceHash": "a0631c9565f26cca7cb7219cd4773916a8d9a800fd5aa9dd56a1f59ec7fa7765"
+  },
+  "inbox.triage.card.position": {
+    "message": "{position} / {total}",
+    "sourceHash": "a7dbbd5600cd98da872ea28c994067468ecce85c267af8578525335ff5c954d5"
+  },
+  "inbox.triage.card.positionLabel": {
+    "message": "速記第 {position} 則，共 {total} 則",
+    "sourceHash": "5c2e8e51d7227188dc5a9dbd43ce8b186d25e0a3e3cf2b05000ed832e1a361fa"
+  },
+  "inbox.triage.card.setTags": {
+    "message": "設定標籤",
+    "sourceHash": "9393ae2d5c38905ff01b07c15036b76ccff63e3fd1a8bcc57b01e6314a771434"
+  },
+  "inbox.triage.card.swipeDone": {
+    "message": "完成",
+    "sourceHash": "6959ed02a39c6c32708e8ee47ee4753cdd099e0ca99d500e7b6b7f7451f2e614"
+  },
+  "inbox.triage.card.swipeSnooze": {
+    "message": "稍後處理",
+    "sourceHash": "704502068f8b394d785c4587649c541bebd281e1564ab94cb75b51e9110b7e23"
+  },
+  "inbox.triage.card.tags": {
+    "message": "標籤",
+    "sourceHash": "912966e33a98f6d30b4033df07a43a68fff772ac8521dc5ee49ed1e4eb5caf4a"
+  },
+  "inbox.triage.card.waiting": {
+    "message": "已等待 {age}",
+    "sourceHash": "a827ed09b1f30af0a1075ef1f5ddee94ffe21ef2eaaca54873d4c9f5a98cbf14"
+  },
+  "inbox.triage.decide.appendToDaily": {
+    "message": "附加到今日的每日筆記",
+    "sourceHash": "7c7df1c8aa1e72bd9392c3435158052f1ddfed4d7c48fea1bf3c08aab30b923f"
+  },
+  "inbox.triage.decide.appendToNote": {
+    "message": "附加到筆記",
+    "sourceHash": "0c9199f00c6b6fe7594cb611b7d683d88c1ce06a644191b1e201bd5644e71380"
+  },
+  "inbox.triage.decide.appendToNoteDescription": {
+    "message": "加入現有的內容",
+    "sourceHash": "6e69c7a9e0f4f9073d75414b192576ed661c083e62c3758832a545d08571a814"
+  },
+  "inbox.triage.decide.convert": {
+    "message": "轉換為筆記",
+    "sourceHash": "b481632398ee1d1f526d4acf5259aaecae4d6dfe5d36188f1e835842f69bad9c"
+  },
+  "inbox.triage.decide.convertDescription": {
+    "message": "命名並選擇資料夾",
+    "sourceHash": "f212fedc45ca89f05efc14d6a810ad00d3f4838c4123bda3a4ff91160da51cd2"
+  },
+  "inbox.triage.decide.delete": {
+    "message": "刪除速記",
+    "sourceHash": "7155f139193258cc06db026db18df16c37d18ac257444457e7067a4db64d7981"
+  },
+  "inbox.triage.decide.description": {
+    "message": "每則速記最終都會有去處。",
+    "sourceHash": "cfbab6758a207d759b34adf57e07346fd16e73ff9bd2fde27c1e344228e5cd96"
+  },
+  "inbox.triage.decide.finished": {
+    "message": "已完成",
+    "sourceHash": "4047f51a2c9d86ffc88c8b25dabc578667f5b44541c80bf00ccc466e5cf074b7"
+  },
+  "inbox.triage.decide.keepIt": {
+    "message": "保留",
+    "sourceHash": "11d77c342dfdaf3e38cdaeb6eaf5f66728b9a53a2cf2bd624acd9e22da4bd76d"
+  },
+  "inbox.triage.decide.markDone": {
+    "message": "標為完成",
+    "sourceHash": "0cc404751b3d206e8dec4474d53218821fb5d21bf34b8cef8d7314f84ab032dc"
+  },
+  "inbox.triage.decide.moveBack": {
+    "message": "移回收件匣",
+    "sourceHash": "6b67498493222959b6a984b52d0cf6e3067927d77415e660d39b12c39af87f44"
+  },
+  "inbox.triage.decide.notNow": {
+    "message": "暫不",
+    "sourceHash": "685b7eb307d743f77d4ce474aa5349adbb92b7b68df78adaa3447ee511307837"
+  },
+  "inbox.triage.decide.reopen": {
+    "message": "重新開啟",
+    "sourceHash": "3e7a31faaea6549273f5c35664724e23a069ec7e1a7949e1d0947b43d52b7e75"
+  },
+  "inbox.triage.decide.reschedule": {
+    "message": "重新安排稍後處理時間",
+    "sourceHash": "ec5f2388ee3d781d90efa0d0222a8202a13fb499dd8f74e4990d0795ebaeaf79"
+  },
+  "inbox.triage.decide.skip": {
+    "message": "暫時略過",
+    "sourceHash": "7970a67fca82644b7ffd497cbfa84123e0508ee40501aeeb23781a8132a3a193"
+  },
+  "inbox.triage.decide.skipDescription": {
+    "message": "稍後在其他項目之後再看到",
+    "sourceHash": "1716c862573b44c2fc78d6780ca5072430e88cc977d1d3b340aecaa0150e6dbe"
+  },
+  "inbox.triage.decide.snooze": {
+    "message": "稍後處理",
+    "sourceHash": "9871e49f6be2055df6626337604ddd5799c1ce0e11180765292f38797d3af5f1"
+  },
+  "inbox.triage.decide.snoozeDescription": {
+    "message": "在設定的時間重新出現",
+    "sourceHash": "4e595a2dc72b8bdb475cabf4e5bfa763430b1aff93b3dff1e371d9ef60ec941c"
+  },
+  "inbox.triage.decide.someday": {
+    "message": "以後再說",
+    "sourceHash": "ed9f0b17df0c10f0476f9cdecff30cb61dcaccf06d59ad8940b59d60964f737f"
+  },
+  "inbox.triage.decide.somedayDescription": {
+    "message": "暫存，不設日期",
+    "sourceHash": "beac058205aec1f0d05864b89782ad4bcae7495a89b7337d55c819041b7b8c3d"
+  },
+  "inbox.triage.decide.title": {
+    "message": "決定",
+    "sourceHash": "a31086b29f1dee468e290dbbf9243a88a2d3be0d492e73d25ffbe1af5f30315f"
+  },
+  "inbox.triage.empty.done.body": {
+    "message": "完成、歸入或附加的速記會顯示在這裡。",
+    "sourceHash": "5ad53e41b1fee2f5cc4ce058f6dc0300779d73f4b7e3ef6b3d2e04bbd4196a23"
+  },
+  "inbox.triage.empty.done.title": {
+    "message": "尚無已完成項目",
+    "sourceHash": "a543153f29edb13fc683d9611c15dacc7b68fe9e647994754bf0462f18e515fa"
+  },
+  "inbox.triage.empty.snoozed.body": {
+    "message": "稍後處理的速記會在這裡等待，並準時回到收件匣。",
+    "sourceHash": "80c8d77683a68fafcc6b77e320ed5e58c979a9d91075a377196ae1ce602fc77b"
+  },
+  "inbox.triage.empty.snoozed.title": {
+    "message": "沒有稍後處理的項目",
+    "sourceHash": "9e7b68f3d3645a6450c56e495d57378e760ebce2a9ca88c86cca4f673fe3ca01"
+  },
+  "inbox.triage.empty.someday.body": {
+    "message": "沒有日期的想法會放在這裡。可在每週回顧時逐一查看。",
+    "sourceHash": "0f0b82e4343c3e316d126e62560b5d9ba360921ef670c76d2050506cf760369f"
+  },
+  "inbox.triage.empty.someday.title": {
+    "message": "沒有暫存項目",
+    "sourceHash": "91419e7de10f8d08380765ffd5e166a1dff0c110062491a10ac6e52e728af197"
+  },
+  "inbox.triage.health.allFromToday": {
+    "message": "這裡的內容都是今天的",
+    "sourceHash": "35957bef8b0a36c4c48abf6419095e6b8cf95b87e3b529ba1fe3a56e4c764711"
+  },
+  "inbox.triage.health.freshStart": {
+    "message": "清理舊項目",
+    "sourceHash": "f95cc189c67325b3c95b3c0d7196898e3f4d471e54c30928706efffaa0b12ce4"
+  },
+  "inbox.triage.health.oldestWaiting": {
+    "message": "最久等待 {age}",
+    "sourceHash": "28549a1966fd5e40146bda585ad814a62771437ee1f3e5fdf009fbfcc52d8651"
+  },
+  "inbox.triage.health.staleCount": {
+    "message": {
+      "other": "· {count} 則過期"
+    },
+    "sourceHash": "bc729b769b58a72cd16abc55efc08262470cd8d32c9472d4f83f8c14d78a8927"
+  },
+  "inbox.triage.loading": {
+    "message": "正在載入收件匣...",
+    "sourceHash": "e349f211f6f129781e9c6dd8a95645213a8ff02749858eb917a7dfd7718b06f2"
+  },
+  "inbox.triage.markedDone": {
+    "message": "已標為完成",
+    "sourceHash": "5319abd8364263ed1253a8f280a57ddf4282470d8ab7be724780e8aff69ad5f0"
+  },
+  "inbox.triage.mode.active": {
+    "message": "收件匣",
+    "sourceHash": "bc506a713447205cc22f069a076801649e26847e774da609b3dca444889aaec2"
+  },
+  "inbox.triage.mode.done": {
+    "message": "完成",
+    "sourceHash": "c2cf3791c47286aaccda4953e7a849d314d7e4e4e62746f04d37dd38cdd80765"
+  },
+  "inbox.triage.mode.snoozed": {
+    "message": "稍後處理",
+    "sourceHash": "18aee87ef61a78fdc3e4c5e68af123f154f610771d0855ff2ad33c6310711ee0"
+  },
+  "inbox.triage.mode.someday": {
+    "message": "以後再說",
+    "sourceHash": "7f8d43193385d51d2188dba2be5e89b8a8757f06ea4fe40f93ab3bb1a5b7536d"
+  },
+  "inbox.triage.movedToSomeday": {
+    "message": "已移至以後再說",
+    "sourceHash": "862cf1aeb7601e868f3765c8720c958ba7ed1684c649d86ee78b5ed0d4119f24"
+  },
+  "inbox.triage.noMatches.body": {
+    "message": "試試其他搜尋字詞，或清除搜尋欄位。",
+    "sourceHash": "32be552444a43df14eb32910d3029308b8195e13e74235bd7c20e5bf3d398a05"
+  },
+  "inbox.triage.noMatches.title": {
+    "message": "無符合項目",
+    "sourceHash": "04eaedca15f3fcbb3448e462f9a8e21092e94965b66aa50f85ec698dfa458e11"
+  },
+  "inbox.triage.reopened": {
+    "message": "已重新開啟",
+    "sourceHash": "efb37b8e934bf985021c3ad93076ca8de385144a6d9479a39cc7bdde269865ab"
+  },
+  "inbox.triage.searchPlaceholder": {
+    "message": "搜尋速記...",
+    "sourceHash": "79b4d5f85de07fa117ded77fdbaf03bd1a19b91cd68897434ec16446c8608eed"
+  },
+  "inbox.triage.snoozeDialog.close": {
+    "message": "關閉稍後處理時間",
+    "sourceHash": "7ed054e440794139127880a41e0c49aed23c6ad6d009f67eaf99eb651947339c"
+  },
+  "inbox.triage.snoozeDialog.description": {
+    "message": "為此收件匣速記選擇稍後處理時間。",
+    "sourceHash": "05ea83ecba46ca0c7afd03b151cc4711544aa14c5f48492ee218633b52de15a9"
+  },
+  "inbox.triage.snoozeDialog.noDate": {
+    "message": "無日期",
+    "sourceHash": "a85fdde5a832089ba0225f10fa67bdd7282249a7fa100b420fc58efe1f8e5541"
+  },
+  "inbox.triage.snoozeDialog.someday": {
+    "message": "以後再說",
+    "sourceHash": "6b3313c3625990565f404796e8dd4efe7fb65f894c963cbbdb31f21deeed0d19"
+  },
+  "inbox.triage.snoozeDialog.title": {
+    "message": "稍後處理至",
+    "sourceHash": "0ef944402b98ec9267a5d5bf02c4e13d86b0f15e21956faaca9d4c66c06b6cba"
+  },
+  "inbox.triage.snoozedUntil": {
+    "message": "已延後至 {time}",
+    "sourceHash": "d707fc6df335d5bbbe4e85a4eec25b098fa510f26efc9dcd8c69a9a388418b23"
+  },
+  "inbox.triage.tagsDialog.close": {
+    "message": "關閉標籤",
+    "sourceHash": "88d7d088b53e19ad612f91f39faf1b876a31c6959fb8450f5f0538ed7b2f8d50"
+  },
+  "inbox.triage.tagsDialog.description": {
+    "message": "為此收件匣速記選擇標籤。",
+    "sourceHash": "07eb0c458ee62fb4b0a29001eec659c8fc47408776f6d3d44a62c93e3b4feebe"
+  },
+  "inbox.triage.tagsDialog.empty": {
+    "message": "尚未在設定中設定收件匣標籤。",
+    "sourceHash": "4d2af5fbd196f9c99647de2b77660777fb0e895c1a400173fc15684751086aa6"
+  },
+  "inbox.triage.tagsDialog.title": {
+    "message": "標籤",
+    "sourceHash": "8d881b548a46cf1624ef12c957ee93a3e33ff2b1b2593242b21f816310429245"
+  },
+  "inbox.triage.undo": {
+    "message": "復原",
+    "sourceHash": "fa6e050cac5449848a3a59a562814a210e28e3c601301127146025f94642c7ac"
+  },
+  "inbox.triage.undoFailed": {
+    "message": "無法復原",
+    "sourceHash": "a52a8e340ee1c4187ce5cf4ee91c194d58b1eda8d3a889e49e049cacf5efc6b8"
+  },
+  "inbox.triage.updateFailed": {
+    "message": "無法更新速記",
+    "sourceHash": "5c7467f4799efe51c2e3e16781ae4b50b57e66c7088ba01041916be55eacf015"
+  },
+  "inbox.triage.weekdayTime": {
+    "message": "{weekday} {time}",
+    "sourceHash": "be6287150aabe8753e300d20a8ebea52773d9b68087127cce11ffa0d83c52be2"
+  },
+  "inbox.triage.zero.body": {
+    "message": "所有記錄的內容都有去處，不必再靠記憶留著。",
+    "sourceHash": "a346ccf36b6df0a7a9e7b6dfb6a7c75795fd0f990bdf8e7d938903ac7220268a"
+  },
+  "inbox.triage.zero.capture": {
+    "message": "記錄一個想法",
+    "sourceHash": "dcbe0347a0a45ff69402cc9e23935ca51d0dca74646af8ba12abe4d915a782d4"
+  },
+  "inbox.triage.zero.clearedToday": {
+    "message": {
+      "other": "今天已清空 {count} 則速記"
+    },
+    "sourceHash": "0a496d26cef65148b436264c4e6f5060a7729e5c96f75fe76cb35adbd306fca0"
+  },
+  "inbox.triage.zero.snoozedForLater": {
+    "message": {
+      "other": "{count} 則已稍後處理"
+    },
+    "sourceHash": "a5fae67cd1ba3e701bcf034de76bc5f94adcf7565feb921d9026ed2d57992765"
+  },
+  "inbox.triage.zero.title": {
+    "message": "收件匣已清空",
+    "sourceHash": "3aa0fb256d5f8e6323e87071396119d5a4cc0c3e572782f1e0752309aa0d1a62"
+  }
+}

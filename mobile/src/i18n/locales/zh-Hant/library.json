@@ -1,0 +1,506 @@
+{
+  "library.action.changeIcon": {
+    "message": "變更圖示",
+    "sourceHash": "9c8ee854023b407917dd5299a2882e976de35393312f82eb00fcc57a05f2b490"
+  },
+  "library.action.changeReminder": {
+    "message": "變更提醒",
+    "sourceHash": "bfde8e3b5994c1fb37a7c2a58e6403dfa8401553c2a0021e1d912b249130ada9"
+  },
+  "library.action.copyOctarineUrl": {
+    "message": "複製 Octarine URL",
+    "sourceHash": "b63a93a7dbe2d98d9e8e13b0197b19b2b471474ab3c6f7a9558abb5f1257a4db"
+  },
+  "library.action.delete": {
+    "message": "刪除",
+    "sourceHash": "d070023f6ed0a36aeee09117cf8e0f785c763ab53eae0bf0d23e8cd1f163978e"
+  },
+  "library.action.deleteFolder": {
+    "message": "刪除資料夾",
+    "sourceHash": "57ff2e2af6805df3f71e69138dcaea3555f23c079737c8adce58c82047332d7d"
+  },
+  "library.action.duplicate": {
+    "message": "建立副本",
+    "sourceHash": "36297f42716a5447620fe209fd92c761a07e9433d44bee5e7a5c732dc734ea08"
+  },
+  "library.action.keepAtTop": {
+    "message": "固定在頂部",
+    "sourceHash": "1791e56bd177d052e36ff3fdc5f78dc16ec9bb182ad5c76e9b1a70d3e6cf7b0c"
+  },
+  "library.action.moveToFolder": {
+    "message": "移至資料夾",
+    "sourceHash": "99d343cd6df941f1578c883168a0135e57ed0a5113efc66f305922d92f759323"
+  },
+  "library.action.newFolder": {
+    "message": "新增資料夾",
+    "sourceHash": "97fcceee2752426c11e44e7e8508e87f6fdb8311716dafff2178ba695a8e1e57"
+  },
+  "library.action.newNote": {
+    "message": "新增筆記",
+    "sourceHash": "3974cbb3580bf0b5267e882703b5ade7dfcfd50c1fda7cadfddd842608e651e3"
+  },
+  "library.action.pin": {
+    "message": "釘選",
+    "sourceHash": "f34f73493d7738e1e15c127a28dec3ece988332265c0ab144e3b5fe65fc2ec41"
+  },
+  "library.action.remindMe": {
+    "message": "提醒我",
+    "sourceHash": "ee22555f8c136bd65f895e2082949de5561ba4350b9e469572dee5865c09559d"
+  },
+  "library.action.rename": {
+    "message": "重新命名",
+    "sourceHash": "b30f866a3be700be2d955ae9b1f482b5de3e542841ec9b9dcb616d0930a0bfaf"
+  },
+  "library.action.renameFolder": {
+    "message": "重新命名資料夾",
+    "sourceHash": "98fb97f099de04ddae1c34a4af82bf12216b48062265e1ece928d4b9ba139b59"
+  },
+  "library.action.sortFolder": {
+    "message": "排序此資料夾",
+    "sourceHash": "67c422a85728c6d46750c5cc4949f103315c7e776130361e78c5243e68bd8313"
+  },
+  "library.action.sortWorkspace": {
+    "message": "排序工作區",
+    "sourceHash": "18dec65cc1b36891aeeda5f667afdf01131759c3ae8c77a33c0bf258360a8d65"
+  },
+  "library.action.stopKeepingAtTop": {
+    "message": "取消置頂",
+    "sourceHash": "afd13e9c345c8c565ca82f9b721b5ea8d15dec6b587cf230dae213e42ec2fac9"
+  },
+  "library.action.unpin": {
+    "message": "取消釘選",
+    "sourceHash": "cad6fd5052074158b7fec05dce8205acab152eb636247bdf9b0b631fc635bd4c"
+  },
+  "library.attachments.copyWikilink": {
+    "message": "複製 Wikilink",
+    "sourceHash": "376210f3e9f06893fd045b7688e3f6672a1910e500d7973b42e67e95d2dde147"
+  },
+  "library.attachments.delete": {
+    "message": "刪除附件",
+    "sourceHash": "963fafd0bd8f8770ad276b3fded3fd0f0e8d2667f71139616d93f9e268c20c23"
+  },
+  "library.attachments.deleteFailed": {
+    "message": "無法刪除附件",
+    "sourceHash": "04581b7fc0fb7e45e450997fc40df123a6679d750fc3230b7d74274296f66fab"
+  },
+  "library.attachments.deleted": {
+    "message": "已刪除附件",
+    "sourceHash": "13891eaaa68ddcf8961d885ac45f2f59fcc933bbde0599ab3237c9fc64c20c70"
+  },
+  "library.attachments.empty": {
+    "message": "找不到附件。",
+    "sourceHash": "a5efbd68f827fcceaba5169d51b55c325a5690560c014a154fa4b460eec24fcd"
+  },
+  "library.attachments.noMatches": {
+    "message": "沒有符合搜尋條件的附件。",
+    "sourceHash": "799a46a9ab882b1d937f3b885770dfff0c389483ac341c92c843a585dc810da6"
+  },
+  "library.attachments.searchPlaceholder": {
+    "message": "搜尋附件...",
+    "sourceHash": "74b9109cf2d5a4ed718f3da9b9909d043804b804af65de55defaa497694a319e"
+  },
+  "library.attachments.title": {
+    "message": "附件",
+    "sourceHash": "57e1a3c07693894d2fba181ea07320d5d2654468831e11aeabebc242d33c956a"
+  },
+  "library.attachments.wikilinkCopied": {
+    "message": "已拷貝 Wikilink",
+    "sourceHash": "4a481349d6945dd31edb9dbc2b0f73c4f828805d65d2454561194f6279031b54"
+  },
+  "library.browse.emptyProperties": {
+    "message": "找不到屬性。",
+    "sourceHash": "926b6e485bf25ac8c1a573278da70a4f33076fa483488ce930fd9ecf64d0c072"
+  },
+  "library.browse.emptyTags": {
+    "message": "找不到標籤。",
+    "sourceHash": "53b49fdc245afd53f25d5bf88e6d9b02c44789097a6b4568b76097f2cedbeb3c"
+  },
+  "library.browse.filterProperties": {
+    "message": "篩選屬性...",
+    "sourceHash": "a522dc46ed6fb281326e7e9d17b35a56b37e0e6aaf04986f50eaa62c73787bd5"
+  },
+  "library.browse.filterTags": {
+    "message": "篩選標籤...",
+    "sourceHash": "a4fa47932efee8d26971c807597e04dad97a4cad299906c77aa4ed9bc9551964"
+  },
+  "library.browse.noPropertyMatches": {
+    "message": "沒有符合篩選條件的屬性。",
+    "sourceHash": "d1a0c162bd902cd5520088fc106446b8efc528104d329b7d40293c151186ae51"
+  },
+  "library.browse.noTagMatches": {
+    "message": "沒有符合篩選條件的標籤。",
+    "sourceHash": "61518c6e0640f9595a86335391f72535a4977576d95d984d5f3cbb22ed070c58"
+  },
+  "library.browse.properties": {
+    "message": "屬性",
+    "sourceHash": "4c04b3704cd3dac756da8f1601c0654b0daf38219ca82275940d6134f7e29b63"
+  },
+  "library.browse.subtitle": {
+    "message": "瀏覽",
+    "sourceHash": "0db7c35a9f0e8f9d86e66ba5e89deccc02e6fd922bf11796b568fd8c55e6ad3e"
+  },
+  "library.browse.tags": {
+    "message": "標籤",
+    "sourceHash": "3ca9d9784211dfa847c59460c06d6754243a789af458da1d424fb786cc06b1c0"
+  },
+  "library.browse.title": {
+    "message": "標籤與屬性",
+    "sourceHash": "d687ced9b144d8cd606fc2a167f2dc3fb476229de70fd5de4eece249301eaeaf"
+  },
+  "library.deleteDialog.confirm": {
+    "message": "是，刪除",
+    "sourceHash": "3790dc8dd070a1ccc6649ce9e05d641de4f8d1436a4f02090862bd45301ccd74"
+  },
+  "library.deleteDialog.fileDescription": {
+    "message": "確定要刪除此檔案嗎？此操作無法復原。",
+    "sourceHash": "e3b13c05dfef1da75329a54846771b8907d92d03ab492ab804d29ebf2bc0ccfd"
+  },
+  "library.deleteDialog.folderDescription": {
+    "message": "確定要刪除此資料夾嗎？資料夾內的所有筆記也會一併刪除。此操作無法復原。",
+    "sourceHash": "25c6a422a4e35e08f9944205663203659a6dc22f482430f456ed88cf325026d4"
+  },
+  "library.deleteDialog.folderTitle": {
+    "message": "要刪除「{name}」資料夾嗎？",
+    "sourceHash": "a593f58941463328163c43f7692c558d9cc68f62f5d933f35fe20aebc658e05c"
+  },
+  "library.deleteDialog.noteDescription": {
+    "message": "確定要刪除此筆記嗎？此操作無法復原。",
+    "sourceHash": "cde527752c8d3e033701742d061ec2d698e9719f0d11df0c6bcfcd68862ea518"
+  },
+  "library.deleteDialog.noteTitle": {
+    "message": "要刪除「{name}」筆記嗎？",
+    "sourceHash": "d16b34d2c6c5ec7578683f12a9701d08d52b2f5b46fff7bc3c47a2ca92d8fec3"
+  },
+  "library.deleteDialog.templateDescription": {
+    "message": "確定要刪除此範本嗎？此操作無法復原。",
+    "sourceHash": "94430b4a7fbc501eb089292e88c585bd48826727ce128430c7d867b8730b7121"
+  },
+  "library.deleteDialog.templateTitle": {
+    "message": "要刪除「{name}」範本嗎？",
+    "sourceHash": "07229fe9bc65524504382605f1fce7a6f8fa503a32e3c831c13cc0b1aac15407"
+  },
+  "library.entityDialog.cancel": {
+    "message": "取消",
+    "sourceHash": "a6920b07943c0ca8c40e1562f0d08fbd90b6561b05a1ae38600d08b79bde2759"
+  },
+  "library.entityDialog.namePlaceholder": {
+    "message": "名稱",
+    "sourceHash": "7eaef4e17a2518717ab98a7ec1c29a0a07f6ad0aa0b88e21470b680d9f94a08f"
+  },
+  "library.entityDialog.save": {
+    "message": "儲存",
+    "sourceHash": "9d75154e4bf650384d7491eef40cc3cf2f4169b2fff550d83d6148d6ba3ebc80"
+  },
+  "library.entityDialog.saveFailed": {
+    "message": "無法儲存",
+    "sourceHash": "292cbdba02d2635b28505461622a5259a434001977a89af4cd527d01b359f5a6"
+  },
+  "library.folderNotFound.back": {
+    "message": "返回筆記",
+    "sourceHash": "ecf89be1c9854bbfbb8c042f369ac7215654949e9d6a2e49534e78f0e2fddf37"
+  },
+  "library.folderNotFound.title": {
+    "message": "找不到資料夾",
+    "sourceHash": "00c377180a7146c9e05c07b47b488ac3507fd176a490f84a72da70b090cb8946"
+  },
+  "library.list.emptyFolder": {
+    "message": "空資料夾",
+    "sourceHash": "1bc25e16841184ae53fc785127bf6e185753af6149bde88aceb169db2df06a16"
+  },
+  "library.list.noMatches": {
+    "message": "無符合項目",
+    "sourceHash": "77ec43478fea3efb5b1ff43477542498432c87b6f6f58511404fbc292cab57c7"
+  },
+  "library.list.notes": {
+    "message": "筆記",
+    "sourceHash": "f3c9f48299631a2490ff4cd93cf3d948d84d79a4efce1b5a1782761ea974a2f4"
+  },
+  "library.list.pinned": {
+    "message": "釘選",
+    "sourceHash": "2a13a711b4b443df70dc388bcdab2f1772238d0a06f4b375431dbff40fbc07e2"
+  },
+  "library.list.searchFolder": {
+    "message": "搜尋此資料夾...",
+    "sourceHash": "954fcb59038dbf20a6b171844e11f94e181d6cfd47777041b8b947cde8efa0eb"
+  },
+  "library.list.searchNotes": {
+    "message": "搜尋筆記...",
+    "sourceHash": "05c235c52bdedbee4091cc86c19aafb877a74aebc383a854b6b292e177af1318"
+  },
+  "library.list.searchTemplates": {
+    "message": "搜尋範本...",
+    "sourceHash": "ddd582997010d4b624d7ad0ad97ecee685d8ec7da23138a609bb7030029a721b"
+  },
+  "library.nameField.folder": {
+    "message": "資料夾名稱",
+    "sourceHash": "281e330d5d60b9c0ec5575a7c50c2067b2d1e248b2111907e1a08ad7f5964c10"
+  },
+  "library.nameField.note": {
+    "message": "筆記名稱",
+    "sourceHash": "c5cd47eb28b2218808ddfd2c4f6832244c59b210e346ac5cb7590df225a02298"
+  },
+  "library.nameField.template": {
+    "message": "範本名稱",
+    "sourceHash": "948b54e8bbb85532ebc08fa60e104a6effa2a45024d35ff80c22e8aa28fc9bb0"
+  },
+  "library.newFolderDialog.defaultName": {
+    "message": "新增資料夾",
+    "sourceHash": "33b09bb348bed9dff0b039e57a2f188144d5c2218817b505971b460191831081"
+  },
+  "library.newFolderDialog.title": {
+    "message": "建立新資料夾",
+    "sourceHash": "e47a0c7b17a12fa7aa1eeaf964be01a790f2d6a62cc3d19ac476a1df96379f71"
+  },
+  "library.newNote.blank": {
+    "message": "空白筆記",
+    "sourceHash": "88d0c3d957ba7caa49ec51bd8e1e51090fd7a9f76b00d33f48a2eddc966fcf14"
+  },
+  "library.newNote.createIn": {
+    "message": "在 {folder} 中建立筆記",
+    "sourceHash": "dcc9991b6de2fee04e6541d26b6d5fb9cf8671a361528c064b50c1d134f9e6b4"
+  },
+  "library.newNote.fromTemplate": {
+    "message": "從範本建立",
+    "sourceHash": "2f528db3d9277537d97777667e46ea8173ca4555a9e090560883aa21e76b3d9d"
+  },
+  "library.newNote.loadingTemplates": {
+    "message": "正在載入範本...",
+    "sourceHash": "77c4877965cf0591900d30bd36cff6b922076ad4f0f2decdf5510cba527aa731"
+  },
+  "library.newNote.noTemplates": {
+    "message": "找不到範本。",
+    "sourceHash": "8db2327da9a4c076ec061455da229ca5be11fc595109d6ac25b5f052806a4b0f"
+  },
+  "library.newNote.savingTo": {
+    "message": "儲存至：{folder}",
+    "sourceHash": "3efe63f0640b6a1ad7f769a50d777aaa2bff5a7bb97fae7fa784d996432d30d0"
+  },
+  "library.noteList.empty": {
+    "message": "找不到筆記。",
+    "sourceHash": "e7c7e791679b593610a9d15fc40cc906f243d120dfd221b5045f01a927201800"
+  },
+  "library.noteList.filterPlaceholder": {
+    "message": "篩選筆記...",
+    "sourceHash": "24ca0a13588777addd7eebb152deb5bc6825e404e016d7f2f795fe6646e13627"
+  },
+  "library.noteList.noDate": {
+    "message": "沒有日期",
+    "sourceHash": "cd4f1ac00fe83eac3e34db600019e4d417521e8e5387a3d2591009777475acf0"
+  },
+  "library.noteList.previous30Days": {
+    "message": "過去 30 天",
+    "sourceHash": "2c83f76137d413256f0e9f8716b77246c17d8b015ca74c2f23549b10765343c7"
+  },
+  "library.noteList.previous7Days": {
+    "message": "過去 7 天",
+    "sourceHash": "28ddc07e00846ad2f7d4dbcf7c6c4090e2c892406f6cf1e166ebbadfb420159d"
+  },
+  "library.noteList.today": {
+    "message": "今天",
+    "sourceHash": "efdc6e89e258d43fed986c573cd62d2905abd6124b733de47fdf56803be41ca2"
+  },
+  "library.noteList.yesterday": {
+    "message": "昨天",
+    "sourceHash": "4af31be9eca50f816ab7a27972b0d4866440786dd62aca693f47ca39a6215c62"
+  },
+  "library.notes.backToParent": {
+    "message": "返回上層資料夾",
+    "sourceHash": "16549fe2c58f7e8eb7d9d806429dba76dc671f1b62b1481e4f26d20b4a0af890"
+  },
+  "library.notes.folderActions": {
+    "message": "筆記資料夾動作",
+    "sourceHash": "61dc41e4c130749038ceed4fd7e9757b0339a15e87412d913641f2445225bc3a"
+  },
+  "library.notes.library": {
+    "message": "資料庫",
+    "sourceHash": "754bff524284e9cf42f140721d1306616a4d90110f9c4a3652430b33ea9cbd95"
+  },
+  "library.notes.loadingFolders": {
+    "message": "正在載入資料夾...",
+    "sourceHash": "64ef7bc8aa900efe546fea1d81f20c59ded7d24530aae83b4b3e7dee4dc0e236"
+  },
+  "library.notes.root": {
+    "message": "筆記",
+    "sourceHash": "e11c4cf41e37cf7d0caccbbf4a98655ec07cacae2784738d9af77767c03b8f1e"
+  },
+  "library.notes.switchFolder": {
+    "message": "切換資料夾",
+    "sourceHash": "2ec69e937c7fdee097da7da9e62d66d1cb7946390d19486ed6e50205287a784a"
+  },
+  "library.renameDialog.folder": {
+    "message": "重新命名資料夾",
+    "sourceHash": "f77b5a92dd1d282075e74471ad352261eeed7320324e80db6afe0025d9c52f69"
+  },
+  "library.renameDialog.note": {
+    "message": "重新命名筆記",
+    "sourceHash": "6ec198d84ada3c474251779513b95dec7af13bde4483d541cac36b373504e7fa"
+  },
+  "library.renameDialog.template": {
+    "message": "重新命名範本",
+    "sourceHash": "774c0cf902b65e7105ce110a3393406cde50ede028b001e19c0851595e7f3605"
+  },
+  "library.row.keptAtTop": {
+    "message": "固定於資料夾頂部",
+    "sourceHash": "14df4b3285de74f8c1bb83ab3ee5e036cc6ed0f2abc78d588f0227e45c4307fa"
+  },
+  "library.row.kindFolder": {
+    "message": "資料夾",
+    "sourceHash": "23ab0d65e3f1c3d82b40d395ff944172b0bc049fba65ada095d4015c1ab6eab9"
+  },
+  "library.row.kindNote": {
+    "message": "筆記",
+    "sourceHash": "a39854706ec4c5067fd7d19e7f60bb208ea3ec2999afc842771d4bea35f136a8"
+  },
+  "library.row.kindProject": {
+    "message": "專案",
+    "sourceHash": "ef0b9748f546378b8aaf5ba35108b00b6324ba80867c0ac49ec2acb50dcb22dc"
+  },
+  "library.searchTarget.attachments": {
+    "message": "附件",
+    "sourceHash": "b1a55d30ab73d7e494d72b7b694ffa7f7f41f343e5e4f983c1d00b75f6390cb6"
+  },
+  "library.searchTarget.notes": {
+    "message": "筆記",
+    "sourceHash": "c711d88471383cd8f6004d845c6a878b5eb8fd3cbc57aee8125e199ed29e2353"
+  },
+  "library.searchTarget.tags": {
+    "message": "標籤",
+    "sourceHash": "d93718b620658d5674c65ce94ffcdf43ffd1ce45831766bfd6b8dde826738b9c"
+  },
+  "library.searchTarget.tagsAndProperties": {
+    "message": "標籤與屬性",
+    "sourceHash": "6f6caecd8bfe6bb4193f1678dd0ac146870027f7c5d14fe55f52b5a6bf935c1d"
+  },
+  "library.searchTarget.templates": {
+    "message": "範本",
+    "sourceHash": "956689d24752b1d3f7c01a08a42192008191d8dad055a442842043926a02661d"
+  },
+  "library.sort.createdAsc": {
+    "message": "建立日期（由舊到新）",
+    "sourceHash": "c715bb7f4aee37ddee19378401e7d4b917524e18cf1e81ce84b7f8b287e3a04f"
+  },
+  "library.sort.createdDesc": {
+    "message": "建立日期（由新到舊）",
+    "sourceHash": "70557d9f504daad85cf50a1cd226fc03ae0f5b3ad2857854ff6f0cedbd507b40"
+  },
+  "library.sort.modifiedAsc": {
+    "message": "修改日期（由舊到新）",
+    "sourceHash": "4a3089ff3b068a8ac55cbd01f6f868277927b4f8d5bf4738394f375b6e618f56"
+  },
+  "library.sort.modifiedDesc": {
+    "message": "修改日期（由新到舊）",
+    "sourceHash": "5ce4e50dde590f0d8b09e4386b3e455da33bb689191dd16335230683dd7b889b"
+  },
+  "library.sort.nameAsc": {
+    "message": "名稱（A 到 Z）",
+    "sourceHash": "9a3718e4dca9d88edd24d763d308d8c8b9873925290eaee23a6a589d1310c94a"
+  },
+  "library.sort.nameDesc": {
+    "message": "名稱（Z 到 A）",
+    "sourceHash": "16205c2ef9925e58563908f3fd83c7ad0c4158a18d4b433478feaa0af26aec63"
+  },
+  "library.tags.backToTags": {
+    "message": "返回標籤",
+    "sourceHash": "b6572732c4645d807af51ce1acfc9c5fa8ded10b0e237b3d5bd88c0ac3e5ac59"
+  },
+  "library.tags.empty": {
+    "message": "找不到標籤。",
+    "sourceHash": "f0e4e46bf4d9ec3900a386c6ae82f4f42c1378c6231e7e12c6356cc5d78e42da"
+  },
+  "library.tags.filterPlaceholder": {
+    "message": "篩選標籤...",
+    "sourceHash": "2738a1c36c17b6f71a6a206f3ad7671a8adda22cbcd9e37e11163cc232a03907"
+  },
+  "library.tags.noMatches": {
+    "message": "沒有符合搜尋的標籤。",
+    "sourceHash": "3318a83471f20313441ce86e123ead7e52b48da4aa5ab5a60a6e65f2c5f15b58"
+  },
+  "library.tags.searchPlaceholder": {
+    "message": "搜尋標籤...",
+    "sourceHash": "3b38f53d2010cc21af9f1c20cd68af022bc6eb6967c3d4b91f4c8b729c034e1a"
+  },
+  "library.tags.settings": {
+    "message": "標籤設定",
+    "sourceHash": "6c6d2d158e97532cfae8cc763023f47b5412d4ed67d8eba47e6538b4dbdb445c"
+  },
+  "library.tags.sort.alphabeticalAsc": {
+    "message": "依字母排序（A–Z）",
+    "sourceHash": "8bcd506f238b5c299cc283ff3c1fd67f639f1a652d630d8099bc4b68fe45e093"
+  },
+  "library.tags.sort.alphabeticalDesc": {
+    "message": "依字母排序（Z–A）",
+    "sourceHash": "49266fef0cfd3b94554321df12ccf33fd1692ef126161bcf091b6fbad8862b22"
+  },
+  "library.tags.sort.countAsc": {
+    "message": "使用次數（由少到多）",
+    "sourceHash": "41a87c68ba30dc390e9e36602c5bd6e1fa0006ecc78df2fcfa197688fb728606"
+  },
+  "library.tags.sort.countDesc": {
+    "message": "使用次數（由多到少）",
+    "sourceHash": "93d19a49486e6d476118a18404dd5a5e12b48dfe1bde3688519fed987c257b6e"
+  },
+  "library.tags.sortBy": {
+    "message": "排序方式",
+    "sourceHash": "020fd662a11e7724df1c7b8a1f6eae4c60f9039c064636667bc60807ce799cd3"
+  },
+  "library.tags.switchTag": {
+    "message": "切換標籤",
+    "sourceHash": "3dd7aa0aa1c269f57047d1145e7a1eb3e40f98d6918a6ecf905e9bdcca0940b7"
+  },
+  "library.tags.title": {
+    "message": "標籤",
+    "sourceHash": "183de1178e38598acc9003219052f3ae920043344eb2f4f99770dc5ca74fdab8"
+  },
+  "library.templates.create": {
+    "message": "建立新範本",
+    "sourceHash": "4a78f05c40dc00c9cb8b8eb0ad90560c02689bb7e4765aed1144476dd884dfd8"
+  },
+  "library.templates.title": {
+    "message": "範本",
+    "sourceHash": "757309646a4a916c261ab347af705ea6a37d57d7aede675ce102e02fec0203d6"
+  },
+  "library.validation.checkFailed": {
+    "message": "檢查是否存在時發生錯誤",
+    "sourceHash": "957348bd2ba9123d77ef780aabe92a04039dddde10e3f016d5b2753b8197c9b2"
+  },
+  "library.validation.createFolderFailed": {
+    "message": "無法建立資料夾",
+    "sourceHash": "1bdd194f39fcd4399769f4cdd0e63e174dfef406aaba9f0f63788283bb16d05f"
+  },
+  "library.validation.fileExists": {
+    "message": "檔案已存在",
+    "sourceHash": "7a9c89e02de680800f4e4342bd154aa3dd38f048d711214da8e081b4253c293f"
+  },
+  "library.validation.fileNameEmpty": {
+    "message": "檔案名稱不能為空",
+    "sourceHash": "7eedcb8ac3e434d935ff769f480783af65ddb1de197c10f83e4e7617ff37a7cb"
+  },
+  "library.validation.folderCheckFailed": {
+    "message": "檢查資料夾是否存在時發生錯誤",
+    "sourceHash": "7515d32d2e2187a86f9a53a818ba992e33069b3174644988ce14d8ec6849fc22"
+  },
+  "library.validation.folderExists": {
+    "message": "資料夾已存在",
+    "sourceHash": "843f0e315e7dbf79aca26ea3bc1bac78e08c2cf3fa4c606fffbe47f9b3e97497"
+  },
+  "library.validation.folderNameEmpty": {
+    "message": "資料夾名稱不能為空",
+    "sourceHash": "8615945a00885a86ed8d4f9a102b3c99a8cfa5c64957a5ef276bbbc04d5f9baa"
+  },
+  "library.validation.invalidFileName": {
+    "message": "檔案名稱無效",
+    "sourceHash": "2af3faac21c08b8c8cb6620ee9806a2ae78faaf8da7e5b2f0a69043711c52c47"
+  },
+  "library.validation.invalidFolderName": {
+    "message": "資料夾名稱無效",
+    "sourceHash": "d3cc2e8e2b4e2ccb0d46e50441444dae57eea5f3c25b70b2c76184cdece3de58"
+  },
+  "library.validation.renameFailed": {
+    "message": "無法重新命名",
+    "sourceHash": "cc39bb09489618f129642fc7e27c2fe830276ae0db591b3e3d478148237c7aed"
+  },
+  "library.validation.renameFolderFailed": {
+    "message": "無法重新命名資料夾",
+    "sourceHash": "7465f5cce46c094c7b0ed03927b735b7cd6ead11eaf6b79d41a6e8df72fc7512"
+  }
+}

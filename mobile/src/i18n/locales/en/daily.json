@@ -1,0 +1,167 @@
+{
+  "daily.calendar.cancelSearch": {
+    "description": "Daily notes calendar: button next to the date field that closes the search.",
+    "message": "Cancel"
+  },
+  "daily.calendar.chooseMonth": {
+    "description": "Daily notes calendar: accessibility label for the month title button that opens the month picker.",
+    "message": "Choose a month"
+  },
+  "daily.calendar.close": {
+    "description": "Daily notes calendar: accessibility label for the close button and the drag handle under the month.",
+    "message": "Close calendar"
+  },
+  "daily.calendar.createDailyNote": {
+    "description": "Daily notes calendar: button that creates a daily note for the previewed day.",
+    "message": "Create daily note"
+  },
+  "daily.calendar.createWeeklyNote": {
+    "description": "Daily notes calendar: button that creates a weekly note for the previewed week.",
+    "message": "Create weekly note"
+  },
+  "daily.calendar.dayDetail": {
+    "description": "Daily notes calendar preview: detail next to the weekday heading. {date} is the formatted date (e.g. Mar 4); {distance} is relative time such as \"in 3 days\".",
+    "message": "{date} · {distance}"
+  },
+  "daily.calendar.daysAgo": {
+    "description": "Daily notes calendar preview: how long ago the previewed day was, shown after its date. {count} is the number of days.",
+    "message": {
+      "one": "{count} day ago",
+      "other": "{count} days ago"
+    }
+  },
+  "daily.calendar.description": {
+    "description": "Screen-reader description of the daily notes calendar.",
+    "message": "Pick a day to preview its daily note."
+  },
+  "daily.calendar.emptyDay": {
+    "description": "Daily notes calendar preview: shown when the selected day has no daily note or it is empty.",
+    "message": "Nothing written for this day yet."
+  },
+  "daily.calendar.emptyWeek": {
+    "description": "Daily notes calendar preview: shown when the selected week has no weekly note or it is empty.",
+    "message": "Nothing written for this week yet."
+  },
+  "daily.calendar.goToToday": {
+    "description": "Daily notes calendar: accessibility label for the button that shows today's month and note.",
+    "message": "Go to today"
+  },
+  "daily.calendar.inDays": {
+    "description": "Daily notes calendar preview: how far ahead the previewed day is, shown after its date. {count} is the number of days.",
+    "message": {
+      "one": "in {count} day",
+      "other": "in {count} days"
+    }
+  },
+  "daily.calendar.jumpToDate": {
+    "description": "Daily notes calendar: accessibility label for the search button that opens a natural-language date field.",
+    "message": "Jump to a date"
+  },
+  "daily.calendar.jumpToDatePlaceholder": {
+    "description": "Daily notes calendar: placeholder of the natural-language date field (accepts text like \"next fri\").",
+    "message": "Jump to a date…"
+  },
+  "daily.calendar.openDailyNote": {
+    "description": "Daily notes calendar: button that opens the previewed day's daily note.",
+    "message": "Open daily note"
+  },
+  "daily.calendar.openWeeklyNote": {
+    "description": "Daily notes calendar: button that opens the previewed week's weekly note.",
+    "message": "Open weekly note"
+  },
+  "daily.calendar.previewWeek": {
+    "description": "Daily notes calendar: accessibility label for a week-number cell. {number} is the week number.",
+    "message": "Preview week {number}"
+  },
+  "daily.calendar.showDays": {
+    "description": "Daily notes calendar: accessibility label for the month title button while the month picker is open; switches back to the day grid.",
+    "message": "Show days"
+  },
+  "daily.calendar.title": {
+    "description": "Screen-reader title of the full-screen daily notes calendar.",
+    "message": "Daily notes calendar"
+  },
+  "daily.calendar.today": {
+    "description": "Daily notes calendar preview: heading when the previewed day is today.",
+    "message": "Today"
+  },
+  "daily.calendar.tomorrow": {
+    "description": "Daily notes calendar preview: heading when the previewed day is tomorrow.",
+    "message": "Tomorrow"
+  },
+  "daily.calendar.week": {
+    "description": "Daily notes calendar preview: heading for a previewed week. {number} is the week number.",
+    "message": "Week {number}"
+  },
+  "daily.calendar.weekRange": {
+    "description": "Daily notes calendar preview: the dates a week covers. {start} and {end} are formatted dates (e.g. Mar 4 – 10).",
+    "message": "{start} – {end}"
+  },
+  "daily.calendar.yesterday": {
+    "description": "Daily notes calendar preview: heading when the previewed day is yesterday.",
+    "message": "Yesterday"
+  },
+  "daily.navigator.open": {
+    "description": "Accessibility label for the calendar button in a daily note's header that opens the daily notes calendar.",
+    "message": "Open daily note navigator"
+  },
+  "daily.taskMigration.cancel": {
+    "description": "Task migration sheet: button that closes the sheet without migrating.",
+    "message": "Cancel"
+  },
+  "daily.taskMigration.dismiss": {
+    "description": "Accessibility label for the close button on the task migration banner.",
+    "message": "Dismiss task migration prompt"
+  },
+  "daily.taskMigration.failed": {
+    "description": "Error toast when moving unfinished tasks into today's daily note failed.",
+    "message": "Couldn't migrate tasks"
+  },
+  "daily.taskMigration.from": {
+    "description": "Task migration banner: which daily note the unfinished tasks come from. {date} is a date such as \"Yesterday\" or \"Mar 4, 2026\".",
+    "message": "From {date}"
+  },
+  "daily.taskMigration.migrate": {
+    "description": "Task migration sheet: primary button that moves the unfinished tasks into today's daily note.",
+    "message": "Migrate to Today"
+  },
+  "daily.taskMigration.migrated": {
+    "description": "Toast after unfinished tasks from an earlier daily note were moved into today's daily note.",
+    "message": "Migrated tasks to today"
+  },
+  "daily.taskMigration.migrating": {
+    "description": "Task migration sheet: primary button while the tasks are being moved.",
+    "message": "Migrating..."
+  },
+  "daily.taskMigration.review": {
+    "description": "Accessibility label for the arrow button on the task migration banner that opens the review sheet.",
+    "message": "Review tasks to migrate"
+  },
+  "daily.taskMigration.title": {
+    "description": "Title of the sheet reviewing unfinished tasks before moving them into today's daily note. {date} is a date such as \"Yesterday\" or \"Mar 4, 2026\".",
+    "message": "Migrate tasks from {date}"
+  },
+  "daily.taskMigration.today": {
+    "description": "Task migration prompt: names the source daily note's date when it is today. Used as {date} in \"From {date}\" and \"Migrate tasks from {date}\".",
+    "message": "Today"
+  },
+  "daily.taskMigration.unfinished": {
+    "description": "Task migration banner at the top of today's daily note. {count} is how many unfinished tasks an earlier daily note has.",
+    "message": {
+      "one": "{count} unfinished task",
+      "other": "{count} unfinished tasks"
+    }
+  },
+  "daily.taskMigration.viewSource": {
+    "description": "Task migration sheet: button that opens the earlier daily note the tasks come from.",
+    "message": "View Source"
+  },
+  "daily.taskMigration.yesterday": {
+    "description": "Task migration prompt: names the source daily note's date when it was yesterday. Used as {date} in \"From {date}\" and \"Migrate tasks from {date}\".",
+    "message": "Yesterday"
+  },
+  "daily.todayShortcut.open": {
+    "description": "Accessibility label for the Today shortcut in the library. {weekday} is today's weekday name; {date} is today's month and day (e.g. March 4).",
+    "message": "Open today's daily note for {weekday}, {date}"
+  }
+}

@@ -1,0 +1,1688 @@
+{
+  "settings.about.getInTouch": {
+    "description": "About page: heading above the feedback, Discord and manual links.",
+    "message": "Get in touch"
+  },
+  "settings.about.joinDiscord": {
+    "description": "About page: opens the invite to Octarine's Discord community. \"Discord\" is a product name.",
+    "message": "Join the Discord"
+  },
+  "settings.about.madeWithCare": {
+    "description": "About page: closing line at the bottom.",
+    "message": "Made with care by Octarine."
+  },
+  "settings.about.version": {
+    "description": "About page, under the app name: the installed version. {version} is a version number such as 1.4.2; the build's commit hash follows in brackets.",
+    "message": "Version {version}"
+  },
+  "settings.about.versionUnknown": {
+    "description": "About page: shown as the version number when it can't be read.",
+    "message": "Unknown"
+  },
+  "settings.appearance.appLanguage": {
+    "description": "Settings row showing the language the app is in. Tapping it opens the iOS Settings app, where the language is chosen.",
+    "message": "Language"
+  },
+  "settings.appearance.appLanguageDescription": {
+    "description": "Explains that the app language is an iOS setting, and that changing it restarts the app.",
+    "message": "Chosen in iOS Settings. Changing it restarts Octarine."
+  },
+  "settings.appearance.font": {
+    "description": "Appearance page: the font used across the app interface.",
+    "message": "Font"
+  },
+  "settings.appearance.haptics": {
+    "description": "Appearance page: switch for vibration feedback.",
+    "message": "Haptics"
+  },
+  "settings.appearance.hapticsDescription": {
+    "description": "Appearance page: explains the Haptics switch.",
+    "message": "A light tap when you press buttons or go back"
+  },
+  "settings.appearance.interface": {
+    "description": "Appearance page: heading above the app font, text size and haptics settings.",
+    "message": "Interface"
+  },
+  "settings.appearance.language": {
+    "description": "Heading of the settings group that holds the app language row.",
+    "message": "Language"
+  },
+  "settings.appearance.modeDark": {
+    "description": "Appearance page: the dark mode, used in the theme card label \"{mode} theme: {theme}\".",
+    "message": "Dark"
+  },
+  "settings.appearance.modeLight": {
+    "description": "Appearance page: the light mode, used in the theme card label \"{mode} theme: {theme}\".",
+    "message": "Light"
+  },
+  "settings.appearance.textSize": {
+    "description": "Appearance page: the text size used across the app interface.",
+    "message": "Text size"
+  },
+  "settings.appearance.theme": {
+    "description": "Appearance page: heading above the light and dark theme cards.",
+    "message": "Theme"
+  },
+  "settings.appearance.themeCardLabel": {
+    "description": "Accessibility label for a theme card on the Appearance page. {mode} is \"Light\" or \"Dark\"; {theme} is the chosen theme's name.",
+    "message": "{mode} theme: {theme}"
+  },
+  "settings.appearance.themeFooter": {
+    "description": "Appearance page: note under the theme cards. {device} is \"iPhone\" or \"iPad\".",
+    "message": "Follows your {device}'s light and dark mode. The outlined one is showing now."
+  },
+  "settings.appearance.widgetColor": {
+    "description": "Appearance page: the colour of Octarine's home screen widgets; also the label of the colour choices.",
+    "message": "Widget color"
+  },
+  "settings.appearance.widgets": {
+    "description": "Appearance page: heading above the home screen widget settings.",
+    "message": "Widgets"
+  },
+  "settings.backTo": {
+    "description": "Accessibility label for the Back button in a Settings page header. {page} is the page it goes back to, e.g. \"Settings\" or \"Appearance\".",
+    "message": "Back to {page}"
+  },
+  "settings.closeSettings": {
+    "description": "Accessibility label for the button that closes Settings.",
+    "message": "Close settings"
+  },
+  "settings.dateTime.calendar": {
+    "description": "Date and time page: heading above the first day of the week setting.",
+    "message": "Calendar"
+  },
+  "settings.dateTime.dateFormat": {
+    "description": "Date and time page: heading above, and accessibility label of, the field for the date format pattern.",
+    "message": "Date format"
+  },
+  "settings.dateTime.dateFormatFooter": {
+    "description": "Date and time page: explains the date format field. \"date-fns\" is a library name and EEEE / MMMM are literal pattern tokens; keep them unchanged.",
+    "message": "Uses date-fns tokens, like EEEE for the weekday and MMMM for the month."
+  },
+  "settings.dateTime.day.friday": {
+    "description": "Date and time page: a day the week can start on.",
+    "message": "Friday"
+  },
+  "settings.dateTime.day.monday": {
+    "description": "Date and time page: a day the week can start on.",
+    "message": "Monday"
+  },
+  "settings.dateTime.day.saturday": {
+    "description": "Date and time page: a day the week can start on.",
+    "message": "Saturday"
+  },
+  "settings.dateTime.day.sunday": {
+    "description": "Date and time page: a day the week can start on.",
+    "message": "Sunday"
+  },
+  "settings.dateTime.day.thursday": {
+    "description": "Date and time page: a day the week can start on.",
+    "message": "Thursday"
+  },
+  "settings.dateTime.day.tuesday": {
+    "description": "Date and time page: a day the week can start on.",
+    "message": "Tuesday"
+  },
+  "settings.dateTime.day.wednesday": {
+    "description": "Date and time page: a day the week can start on.",
+    "message": "Wednesday"
+  },
+  "settings.dateTime.invalidFormat": {
+    "description": "Date and time page: shown as the preview when the typed date format can't be used.",
+    "message": "Invalid format"
+  },
+  "settings.dateTime.preview": {
+    "description": "Date and time page: label beside today's date shown in the typed format.",
+    "message": "Preview"
+  },
+  "settings.dateTime.time": {
+    "description": "Date and time page: heading above the clock setting.",
+    "message": "Time"
+  },
+  "settings.dateTime.twentyFourHour": {
+    "description": "Date and time page: switch to show times on a 24-hour clock.",
+    "message": "24-hour time"
+  },
+  "settings.dateTime.weekStartsOn": {
+    "description": "Date and time page: which day calendars start the week on.",
+    "message": "Week starts on"
+  },
+  "settings.deleteWorkspace.deleting": {
+    "description": "Delete workspace page: the Delete workspace button while deletion is in progress.",
+    "message": "Deleting…"
+  },
+  "settings.deleteWorkspace.failed": {
+    "description": "Delete workspace page: shown when deleting fails without a more specific error.",
+    "message": "Failed to delete workspace"
+  },
+  "settings.deleteWorkspace.typeToConfirm": {
+    "description": "Delete workspace page: heading and accessibility label of the field where the workspace's name must be typed before deleting. {name} is the workspace's name.",
+    "message": "Type {name} to confirm"
+  },
+  "settings.deleteWorkspace.warning": {
+    "description": "Delete workspace page: warning at the top. {name} is the workspace's name, shown in bold; {device} is \"iPhone\" or \"iPad\".",
+    "message": "This permanently deletes the {name} folder and every note in it from this {device}. It can't be undone."
+  },
+  "settings.editor.autocorrect": {
+    "description": "Editor page: switch for the keyboard's autocorrect in notes.",
+    "message": "Autocorrect"
+  },
+  "settings.editor.font": {
+    "description": "Editor page: the font used for note text.",
+    "message": "Font"
+  },
+  "settings.editor.inYourNotes": {
+    "description": "Editor page: heading above settings for how notes are shown.",
+    "message": "In your notes"
+  },
+  "settings.editor.insights": {
+    "description": "Editor page: switch for the Ask Octarine button in the note header.",
+    "message": "Insights"
+  },
+  "settings.editor.insightsDescription": {
+    "description": "Editor page: explains the Insights switch. \"Ask Octarine\" is a product name.",
+    "message": "Ask Octarine button in the note header"
+  },
+  "settings.editor.letterSpacing": {
+    "description": "Editor page: the letter spacing of note text.",
+    "message": "Letter spacing"
+  },
+  "settings.editor.lineHeight": {
+    "description": "Editor page: the line height of note text.",
+    "message": "Line height"
+  },
+  "settings.editor.lineWidth": {
+    "description": "Editor page: the maximum width of note text.",
+    "message": "Line width"
+  },
+  "settings.editor.lineWidthDescription": {
+    "description": "Editor page: explains that Line width applies only on iPad.",
+    "message": "Only on iPad"
+  },
+  "settings.editor.sampleBody": {
+    "description": "Editor page: sample paragraph in the preview of note text, drawn in the chosen font, size, line height and letter spacing.",
+    "message": "The inbox is now a deck you decide on: swipe right to mark a capture done, left to snooze."
+  },
+  "settings.editor.sampleTitle": {
+    "description": "Editor page: sample heading in the preview of note text, drawn in the chosen font and size.",
+    "message": "Build 77"
+  },
+  "settings.editor.size": {
+    "description": "Editor page: the text size of notes.",
+    "message": "Size"
+  },
+  "settings.editor.slashCommands": {
+    "description": "Editor page: switch for the menu that opens when typing / in a note.",
+    "message": "Slash commands"
+  },
+  "settings.editor.slashCommandsDescription": {
+    "description": "Editor page: explains the Slash commands switch. Keep the \"/\" character.",
+    "message": "Type / to insert blocks"
+  },
+  "settings.editor.spellcheck": {
+    "description": "Editor page: switch for spelling underlines in notes.",
+    "message": "Spellcheck"
+  },
+  "settings.editor.strikeDoneTasks": {
+    "description": "Editor page: switch that draws a line through completed tasks in notes.",
+    "message": "Strike through done tasks"
+  },
+  "settings.editor.text": {
+    "description": "Editor page: heading above the note text preview and font settings.",
+    "message": "Text"
+  },
+  "settings.editor.whileYouWrite": {
+    "description": "Editor page: heading above the slash commands, autocorrect and spellcheck switches.",
+    "message": "While you write"
+  },
+  "settings.editorWidth.full": {
+    "description": "Settings > Editor: option for the maximum width of note text (iPad).",
+    "message": "Full"
+  },
+  "settings.editorWidth.narrow": {
+    "description": "Settings > Editor: option for the maximum width of note text (iPad).",
+    "message": "Narrow"
+  },
+  "settings.editorWidth.wide": {
+    "description": "Settings > Editor: option for the maximum width of note text (iPad).",
+    "message": "Wide"
+  },
+  "settings.feedback.add": {
+    "description": "Send feedback page: button that attaches a screenshot.",
+    "message": "Add"
+  },
+  "settings.feedback.addScreenshot": {
+    "description": "Send feedback page: accessibility label of the button that attaches a screenshot.",
+    "message": "Add screenshot"
+  },
+  "settings.feedback.details": {
+    "description": "Send feedback page: label of the message field.",
+    "message": "Details"
+  },
+  "settings.feedback.messagePlaceholder": {
+    "description": "Send feedback page: placeholder of the message field.",
+    "message": "Tell us what happened, what you expected, or what would make Octarine better."
+  },
+  "settings.feedback.messageTooLong": {
+    "description": "Send feedback page: toast when the message is too long. {count} is the maximum number of characters.",
+    "message": {
+      "one": "Please keep your message under {count} character.",
+      "other": "Please keep your message under {count} characters."
+    }
+  },
+  "settings.feedback.messageTooShort": {
+    "description": "Send feedback page: toast when the message is too short. {count} is the minimum number of characters.",
+    "message": {
+      "one": "Please enter at least {count} character.",
+      "other": "Please enter at least {count} characters."
+    }
+  },
+  "settings.feedback.optional": {
+    "description": "Send feedback page: shown after the Screenshot label in a lighter style, meaning a screenshot isn't required.",
+    "message": "(optional)"
+  },
+  "settings.feedback.rateLimited": {
+    "description": "Send feedback page: error shown when too many messages were sent recently.",
+    "message": "You’ve sent a few messages recently. Please try again later."
+  },
+  "settings.feedback.removeScreenshot": {
+    "description": "Send feedback page: accessibility label of the button that removes the attached screenshot.",
+    "message": "Remove screenshot"
+  },
+  "settings.feedback.screenshot": {
+    "description": "Send feedback page: label of the screenshot attachment. {optional} is the \"(optional)\" note, shown in a lighter style.",
+    "message": "Screenshot {optional}"
+  },
+  "settings.feedback.screenshotTooLarge": {
+    "description": "Send feedback page: toast when the picked screenshot is empty or too large.",
+    "message": "That screenshot is empty or larger than 10 MB."
+  },
+  "settings.feedback.sendFailed": {
+    "description": "Send feedback page: error shown when sending fails.",
+    "message": "Feedback couldn’t be sent. Check your connection and try again."
+  },
+  "settings.feedback.sending": {
+    "description": "Send feedback page: the Send feedback button while the feedback is being sent.",
+    "message": "Sending…"
+  },
+  "settings.feedback.sent": {
+    "description": "Send feedback page: toast after the feedback was sent.",
+    "message": "Feedback sent. Thank you!"
+  },
+  "settings.feedback.sentWithoutScreenshot": {
+    "description": "Send feedback page: toast after the feedback was sent but its screenshot failed to upload.",
+    "message": "Feedback sent, but the screenshot couldn’t be attached."
+  },
+  "settings.feedback.type.bug": {
+    "description": "Send feedback page: feedback type for reporting a problem.",
+    "message": "Bug"
+  },
+  "settings.feedback.type.feedback": {
+    "description": "Send feedback page: feedback type for general comments.",
+    "message": "Feedback"
+  },
+  "settings.feedback.type.idea": {
+    "description": "Send feedback page: feedback type for suggesting a feature.",
+    "message": "Idea"
+  },
+  "settings.feedback.type.question": {
+    "description": "Send feedback page: feedback type for asking a question.",
+    "message": "Question"
+  },
+  "settings.feedback.typeLabel": {
+    "description": "Send feedback page: label of the picker for the kind of feedback (Bug, Idea, Feedback, Question).",
+    "message": "What’s on your mind?"
+  },
+  "settings.feedback.unsupportedScreenshot": {
+    "description": "Send feedback page: toast when the picked screenshot isn't a supported image type. PNG, JPEG and WebP are file formats.",
+    "message": "Choose a PNG, JPEG, or WebP screenshot."
+  },
+  "settings.feedback.validationError": {
+    "description": "Send feedback page: error shown when the server rejects the message.",
+    "message": "Please check your message and try again."
+  },
+  "settings.home.clearSearch": {
+    "description": "Accessibility label for the button that clears the Settings search field.",
+    "message": "Clear search"
+  },
+  "settings.home.inICloudDrive": {
+    "description": "Settings workspace card: where the workspace is stored. \"iCloud Drive\" is a product name.",
+    "message": "In iCloud Drive"
+  },
+  "settings.home.noResults": {
+    "description": "Settings search: shown when nothing matches. {query} is what the person typed.",
+    "message": "No settings match “{query}”"
+  },
+  "settings.home.onThisDevice": {
+    "description": "Settings workspace card: the workspace is stored only on this device. {device} is \"iPhone\" or \"iPad\".",
+    "message": "On this {device}"
+  },
+  "settings.home.searchPlaceholder": {
+    "description": "Placeholder of the search field at the top of Settings.",
+    "message": "Search settings"
+  },
+  "settings.home.syncNeedsAttention": {
+    "description": "Settings workspace card: the last sync failed and needs a look.",
+    "message": "Sync needs attention"
+  },
+  "settings.library.choose": {
+    "description": "Library and files page: value of the Note or Project row before one has been picked.",
+    "message": "Choose"
+  },
+  "settings.library.clearSearch": {
+    "description": "Library and files page: accessibility label for the button that clears the search field in a folder, note or project picker.",
+    "message": "Clear search"
+  },
+  "settings.library.empty": {
+    "description": "Library and files page: shown in a folder, note or project picker that has nothing to choose from.",
+    "message": "Nothing here yet"
+  },
+  "settings.library.files": {
+    "description": "Library and files page: heading above the file settings.",
+    "message": "Files"
+  },
+  "settings.library.library": {
+    "description": "Library and files page: heading above the settings for the list of notes.",
+    "message": "Library"
+  },
+  "settings.library.newNotesGoTo": {
+    "description": "Library and files page: row and sheet title for choosing the folder new notes are created in.",
+    "message": "New notes go to"
+  },
+  "settings.library.newNotesGoToDescription": {
+    "description": "Library and files page: explains the New notes go to row.",
+    "message": "Notes made from a folder's menu still go in that folder"
+  },
+  "settings.library.noMatches": {
+    "description": "Library and files page: shown in a folder, note or project picker when nothing matches the search. {query} is what the person typed.",
+    "message": "Nothing matches \"{query}\""
+  },
+  "settings.library.note": {
+    "description": "Library and files page: row for picking the note Octarine opens to, when Open to is \"A specific note\".",
+    "message": "Note"
+  },
+  "settings.library.notePreviews": {
+    "description": "Library and files page: switch for showing a preview under each note in the library.",
+    "message": "Note previews"
+  },
+  "settings.library.notePreviewsDescription": {
+    "description": "Library and files page: explains the Note previews switch.",
+    "message": "Show the first lines under each note"
+  },
+  "settings.library.openTo": {
+    "description": "Library and files page: what Octarine shows when it launches.",
+    "message": "Open to"
+  },
+  "settings.library.openToNote": {
+    "description": "Library and files page: title of the sheet for picking the note Octarine opens to.",
+    "message": "Open to note"
+  },
+  "settings.library.openToProject": {
+    "description": "Library and files page: title of the sheet for picking the task project Octarine opens to.",
+    "message": "Open to project"
+  },
+  "settings.library.project": {
+    "description": "Library and files page: row for picking the task project Octarine opens to, when Open to is \"A specific project\".",
+    "message": "Project"
+  },
+  "settings.library.root": {
+    "description": "Library and files page: the top level of the workspace, as a folder choice for new notes. Keep the leading \"/\".",
+    "message": "/ Root"
+  },
+  "settings.library.searchFolders": {
+    "description": "Library and files page: placeholder of the search field in the folder picker.",
+    "message": "Search folders..."
+  },
+  "settings.library.searchNotes": {
+    "description": "Library and files page: placeholder of the search field in the note picker.",
+    "message": "Search notes..."
+  },
+  "settings.library.searchProjects": {
+    "description": "Library and files page: placeholder of the search field in the project picker.",
+    "message": "Search projects..."
+  },
+  "settings.library.showDotFolders": {
+    "description": "Library and files page: switch for showing folders whose names start with a dot.",
+    "message": "Show dot folders"
+  },
+  "settings.library.showDotFoldersDescription": {
+    "description": "Library and files page: explains the Show dot folders switch. \".obsidian\" and \".github\" are folder names; keep them unchanged.",
+    "message": "Folders like .obsidian or .github"
+  },
+  "settings.library.sidebarNavigation": {
+    "description": "Library and files page: switch for opening a compact file tree by swiping from the left edge.",
+    "message": "Sidebar navigation"
+  },
+  "settings.library.sidebarNavigationDescription": {
+    "description": "Library and files page: explains the Sidebar navigation switch.",
+    "message": "Swipe from the left edge for a compact file tree instead of Back"
+  },
+  "settings.library.whenOctarineOpens": {
+    "description": "Library and files page: heading above the setting for what shows at launch.",
+    "message": "When Octarine opens"
+  },
+  "settings.license.active": {
+    "description": "License page: status beside Octarine Pro when the license is active.",
+    "message": "Active"
+  },
+  "settings.license.confirm": {
+    "description": "License page: confirm button of the dialog that deactivates the license.",
+    "message": "Deactivate"
+  },
+  "settings.license.confirmDescription": {
+    "description": "License page: body of the dialog confirming deactivation. {device} is \"iPhone\" or \"iPad\".",
+    "message": "Octarine will lock on this {device} until you activate it again with your key."
+  },
+  "settings.license.confirmTitle": {
+    "description": "License page: title of the dialog confirming deactivation.",
+    "message": "Deactivate your license?"
+  },
+  "settings.license.deactivateFailed": {
+    "description": "License page: shown when deactivating the license fails without a more specific error.",
+    "message": "Failed to deactivate. Check your connection and try again."
+  },
+  "settings.license.deactivateOnDevice": {
+    "description": "License page: button that deactivates the Octarine Pro license on this device. {device} is \"iPhone\" or \"iPad\".",
+    "message": "Deactivate on this {device}"
+  },
+  "settings.license.deactivating": {
+    "description": "License page: the Deactivate button while deactivation is in progress.",
+    "message": "Deactivating…"
+  },
+  "settings.license.footer": {
+    "description": "License page: note under the Deactivate button.",
+    "message": "Your notes stay on disk. You'll need your key to activate again."
+  },
+  "settings.license.inactive": {
+    "description": "License page: status beside Octarine Pro when the license is not active.",
+    "message": "Inactive"
+  },
+  "settings.notifications.dailyNote": {
+    "description": "Notifications page: heading above the daily note reminder settings.",
+    "message": "Daily note"
+  },
+  "settings.notifications.days": {
+    "description": "Notifications page: the weekdays the daily note reminder arrives on; also the title of the sheet for choosing them.",
+    "message": "Days"
+  },
+  "settings.notifications.deniedBody": {
+    "description": "Notifications page: banner text when iOS notifications are turned off. \"iOS Settings\" is the system Settings app.",
+    "message": "Your choices below are kept, but nothing will arrive until you allow notifications in iOS Settings."
+  },
+  "settings.notifications.deniedTitle": {
+    "description": "Notifications page: banner title when iOS notifications are turned off for the app.",
+    "message": "Notifications are off for Octarine"
+  },
+  "settings.notifications.dueToday": {
+    "description": "Notifications page: switch for a daily notification about tasks due today.",
+    "message": "Due today"
+  },
+  "settings.notifications.dueTodayDescription": {
+    "description": "Notifications page: explains the Due today switch.",
+    "message": "What's due and overdue, in one notification."
+  },
+  "settings.notifications.footer": {
+    "description": "Notifications page: note at the bottom. {device} is \"iPhone\" or \"iPad\".",
+    "message": "Reminders are set on this {device}. If you change a task on another device, Octarine updates them the next time it opens here."
+  },
+  "settings.notifications.inbox": {
+    "description": "Notifications page: heading above the inbox notification settings.",
+    "message": "Inbox"
+  },
+  "settings.notifications.openIOSSettings": {
+    "description": "Notifications page: button that opens the system Settings app so notifications can be allowed.",
+    "message": "Open iOS Settings"
+  },
+  "settings.notifications.recordingStopped": {
+    "description": "Notifications page: switch for a notification when a recording is interrupted.",
+    "message": "Recording stopped"
+  },
+  "settings.notifications.recordingStoppedDescription": {
+    "description": "Notifications page: explains the Recording stopped switch.",
+    "message": "When a call or another app interrupts a recording."
+  },
+  "settings.notifications.recordings": {
+    "description": "Notifications page: heading above the recording notification settings.",
+    "message": "Recordings"
+  },
+  "settings.notifications.remindMe": {
+    "description": "Notifications page: switch for reminders set on notes, tasks and captures.",
+    "message": "Remind me"
+  },
+  "settings.notifications.remindMeDescription": {
+    "description": "Notifications page: explains the Remind me switch.",
+    "message": "The reminders you set on notes, tasks and captures."
+  },
+  "settings.notifications.reminders": {
+    "description": "Notifications page: heading above the reminder settings.",
+    "message": "Reminders"
+  },
+  "settings.notifications.snoozedCaptures": {
+    "description": "Notifications page: switch for a notification when a snoozed capture returns.",
+    "message": "Snoozed captures"
+  },
+  "settings.notifications.snoozedCapturesDescription": {
+    "description": "Notifications page: explains the Snoozed captures switch.",
+    "message": "When something you snoozed comes back to the Inbox."
+  },
+  "settings.notifications.tasks": {
+    "description": "Notifications page: heading above the task notification settings.",
+    "message": "Tasks"
+  },
+  "settings.notifications.time": {
+    "description": "Notifications page: the time of day a daily notification arrives.",
+    "message": "Time"
+  },
+  "settings.notifications.upcoming": {
+    "description": "Notifications page: row showing how many reminders are coming up; opens the list of them.",
+    "message": "Upcoming"
+  },
+  "settings.notifications.weeklyTriage": {
+    "description": "Notifications page: switch for a weekly reminder to sort the inbox.",
+    "message": "Weekly triage"
+  },
+  "settings.notifications.weeklyTriageDescription": {
+    "description": "Notifications page: explains the Weekly triage switch.",
+    "message": "Sunday evening, when captures are waiting to be sorted."
+  },
+  "settings.notifications.writeTodaysNote": {
+    "description": "Notifications page: switch for a reminder to write the daily note.",
+    "message": "Write today's note"
+  },
+  "settings.notifications.writeTodaysNoteDescription": {
+    "description": "Notifications page: explains the Write today's note switch.",
+    "message": "Opens today's note, ready to type."
+  },
+  "settings.page.about": {
+    "description": "Settings menu row and the title of the page it opens: app version and links.",
+    "message": "About"
+  },
+  "settings.page.addProvider": {
+    "description": "Title of the Settings page for adding a custom AI provider.",
+    "message": "Add provider"
+  },
+  "settings.page.ai": {
+    "description": "Settings menu row and the title of the page it opens: AI model and rewrite settings.",
+    "message": "AI"
+  },
+  "settings.page.aiModel": {
+    "description": "Title of the Settings page for choosing the AI model.",
+    "message": "AI model"
+  },
+  "settings.page.appearance": {
+    "description": "Settings menu row and the title of the page it opens: theme, fonts and haptics.",
+    "message": "Appearance"
+  },
+  "settings.page.customProvider": {
+    "description": "Title of the Settings page for editing a custom AI provider.",
+    "message": "Custom provider"
+  },
+  "settings.page.darkTheme": {
+    "description": "Title of the page for picking the theme used in dark mode.",
+    "message": "Dark theme"
+  },
+  "settings.page.dateTime": {
+    "description": "Settings menu row and the title of the page it opens: date format, clock and first day of the week.",
+    "message": "Date and time"
+  },
+  "settings.page.deleteWorkspace": {
+    "description": "Title of the Settings page that permanently deletes the workspace, and the button that does it.",
+    "message": "Delete workspace"
+  },
+  "settings.page.dictation": {
+    "description": "Settings menu row and the title of the page it opens: voice dictation settings.",
+    "message": "Dictation"
+  },
+  "settings.page.editor": {
+    "description": "Settings menu row and the title of the page it opens: note text font, size and writing options.",
+    "message": "Editor"
+  },
+  "settings.page.feedback": {
+    "description": "Settings menu row and the title of the page it opens: a form for sending feedback to the Octarine team.",
+    "message": "Send feedback"
+  },
+  "settings.page.gitSync": {
+    "description": "Settings menu row and the title of the page it opens: syncing the workspace with a Git repository. \"Git\" is a product name.",
+    "message": "Git sync"
+  },
+  "settings.page.inbox": {
+    "description": "Settings menu row and the title of the page it opens: settings for the inbox of quick captures.",
+    "message": "Inbox"
+  },
+  "settings.page.library": {
+    "description": "Settings menu row and the title of the page it opens: what opens at launch, note list and file options.",
+    "message": "Library and files"
+  },
+  "settings.page.license": {
+    "description": "Settings menu row and the title of the page it opens: the Octarine Pro license on this device.",
+    "message": "License"
+  },
+  "settings.page.lightTheme": {
+    "description": "Title of the page for picking the theme used in light mode.",
+    "message": "Light theme"
+  },
+  "settings.page.manual": {
+    "description": "Settings menu row and the title of the page it opens: opens the online user manual.",
+    "message": "Manual"
+  },
+  "settings.page.newCommand": {
+    "description": "Title of the Settings page for creating a new AI quick action command.",
+    "message": "New command"
+  },
+  "settings.page.notifications": {
+    "description": "Settings menu row and the title of the page it opens: notification and reminder settings.",
+    "message": "Notifications"
+  },
+  "settings.page.quickActions": {
+    "description": "Title of the Settings page for the Writing Assistant quick action chips.",
+    "message": "Quick actions"
+  },
+  "settings.page.rewriteCommands": {
+    "description": "Title of the Settings page listing the AI rewrite (slash) commands.",
+    "message": "Rewrite commands"
+  },
+  "settings.page.sharing": {
+    "description": "Settings menu row and the title of the page it opens: public links to notes.",
+    "message": "Sharing"
+  },
+  "settings.page.tasks": {
+    "description": "Settings menu row and the title of the page it opens: task settings.",
+    "message": "Tasks"
+  },
+  "settings.page.toolbar": {
+    "description": "Settings menu row and the title of the page it opens: the toolbar shown above the keyboard while editing.",
+    "message": "Toolbar"
+  },
+  "settings.page.upcoming": {
+    "description": "Title of the Settings page listing upcoming reminders and snoozed captures.",
+    "message": "Upcoming"
+  },
+  "settings.page.workspace": {
+    "description": "Settings search: name of the workspace details page, shown under results that live on it (e.g. Rename workspace).",
+    "message": "Workspace"
+  },
+  "settings.reorder.moveDown": {
+    "description": "Screen reader button on a reorderable Settings list (e.g. toolbar buttons) that moves an item one place down. {item} is the item's name.",
+    "message": "Move {item} down"
+  },
+  "settings.reorder.moveUp": {
+    "description": "Screen reader button on a reorderable Settings list (e.g. toolbar buttons) that moves an item one place up. {item} is the item's name.",
+    "message": "Move {item} up"
+  },
+  "settings.reorder.remove": {
+    "description": "Accessibility label for the minus button that removes an item from a reorderable Settings list (e.g. a toolbar button). {item} is the item's name.",
+    "message": "Remove {item}"
+  },
+  "settings.rewriteCommands.caption": {
+    "description": "Rewrite commands page: explains where the commands appear and where to edit them.",
+    "message": "Shown in the AI rewrite menu. They're read-only on mobile; edit them on desktop."
+  },
+  "settings.rewriteCommands.empty": {
+    "description": "Rewrite commands page: shown when there are no commands.",
+    "message": "No rewrite commands yet."
+  },
+  "settings.rewriteCommands.loading": {
+    "description": "Rewrite commands page: shown while the commands load.",
+    "message": "Loading rewrite commands…"
+  },
+  "settings.row.decrease": {
+    "description": "Accessibility label for the minus button of a stepper row in Settings. {setting} is the row's label, e.g. \"Text size\".",
+    "message": "Decrease {setting}"
+  },
+  "settings.row.increase": {
+    "description": "Accessibility label for the plus button of a stepper row in Settings. {setting} is the row's label, e.g. \"Text size\".",
+    "message": "Increase {setting}"
+  },
+  "settings.search.accessToken": {
+    "description": "Settings search result for a setting on the Git sync page. Shown when the search matches it.",
+    "message": "Access token"
+  },
+  "settings.search.accessTokenKeywords": {
+    "description": "Search keywords for the \"Access token\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "git password",
+    "kind": "keywords"
+  },
+  "settings.search.aiModel": {
+    "description": "Settings search result for a setting on the AI page. Shown when the search matches it.",
+    "message": "AI model"
+  },
+  "settings.search.aiModelKeywords": {
+    "description": "Search keywords for the \"AI model\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "provider openai anthropic",
+    "kind": "keywords"
+  },
+  "settings.search.autoSync": {
+    "description": "Settings search result for a setting on the Git sync page. Shown when the search matches it.",
+    "message": "Auto sync"
+  },
+  "settings.search.autoSyncKeywords": {
+    "description": "Search keywords for the \"Auto sync\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "git interval",
+    "kind": "keywords"
+  },
+  "settings.search.autocorrect": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Autocorrect"
+  },
+  "settings.search.captureTags": {
+    "description": "Settings search result for a setting on the Inbox page. Shown when the search matches it.",
+    "message": "Capture tags"
+  },
+  "settings.search.cursorArrows": {
+    "description": "Settings search result for a setting on the Toolbar page. Shown when the search matches it.",
+    "message": "Cursor arrows"
+  },
+  "settings.search.cursorArrowsKeywords": {
+    "description": "Search keywords for the \"Cursor arrows\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "keyboard navigation",
+    "kind": "keywords"
+  },
+  "settings.search.darkTheme": {
+    "description": "Settings search result for a setting on the Appearance page. Shown when the search matches it.",
+    "message": "Dark theme"
+  },
+  "settings.search.darkThemeKeywords": {
+    "description": "Search keywords for the \"Dark theme\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "colour color mode night",
+    "kind": "keywords"
+  },
+  "settings.search.dateFormat": {
+    "description": "Settings search result for a setting on the Date and time page. Shown when the search matches it.",
+    "message": "Date format"
+  },
+  "settings.search.deactivateLicense": {
+    "description": "Settings search result for a setting on the License page. Shown when the search matches it.",
+    "message": "Deactivate license"
+  },
+  "settings.search.deactivateLicenseKeywords": {
+    "description": "Search keywords for the \"Deactivate license\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "pro key",
+    "kind": "keywords"
+  },
+  "settings.search.deleteWorkspace": {
+    "description": "Settings search result for a setting on the Workspace page. Shown when the search matches it.",
+    "message": "Delete workspace"
+  },
+  "settings.search.deleteWorkspaceKeywords": {
+    "description": "Search keywords for the \"Delete workspace\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "remove",
+    "kind": "keywords"
+  },
+  "settings.search.dictationLanguage": {
+    "description": "Settings search result for a setting on the Dictation page. Shown when the search matches it.",
+    "message": "Dictation language"
+  },
+  "settings.search.dictationLanguageKeywords": {
+    "description": "Search keywords for the \"Dictation language\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "whisper",
+    "kind": "keywords"
+  },
+  "settings.search.dictationModel": {
+    "description": "Settings search result for a setting on the Dictation page. Shown when the search matches it.",
+    "message": "Dictation model"
+  },
+  "settings.search.dictationModelKeywords": {
+    "description": "Search keywords for the \"Dictation model\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "whisper download",
+    "kind": "keywords"
+  },
+  "settings.search.dueToday": {
+    "description": "Settings search result for a setting on the Notifications page. Shown when the search matches it.",
+    "message": "Due today"
+  },
+  "settings.search.dueTodayKeywords": {
+    "description": "Search keywords for the \"Due today\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "tasks reminder notification alert",
+    "kind": "keywords"
+  },
+  "settings.search.editorFont": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Editor font"
+  },
+  "settings.search.editorFontKeywords": {
+    "description": "Search keywords for the \"Editor font\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "typeface",
+    "kind": "keywords"
+  },
+  "settings.search.haptics": {
+    "description": "Settings search result for a setting on the Appearance page. Shown when the search matches it.",
+    "message": "Haptics"
+  },
+  "settings.search.hapticsKeywords": {
+    "description": "Search keywords for the \"Haptics\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "vibration vibrate feedback taptic",
+    "kind": "keywords"
+  },
+  "settings.search.inboxBadge": {
+    "description": "Settings search result for a setting on the Inbox page. Shown when the search matches it.",
+    "message": "Inbox badge"
+  },
+  "settings.search.inboxBadgeKeywords": {
+    "description": "Search keywords for the \"Inbox badge\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "count tab",
+    "kind": "keywords"
+  },
+  "settings.search.insights": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Insights"
+  },
+  "settings.search.insightsKeywords": {
+    "description": "Search keywords for the \"Insights\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "ask octarine",
+    "kind": "keywords"
+  },
+  "settings.search.interfaceFont": {
+    "description": "Settings search result for a setting on the Appearance page. Shown when the search matches it.",
+    "message": "Interface font"
+  },
+  "settings.search.interfaceFontKeywords": {
+    "description": "Search keywords for the \"Interface font\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "typeface",
+    "kind": "keywords"
+  },
+  "settings.search.interfaceTextSize": {
+    "description": "Settings search result for a setting on the Appearance page. Shown when the search matches it.",
+    "message": "Interface text size"
+  },
+  "settings.search.interfaceTextSizeKeywords": {
+    "description": "Search keywords for the \"Interface text size\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "font size",
+    "kind": "keywords"
+  },
+  "settings.search.letterSpacing": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Letter spacing"
+  },
+  "settings.search.letterSpacingKeywords": {
+    "description": "Search keywords for the \"Letter spacing\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "tracking",
+    "kind": "keywords"
+  },
+  "settings.search.lightTheme": {
+    "description": "Settings search result for a setting on the Appearance page. Shown when the search matches it.",
+    "message": "Light theme"
+  },
+  "settings.search.lightThemeKeywords": {
+    "description": "Search keywords for the \"Light theme\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "colour color mode",
+    "kind": "keywords"
+  },
+  "settings.search.lineHeight": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Line height"
+  },
+  "settings.search.lineHeightKeywords": {
+    "description": "Search keywords for the \"Line height\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "spacing leading",
+    "kind": "keywords"
+  },
+  "settings.search.lineWidth": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Line width"
+  },
+  "settings.search.lineWidthKeywords": {
+    "description": "Search keywords for the \"Line width\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "editor width ipad",
+    "kind": "keywords"
+  },
+  "settings.search.newNotesFolder": {
+    "description": "Settings search result for a setting on the Library and files page. Shown when the search matches it.",
+    "message": "New notes folder"
+  },
+  "settings.search.newNotesFolderKeywords": {
+    "description": "Search keywords for the \"New notes folder\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "default folder",
+    "kind": "keywords"
+  },
+  "settings.search.notePreviews": {
+    "description": "Settings search result for a setting on the Library and files page. Shown when the search matches it.",
+    "message": "Note previews"
+  },
+  "settings.search.notePreviewsKeywords": {
+    "description": "Search keywords for the \"Note previews\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "hide",
+    "kind": "keywords"
+  },
+  "settings.search.openTo": {
+    "description": "Settings search result for a setting on the Library and files page. Shown when the search matches it.",
+    "message": "Open to"
+  },
+  "settings.search.openToKeywords": {
+    "description": "Search keywords for the \"Open to\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "startup app start launch tasks project note home screen",
+    "kind": "keywords"
+  },
+  "settings.search.publicLinks": {
+    "description": "Settings search result for a setting on the Sharing page. Shown when the search matches it.",
+    "message": "Public links"
+  },
+  "settings.search.publicLinksKeywords": {
+    "description": "Search keywords for the \"Public links\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "publish share",
+    "kind": "keywords"
+  },
+  "settings.search.quickActions": {
+    "description": "Settings search result for a setting on the AI page. Shown when the search matches it.",
+    "message": "Quick actions"
+  },
+  "settings.search.quickActionsKeywords": {
+    "description": "Search keywords for the \"Quick actions\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "writing assistant chips rewrite commands",
+    "kind": "keywords"
+  },
+  "settings.search.recordingStopped": {
+    "description": "Settings search result for a setting on the Notifications page. Shown when the search matches it.",
+    "message": "Recording stopped"
+  },
+  "settings.search.recordingStoppedKeywords": {
+    "description": "Search keywords for the \"Recording stopped\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "minutes interrupted call notification",
+    "kind": "keywords"
+  },
+  "settings.search.renameWorkspace": {
+    "description": "Settings search result for a setting on the Workspace page. Shown when the search matches it.",
+    "message": "Rename workspace"
+  },
+  "settings.search.renameWorkspaceKeywords": {
+    "description": "Search keywords for the \"Rename workspace\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "name colour",
+    "kind": "keywords"
+  },
+  "settings.search.rewriteCommands": {
+    "description": "Settings search result for a setting on the AI page. Shown when the search matches it.",
+    "message": "Rewrite commands"
+  },
+  "settings.search.rewriteCommandsKeywords": {
+    "description": "Search keywords for the \"Rewrite commands\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "slash prompts",
+    "kind": "keywords"
+  },
+  "settings.search.showDotFolders": {
+    "description": "Settings search result for a setting on the Library and files page. Shown when the search matches it.",
+    "message": "Show dot folders"
+  },
+  "settings.search.showDotFoldersKeywords": {
+    "description": "Search keywords for the \"Show dot folders\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "hidden .obsidian",
+    "kind": "keywords"
+  },
+  "settings.search.showToolbar": {
+    "description": "Settings search result for a setting on the Toolbar page. Shown when the search matches it.",
+    "message": "Show toolbar"
+  },
+  "settings.search.showToolbarKeywords": {
+    "description": "Search keywords for the \"Show toolbar\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "keyboard",
+    "kind": "keywords"
+  },
+  "settings.search.sidebarNavigation": {
+    "description": "Settings search result for a setting on the Library and files page. Shown when the search matches it.",
+    "message": "Sidebar navigation"
+  },
+  "settings.search.sidebarNavigationKeywords": {
+    "description": "Search keywords for the \"Sidebar navigation\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "file tree",
+    "kind": "keywords"
+  },
+  "settings.search.slashCommands": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Slash commands"
+  },
+  "settings.search.snoozedCaptures": {
+    "description": "Settings search result for a setting on the Notifications page. Shown when the search matches it.",
+    "message": "Snoozed captures"
+  },
+  "settings.search.snoozedCapturesKeywords": {
+    "description": "Search keywords for the \"Snoozed captures\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "inbox snooze notification",
+    "kind": "keywords"
+  },
+  "settings.search.spellcheck": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Spellcheck"
+  },
+  "settings.search.spellcheckKeywords": {
+    "description": "Search keywords for the \"Spellcheck\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "spelling",
+    "kind": "keywords"
+  },
+  "settings.search.strikeThroughDoneTasks": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Strike through done tasks"
+  },
+  "settings.search.strikeThroughDoneTasksKeywords": {
+    "description": "Search keywords for the \"Strike through done tasks\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "completed",
+    "kind": "keywords"
+  },
+  "settings.search.taskLinks": {
+    "description": "Settings search result for a setting on the Tasks page. Shown when the search matches it.",
+    "message": "Task links"
+  },
+  "settings.search.taskLinksKeywords": {
+    "description": "Search keywords for the \"Task links\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "task link display short large id title wikilink chip",
+    "kind": "keywords"
+  },
+  "settings.search.textSize": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Text size"
+  },
+  "settings.search.textSizeKeywords": {
+    "description": "Search keywords for the \"Text size\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "font size",
+    "kind": "keywords"
+  },
+  "settings.search.toolbarButtons": {
+    "description": "Settings search result for a setting on the Toolbar page. Shown when the search matches it.",
+    "message": "Toolbar buttons"
+  },
+  "settings.search.toolbarButtonsKeywords": {
+    "description": "Search keywords for the \"Toolbar buttons\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "reorder add remove",
+    "kind": "keywords"
+  },
+  "settings.search.twentyfourhourTime": {
+    "description": "Settings search result for a setting on the Date and time page. Shown when the search matches it.",
+    "message": "24-hour time"
+  },
+  "settings.search.twentyfourhourTimeKeywords": {
+    "description": "Search keywords for the \"24-hour time\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "clock",
+    "kind": "keywords"
+  },
+  "settings.search.upcomingReminders": {
+    "description": "Settings search result for a setting on the Notifications > Upcoming page. Shown when the search matches it.",
+    "message": "Upcoming reminders"
+  },
+  "settings.search.upcomingRemindersKeywords": {
+    "description": "Search keywords for the \"Upcoming reminders\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "remind me notification",
+    "kind": "keywords"
+  },
+  "settings.search.weekStartsOn": {
+    "description": "Settings search result for a setting on the Date and time page. Shown when the search matches it.",
+    "message": "Week starts on"
+  },
+  "settings.search.weekStartsOnKeywords": {
+    "description": "Search keywords for the \"Week starts on\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "monday sunday calendar",
+    "kind": "keywords"
+  },
+  "settings.search.weeklyTriage": {
+    "description": "Settings search result for a setting on the Notifications page. Shown when the search matches it.",
+    "message": "Weekly triage"
+  },
+  "settings.search.weeklyTriageKeywords": {
+    "description": "Search keywords for the \"Weekly triage\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "inbox sunday notification",
+    "kind": "keywords"
+  },
+  "settings.search.widgetColor": {
+    "description": "Settings search result for a setting on the Appearance page. Shown when the search matches it.",
+    "message": "Widget color"
+  },
+  "settings.search.widgetColorKeywords": {
+    "description": "Search keywords for the \"Widget color\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "colour home screen",
+    "kind": "keywords"
+  },
+  "settings.search.writeTodaysNote": {
+    "description": "Settings search result for a setting on the Notifications page. Shown when the search matches it.",
+    "message": "Write today's note"
+  },
+  "settings.search.writeTodaysNoteKeywords": {
+    "description": "Search keywords for the \"Write today's note\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "daily note reminder notification",
+    "kind": "keywords"
+  },
+  "settings.section.captureAndAI": {
+    "description": "Settings menu section heading: Inbox, Dictation and AI.",
+    "message": "Capture and AI"
+  },
+  "settings.section.lookAndFeel": {
+    "description": "Settings menu section heading: Appearance, Editor and Toolbar.",
+    "message": "Look and feel"
+  },
+  "settings.section.notesAndSync": {
+    "description": "Settings menu section heading: library, tasks, dates, notifications, sync and sharing.",
+    "message": "Notes and sync"
+  },
+  "settings.startup.dailyNote": {
+    "description": "Settings > Library and files > Open to: open today's daily note at launch.",
+    "message": "Today's note"
+  },
+  "settings.startup.inbox": {
+    "description": "Settings > Library and files > Open to: where Octarine opens at launch.",
+    "message": "Inbox"
+  },
+  "settings.startup.lastViewedNote": {
+    "description": "Settings > Library and files > Open to: reopen the note that was open last time.",
+    "message": "Last viewed note"
+  },
+  "settings.startup.library": {
+    "description": "Settings > Library and files > Open to: where Octarine opens at launch.",
+    "message": "Library"
+  },
+  "settings.startup.note": {
+    "description": "Settings > Library and files > Open to: open a note the person picks at launch.",
+    "message": "A specific note"
+  },
+  "settings.startup.project": {
+    "description": "Settings > Library and files > Open to: open a task project the person picks at launch.",
+    "message": "A specific project"
+  },
+  "settings.startup.properties": {
+    "description": "Settings > Library and files > Open to: where Octarine opens at launch.",
+    "message": "Properties"
+  },
+  "settings.startup.search": {
+    "description": "Settings > Library and files > Open to: where Octarine opens at launch.",
+    "message": "Search"
+  },
+  "settings.startup.tags": {
+    "description": "Settings > Library and files > Open to: where Octarine opens at launch.",
+    "message": "Tags"
+  },
+  "settings.startup.tasks": {
+    "description": "Settings > Library and files > Open to: where Octarine opens at launch.",
+    "message": "Tasks"
+  },
+  "settings.theme.ayuDark": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Ayu Dark"
+  },
+  "settings.theme.ayuLight": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Ayu Light"
+  },
+  "settings.theme.brightLight": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Bright Light"
+  },
+  "settings.theme.catppuccinFrappe": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Catppuccin Frappé"
+  },
+  "settings.theme.catppuccinLatte": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Catppuccin Latte"
+  },
+  "settings.theme.catppuccinMacchiato": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Catppuccin Macchiato"
+  },
+  "settings.theme.catppuccinMocha": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Catppuccin Mocha"
+  },
+  "settings.theme.cyberpunk": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Cyberpunk"
+  },
+  "settings.theme.dark": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Dark"
+  },
+  "settings.theme.dimDark": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Dim Dark"
+  },
+  "settings.theme.dracula": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Dracula"
+  },
+  "settings.theme.forestDark": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Forest Dark"
+  },
+  "settings.theme.forestLight": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Forest Light"
+  },
+  "settings.theme.gruvboxDark": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Gruvbox Dark"
+  },
+  "settings.theme.gruvboxLight": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Gruvbox Light"
+  },
+  "settings.theme.light": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Light"
+  },
+  "settings.theme.monokaiPro": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Monokai Pro"
+  },
+  "settings.theme.monokaiProMachine": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Monokai Pro Machine"
+  },
+  "settings.theme.monokaiProSpectrum": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Monokai Pro Spectrum"
+  },
+  "settings.theme.olive": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Olive"
+  },
+  "settings.theme.rose": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Rose"
+  },
+  "settings.theme.rosepine": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Rosepine"
+  },
+  "settings.theme.rosepineDawn": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Rosepine Dawn"
+  },
+  "settings.theme.rosepineMoon": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Rosepine Moon"
+  },
+  "settings.theme.solarized": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Solarized"
+  },
+  "settings.theme.synthwave": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Synthwave"
+  },
+  "settings.theme.synthwaveLight": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Synthwave Light"
+  },
+  "settings.theme.trueDark": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "True Dark"
+  },
+  "settings.theme.vesper": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Vesper"
+  },
+  "settings.theme.vesperDusk": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Vesper Dusk"
+  },
+  "settings.theme.vesperLight": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Vesper Light"
+  },
+  "settings.theme.xcodeDark": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Xcode Dark"
+  },
+  "settings.theme.xcodeDusk": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Xcode Dusk"
+  },
+  "settings.theme.xcodeLight": {
+    "description": "Name of a colour theme, shown in the light theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Light.",
+    "message": "Xcode Light"
+  },
+  "settings.theme.xcodeMidnight": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Xcode Midnight"
+  },
+  "settings.theme.xcodeSunset": {
+    "description": "Name of a colour theme, shown in the dark theme picker and Settings. Usually kept as the theme's proper name; translate only descriptive words such as Dark.",
+    "message": "Xcode Sunset"
+  },
+  "settings.themePicker.darkThemes": {
+    "description": "Theme picker page: heading above the dark themes.",
+    "message": "Dark themes"
+  },
+  "settings.themePicker.lightThemes": {
+    "description": "Theme picker page: heading above the light themes.",
+    "message": "Light themes"
+  },
+  "settings.themePicker.noResults": {
+    "description": "Theme picker page: shown when no theme matches the search. {query} is what the person typed.",
+    "message": "No themes found matching \"{query}\""
+  },
+  "settings.themePicker.search": {
+    "description": "Theme picker page: placeholder of the search field.",
+    "message": "Search themes"
+  },
+  "settings.themePreview.editor": {
+    "description": "Theme picker: sample paragraph drawn in each theme to preview its text styles. Shown as inline code: \"Features include WYSIWYG Editor …\".",
+    "message": "WYSIWYG Editor"
+  },
+  "settings.themePreview.lighter": {
+    "description": "Theme picker: sample paragraph drawn in each theme to preview its text styles. Shown highlighted: \"… and 90% lighter than other note-taking apps.\"",
+    "message": "90% lighter"
+  },
+  "settings.themePreview.opinionatedTool": {
+    "description": "Theme picker: sample paragraph drawn in each theme to preview its text styles. Shown in italics: \"Octarine is an opinionated tool for …\".",
+    "message": "opinionated tool"
+  },
+  "settings.themePreview.purpose": {
+    "description": "Theme picker: sample paragraph drawn in each theme to preview its text styles. Shown as a link: \"… an opinionated tool for taking notes, tasks and organising your thoughts.\"",
+    "message": "taking notes, tasks and organising your thoughts"
+  },
+  "settings.themePreview.sample": {
+    "description": "Theme picker: sample paragraph drawn in each theme to preview its text styles. {tagline} is the bold tagline, {opinionatedTool} is shown in italics, {purpose} as a link, {editor} as inline code and {lighter} highlighted; each is its own message.",
+    "message": "{tagline} Octarine is an {opinionatedTool} for {purpose}. Features include {editor} and {lighter} than other note-taking apps."
+  },
+  "settings.themePreview.tagline": {
+    "description": "Theme picker: sample paragraph drawn in each theme to preview its text styles. Bold tagline at the start of the paragraph.",
+    "message": "Less patching together. More writing."
+  },
+  "settings.title": {
+    "description": "Title of the Settings screen, and the Back button label leading to it.",
+    "message": "Settings"
+  },
+  "settings.toolbar.add": {
+    "description": "Toolbar page: accessibility label of the plus beside a button that can be added to the toolbar. {button} is the button's name.",
+    "message": "Add {button}"
+  },
+  "settings.toolbar.caption": {
+    "description": "Toolbar page: caption under the preview. \"Aa\" and \"+\" are the labels of two toolbar buttons; keep them unchanged.",
+    "message": "Aa swaps the keyboard for styles, headings and lists. + inserts blocks, images, dates and templates."
+  },
+  "settings.toolbar.cursorArrows": {
+    "description": "Toolbar page: switch for arrow buttons in the toolbar.",
+    "message": "Cursor arrows"
+  },
+  "settings.toolbar.cursorArrowsDescription": {
+    "description": "Toolbar page: explains the Cursor arrows switch.",
+    "message": "Arrow keys to move the cursor"
+  },
+  "settings.toolbar.empty": {
+    "description": "Toolbar page: shown when the toolbar has no buttons.",
+    "message": "No buttons yet. Add some below."
+  },
+  "settings.toolbar.hiddenCaption": {
+    "description": "Toolbar page: caption under the preview when the toolbar is hidden.",
+    "message": "Only the keyboard button shows above the keyboard."
+  },
+  "settings.toolbar.holdToReorder": {
+    "description": "Toolbar page: hint beside the In the toolbar heading: press and hold a row to drag it.",
+    "message": "Hold to reorder"
+  },
+  "settings.toolbar.inTheToolbar": {
+    "description": "Toolbar page: heading above the reorderable list of buttons in the toolbar.",
+    "message": "In the toolbar"
+  },
+  "settings.toolbar.moreButtons": {
+    "description": "Toolbar page: heading above buttons that can be added to the toolbar.",
+    "message": "More buttons"
+  },
+  "settings.toolbar.preview": {
+    "description": "Toolbar page: accessibility label of the preview of the toolbar shown above the keyboard.",
+    "message": "Toolbar preview"
+  },
+  "settings.toolbar.reset": {
+    "description": "Toolbar page: button that restores the default toolbar buttons.",
+    "message": "Reset"
+  },
+  "settings.toolbar.showToolbar": {
+    "description": "Toolbar page: switch for the toolbar shown above the keyboard while editing.",
+    "message": "Show toolbar"
+  },
+  "settings.typography.closeDoubleQuote": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Closing Double Quote"
+  },
+  "settings.typography.closeSingleQuote": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Closing Single Quote"
+  },
+  "settings.typography.copyright": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Copyright"
+  },
+  "settings.typography.ellipsis": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Ellipsis"
+  },
+  "settings.typography.emDash": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Em Dash"
+  },
+  "settings.typography.laquo": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Left Double Angle"
+  },
+  "settings.typography.leftArrow": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Left Arrow"
+  },
+  "settings.typography.multiplication": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Multiplication"
+  },
+  "settings.typography.notEqual": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Not Equal"
+  },
+  "settings.typography.oneHalf": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "One Half"
+  },
+  "settings.typography.oneQuarter": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "One Quarter"
+  },
+  "settings.typography.openDoubleQuote": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Opening Double Quote"
+  },
+  "settings.typography.openSingleQuote": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Opening Single Quote"
+  },
+  "settings.typography.plusMinus": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Plus/Minus"
+  },
+  "settings.typography.raquo": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Right Double Angle"
+  },
+  "settings.typography.registeredTrademark": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Registered Trademark"
+  },
+  "settings.typography.rightArrow": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Right Arrow"
+  },
+  "settings.typography.servicemark": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Service Mark"
+  },
+  "settings.typography.superscriptThree": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Superscript Three"
+  },
+  "settings.typography.superscriptTwo": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Superscript Two"
+  },
+  "settings.typography.threeQuarters": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Three Quarters"
+  },
+  "settings.typography.trademark": {
+    "description": "Name of a smart typography replacement (the character the editor substitutes as you type), shown in the command bar.",
+    "message": "Trademark"
+  },
+  "settings.upcoming.empty": {
+    "description": "Upcoming reminders page: shown when there are no reminders. \"⋯\" is the note menu button; keep it.",
+    "message": "Nothing coming up. Set a reminder from a note's ⋯ menu, or snooze a capture in the Inbox."
+  },
+  "settings.upcoming.hint": {
+    "description": "Upcoming reminders page: hint under the list of reminders.",
+    "message": "Swipe left on a reminder to remove it. Tap one to open what it's for."
+  },
+  "settings.upcoming.kind.capture": {
+    "description": "Upcoming reminders page: under a reminder set on an inbox capture.",
+    "message": "Capture"
+  },
+  "settings.upcoming.kind.note": {
+    "description": "Upcoming reminders page: under a reminder set on a note.",
+    "message": "Note"
+  },
+  "settings.upcoming.kind.task": {
+    "description": "Upcoming reminders page: under a reminder set on a task.",
+    "message": "Task"
+  },
+  "settings.upcoming.kindDetail": {
+    "description": "Upcoming reminders page: under a reminder: what it is set on, then a detail. {kind} is Task, Capture or Note; {detail} is the task's detail or how soon it is, e.g. \"in 30 min\".",
+    "message": "{kind} · {detail}"
+  },
+  "settings.upcoming.removeReminder": {
+    "description": "Upcoming reminders page: accessibility label of the button revealed by swiping a reminder left. {title} is the note, task or capture title.",
+    "message": "Remove reminder for {title}"
+  },
+  "settings.upcoming.snoozedCapture": {
+    "description": "Upcoming reminders page: under an inbox capture that was snoozed and will come back.",
+    "message": "Snoozed capture"
+  },
+  "settings.value.aiNotSetUp": {
+    "description": "Settings menu, AI row: no AI model has been chosen yet.",
+    "message": "Not set up"
+  },
+  "settings.value.inboxTags": {
+    "description": "Settings menu, Inbox row: how many tags are offered when capturing.",
+    "message": {
+      "one": "{count} tag",
+      "other": "{count} tags"
+    }
+  },
+  "settings.value.notSyncedYet": {
+    "description": "Settings menu: the workspace has sync set up but hasn't synced yet.",
+    "message": "Not synced yet"
+  },
+  "settings.value.notificationsOn": {
+    "description": "Settings menu, Notifications row: how many notification types are turned on. {count} is the number.",
+    "message": {
+      "one": "{count} on",
+      "other": "{count} on"
+    }
+  },
+  "settings.value.off": {
+    "description": "Settings menu: value shown beside a feature that is turned off.",
+    "message": "Off"
+  },
+  "settings.value.on": {
+    "description": "Settings menu: value shown beside a feature that is turned on.",
+    "message": "On"
+  },
+  "settings.value.opensTo": {
+    "description": "Settings menu, Library and files row: where Octarine opens at launch. {destination} is an option such as \"Last viewed note\" or \"Inbox\".",
+    "message": "Opens to {destination}"
+  },
+  "settings.value.syncedAgo": {
+    "description": "Settings menu: when the workspace last synced. {time} is a relative time such as \"5 minutes ago\".",
+    "message": "Synced {time}"
+  },
+  "settings.value.taskLinksIds": {
+    "description": "Settings menu, Tasks row: task links in notes show the short task ID.",
+    "message": "Links show IDs"
+  },
+  "settings.value.taskLinksTitles": {
+    "description": "Settings menu, Tasks row: task links in notes show the task title.",
+    "message": "Links show titles"
+  },
+  "settings.value.toolbarButtons": {
+    "description": "Settings menu, Toolbar row: how many buttons the keyboard toolbar has.",
+    "message": {
+      "one": "{count} button",
+      "other": "{count} buttons"
+    }
+  },
+  "settings.value.toolbarHidden": {
+    "description": "Settings menu, Toolbar row: the keyboard toolbar is hidden.",
+    "message": "Hidden"
+  },
+  "settings.widgetTheme.ayu": {
+    "description": "Settings > Appearance > Widget color: name of a home screen widget colour, after the theme it comes from. Usually kept as the theme's proper name.",
+    "message": "Ayu"
+  },
+  "settings.widgetTheme.dawn": {
+    "description": "Settings > Appearance > Widget color: name of a home screen widget colour, after the theme it comes from. Usually kept as the theme's proper name.",
+    "message": "Dawn"
+  },
+  "settings.widgetTheme.forest": {
+    "description": "Settings > Appearance > Widget color: name of a home screen widget colour, after the theme it comes from. Usually kept as the theme's proper name.",
+    "message": "Forest"
+  },
+  "settings.widgetTheme.gruvbox": {
+    "description": "Settings > Appearance > Widget color: name of a home screen widget colour, after the theme it comes from. Usually kept as the theme's proper name.",
+    "message": "Gruvbox"
+  },
+  "settings.widgetTheme.rosePine": {
+    "description": "Settings > Appearance > Widget color: name of a home screen widget colour, after the theme it comes from. Usually kept as the theme's proper name.",
+    "message": "Rosé Pine"
+  },
+  "settings.widgetTheme.vesper": {
+    "description": "Settings > Appearance > Widget color: name of a home screen widget colour, after the theme it comes from. Usually kept as the theme's proper name.",
+    "message": "Vesper"
+  },
+  "settings.workspace.deleteFooter": {
+    "description": "Workspace page: note under Delete workspace. {name} is the workspace's name; {device} is \"iPhone\" or \"iPad\".",
+    "message": "Permanently deletes the {name} folder and every note in it from this {device}."
+  },
+  "settings.workspace.folder": {
+    "description": "Workspace page: row showing the name of the workspace's folder.",
+    "message": "Folder"
+  },
+  "settings.workspace.location": {
+    "description": "Workspace page: row showing where the workspace is stored.",
+    "message": "Location"
+  },
+  "settings.workspace.manageWorkspaces": {
+    "description": "Workspace page: row that opens the screen for opening, creating or cloning workspaces.",
+    "message": "Manage workspaces"
+  },
+  "settings.workspace.manageWorkspacesDescription": {
+    "description": "Workspace page: explains the Manage workspaces row.",
+    "message": "Open, create or clone a workspace"
+  },
+  "settings.workspace.name": {
+    "description": "Workspace page: row showing the workspace's name; opens a sheet to rename it.",
+    "message": "Name"
+  },
+  "settings.workspace.onThisDevice": {
+    "description": "Workspace page: where the workspace is stored: only on this device. {device} is \"iPhone\" or \"iPad\".",
+    "message": "On this {device}"
+  },
+  "settings.workspace.removeConfirm": {
+    "description": "Workspace page: confirm button of the dialog that removes a linked folder from the list.",
+    "message": "Yes, Remove"
+  },
+  "settings.workspace.removeDescription": {
+    "description": "Workspace page: body of the dialog confirming Remove from list. {place} is where the folder is, e.g. \"iCloud Drive\". \"Open a folder\" is the name of the option on the workspace screen.",
+    "message": "The folder stays in {place}. You can open it again with Open a folder."
+  },
+  "settings.workspace.removeFromList": {
+    "description": "Workspace page: button that removes a linked folder from Octarine without deleting it.",
+    "message": "Remove from list"
+  },
+  "settings.workspace.removeLinkedFooter": {
+    "description": "Workspace page: note under Remove from list, for a folder opened from elsewhere. {place} is where the folder is, e.g. \"iCloud Drive\" or \"On My iPhone\".",
+    "message": "Octarine forgets this folder. The folder and its notes stay in {place}."
+  },
+  "settings.workspace.removeTitle": {
+    "description": "Workspace page: title of the dialog confirming Remove from list. {name} is the workspace's name.",
+    "message": "Remove {name} from the list?"
+  },
+  "settings.workspace.switchWorkspace": {
+    "description": "Workspace page: heading above the list of other workspaces to switch to.",
+    "message": "Switch workspace"
+  },
+  "settings.workspace.syncedWith": {
+    "description": "Workspace page: where the workspace is stored and the service it syncs with. {location} is e.g. \"On this iPhone\" or \"iCloud Drive\"; {service} is \"Git\" or \"Dropbox\".",
+    "message": "{location}, synced with {service}"
+  },
+  "settings.workspaceFallback": {
+    "description": "Shown in place of the workspace's name (page title, Back button) when it has none.",
+    "message": "Workspace"
+  }
+}

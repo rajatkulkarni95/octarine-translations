@@ -15,6 +15,8 @@ Every piece of text has an ID that says roughly where it appears, for example `t
 - English: `src/i18n/locales/en/tasks.json`
 - German: `src/i18n/locales/de/tasks.json`
 
+The iPhone and iPad app has its own text under `mobile/`, laid out the same way: `mobile/src/i18n/locales/en/nav.json`, `mobile/src/i18n/locales/de/nav.json`, and so on. Both apps share each language's glossary.
+
 Search the English folder for the words you see in the app, then open the same ID in your language's file. On GitHub, press `t` to find a file, or use the repository search.
 
 Each English entry has a `description` saying where the text appears and what any placeholders mean. Read it before you translate.
@@ -88,6 +90,7 @@ To run the checks yourself you need Node.js 20 or later. Nothing to install:
 ```sh
 node scripts/i18n.mjs check
 node scripts/i18n.mjs pending de   # entries in German that are missing or outdated
+node mobile/scripts/i18n.mjs check # the same for the mobile app
 ```
 
 If your pull request comes from a fork, the check can't push the hashes to your branch, so it fails and asks for them. A maintainer will push the fix, or you can run this from your fork:
@@ -97,6 +100,8 @@ git remote add upstream https://github.com/<this repository>.git   # once
 git fetch upstream
 node scripts/i18n.mjs stamp --base upstream/main
 node scripts/i18n.mjs format
+node mobile/scripts/i18n.mjs stamp --base upstream/main
+node mobile/scripts/i18n.mjs format
 git commit -am "Stamp edited translations" && git push
 ```
 

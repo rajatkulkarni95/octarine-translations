@@ -1,0 +1,167 @@
+{
+  "capture.addMedia": {
+    "description": "Quick capture: camera button that offers to take a photo or choose one.",
+    "message": "Add media"
+  },
+  "capture.addTask": {
+    "description": "Quick capture: button that saves a task.",
+    "message": "Add task"
+  },
+  "capture.addedToDaily": {
+    "description": "Quick capture: toast after the capture was added to today's daily note.",
+    "message": "Added to daily note"
+  },
+  "capture.attachImageFailed": {
+    "description": "Quick capture: error toast when attaching an image from the library failed. {error} is the technical error message.",
+    "message": "Couldn't attach image: {error}"
+  },
+  "capture.capturedThoughts": {
+    "description": "Quick capture: toast after a list was split into separate inbox captures. {count} is how many.",
+    "message": {
+      "one": "Captured {count} thought to inbox",
+      "other": "Captured {count} thoughts to inbox"
+    }
+  },
+  "capture.capturedToInbox": {
+    "description": "Quick capture: toast after the capture was saved to the inbox.",
+    "message": "Captured to inbox"
+  },
+  "capture.changeTag": {
+    "description": "Quick capture: accessibility label for the tag button. {tag} is the chosen tag.",
+    "message": "Change tag, currently {tag}"
+  },
+  "capture.chooseFromLibrary": {
+    "description": "Quick capture Add media menu: opens the photo library.",
+    "message": "Choose from Library"
+  },
+  "capture.close": {
+    "description": "Quick capture: accessibility label for the ✕ button.",
+    "message": "Close"
+  },
+  "capture.destination.daily": {
+    "description": "Quick capture: destination pill; the capture is added to today's daily note.",
+    "message": "Daily Note"
+  },
+  "capture.destination.inbox": {
+    "description": "Quick capture: destination pill; the capture goes to the inbox.",
+    "message": "Inbox"
+  },
+  "capture.destination.task": {
+    "description": "Quick capture: destination pill; the capture becomes a task.",
+    "message": "Task"
+  },
+  "capture.dictate": {
+    "description": "Quick capture: accessibility label for the microphone button that starts dictation.",
+    "message": "Dictate"
+  },
+  "capture.discardDraft": {
+    "description": "Quick capture: action on the Draft saved toast that throws the draft away.",
+    "message": "Discard"
+  },
+  "capture.discardRestoredDraft": {
+    "description": "Quick capture: accessibility label for the trash button shown when an earlier draft was restored.",
+    "message": "Discard restored draft"
+  },
+  "capture.done": {
+    "description": "Quick capture (Duo layout): button that saves the capture.",
+    "message": "Done"
+  },
+  "capture.draftDiscarded": {
+    "description": "Quick capture: toast after the saved draft was thrown away.",
+    "message": "Draft discarded"
+  },
+  "capture.draftSaved": {
+    "description": "Quick capture: toast when the sheet closes with unsaved text, which is kept as a draft.",
+    "message": "Draft saved"
+  },
+  "capture.noTag": {
+    "description": "Quick capture tag menu: option that removes the tag.",
+    "message": "No tag"
+  },
+  "capture.open": {
+    "description": "Quick capture: action on the confirmation toast that opens what was just created.",
+    "message": "Open"
+  },
+  "capture.pasteImageFailed": {
+    "description": "Quick capture: error toast when a pasted image couldn't be saved. {error} is the technical error message.",
+    "message": "Couldn't paste image: {error}"
+  },
+  "capture.pauseDictation": {
+    "description": "Quick capture: accessibility label for the button that pauses dictation.",
+    "message": "Pause dictation"
+  },
+  "capture.recordMinutes": {
+    "description": "Quick capture: button that starts a voice recording. \"Minutes\" is the name of the recordings feature.",
+    "message": "Record Minutes"
+  },
+  "capture.resumeDictation": {
+    "description": "Quick capture: accessibility label for the button that resumes paused dictation.",
+    "message": "Resume dictation"
+  },
+  "capture.save": {
+    "description": "Quick capture: accessibility label for the ✓ button that saves the capture.",
+    "message": "Save capture"
+  },
+  "capture.saveFailed": {
+    "description": "Quick capture: error toast when saving the capture failed.",
+    "message": "Couldn't save capture"
+  },
+  "capture.saving": {
+    "description": "Quick capture: accessibility label for the save button while saving.",
+    "message": "Saving capture"
+  },
+  "capture.setTag": {
+    "description": "Quick capture: accessibility label for the tag button when no tag is chosen.",
+    "message": "Set tag"
+  },
+  "capture.split.off": {
+    "description": "Quick capture: switch that saves each line of a list as its own capture. {count} is how many.",
+    "message": {
+      "one": "Split into {count} capture",
+      "other": "Split into {count} captures"
+    }
+  },
+  "capture.split.on": {
+    "description": "Quick capture: switch label while a pasted list will be saved as separate captures. {count} is how many.",
+    "message": {
+      "one": "Saving as {count} capture",
+      "other": "Saving as {count} captures"
+    }
+  },
+  "capture.stopDictation": {
+    "description": "Quick capture: accessibility label for the button that stops dictation.",
+    "message": "Stop dictation"
+  },
+  "capture.switchDestination": {
+    "description": "Quick capture: accessibility label for the destination pill. {current} and {next} are destinations such as Inbox, Daily Note or Task.",
+    "message": "Capturing to {current}. Switch to {next}"
+  },
+  "capture.takePhoto": {
+    "description": "Quick capture Add media menu: opens the camera.",
+    "message": "Take Photo"
+  },
+  "capture.takePhotoFailed": {
+    "description": "Quick capture: error toast when taking a photo failed. {error} is the technical error message.",
+    "message": "Couldn't capture image: {error}"
+  },
+  "capture.taskCreated": {
+    "description": "Quick capture: toast after a task without an ID was created.",
+    "message": "Task created"
+  },
+  "capture.taskCreatedWithId": {
+    "description": "Quick capture: toast after a task was created. {identifier} is the task's ID, e.g. OCT-12.",
+    "message": "{identifier} created"
+  },
+  "capture.taskTitle": {
+    "description": "Quick capture: placeholder and accessibility label of the title field when creating a task.",
+    "message": "Task title"
+  },
+  "capture.titleLabel": {
+    "description": "Quick capture: accessibility label for the title field of an inbox capture.",
+    "message": "Capture title"
+  },
+  "capture.titlePlaceholder": {
+    "description": "Quick capture: placeholder of the title field shown while the capture sheet loads.",
+    "message": "Capture title"
+  }
+}

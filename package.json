@@ -7,7 +7,12 @@
     "format": "node scripts/i18n.mjs format",
     "pending": "node scripts/i18n.mjs pending",
     "stamp": "node scripts/i18n.mjs stamp",
-    "translate": "node scripts/i18n-translate.mjs"
+    "translate": "node scripts/i18n-translate.mjs",
+    "mobile:check": "node mobile/scripts/i18n.mjs check",
+    "mobile:format": "node mobile/scripts/i18n.mjs format",
+    "mobile:pending": "node mobile/scripts/i18n.mjs pending",
+    "mobile:stamp": "node mobile/scripts/i18n.mjs stamp",
+    "mobile:translate": "node mobile/scripts/i18n-translate.mjs"
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^1.14.0"

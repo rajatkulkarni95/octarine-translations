@@ -1,0 +1,142 @@
+{
+  "onboarding.activation.activate": {
+    "message": "Aktivovat",
+    "sourceHash": "f857cfead1fdc3b4418f258a667698fcf41723c0125df50b17b8e5f508653c0d"
+  },
+  "onboarding.activation.activating": {
+    "message": "Aktivace…",
+    "sourceHash": "59959ab5366751feebccd41f43ba0e8958c617d019bf16bec6fbcfe78b26db15"
+  },
+  "onboarding.activation.deactivateHelp": {
+    "message": "Jak deaktivovat zařízení",
+    "sourceHash": "f54e672570ded51b944b788f3077dc86a9858f0ea192c64a989d7c47be1f0d1c"
+  },
+  "onboarding.activation.description": {
+    "message": "Najdete ho v e-mailu, který jste dostali při nákupu Octarine.",
+    "sourceHash": "dfbefa7822cee76446216a88ac0982b6854f253ee46c0bafec1af9d468e4e6da"
+  },
+  "onboarding.activation.email": {
+    "message": "E-mail",
+    "sourceHash": "418748ea31aab63e2f2c90d21e9d526950f687d91e799ec59207074eb196fc44"
+  },
+  "onboarding.activation.error.deviceLimit": {
+    "message": "Tento klíč je již aktivní na maximálním počtu zařízení.",
+    "sourceHash": "bb1eaedcfbc02aebc0834e3b7e1b130461820eb1dcebd0fb78fe7294e12dda74"
+  },
+  "onboarding.activation.error.deviceLimitDetail": {
+    "message": "Deaktivujte ho v Nastavení › Licence na jednom z nich a zkuste to znovu.",
+    "sourceHash": "ed14fbdf2465e81de0ef94fab10c23d673c269e8232c34454ae57f5055de0176"
+  },
+  "onboarding.activation.error.emailMismatch": {
+    "message": "Tento klíč je přiřazen k adrese {email}.",
+    "sourceHash": "99733005d64f0a7345a7c696c46e640325e6607173b50d14108aa9c5f687048d"
+  },
+  "onboarding.activation.error.emailMismatchDetail": {
+    "message": "Zadejte tuto adresu a zkuste to znovu.",
+    "sourceHash": "a858e18aef74174241eeee5c7aaf827331ad0a8a2d1f68424c85b4335075b46b"
+  },
+  "onboarding.activation.error.failed": {
+    "message": "Tento klíč se nepodařilo aktivovat. Zkuste to znovu.",
+    "sourceHash": "5be4e897e9df329d745a4c2ef3f146873e60889d5f8f97906769cd60080809d0"
+  },
+  "onboarding.activation.error.invalidEmail": {
+    "message": "Tato adresa nevypadá jako e-mailová adresa.",
+    "sourceHash": "127ff43fdcb9850350a15af483297ab7f45e289cac341c3f797a3a31ebceacc2"
+  },
+  "onboarding.activation.error.missing": {
+    "message": "Pro pokračování zadejte e-mail a licenční klíč.",
+    "sourceHash": "9d8a92371483f3451a66cbc4f192f292260847dd7b5fd464c3eb15d650383f40"
+  },
+  "onboarding.activation.error.offline": {
+    "message": "Nepodařilo se spojit s aktivačním serverem. Zkontrolujte připojení a zkuste to znovu.",
+    "sourceHash": "823b5801cc511c0e1959665a5fd034678d08d83a2124bbcc973f40078874fabd"
+  },
+  "onboarding.activation.error.shortKey": {
+    "message": "Tento klíč je příliš krátký. Zkontrolujte ho podle e-mailu.",
+    "sourceHash": "bcceaf59fb8624862191fee1a20511f6ebc9c9090caa2515affe231111edfad2"
+  },
+  "onboarding.activation.findKeyHelp": {
+    "message": "Klíč nemůžete najít?",
+    "sourceHash": "c308323009ce54243ad1251eb8b3434f2a172ffd22ce891c7b3be47cd242430e"
+  },
+  "onboarding.activation.licenseKey": {
+    "message": "Licenční klíč",
+    "sourceHash": "22a7220ef199d94a12ca1d16fe6c80a9cc98078859df34e884fbd90357ab6262"
+  },
+  "onboarding.activation.paste": {
+    "message": "Vložit",
+    "sourceHash": "52bc258eb525229304906cc67c651506fac49b7a56b7a34cf927ba4406e07519"
+  },
+  "onboarding.activation.pasteSuggestion": {
+    "message": "Vložit licenční klíč ze schránky",
+    "sourceHash": "f4cb812d995db670d666e523c5e74d553d0c1de5ffe013085d85e2abe5f81712"
+  },
+  "onboarding.activation.title": {
+    "message": "Aktivace licence",
+    "sourceHash": "4dce364b670e3b7e1427a0914213e19fcf919c4bfa9690b1cf8100f604c010ec"
+  },
+  "onboarding.activation.tryAgain": {
+    "message": "Zkusit znovu",
+    "sourceHash": "c606d8cec1a76bd183164bd6a54b5d7a43fb623388e860b6ba9b22a69c216571"
+  },
+  "onboarding.goBack": {
+    "message": "Zpět",
+    "sourceHash": "8325cb905cf9935c6a42e19b123787af2ae536fdf91a92e9ae43419f1bc08349"
+  },
+  "onboarding.showcase.capture": {
+    "message": "Záznam ke čtení: jeden řádek na knihu, hodnocení a nejlepší citát.",
+    "sourceHash": "b11a693895449c5ee2016174d2710c16aaf91c926014e8fcd1f18ab0fcb9428a"
+  },
+  "onboarding.showcase.date": {
+    "message": "Neděle 15. listopadu",
+    "sourceHash": "5c57e740ffa891f0d041dae5056bcf2d95c2f5577ae307de890f399379f6a108"
+  },
+  "onboarding.showcase.inbox": {
+    "message": "Příchozí",
+    "sourceHash": "6dbecdec222d4f59bcdf67830cea2b1d5fdda558259e4e0120b3a0449d3c803c"
+  },
+  "onboarding.showcase.inboxMeta": {
+    "message": "{id} · teď",
+    "sourceHash": "6ac7ba5f4d2d5c8df6abb331b8b85cfc852b9c512c4355355aaab98f787b5942"
+  },
+  "onboarding.showcase.task1": {
+    "message": "Osnova třetí kapitoly",
+    "sourceHash": "c6a94ff54800ed6dfba6de5582e92c212b2faaa558b98f317912c3bf07701663"
+  },
+  "onboarding.showcase.task2": {
+    "message": "Zavolat dodavateli",
+    "sourceHash": "3527155e5db019b2d544aff95a1e2b420b7a300bf98fb0a4397c36294b33ea26"
+  },
+  "onboarding.showcase.task3": {
+    "message": "Rezervovat vlak do Porta",
+    "sourceHash": "73a207a47e3018829e5db32c2bc649dc02cad119a8eca98c2aeb8608194dbb8e"
+  },
+  "onboarding.showcase.today": {
+    "message": "Dnes",
+    "sourceHash": "1c2f6a3aa8b10244bf66822c4c43651462f4f776a1df8fcbce306f4781a08c55"
+  },
+  "onboarding.showcase.transcript": {
+    "message": "„…takže námitky k ceně všechny začínají importním postupem.“",
+    "sourceHash": "6f33f0f92f61abef2de5f83b402999dcf1b4b28f2d1a5009d63bb343a19c3c39"
+  },
+  "onboarding.showcase.voiceNote": {
+    "message": "Hlasová poznámka",
+    "sourceHash": "b13d7042d9c16099f2209042220b4587deb78460ae51a7bcbfd808cd9fe684de"
+  },
+  "onboarding.showcase.voiceNoteDetail": {
+    "message": "{duration} · přepsáno",
+    "sourceHash": "55f5942e7d0f23ac3c437a507e7e71356aefea1c130b281adc63f4896f24827e"
+  },
+  "onboarding.welcome.description": {
+    "message": "Rychlý pracovní prostor pro Markdown s poznámkami, psaním a projekty. Lokální soubory, které vlastníte a řídíte.",
+    "sourceHash": "0aa8aaf2f64198f8f5b9ac57d744a3b0413c03836d9afad0e60169debf2179d0"
+  },
+  "onboarding.welcome.getStarted": {
+    "message": "Začít",
+    "sourceHash": "50e6ef8582a500e2315b35f299fbe5a0dbdb95e16212d9d10817cef5aeff90f6"
+  },
+  "onboarding.welcome.title": {
+    "message": "Psaní,{lineBreak}bez překážek.",
+    "sourceHash": "8f8476886695913d637c53e61d10846931124ed9ece9eb3232e95e2a1f2dc54e"
+  }
+}

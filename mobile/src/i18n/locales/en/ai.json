@@ -1,0 +1,1004 @@
+{
+  "ai.answer.inProgress": {
+    "description": "Ask Octarine answer, while answering: the step the agent is on, followed by an ellipsis. {activity} is the step, e.g. \"Read Trip plan\" or a tool's description.",
+    "message": "{activity}…"
+  },
+  "ai.answer.readNote": {
+    "description": "Ask Octarine answer, list of tools used: the agent read a note. {note} is the note's name, drawn as a tappable link.",
+    "message": "Read {note}"
+  },
+  "ai.answer.thinking": {
+    "description": "Ask Octarine answer: shown before the agent starts using tools or writing.",
+    "message": "Thinking…"
+  },
+  "ai.answer.toolsUsed": {
+    "description": "Ask Octarine answer: collapsible summary above a finished answer. {count} is how many tools (searches, note reads…) the agent used.",
+    "message": {
+      "one": "{count} tool used",
+      "other": "{count} tools used"
+    }
+  },
+  "ai.answer.writingResponse": {
+    "description": "Ask Octarine answer: shown while the model is writing its reply.",
+    "message": "Writing response…"
+  },
+  "ai.ask.backToNotes": {
+    "description": "Ask Octarine: accessibility label of the back button.",
+    "message": "Back to notes"
+  },
+  "ai.ask.chatDeleted": {
+    "description": "Ask Octarine: toast after deleting a chat.",
+    "message": "Chat deleted"
+  },
+  "ai.ask.chatHistory": {
+    "description": "Ask Octarine: accessibility label of the button that opens past chats.",
+    "message": "Chat history"
+  },
+  "ai.ask.composerPlaceholder": {
+    "description": "Placeholder of the Ask Octarine message field.",
+    "message": "Ask, create or explore your notes"
+  },
+  "ai.ask.connectProvider": {
+    "description": "Ask Octarine: shown when no AI model is set up; tapping it opens Settings > AI.",
+    "message": "Connect an AI provider and choose a model to start."
+  },
+  "ai.ask.copyResponse": {
+    "description": "Ask Octarine: accessibility label of the button that copies an answer.",
+    "message": "Copy response"
+  },
+  "ai.ask.emptyHint": {
+    "description": "Ask Octarine: line under the greeting on an empty chat.",
+    "message": "Ask about anything in your notes."
+  },
+  "ai.ask.error.deleteChat": {
+    "description": "Ask Octarine: error toast when deleting a chat fails.",
+    "message": "Couldn't delete chat"
+  },
+  "ai.ask.error.findChat": {
+    "description": "Ask Octarine: error toast when a chat from history no longer exists.",
+    "message": "Couldn't find that chat"
+  },
+  "ai.ask.error.openChat": {
+    "description": "Ask Octarine: error toast when a past chat fails to load.",
+    "message": "Couldn't open chat"
+  },
+  "ai.ask.error.saveChat": {
+    "description": "Ask Octarine: error shown when saving the chat fails.",
+    "message": "Couldn't save this chat. The response is still available until you leave."
+  },
+  "ai.ask.error.startChat": {
+    "description": "Ask Octarine: error shown when a new chat can't be created.",
+    "message": "Couldn't start a new chat."
+  },
+  "ai.ask.greeting.afternoon": {
+    "description": "Ask Octarine: greeting on an empty chat, noon to 5pm.",
+    "message": "Good afternoon"
+  },
+  "ai.ask.greeting.evening": {
+    "description": "Ask Octarine: greeting on an empty chat, from 5pm.",
+    "message": "Good evening"
+  },
+  "ai.ask.greeting.morning": {
+    "description": "Ask Octarine: greeting on an empty chat, 5am to noon.",
+    "message": "Good morning"
+  },
+  "ai.ask.index.building": {
+    "description": "Ask Octarine: indexing banner text before the number of notes is known.",
+    "message": "Building your private search index…"
+  },
+  "ai.ask.index.indexing": {
+    "description": "Ask Octarine: indexing banner title while notes are indexed for search.",
+    "message": "Indexing notes"
+  },
+  "ai.ask.index.pause": {
+    "description": "Ask Octarine indexing banner: button that pauses indexing.",
+    "message": "Pause"
+  },
+  "ai.ask.index.paused": {
+    "description": "Ask Octarine: indexing banner title when indexing is paused.",
+    "message": "Note indexing paused"
+  },
+  "ai.ask.index.pausedDetail": {
+    "description": "Ask Octarine: indexing banner text when indexing is paused.",
+    "message": "Resume indexing to start a new conversation."
+  },
+  "ai.ask.index.preparing": {
+    "description": "Ask Octarine: indexing banner title while checking the note search index.",
+    "message": "Preparing note index"
+  },
+  "ai.ask.index.preparingDetail": {
+    "description": "Ask Octarine: indexing banner text while checking the note search index.",
+    "message": "You can browse previous conversations while this gets ready."
+  },
+  "ai.ask.index.progress": {
+    "description": "Ask Octarine: indexing banner text. {completed} is how many notes are indexed, {total} how many there are.",
+    "message": "{completed} of {total} indexed · Past chats remain available."
+  },
+  "ai.ask.index.progressLabel": {
+    "description": "Ask Octarine indexing banner: accessibility label of the progress bar.",
+    "message": "Note indexing progress"
+  },
+  "ai.ask.index.resume": {
+    "description": "Ask Octarine indexing banner: button that resumes indexing.",
+    "message": "Resume"
+  },
+  "ai.ask.index.toast": {
+    "description": "Ask Octarine: progress toast while new or changed notes are added to the search index. {completed} is how many are done, {count} the total.",
+    "message": {
+      "one": "Indexing {completed} of {count} note",
+      "other": "Indexing {completed} of {count} notes"
+    }
+  },
+  "ai.ask.pressToCopy": {
+    "description": "Ask Octarine: tooltip on the person's own question.",
+    "message": "Press and hold to copy"
+  },
+  "ai.ask.send": {
+    "description": "Ask Octarine: accessibility label of the button that sends the question.",
+    "message": "Send"
+  },
+  "ai.ask.stop": {
+    "description": "Ask Octarine: accessibility label of the button that stops the answer being written.",
+    "message": "Stop"
+  },
+  "ai.attach.noRecent": {
+    "description": "Ask Octarine attach menu: empty state with no search and no recent notes.",
+    "message": "No recent notes"
+  },
+  "ai.attach.nothingMatches": {
+    "description": "Ask Octarine attach menu: nothing matches the search.",
+    "message": "Nothing matches"
+  },
+  "ai.attach.recent": {
+    "description": "Ask Octarine attach menu: heading above recently used notes, folders, projects and spaces.",
+    "message": "Recent"
+  },
+  "ai.attach.searchLabel": {
+    "description": "Accessibility label of the search field in the Ask Octarine attach menu.",
+    "message": "Search notes, folders, projects and spaces"
+  },
+  "ai.attach.searchPlaceholder": {
+    "description": "Placeholder of the search field in the Ask Octarine attach menu.",
+    "message": "Search notes, projects and spaces"
+  },
+  "ai.attach.title": {
+    "description": "Accessibility label of the menu for attaching context to an Ask Octarine question.",
+    "message": "Attach notes, folders, projects and spaces"
+  },
+  "ai.chats.backToChat": {
+    "description": "Ask Octarine chat history: accessibility label of the back button.",
+    "message": "Back to chat"
+  },
+  "ai.chats.delete": {
+    "description": "Ask Octarine chat history: accessibility label of the delete button revealed by swiping a chat. {title} is the chat's title.",
+    "message": "Delete {title}"
+  },
+  "ai.chats.empty": {
+    "description": "Ask Octarine chat history: empty state.",
+    "message": "No chats yet"
+  },
+  "ai.chats.group.previous7Days": {
+    "description": "Ask Octarine chat history: heading for chats from the last week.",
+    "message": "Previous 7 days"
+  },
+  "ai.chats.group.today": {
+    "description": "Ask Octarine chat history: heading for chats from today.",
+    "message": "Today"
+  },
+  "ai.chats.group.yesterday": {
+    "description": "Ask Octarine chat history: heading for chats from yesterday.",
+    "message": "Yesterday"
+  },
+  "ai.chats.moreMatches": {
+    "description": "Ask Octarine chat history search: under a result, how many other places in that chat match. {count} is that number.",
+    "message": {
+      "one": "{count} more match",
+      "other": "{count} more matches"
+    }
+  },
+  "ai.chats.newChat": {
+    "description": "Ask Octarine: accessibility label of the button that starts a new chat.",
+    "message": "New chat"
+  },
+  "ai.chats.newChatUnavailable": {
+    "description": "Ask Octarine: accessibility label of the disabled New chat button while the note search index is being built.",
+    "message": "New chat unavailable while notes are indexing"
+  },
+  "ai.chats.noMatches": {
+    "description": "Ask Octarine chat history: no chat matches the search. {query} is what the person typed.",
+    "message": "No chats match “{query}”"
+  },
+  "ai.chats.resultCount": {
+    "description": "Ask Octarine chat history: number of chats matching the search. {count} is that number.",
+    "message": {
+      "one": "{count} chat",
+      "other": "{count} chats"
+    }
+  },
+  "ai.chats.search": {
+    "description": "Placeholder of the search field on the Ask Octarine chat history page.",
+    "message": "Search chats"
+  },
+  "ai.chats.time.now": {
+    "description": "Ask Octarine chat history: time of a chat active less than a minute ago.",
+    "message": "Now"
+  },
+  "ai.chats.title": {
+    "description": "Title (and accessibility label) of the Ask Octarine chat history page.",
+    "message": "Chats"
+  },
+  "ai.chats.untitled": {
+    "description": "Ask Octarine chat history: name of a chat that doesn't have a title yet.",
+    "message": "New chat"
+  },
+  "ai.commands.more": {
+    "description": "Heading above the AI commands that aren't quick actions, in the writing assistant and the quick actions settings.",
+    "message": "More commands"
+  },
+  "ai.commands.quickActions": {
+    "description": "Heading for the writing assistant's quick actions (one-tap AI commands), in the assistant's command list and in Settings > AI.",
+    "message": "Quick actions"
+  },
+  "ai.context.dailyNote": {
+    "description": "Ask Octarine attach menu: detail shown next to today's daily note.",
+    "message": "Daily note"
+  },
+  "ai.context.noteCount": {
+    "description": "Ask Octarine attach menu: detail next to a folder. {count} is the number of notes inside it.",
+    "message": {
+      "one": "{count} note",
+      "other": "{count} notes"
+    }
+  },
+  "ai.context.project": {
+    "description": "Ask Octarine attachment: a project from Tasks, as the row detail or as the chip name when the project can't be found.",
+    "message": "Project"
+  },
+  "ai.context.space": {
+    "description": "Ask Octarine attachment: a space (ongoing area) from Tasks, as the row detail or as the chip name when the space can't be found.",
+    "message": "Space"
+  },
+  "ai.context.today": {
+    "description": "Ask Octarine attachment chip/row for today's daily note.",
+    "message": "Today"
+  },
+  "ai.copy.copied": {
+    "description": "Accessibility label of the copy button for two seconds after copying, and the confirmation toast after copying an AI answer or question.",
+    "message": "Copied"
+  },
+  "ai.copy.copy": {
+    "description": "Accessibility label for the button that copies an AI answer.",
+    "message": "Copy"
+  },
+  "ai.copy.failed": {
+    "description": "Error toast when copying an AI answer or question to the clipboard fails.",
+    "message": "Couldn't copy"
+  },
+  "ai.insights.askNext": {
+    "description": "Insights: heading above suggested follow-up questions.",
+    "message": "Ask next"
+  },
+  "ai.insights.changed.note": {
+    "description": "Insights history: short marker that a saved answer is out of date. Variant for when Insights is open on a note.",
+    "message": "Note changed"
+  },
+  "ai.insights.changed.project": {
+    "description": "Insights history: short marker that a saved answer is out of date. Variant for when Insights is open on a project from Tasks.",
+    "message": "Project changed"
+  },
+  "ai.insights.changed.space": {
+    "description": "Insights history: short marker that a saved answer is out of date. Variant for when Insights is open on a space from Tasks.",
+    "message": "Space changed"
+  },
+  "ai.insights.changedSinceAnswer.note": {
+    "description": "Insights: a saved answer is out of date. Variant for when Insights is open on a note.",
+    "message": "Note changed since this answer"
+  },
+  "ai.insights.changedSinceAnswer.project": {
+    "description": "Insights: a saved answer is out of date. Variant for when Insights is open on a project from Tasks.",
+    "message": "Project changed since this answer"
+  },
+  "ai.insights.changedSinceAnswer.space": {
+    "description": "Insights: a saved answer is out of date. Variant for when Insights is open on a space from Tasks.",
+    "message": "Space changed since this answer"
+  },
+  "ai.insights.chatTab": {
+    "description": "Insights: tab with the questions the person asked.",
+    "message": "Chat"
+  },
+  "ai.insights.clear": {
+    "description": "Insights: confirm button of the clear chat and clear history dialogs.",
+    "message": "Clear"
+  },
+  "ai.insights.clearChat": {
+    "description": "Insights chat: button that clears the questions asked.",
+    "message": "Clear chat"
+  },
+  "ai.insights.clearChatDialog.description.note": {
+    "description": "Insights: confirmation before clearing the chat. Variant for when Insights is open on a note.",
+    "message": "This removes the questions you asked about this note. It can't be undone."
+  },
+  "ai.insights.clearChatDialog.description.project": {
+    "description": "Insights: confirmation before clearing the chat. Variant for when Insights is open on a project from Tasks.",
+    "message": "This removes the questions you asked about this project. It can't be undone."
+  },
+  "ai.insights.clearChatDialog.description.space": {
+    "description": "Insights: confirmation before clearing the chat. Variant for when Insights is open on a space from Tasks.",
+    "message": "This removes the questions you asked about this space. It can't be undone."
+  },
+  "ai.insights.clearChatDialog.title": {
+    "description": "Insights: title of the confirmation before clearing the chat.",
+    "message": "Clear this chat?"
+  },
+  "ai.insights.clearHistory": {
+    "description": "Insights history: button that clears all questions and saved answers.",
+    "message": "Clear history"
+  },
+  "ai.insights.clearHistoryDialog.description.note": {
+    "description": "Insights: confirmation before clearing all Insights history. Variant for when Insights is open on a note.",
+    "message": "This removes the questions you asked and the saved answers for this note. It can't be undone."
+  },
+  "ai.insights.clearHistoryDialog.description.project": {
+    "description": "Insights: confirmation before clearing all Insights history. Variant for when Insights is open on a project from Tasks.",
+    "message": "This removes the questions you asked and the saved answers for this project. It can't be undone."
+  },
+  "ai.insights.clearHistoryDialog.description.space": {
+    "description": "Insights: confirmation before clearing all Insights history. Variant for when Insights is open on a space from Tasks.",
+    "message": "This removes the questions you asked and the saved answers for this space. It can't be undone."
+  },
+  "ai.insights.clearHistoryDialog.title": {
+    "description": "Insights: title of the confirmation before clearing all Insights history.",
+    "message": "Clear Insights history?"
+  },
+  "ai.insights.close": {
+    "description": "Insights: accessibility label of the close button.",
+    "message": "Close insights"
+  },
+  "ai.insights.composerPlaceholder": {
+    "description": "Insights: placeholder of the message field. {title} is the note, project or space name.",
+    "message": "Ask anything about {title}…"
+  },
+  "ai.insights.composerPlaceholderUntitled.note": {
+    "description": "Insights: placeholder of the message field when there's no name. Variant for when Insights is open on a note.",
+    "message": "Ask anything about this note…"
+  },
+  "ai.insights.composerPlaceholderUntitled.project": {
+    "description": "Insights: placeholder of the message field when there's no name. Variant for when Insights is open on a project from Tasks.",
+    "message": "Ask anything about this project…"
+  },
+  "ai.insights.composerPlaceholderUntitled.space": {
+    "description": "Insights: placeholder of the message field when there's no name. Variant for when Insights is open on a space from Tasks.",
+    "message": "Ask anything about this space…"
+  },
+  "ai.insights.day.earlier": {
+    "description": "Insights history: heading for old entries saved without a date.",
+    "message": "Earlier"
+  },
+  "ai.insights.day.today": {
+    "description": "Insights history: heading for entries from today; also starts the saved-answer line.",
+    "message": "Today"
+  },
+  "ai.insights.day.yesterday": {
+    "description": "Insights history: heading for entries from yesterday; also starts the saved-answer line.",
+    "message": "Yesterday"
+  },
+  "ai.insights.error.clearChat": {
+    "description": "Insights: error toast when clearing the chat fails.",
+    "message": "Couldn't clear the chat"
+  },
+  "ai.insights.error.clearHistory": {
+    "description": "Insights: error toast when clearing all Insights history fails.",
+    "message": "Couldn't clear the history"
+  },
+  "ai.insights.error.restore": {
+    "description": "Insights: error toast when saved questions and answers fail to load.",
+    "message": "Couldn't restore chat history"
+  },
+  "ai.insights.error.save": {
+    "description": "Insights: error toast when saving the chat fails.",
+    "message": "Couldn't save chat history"
+  },
+  "ai.insights.error.saveAnswer": {
+    "description": "Insights: error toast when saving a card's answer fails.",
+    "message": "Couldn't save this answer"
+  },
+  "ai.insights.findingRelated": {
+    "description": "Insights: Related notes card while it loads.",
+    "message": "Finding related notes…"
+  },
+  "ai.insights.history": {
+    "description": "Insights: accessibility label of the button showing past questions and answers.",
+    "message": "History"
+  },
+  "ai.insights.insertIntoNote": {
+    "description": "Insights: button that adds the answer to the end of the note.",
+    "message": "Insert into note"
+  },
+  "ai.insights.inserted": {
+    "description": "Insights: toast after inserting an answer into the note.",
+    "message": "Added to the end of the note"
+  },
+  "ai.insights.lens.questions.description": {
+    "description": "Insights: subtitle of the Open questions card.",
+    "message": "What's still unresolved"
+  },
+  "ai.insights.lens.questions.title": {
+    "description": "Insights card and tab: questions the note leaves unresolved.",
+    "message": "Open questions"
+  },
+  "ai.insights.lens.related.description": {
+    "description": "Insights: subtitle of the Related notes card.",
+    "message": "Close in meaning"
+  },
+  "ai.insights.lens.related.tab": {
+    "description": "Insights: short tab name for Related notes.",
+    "message": "Related"
+  },
+  "ai.insights.lens.related.title": {
+    "description": "Insights card: notes similar in meaning.",
+    "message": "Related notes"
+  },
+  "ai.insights.lens.steps.description": {
+    "description": "Insights: subtitle of the Next steps card.",
+    "message": "Tasks you can add"
+  },
+  "ai.insights.lens.steps.title": {
+    "description": "Insights card and tab: suggested next steps as tasks.",
+    "message": "Next steps"
+  },
+  "ai.insights.lens.summary.description": {
+    "description": "Insights: subtitle of the Summary card.",
+    "message": "The gist in a few lines"
+  },
+  "ai.insights.lens.summary.title": {
+    "description": "Insights card and tab: a short AI summary.",
+    "message": "Summary"
+  },
+  "ai.insights.noModel.note": {
+    "description": "Insights: shown when no AI model is chosen yet. Variant for when Insights is open on a note.",
+    "message": "Choose an AI model to get insights on this note."
+  },
+  "ai.insights.noModel.project": {
+    "description": "Insights: shown when no AI model is chosen yet. Variant for when Insights is open on a project from Tasks.",
+    "message": "Choose an AI model to get insights on this project."
+  },
+  "ai.insights.noModel.space": {
+    "description": "Insights: shown when no AI model is chosen yet. Variant for when Insights is open on a space from Tasks.",
+    "message": "Choose an AI model to get insights on this space."
+  },
+  "ai.insights.noRelated": {
+    "description": "Insights: Related notes card found nothing.",
+    "message": "No closely related notes yet."
+  },
+  "ai.insights.noRelatedPreview": {
+    "description": "Insights history: preview line for a Related notes answer that found nothing.",
+    "message": "No closely related notes"
+  },
+  "ai.insights.reading.note": {
+    "description": "Insights: shown while the AI starts answering. Variant for when Insights is open on a note.",
+    "message": "Reading the note…"
+  },
+  "ai.insights.reading.project": {
+    "description": "Insights: shown while the AI starts answering. Variant for when Insights is open on a project from Tasks.",
+    "message": "Reading the project…"
+  },
+  "ai.insights.reading.space": {
+    "description": "Insights: shown while the AI starts answering. Variant for when Insights is open on a space from Tasks.",
+    "message": "Reading the space…"
+  },
+  "ai.insights.savedWhen": {
+    "description": "Insights: when an answer was saved. {day} is Today, Yesterday or a date; {time} is the time of day.",
+    "message": "{day}, {time}"
+  },
+  "ai.insights.title": {
+    "description": "Title of the Insights sheet: AI summaries of, and chat about, the open note, project or space.",
+    "message": "Insights"
+  },
+  "ai.insights.update": {
+    "description": "Insights: button that refreshes an out-of-date answer.",
+    "message": "Update"
+  },
+  "ai.model.all": {
+    "description": "Model menu above the AI composer: opens the searchable list of every model.",
+    "message": "All models"
+  },
+  "ai.model.choose": {
+    "description": "Title of the AI model picker sheet and accessibility label of the model menu above the composer.",
+    "message": "Choose model"
+  },
+  "ai.model.noProvider": {
+    "description": "AI model picker sheet: empty state when no AI provider has been connected.",
+    "message": "Configure a provider to choose a model."
+  },
+  "ai.model.noResults": {
+    "description": "AI model picker sheet: no model matches the search.",
+    "message": "No models found"
+  },
+  "ai.model.recent": {
+    "description": "Model menu above the AI composer: heading above recently used models.",
+    "message": "Recent models"
+  },
+  "ai.model.searchPlaceholder": {
+    "description": "Placeholder of the search field in the AI model picker sheet.",
+    "message": "Search models..."
+  },
+  "ai.openSettings": {
+    "description": "Button shown when no AI model is chosen yet; opens Settings > AI.",
+    "message": "Open AI settings"
+  },
+  "ai.quickAction.brainstorm": {
+    "description": "Built-in writing assistant action at the cursor: lists ideas that build on the note.",
+    "message": "Brainstorm ideas"
+  },
+  "ai.quickAction.continueWriting": {
+    "description": "Built-in writing assistant action at the cursor: writes the next paragraphs.",
+    "message": "Continue writing"
+  },
+  "ai.quickAction.fixGrammar": {
+    "description": "Built-in writing assistant action for selected text: fixes spelling, grammar and punctuation.",
+    "message": "Fix grammar"
+  },
+  "ai.quickAction.formalTone": {
+    "description": "Built-in writing assistant action for selected text: rewrites it more formally.",
+    "message": "Formal tone"
+  },
+  "ai.quickAction.friendlyTone": {
+    "description": "Built-in writing assistant action for selected text: rewrites it more warmly.",
+    "message": "Friendly tone"
+  },
+  "ai.quickAction.improveClarity": {
+    "description": "Built-in writing assistant action for selected text: makes it clearer.",
+    "message": "Improve clarity"
+  },
+  "ai.quickAction.makeConcise": {
+    "description": "Built-in writing assistant action for selected text: shortens it.",
+    "message": "Make concise"
+  },
+  "ai.quickAction.summariseAbove": {
+    "description": "Built-in writing assistant action at the cursor: summarises the note above the cursor.",
+    "message": "Summarise above"
+  },
+  "ai.quickAction.todoList": {
+    "description": "Built-in writing assistant action at the cursor: turns the note's action items into a task list.",
+    "message": "Turn into a to-do list"
+  },
+  "ai.reasoning.title": {
+    "description": "Heading and accessibility label of the menu for choosing how much the AI model reasons (thinks) before answering.",
+    "message": "Reasoning"
+  },
+  "ai.rewrite.accept": {
+    "description": "AI writing assistant review: keeps the AI change.",
+    "message": "Accept"
+  },
+  "ai.rewrite.accepted": {
+    "description": "AI writing assistant: toast after accepting a rewrite of selected text.",
+    "message": "Rewrite accepted"
+  },
+  "ai.rewrite.allCommands": {
+    "description": "AI writing assistant: accessibility label of the button and list showing every command.",
+    "message": "All commands"
+  },
+  "ai.rewrite.askForChanges": {
+    "description": "AI writing assistant review: accessibility label of the send button and the field for asking for further changes.",
+    "message": "Ask for changes"
+  },
+  "ai.rewrite.askForChangesPlaceholder": {
+    "description": "AI writing assistant review: placeholder of the field for asking for further changes.",
+    "message": "Ask for changes…"
+  },
+  "ai.rewrite.chooseModel": {
+    "description": "AI writing assistant: accessibility label of the model button. {model} is the current model's name.",
+    "message": "Choose model, currently {model}"
+  },
+  "ai.rewrite.close": {
+    "description": "AI writing assistant: accessibility label of the close button.",
+    "message": "Close AI writing"
+  },
+  "ai.rewrite.createWithAI": {
+    "description": "AI writing assistant: accessibility label of the send button when writing new text at the cursor.",
+    "message": "Create with AI"
+  },
+  "ai.rewrite.describeChange": {
+    "description": "AI writing assistant: placeholder and accessibility label of the instruction field when rewriting selected text.",
+    "message": "Describe your change"
+  },
+  "ai.rewrite.describeCreate": {
+    "description": "AI writing assistant: placeholder and accessibility label of the instruction field when writing at the cursor.",
+    "message": "Describe what to create"
+  },
+  "ai.rewrite.dictate": {
+    "description": "AI writing assistant: accessibility label of the microphone button.",
+    "message": "Dictate"
+  },
+  "ai.rewrite.edit": {
+    "description": "AI writing assistant command list: opens quick actions settings.",
+    "message": "Edit"
+  },
+  "ai.rewrite.error.empty": {
+    "description": "AI writing assistant: error when the AI returned nothing.",
+    "message": "The model returned an empty response."
+  },
+  "ai.rewrite.error.selectionChanged": {
+    "description": "AI writing assistant: error when the person edited the selection while the AI was rewriting it.",
+    "message": "The selected text changed while the assistant was working. Select it again and retry."
+  },
+  "ai.rewrite.noMatchingCommands": {
+    "description": "AI writing assistant: nothing matches what was typed after /.",
+    "message": "No matching commands"
+  },
+  "ai.rewrite.noModel": {
+    "description": "AI writing assistant: shown when no AI model is chosen yet.",
+    "message": "Choose an AI model to use the writing assistant."
+  },
+  "ai.rewrite.noQuickActions": {
+    "description": "AI writing assistant command list: no quick actions chosen.",
+    "message": "None yet. Tap Edit to choose some."
+  },
+  "ai.rewrite.rewriteWithAI": {
+    "description": "AI writing assistant: accessibility label of the send button when rewriting selected text.",
+    "message": "Rewrite with AI"
+  },
+  "ai.rewrite.rewriting": {
+    "description": "AI writing assistant: status while rewriting selected text.",
+    "message": "Rewriting…"
+  },
+  "ai.rewrite.selection": {
+    "description": "AI writing assistant: chip saying the selected text is being rewritten.",
+    "message": "Selection"
+  },
+  "ai.rewrite.show": {
+    "description": "AI writing assistant review: accessibility label of the Changes / Original / Rewrite switch.",
+    "message": "Show"
+  },
+  "ai.rewrite.slashCommands": {
+    "description": "AI writing assistant: accessibility label of the command list shown after typing /.",
+    "message": "Slash commands"
+  },
+  "ai.rewrite.stop": {
+    "description": "AI writing assistant: accessibility label of the stop button.",
+    "message": "Stop AI writing"
+  },
+  "ai.rewrite.stopDictation": {
+    "description": "AI writing assistant: accessibility label of the microphone button while dictating.",
+    "message": "Stop dictation"
+  },
+  "ai.rewrite.textAdded": {
+    "description": "AI writing assistant: toast after accepting new text written at the cursor.",
+    "message": "Text added"
+  },
+  "ai.rewrite.undo": {
+    "description": "AI writing assistant: button that undoes the AI change (in review and in the toast after accepting).",
+    "message": "Undo"
+  },
+  "ai.rewrite.view.changes": {
+    "description": "AI writing assistant review: show the proposed changes marked up.",
+    "message": "Changes"
+  },
+  "ai.rewrite.view.original": {
+    "description": "AI writing assistant review: show the original text.",
+    "message": "Original"
+  },
+  "ai.rewrite.view.rewrite": {
+    "description": "AI writing assistant review: show the rewritten text.",
+    "message": "Rewrite"
+  },
+  "ai.rewrite.wholeNote": {
+    "description": "AI writing assistant: chip saying the whole note is used as context.",
+    "message": "Whole note"
+  },
+  "ai.rewrite.writing": {
+    "description": "AI writing assistant: status while writing new text at the cursor.",
+    "message": "Writing…"
+  },
+  "ai.settings.addProvider": {
+    "description": "Settings > AI: heading above the AI providers that can be connected.",
+    "message": "Add a provider"
+  },
+  "ai.settings.connected": {
+    "description": "Settings > AI: heading above the connected AI providers.",
+    "message": "Connected"
+  },
+  "ai.settings.custom.add": {
+    "description": "Custom AI provider settings: save button for a new provider.",
+    "message": "Add provider"
+  },
+  "ai.settings.custom.apiFormat": {
+    "description": "Custom AI provider settings: switch between the OpenAI and Anthropic API formats.",
+    "message": "API format"
+  },
+  "ai.settings.custom.baseUrl": {
+    "description": "Custom AI provider settings: label of the endpoint address field.",
+    "message": "Base URL"
+  },
+  "ai.settings.custom.baseUrlHint": {
+    "description": "Custom AI provider settings: note under the base URL field. Keep /v1 as is.",
+    "message": "Leave off the trailing slash. Anthropic endpoints add /v1 automatically."
+  },
+  "ai.settings.custom.error.baseUrlRequired": {
+    "description": "Custom AI provider settings: error when the base URL is empty.",
+    "message": "Base URL is required."
+  },
+  "ai.settings.custom.error.invalidUrl": {
+    "description": "Custom AI provider settings: error when the base URL isn't a URL.",
+    "message": "Enter a valid base URL."
+  },
+  "ai.settings.custom.error.keyRequired": {
+    "description": "Custom AI provider settings: error when an HTTPS endpoint has no key.",
+    "message": "API key is required for remote endpoints."
+  },
+  "ai.settings.custom.error.nameRequired": {
+    "description": "Custom AI provider settings: error when the name is empty.",
+    "message": "Name is required."
+  },
+  "ai.settings.custom.error.protocol": {
+    "description": "Custom AI provider settings: error for other URL schemes.",
+    "message": "Base URL must use HTTP or HTTPS."
+  },
+  "ai.settings.custom.error.trailingSlash": {
+    "description": "Custom AI provider settings: error when the base URL ends with /.",
+    "message": "Base URL should not end with a slash."
+  },
+  "ai.settings.custom.keepKey": {
+    "description": "Custom AI provider settings: API key placeholder when a key is saved.",
+    "message": "Leave blank to keep saved key"
+  },
+  "ai.settings.custom.keysChecked": {
+    "description": "Custom AI provider settings: note under the API key field.",
+    "message": "Keys are checked first, then stored securely on this device."
+  },
+  "ai.settings.custom.name": {
+    "description": "Custom AI provider settings: label of the provider name field.",
+    "message": "Name"
+  },
+  "ai.settings.custom.namePlaceholder": {
+    "description": "Custom AI provider settings: example in the empty name field.",
+    "message": "My provider"
+  },
+  "ai.settings.custom.optionalHttp": {
+    "description": "Custom AI provider settings: API key placeholder; plain-HTTP (local) endpoints don't need a key.",
+    "message": "Optional for HTTP"
+  },
+  "ai.settings.custom.remove": {
+    "description": "Custom AI provider settings: removes the provider.",
+    "message": "Remove provider"
+  },
+  "ai.settings.custom.removed": {
+    "description": "Custom AI provider settings: toast after removing. {provider} is its name.",
+    "message": "{provider} removed"
+  },
+  "ai.settings.custom.save": {
+    "description": "Custom AI provider settings: save button for an existing provider.",
+    "message": "Save changes"
+  },
+  "ai.settings.customProvider": {
+    "description": "Settings > AI: row for adding a provider by its URL.",
+    "message": "Custom provider"
+  },
+  "ai.settings.customProviderSubtitle": {
+    "description": "Settings > AI: under Custom provider. OpenAI is a company name.",
+    "message": "Any OpenAI-compatible endpoint"
+  },
+  "ai.settings.keySaved": {
+    "description": "Settings > AI: next to a provider whose API key is saved.",
+    "message": "Key saved"
+  },
+  "ai.settings.model.choose": {
+    "description": "Settings > AI: row that opens the model list.",
+    "message": "Choose a model"
+  },
+  "ai.settings.model.connectFirst": {
+    "description": "Settings > AI: disabled model row when no provider is connected.",
+    "message": "Connect a provider first"
+  },
+  "ai.settings.model.footer": {
+    "description": "Settings > AI: note under the model section when a provider is connected but no model is chosen.",
+    "message": "Choose a model to finish setup and turn on AI features."
+  },
+  "ai.settings.model.subtitle": {
+    "description": "Settings > AI: under the chosen model. {provider} is the AI provider's name.",
+    "message": "{provider} · used for rewrite and Ask Octarine"
+  },
+  "ai.settings.model.title": {
+    "description": "Settings > AI: heading of the chosen model section.",
+    "message": "Model"
+  },
+  "ai.settings.model.unknownProvider": {
+    "description": "Settings > AI: provider name when the chosen model's provider can't be found.",
+    "message": "Unknown provider"
+  },
+  "ai.settings.models.noMatches": {
+    "description": "Settings > AI > models: no model matches the search. {query} is what the person typed.",
+    "message": "No models match “{query}”."
+  },
+  "ai.settings.models.noProvider": {
+    "description": "Settings > AI > models: no provider connected.",
+    "message": "Connect a provider to load its text models."
+  },
+  "ai.settings.models.refresh": {
+    "description": "Settings > AI > models: accessibility label of the button that reloads the model lists.",
+    "message": "Refresh models"
+  },
+  "ai.settings.models.search": {
+    "description": "Settings > AI > models: placeholder of the search field.",
+    "message": "Search models"
+  },
+  "ai.settings.newCommand.add": {
+    "description": "New AI command settings: save button.",
+    "message": "Add command"
+  },
+  "ai.settings.newCommand.added": {
+    "description": "New AI command settings: toast after adding. {command} is the command's name.",
+    "message": "{command} added"
+  },
+  "ai.settings.newCommand.adding": {
+    "description": "New AI command settings: save button while saving.",
+    "message": "Adding…"
+  },
+  "ai.settings.newCommand.hintCursor": {
+    "description": "New AI command settings: note under the prompt for an at-the-cursor command. \"/\" is the slash command menu on desktop.",
+    "message": "Runs at the cursor, with the whole note as context. It's added to your quick actions and to / on desktop."
+  },
+  "ai.settings.newCommand.hintSelection": {
+    "description": "New AI command settings: note under the prompt for a selected-text command. \"/\" is the slash command menu on desktop.",
+    "message": "Runs on the selected text. It's added to your quick actions and to / on desktop."
+  },
+  "ai.settings.newCommand.missing": {
+    "description": "New AI command settings: error when the name or prompt is empty.",
+    "message": "Give the command a name and a prompt."
+  },
+  "ai.settings.newCommand.name": {
+    "description": "New AI command settings: label of the command name field.",
+    "message": "Name"
+  },
+  "ai.settings.newCommand.namePlaceholder": {
+    "description": "New AI command settings: example in the empty name field. Translate freely as an example command name.",
+    "message": "Translate to English"
+  },
+  "ai.settings.newCommand.prompt": {
+    "description": "New AI command settings: label of the field with the instruction sent to the AI.",
+    "message": "Prompt"
+  },
+  "ai.settings.newCommand.promptPlaceholder": {
+    "description": "New AI command settings: example in the empty prompt field, matching the name example.",
+    "message": "Translate this into natural English. Keep the Markdown formatting."
+  },
+  "ai.settings.provider.apiKey": {
+    "description": "AI provider settings: heading/label of the API key field.",
+    "message": "API key"
+  },
+  "ai.settings.provider.checkedFooter": {
+    "description": "AI provider settings: note under the API key field when no key is saved.",
+    "message": "Your key is checked before it's saved."
+  },
+  "ai.settings.provider.configured": {
+    "description": "AI provider settings: toast after a provider is connected. {provider} is its name.",
+    "message": "{provider} configured"
+  },
+  "ai.settings.provider.disconnected": {
+    "description": "AI provider settings: toast after the API key is removed. {provider} is the provider's name.",
+    "message": "{provider} disconnected"
+  },
+  "ai.settings.provider.enterKey": {
+    "description": "AI provider settings: placeholder of the API key field.",
+    "message": "Enter API key"
+  },
+  "ai.settings.provider.intro": {
+    "description": "AI provider settings: intro before a key is saved. {provider} is the provider's name, e.g. OpenAI.",
+    "message": "Connect your {provider} API key to use its models for rewriting and note chat. The key is stored securely on this device."
+  },
+  "ai.settings.provider.manageKey": {
+    "description": "AI provider settings: opens the provider's website to create a key.",
+    "message": "Create or manage API key"
+  },
+  "ai.settings.provider.notFound": {
+    "description": "AI provider settings: the provider in the link doesn't exist.",
+    "message": "Provider not found."
+  },
+  "ai.settings.provider.removeKey": {
+    "description": "AI provider settings: removes the saved key and disconnects the provider.",
+    "message": "Remove API key"
+  },
+  "ai.settings.provider.removing": {
+    "description": "AI provider settings: Remove API key button while removing.",
+    "message": "Removing…"
+  },
+  "ai.settings.provider.replaceFooter": {
+    "description": "AI provider settings: note under the API key field when a key is saved.",
+    "message": "Enter a new key only when you want to replace the saved one."
+  },
+  "ai.settings.provider.replaceKey": {
+    "description": "AI provider settings: button that saves a new API key over the saved one.",
+    "message": "Replace key"
+  },
+  "ai.settings.provider.saveKey": {
+    "description": "AI provider settings: button that saves the API key.",
+    "message": "Save key"
+  },
+  "ai.settings.provider.validating": {
+    "description": "AI provider settings: save button while the key or endpoint is checked.",
+    "message": "Validating…"
+  },
+  "ai.settings.quickActions.add": {
+    "description": "Quick actions settings: accessibility label of the add button. {command} is the command's name.",
+    "message": "Add {command}"
+  },
+  "ai.settings.quickActions.empty": {
+    "description": "Quick actions settings: none chosen.",
+    "message": "No quick actions. Add some below, or use / in the assistant."
+  },
+  "ai.settings.quickActions.footer": {
+    "description": "Quick actions settings: note under New command.",
+    "message": "Commands are saved in your workspace, so they show up on desktop too."
+  },
+  "ai.settings.quickActions.holdToReorder": {
+    "description": "Quick actions settings: hint next to the heading.",
+    "message": "Hold to reorder"
+  },
+  "ai.settings.quickActions.inQuickActions": {
+    "description": "Quick actions settings: heading above the chosen quick actions.",
+    "message": "In quick actions"
+  },
+  "ai.settings.quickActions.loading": {
+    "description": "Quick actions settings: while the workspace's commands load.",
+    "message": "Loading your commands…"
+  },
+  "ai.settings.quickActions.mode.cursor": {
+    "description": "Quick actions settings: option for the actions shown at the cursor with nothing selected.",
+    "message": "At the cursor"
+  },
+  "ai.settings.quickActions.mode.selection": {
+    "description": "Quick actions settings: option for the actions shown when text is selected.",
+    "message": "Text selected"
+  },
+  "ai.settings.quickActions.newCommand": {
+    "description": "Quick actions settings: opens the form for adding a command.",
+    "message": "New command…"
+  },
+  "ai.settings.quickActions.preview": {
+    "description": "Quick actions settings: accessibility label of the preview of the writing assistant's action bar.",
+    "message": "Quick actions preview"
+  },
+  "ai.settings.quickActions.previewCaption": {
+    "description": "Quick actions settings: note under the preview. \"/\" is the button listing every command.",
+    "message": "One tap above the writing assistant. Tap / for every command, including the ones you add on desktop."
+  },
+  "ai.settings.quickActions.reset": {
+    "description": "Quick actions settings: restores the default quick actions.",
+    "message": "Reset"
+  },
+  "ai.settings.quickActions.showFor": {
+    "description": "Quick actions settings: accessibility label of the Text selected / At the cursor switch.",
+    "message": "Show quick actions for"
+  },
+  "ai.settings.rewriteCommands.empty": {
+    "description": "Settings > AI: no rewrite commands.",
+    "message": "No rewrite commands yet."
+  },
+  "ai.settings.rewriteCommands.footer": {
+    "description": "Settings > AI: note under the rewrite commands.",
+    "message": "Shown in the AI rewrite menu. Add them from Quick actions, edit them on desktop."
+  },
+  "ai.settings.rewriteCommands.loading": {
+    "description": "Settings > AI: while rewrite commands load.",
+    "message": "Loading rewrite commands…"
+  },
+  "ai.settings.rewriteCommands.showAll": {
+    "description": "Settings > AI: button that opens the full list of rewrite commands. {count} is how many there are.",
+    "message": {
+      "one": "Show all {count}",
+      "other": "Show all {count}"
+    }
+  },
+  "ai.settings.rewriteCommands.title": {
+    "description": "Settings > AI: heading of the list of AI rewrite commands.",
+    "message": "Rewrite commands"
+  },
+  "ai.settings.writingAssistant": {
+    "description": "Settings > AI: heading of the writing assistant section.",
+    "message": "Writing assistant"
+  },
+  "ai.tryAgain": {
+    "description": "Button (or its accessibility label) that asks the AI to answer again.",
+    "message": "Try again"
+  }
+}

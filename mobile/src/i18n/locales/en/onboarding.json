@@ -1,0 +1,142 @@
+{
+  "onboarding.activation.activate": {
+    "description": "License activation screen (first launch): main button that activates the license.",
+    "message": "Activate"
+  },
+  "onboarding.activation.activating": {
+    "description": "License activation screen (first launch): main button label while the license is being activated.",
+    "message": "Activating…"
+  },
+  "onboarding.activation.deactivateHelp": {
+    "description": "License activation screen (first launch): help link shown when the license is active on too many devices.",
+    "message": "How to deactivate a device"
+  },
+  "onboarding.activation.description": {
+    "description": "License activation screen (first launch): subtitle telling where to find the license key.",
+    "message": "It’s in the email you got when you bought Octarine."
+  },
+  "onboarding.activation.email": {
+    "description": "License activation screen (first launch): label of the email address field.",
+    "message": "Email"
+  },
+  "onboarding.activation.error.deviceLimit": {
+    "description": "License activation screen (first launch): error when the license has reached its device limit.",
+    "message": "This key is already active on its maximum number of devices."
+  },
+  "onboarding.activation.error.deviceLimitDetail": {
+    "description": "License activation screen (first launch): detail under the device-limit error. \"Settings › License\" is the path to the License screen in settings.",
+    "message": "Deactivate it in Settings › License on one of them, then try again."
+  },
+  "onboarding.activation.error.emailMismatch": {
+    "description": "License activation screen (first launch): error when the key was bought with a different email. {email} is the license's email address.",
+    "message": "This key belongs to {email}."
+  },
+  "onboarding.activation.error.emailMismatchDetail": {
+    "description": "License activation screen (first launch): detail under the email-mismatch error.",
+    "message": "Enter that email and try again."
+  },
+  "onboarding.activation.error.failed": {
+    "description": "License activation screen (first launch): error when activation failed without a server message.",
+    "message": "Couldn’t activate this key. Try again."
+  },
+  "onboarding.activation.error.invalidEmail": {
+    "description": "License activation screen (first launch): error when the email address is malformed.",
+    "message": "That doesn’t look like an email address."
+  },
+  "onboarding.activation.error.missing": {
+    "description": "License activation screen (first launch): error when the email or license key is empty.",
+    "message": "Enter your email and license key to continue."
+  },
+  "onboarding.activation.error.offline": {
+    "description": "License activation screen (first launch): error when the activation server couldn't be reached.",
+    "message": "Couldn’t reach the activation server. Check your connection and try again."
+  },
+  "onboarding.activation.error.shortKey": {
+    "description": "License activation screen (first launch): error when the license key is too short.",
+    "message": "That key is too short. Check it against your email."
+  },
+  "onboarding.activation.findKeyHelp": {
+    "description": "License activation screen (first launch): help link to documentation on finding the license key.",
+    "message": "Can’t find your key?"
+  },
+  "onboarding.activation.licenseKey": {
+    "description": "License activation screen (first launch): label of the license key field.",
+    "message": "License key"
+  },
+  "onboarding.activation.paste": {
+    "description": "License activation screen (first launch): button in the paste suggestion row.",
+    "message": "Paste"
+  },
+  "onboarding.activation.pasteSuggestion": {
+    "description": "License activation screen (first launch): suggestion row that pastes the license key from the clipboard.",
+    "message": "Paste license key from clipboard"
+  },
+  "onboarding.activation.title": {
+    "description": "License activation screen (first launch): title.",
+    "message": "Activate your license"
+  },
+  "onboarding.activation.tryAgain": {
+    "description": "License activation screen (first launch): main button label after activation failed.",
+    "message": "Try again"
+  },
+  "onboarding.goBack": {
+    "description": "Accessibility label of the back button on onboarding and workspace setup screens.",
+    "message": "Go back"
+  },
+  "onboarding.showcase.capture": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): example text of a quick capture in the inbox.",
+    "message": "Reading log: one row per book, a rating, and the best line."
+  },
+  "onboarding.showcase.date": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): title of the sample daily note, a fixed example date. Write it as a date in your language.",
+    "message": "Sunday, November 15"
+  },
+  "onboarding.showcase.inbox": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): label of a sample inbox capture card. Should match the Inbox tab name.",
+    "message": "Inbox"
+  },
+  "onboarding.showcase.inboxMeta": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): metadata of the sample inbox capture. {id} is a capture ID such as INB-42; \"now\" is its relative time.",
+    "message": "{id} · now"
+  },
+  "onboarding.showcase.task1": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): example finished task in the daily note.",
+    "message": "Outline chapter three"
+  },
+  "onboarding.showcase.task2": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): example open task in the daily note.",
+    "message": "Call the contractor"
+  },
+  "onboarding.showcase.task3": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): example open task in the daily note.",
+    "message": "Book the train to Porto"
+  },
+  "onboarding.showcase.today": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): label of a sample daily note card.",
+    "message": "Today"
+  },
+  "onboarding.showcase.transcript": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): example excerpt of a voice recording's transcript, in quotes.",
+    "message": "“…so the pricing objections all start with the import flow.”"
+  },
+  "onboarding.showcase.voiceNote": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): title of a sample voice recording card.",
+    "message": "Voice note"
+  },
+  "onboarding.showcase.voiceNoteDetail": {
+    "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): detail of the sample voice recording. {duration} is its length, e.g. 2:14.",
+    "message": "{duration} · transcribed"
+  },
+  "onboarding.welcome.description": {
+    "description": "First-launch welcome screen: tagline under the headline.",
+    "message": "A fast Markdown workspace for notes, writing, and projects. Local files you own and control."
+  },
+  "onboarding.welcome.getStarted": {
+    "description": "First-launch welcome screen: main button that continues to license activation.",
+    "message": "Get Started"
+  },
+  "onboarding.welcome.title": {
+    "description": "First-launch welcome screen headline. {lineBreak} is a line break; place it where the headline should wrap.",
+    "message": "Writing,{lineBreak}without friction."
+  }
+}

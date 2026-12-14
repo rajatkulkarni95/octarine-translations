@@ -1,0 +1,400 @@
+{
+  "sharing.expiry.days": {
+    "description": "Option in the shared-link expiry pickers (note share panel and sharing settings). {count} is how many days the link stays live.",
+    "message": {
+      "one": "{count} day",
+      "other": "{count} days"
+    }
+  },
+  "sharing.expiry.inDays": {
+    "description": "Share note sheet: option in the link expiry picker. {count} is the number of days until the link stops working.",
+    "message": {
+      "one": "In {count} day",
+      "other": "In {count} days"
+    }
+  },
+  "sharing.expiry.never": {
+    "description": "Share note sheet: expiry picker value when the shared link never expires.",
+    "message": "Never"
+  },
+  "sharing.expiry.unknown": {
+    "description": "Share note sheet: expiry picker value when the shared link's expiry date can't be read.",
+    "message": "Unknown"
+  },
+  "sharing.onboarding.continue": {
+    "description": "First-time sharing explanation in the Share note sheet: button that dismisses it and shows the share options.",
+    "message": "Continue to sharing"
+  },
+  "sharing.onboarding.controlDescription": {
+    "description": "First-time sharing explanation in the Share note sheet: privacy box body. \"Sharing setting\" refers to the Sharing screen in settings.",
+    "message": "Octarine uploads this note and its linked images to the sharing service. You can update it or stop sharing at any time. New links expire automatically using your Sharing setting."
+  },
+  "sharing.onboarding.controlTitle": {
+    "description": "First-time sharing explanation in the Share note sheet: heading of the privacy box.",
+    "message": "You stay in control"
+  },
+  "sharing.onboarding.description": {
+    "description": "First-time sharing explanation in the Share note sheet: body.",
+    "message": "Anyone with the link can read the note in their browser. Choose what appears, then share when it feels ready."
+  },
+  "sharing.onboarding.title": {
+    "description": "First-time sharing explanation in the Share note sheet: heading.",
+    "message": "Publish a note with one link"
+  },
+  "sharing.panel.copyLink": {
+    "description": "Share note sheet: accessibility label of the button copying the shared link.",
+    "message": "Copy link"
+  },
+  "sharing.panel.create": {
+    "description": "Share note sheet: main button that publishes the note.",
+    "message": "Create link"
+  },
+  "sharing.panel.createNew": {
+    "description": "Share note sheet: main button when the note's existing link belongs to another account.",
+    "message": "Create a new link"
+  },
+  "sharing.panel.creating": {
+    "description": "Share note sheet: main button label while the link is being created.",
+    "message": "Creating..."
+  },
+  "sharing.panel.defaultShareTitle": {
+    "description": "Share note sheet: title passed to the system share sheet when the share has no title; recipients may see it.",
+    "message": "Shared note"
+  },
+  "sharing.panel.description": {
+    "description": "Share note sheet: subtitle before the note is shared.",
+    "message": "Anyone with the link can read it in a browser."
+  },
+  "sharing.panel.expires": {
+    "description": "Share note sheet: label of the expiry picker for an already shared note.",
+    "message": "Expires"
+  },
+  "sharing.panel.footer": {
+    "description": "Share note sheet: footnote under the Create link button.",
+    "message": "Uploads this note and its images. You can stop sharing anytime."
+  },
+  "sharing.panel.linkExpires": {
+    "description": "Share note sheet: label of the expiry picker before sharing.",
+    "message": "Link expires"
+  },
+  "sharing.panel.loadFailed": {
+    "description": "Share note sheet: error when the shared link's details couldn't be fetched.",
+    "message": "Couldn't load this share's details."
+  },
+  "sharing.panel.loading": {
+    "description": "Share note sheet: main button label while the share's details load.",
+    "message": "Loading..."
+  },
+  "sharing.panel.openHint": {
+    "description": "Share note sheet: hint under the shared link's URL.",
+    "message": "Tap to open in your browser"
+  },
+  "sharing.panel.otherAccount.description": {
+    "description": "Share note sheet: notice body when the note's link isn't on this device's sharing account.",
+    "message": "This note has a link, but it isn't on the account this device shares with. It was made with a team seat or another license, or it was stopped."
+  },
+  "sharing.panel.otherAccount.footer": {
+    "description": "Share note sheet: footnote when the note's link belongs to another account.",
+    "message": "The old link keeps working until it's stopped from the account that made it."
+  },
+  "sharing.panel.otherAccount.title": {
+    "description": "Share note sheet: notice heading when the note's link isn't on this device's sharing account.",
+    "message": "Shared from another account"
+  },
+  "sharing.panel.retry": {
+    "description": "Share note sheet: button that reloads the share's details.",
+    "message": "Retry"
+  },
+  "sharing.panel.save": {
+    "description": "Share note sheet: main button that updates the shared copy.",
+    "message": "Save changes"
+  },
+  "sharing.panel.saving": {
+    "description": "Share note sheet: main button label while changes to the shared note are saved.",
+    "message": "Saving..."
+  },
+  "sharing.panel.shareLink": {
+    "description": "Share note sheet: accessibility label of the button opening the system share sheet for the link.",
+    "message": "Share link"
+  },
+  "sharing.panel.shareSheetFailed": {
+    "description": "Share note sheet: error toast when the iOS share sheet fails to open.",
+    "message": "Couldn't open the share sheet"
+  },
+  "sharing.panel.sharedDescription": {
+    "description": "Share note sheet: subtitle when the note is shared.",
+    "message": "Anyone with the link can read it."
+  },
+  "sharing.panel.sharedTitle": {
+    "description": "Share note sheet: title when the note already has a public link.",
+    "message": "Shared"
+  },
+  "sharing.panel.showProperties": {
+    "description": "Share note sheet: switch that includes the note's properties on the shared page.",
+    "message": "Show properties"
+  },
+  "sharing.panel.showPropertiesDescription": {
+    "description": "Share note sheet: explains the Show properties switch.",
+    "message": "Tags, dates and other fields"
+  },
+  "sharing.panel.stop": {
+    "description": "Share note sheet: destructive button that removes the public link.",
+    "message": "Stop sharing"
+  },
+  "sharing.panel.stopping": {
+    "description": "Share note sheet: button label while the public link is being removed.",
+    "message": "Stopping..."
+  },
+  "sharing.panel.summaryLabel": {
+    "description": "Share note sheet: label of the shared page's summary field.",
+    "message": "Summary"
+  },
+  "sharing.panel.summaryPlaceholder": {
+    "description": "Share note sheet: placeholder of the summary field.",
+    "message": "Optional. What this note is about."
+  },
+  "sharing.panel.title": {
+    "description": "Share note sheet: title before the note is shared.",
+    "message": "Share note"
+  },
+  "sharing.panel.titleLabel": {
+    "description": "Share note sheet: label of the shared page's title field.",
+    "message": "Title"
+  },
+  "sharing.panel.titlePlaceholder": {
+    "description": "Share note sheet: placeholder of the title field.",
+    "message": "Note title"
+  },
+  "sharing.settings.allSaved": {
+    "description": "Sharing settings screen: disabled save button label when nothing has changed.",
+    "message": "Changes saved"
+  },
+  "sharing.settings.appearance": {
+    "description": "Sharing settings screen: section heading for the shared page's theme and font.",
+    "message": "Appearance"
+  },
+  "sharing.settings.darkTheme": {
+    "description": "Sharing settings screen: picker for the shared page's theme in dark mode. Options are theme names.",
+    "message": "Dark theme"
+  },
+  "sharing.settings.defaults": {
+    "description": "Sharing settings screen: section heading for defaults applied to new links.",
+    "message": "Defaults"
+  },
+  "sharing.settings.defaultsFooter": {
+    "description": "Sharing settings screen: footer under the Defaults section.",
+    "message": "Applied to new links."
+  },
+  "sharing.settings.displayName": {
+    "description": "Sharing settings screen: label of the public author name field.",
+    "message": "Display name"
+  },
+  "sharing.settings.displayNamePlaceholder": {
+    "description": "Sharing settings screen: placeholder of the display name field.",
+    "message": "Your name"
+  },
+  "sharing.settings.expiresAfter": {
+    "description": "Sharing settings screen: picker for how long new links stay live; options are day counts.",
+    "message": "Expires after"
+  },
+  "sharing.settings.font": {
+    "description": "Sharing settings screen: picker for the shared page's font. Options are font names.",
+    "message": "Font"
+  },
+  "sharing.settings.identity": {
+    "description": "Sharing settings screen: section heading for the author's name settings.",
+    "message": "Identity"
+  },
+  "sharing.settings.lightTheme": {
+    "description": "Sharing settings screen: picker for the shared page's theme in light mode. Options are theme names.",
+    "message": "Light theme"
+  },
+  "sharing.settings.loadFailed": {
+    "description": "Sharing settings screen: error toast when settings couldn't be fetched from the sharing service.",
+    "message": "Failed to load sharing settings"
+  },
+  "sharing.settings.loading": {
+    "description": "Sharing settings screen: shown while the settings load.",
+    "message": "Loading sharing settings…"
+  },
+  "sharing.settings.save": {
+    "description": "Sharing settings screen: save button when there are unsaved changes.",
+    "message": "Save changes"
+  },
+  "sharing.settings.saveFailed": {
+    "description": "Sharing settings screen: error toast when saving failed.",
+    "message": "Failed to save sharing settings"
+  },
+  "sharing.settings.saved": {
+    "description": "Sharing settings screen: success toast after saving.",
+    "message": "Sharing settings saved"
+  },
+  "sharing.settings.saving": {
+    "description": "Sharing settings screen: save button label while saving.",
+    "message": "Saving…"
+  },
+  "sharing.settings.showAuthor": {
+    "description": "Sharing settings screen: switch that shows the author's name on shared pages.",
+    "message": "Show author"
+  },
+  "sharing.settings.showAuthorDescription": {
+    "description": "Sharing settings screen: explains the Show author switch.",
+    "message": "Your public name at the top of shared notes"
+  },
+  "sharing.settings.showProperties": {
+    "description": "Sharing settings screen: switch that includes note properties on shared pages by default.",
+    "message": "Show properties"
+  },
+  "sharing.settings.showPropertiesDescription": {
+    "description": "Sharing settings screen: explains the Show properties switch.",
+    "message": "Include visible note properties"
+  },
+  "sharing.settings.signedInAs": {
+    "description": "Sharing settings screen: row label; the subtitle shows the sharing account's email.",
+    "message": "Signed in as"
+  },
+  "sharing.settings.theme.ayuDark": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Ayu Dark"
+  },
+  "sharing.settings.theme.ayuLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Ayu Light"
+  },
+  "sharing.settings.theme.brightLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Bright"
+  },
+  "sharing.settings.theme.catppuccinFrappe": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Catppuccin Frappé"
+  },
+  "sharing.settings.theme.catppuccinLatte": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Catppuccin Latte"
+  },
+  "sharing.settings.theme.catppuccinMacchiato": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Catppuccin Macchiato"
+  },
+  "sharing.settings.theme.catppuccinMocha": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Catppuccin Mocha"
+  },
+  "sharing.settings.theme.cyberpunk": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Cyberpunk"
+  },
+  "sharing.settings.theme.defaultDark": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Dark"
+  },
+  "sharing.settings.theme.defaultLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Light"
+  },
+  "sharing.settings.theme.dimDark": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Dim"
+  },
+  "sharing.settings.theme.dracula": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Dracula"
+  },
+  "sharing.settings.theme.forestDark": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Forest Dark"
+  },
+  "sharing.settings.theme.forestLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Forest Light"
+  },
+  "sharing.settings.theme.gruvboxDark": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Gruvbox Dark"
+  },
+  "sharing.settings.theme.gruvboxLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Gruvbox Light"
+  },
+  "sharing.settings.theme.monokaiPro": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Monokai Pro"
+  },
+  "sharing.settings.theme.monokaiProMachine": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Monokai Pro Machine"
+  },
+  "sharing.settings.theme.monokaiProSpectrum": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Monokai Pro Spectrum"
+  },
+  "sharing.settings.theme.olive": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Olive"
+  },
+  "sharing.settings.theme.rose": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Rose"
+  },
+  "sharing.settings.theme.rosepine": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Rosé Pine"
+  },
+  "sharing.settings.theme.rosepineDawn": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Rosé Pine Dawn"
+  },
+  "sharing.settings.theme.rosepineMoon": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Rosé Pine Moon"
+  },
+  "sharing.settings.theme.solarized": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Solarized"
+  },
+  "sharing.settings.theme.synthwave": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Synthwave"
+  },
+  "sharing.settings.theme.synthwaveLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Synthwave Light"
+  },
+  "sharing.settings.theme.trueDark": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "True Dark"
+  },
+  "sharing.settings.theme.vesper": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Vesper"
+  },
+  "sharing.settings.theme.vesperDusk": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Vesper Dusk"
+  },
+  "sharing.settings.theme.vesperLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Vesper Light"
+  },
+  "sharing.settings.theme.xcodeDark": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Xcode Dark"
+  },
+  "sharing.settings.theme.xcodeDusk": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Xcode Dusk"
+  },
+  "sharing.settings.theme.xcodeLight": {
+    "description": "Sharing settings screen: name of the light theme for shared pages (option in the Light theme picker). Matches the app's theme name.",
+    "message": "Xcode Light"
+  },
+  "sharing.settings.theme.xcodeMidnight": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Xcode Midnight"
+  },
+  "sharing.settings.theme.xcodeSunset": {
+    "description": "Sharing settings screen: name of the dark theme for shared pages (option in the Dark theme picker). Matches the app's theme name.",
+    "message": "Xcode Sunset"
+  }
+}

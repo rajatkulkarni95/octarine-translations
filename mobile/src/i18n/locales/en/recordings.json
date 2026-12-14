@@ -1,0 +1,807 @@
+{
+  "recordings.context.importFailed": {
+    "description": "Error toast when importing an audio file failed. {error} is the technical error message.",
+    "message": "Couldn't import audio: {error}"
+  },
+  "recordings.context.noWorkspace": {
+    "description": "Error shown when recording or importing audio with no workspace open.",
+    "message": "No workspace selected"
+  },
+  "recordings.context.open": {
+    "description": "Action on the Recording saved toast that opens the recording.",
+    "message": "Open"
+  },
+  "recordings.context.pauseFailed": {
+    "description": "Error toast when pausing the voice recording failed.",
+    "message": "Couldn't pause"
+  },
+  "recordings.context.resumeFailed": {
+    "description": "Error toast when resuming the voice recording failed.",
+    "message": "Couldn't resume"
+  },
+  "recordings.context.saveFailed": {
+    "description": "Error toast when saving the voice recording failed.",
+    "message": "Couldn't save recording"
+  },
+  "recordings.context.saved": {
+    "description": "Toast after a recording finished while the app was in the background was saved.",
+    "message": "Recording saved"
+  },
+  "recordings.context.savedMany": {
+    "description": "Toast after recordings finished while the app was in the background were saved. {count} is how many.",
+    "message": {
+      "one": "{count} recording saved",
+      "other": "{count} recordings saved"
+    }
+  },
+  "recordings.context.saving": {
+    "description": "Loading toast while a finished recording is saved as a note.",
+    "message": "Saving recording…"
+  },
+  "recordings.context.startFailed": {
+    "description": "Error toast when the voice recorder couldn't start.",
+    "message": "Couldn't start recording"
+  },
+  "recordings.context.transcriptionStopped": {
+    "description": "Recording transcript: shown under \"Transcription didn't finish\" when the user stopped transcribing.",
+    "message": "Transcription stopped."
+  },
+  "recordings.dictation.delete": {
+    "description": "Dictation settings: button that deletes the downloaded model. {model} is its name.",
+    "message": "Delete {model} model"
+  },
+  "recordings.dictation.deleteFailed": {
+    "description": "Dictation settings: error toast when deleting the model failed.",
+    "message": "Failed to delete the dictation model"
+  },
+  "recordings.dictation.deleteWithSize": {
+    "description": "Dictation settings: button that deletes the downloaded model. {model} is its name; {size} is the space it uses.",
+    "message": "Delete {model} model ({size})"
+  },
+  "recordings.dictation.deleting": {
+    "description": "Dictation settings: delete button while the model is being deleted.",
+    "message": "Deleting…"
+  },
+  "recordings.dictation.download": {
+    "description": "Dictation settings: button that downloads the chosen model. {model} is its name.",
+    "message": "Download {model} model"
+  },
+  "recordings.dictation.downloadFailed": {
+    "description": "Dictation settings: error toast when the model download failed.",
+    "message": "Failed to download the dictation model"
+  },
+  "recordings.dictation.downloaded": {
+    "description": "Dictation settings: toast after the speech-to-text model downloaded. {model} is the model's ID: tiny, base or small.",
+    "message": "Downloaded {model} model"
+  },
+  "recordings.dictation.downloading": {
+    "description": "Dictation settings: download button while the model downloads.",
+    "message": "Downloading…"
+  },
+  "recordings.dictation.installed": {
+    "description": "Dictation settings: badge on a model that is downloaded.",
+    "message": "Installed"
+  },
+  "recordings.dictation.intro": {
+    "description": "Dictation settings: explanation at the top. Minutes is the recordings feature; Whisper is the speech-to-text model's name.",
+    "message": "Dictation and Minutes recordings are transcribed on this device with Whisper. Your audio never leaves it."
+  },
+  "recordings.dictation.language.auto": {
+    "description": "Dictation settings language menu: detect the spoken language automatically.",
+    "message": "Auto detect"
+  },
+  "recordings.dictation.language.cs": {
+    "description": "Dictation settings language menu: the Czech language.",
+    "message": "Czech"
+  },
+  "recordings.dictation.language.da": {
+    "description": "Dictation settings language menu: the Danish language.",
+    "message": "Danish"
+  },
+  "recordings.dictation.language.de": {
+    "description": "Dictation settings language menu: the German language.",
+    "message": "German"
+  },
+  "recordings.dictation.language.en": {
+    "description": "Dictation settings language menu: the English language.",
+    "message": "English"
+  },
+  "recordings.dictation.language.es": {
+    "description": "Dictation settings language menu: the Spanish language.",
+    "message": "Spanish"
+  },
+  "recordings.dictation.language.fi": {
+    "description": "Dictation settings language menu: the Finnish language.",
+    "message": "Finnish"
+  },
+  "recordings.dictation.language.fr": {
+    "description": "Dictation settings language menu: the French language.",
+    "message": "French"
+  },
+  "recordings.dictation.language.it": {
+    "description": "Dictation settings language menu: the Italian language.",
+    "message": "Italian"
+  },
+  "recordings.dictation.language.nl": {
+    "description": "Dictation settings language menu: the Dutch language.",
+    "message": "Dutch"
+  },
+  "recordings.dictation.language.pl": {
+    "description": "Dictation settings language menu: the Polish language.",
+    "message": "Polish"
+  },
+  "recordings.dictation.language.pt": {
+    "description": "Dictation settings language menu: the Portuguese language.",
+    "message": "Portuguese"
+  },
+  "recordings.dictation.language.ru": {
+    "description": "Dictation settings language menu: the Russian language.",
+    "message": "Russian"
+  },
+  "recordings.dictation.language.sv": {
+    "description": "Dictation settings language menu: the Swedish language.",
+    "message": "Swedish"
+  },
+  "recordings.dictation.language.uk": {
+    "description": "Dictation settings language menu: the Ukrainian language.",
+    "message": "Ukrainian"
+  },
+  "recordings.dictation.languageHint": {
+    "description": "Dictation settings: hint when a non-English language is chosen with a smaller model. \"Small\" is the model name.",
+    "message": "Small is recommended for languages other than English."
+  },
+  "recordings.dictation.languageLabel": {
+    "description": "Dictation settings: menu for the language you speak.",
+    "message": "Language"
+  },
+  "recordings.dictation.languageTitle": {
+    "description": "Dictation settings: heading of the spoken-language setting.",
+    "message": "Language"
+  },
+  "recordings.dictation.model.base": {
+    "description": "Dictation settings: name of the medium speech-to-text model size.",
+    "message": "Base"
+  },
+  "recordings.dictation.model.baseDetail": {
+    "description": "Dictation settings: detail under the Base model.",
+    "message": "Balanced"
+  },
+  "recordings.dictation.model.small": {
+    "description": "Dictation settings: name of the largest speech-to-text model size offered.",
+    "message": "Small"
+  },
+  "recordings.dictation.model.smallDetail": {
+    "description": "Dictation settings: detail under the Small model.",
+    "message": "Most accurate, slower"
+  },
+  "recordings.dictation.model.tiny": {
+    "description": "Dictation settings: name of the smallest speech-to-text model size.",
+    "message": "Tiny"
+  },
+  "recordings.dictation.model.tinyDetail": {
+    "description": "Dictation settings: detail under the Tiny model.",
+    "message": "Fastest, roughest"
+  },
+  "recordings.dictation.modelFooter": {
+    "description": "Dictation settings: note under the model choices.",
+    "message": "Larger models are more accurate but slower and take more space."
+  },
+  "recordings.dictation.modelLabel": {
+    "description": "Dictation settings: a model choice. {model} is its name (e.g. Base); {size} is its download size (e.g. ~148 MB).",
+    "message": "{model} · {size}"
+  },
+  "recordings.dictation.modelTitle": {
+    "description": "Dictation settings: heading of the speech-to-text model choices.",
+    "message": "Model"
+  },
+  "recordings.dictation.notDownloaded": {
+    "description": "Dictation settings: note under Storage when the chosen model isn't downloaded. {model} is its name.",
+    "message": "{model} isn't downloaded yet."
+  },
+  "recordings.dictation.storageTitle": {
+    "description": "Dictation settings: heading of the model storage settings.",
+    "message": "Storage"
+  },
+  "recordings.dictation.storageUsed": {
+    "description": "Dictation settings: note under Storage. {model} is the model's name (e.g. Base); {size} is the space it uses (e.g. 148 MB).",
+    "message": "{model} takes {size} on this device. You can download it again any time."
+  },
+  "recordings.dictation.toggle": {
+    "description": "Dictation settings: switch that turns dictation on or off.",
+    "message": "Dictation"
+  },
+  "recordings.duration.hours": {
+    "description": "Length of a recording in whole hours. Keep it short. {count} is the number of hours.",
+    "message": {
+      "one": "{count} hr",
+      "other": "{count} hr"
+    }
+  },
+  "recordings.duration.hoursMinutes": {
+    "description": "Length of a recording over an hour. Keep it short. {hours} and {minutes} are numbers.",
+    "message": "{hours} hr {minutes} min"
+  },
+  "recordings.duration.minutes": {
+    "description": "Length of a recording under an hour. Keep it short. {count} is the number of minutes.",
+    "message": {
+      "one": "{count} min",
+      "other": "{count} min"
+    }
+  },
+  "recordings.duration.seconds": {
+    "description": "Length of a recording under a minute, in its details line. Keep it short. {count} is the number of seconds.",
+    "message": {
+      "one": "{count}s",
+      "other": "{count}s"
+    }
+  },
+  "recordings.empty.body": {
+    "description": "Recordings screen: explanation when there are no recordings yet.",
+    "message": "Record as long as you like, even with your phone locked. Octarine transcribes on this device, and AI can turn it into a summary or action items."
+  },
+  "recordings.empty.title": {
+    "description": "Recordings screen: heading when there are no recordings yet.",
+    "message": "Think out loud"
+  },
+  "recordings.list.earlier": {
+    "description": "Recordings list: heading of recordings with no known date.",
+    "message": "Earlier"
+  },
+  "recordings.list.hideSearch": {
+    "description": "Recordings screen: accessibility label for the search button while the search field is shown.",
+    "message": "Hide recordings search"
+  },
+  "recordings.list.import": {
+    "description": "Recordings screen: accessibility label for the button that imports an audio file to transcribe.",
+    "message": "Import audio file"
+  },
+  "recordings.list.noMatches": {
+    "description": "Recordings screen: shown when no recording matches the search.",
+    "message": "No recordings match your search."
+  },
+  "recordings.list.pause": {
+    "description": "Recordings list: accessibility label for a row's pause button. {title} is the recording's name.",
+    "message": "Pause {title}"
+  },
+  "recordings.list.play": {
+    "description": "Recordings list: accessibility label for a row's play button. {title} is the recording's name.",
+    "message": "Play {title}"
+  },
+  "recordings.list.quote": {
+    "description": "Recordings list: a quoted line from the transcript under the recording's name. {excerpt} is the quoted text; use the language's quotation marks.",
+    "message": "“{excerpt}”"
+  },
+  "recordings.list.search": {
+    "description": "Recordings screen: accessibility label for the search button.",
+    "message": "Search recordings"
+  },
+  "recordings.list.searchPlaceholder": {
+    "description": "Recordings screen: placeholder of the search field.",
+    "message": "Search recordings..."
+  },
+  "recordings.list.start": {
+    "description": "Recordings screen: accessibility label for the red record button.",
+    "message": "Start recording"
+  },
+  "recordings.list.title": {
+    "description": "Title of the recordings screen. \"Minutes\" is the feature's name (as in meeting minutes); matches the navigation item.",
+    "message": "Minutes"
+  },
+  "recordings.list.today": {
+    "description": "Recordings list: heading of today's recordings.",
+    "message": "Today"
+  },
+  "recordings.list.yesterday": {
+    "description": "Recordings list: heading of yesterday's recordings.",
+    "message": "Yesterday"
+  },
+  "recordings.notes.action.actionItems": {
+    "description": "Recording AI notes: action that extracts tasks and follow-ups from the transcript.",
+    "message": "Action items"
+  },
+  "recordings.notes.action.actionItemsDescription": {
+    "description": "Recording AI notes: detail under the Action items action.",
+    "message": "Tasks and follow-ups as checkboxes"
+  },
+  "recordings.notes.action.cleanUp": {
+    "description": "Recording AI notes: action that rewrites the transcript as clean prose.",
+    "message": "Clean up"
+  },
+  "recordings.notes.action.cleanUpDescription": {
+    "description": "Recording AI notes: detail under the Clean up action.",
+    "message": "The transcript as readable prose"
+  },
+  "recordings.notes.action.keyPoints": {
+    "description": "Recording AI notes: action that lists the key points of the transcript.",
+    "message": "Key points"
+  },
+  "recordings.notes.action.keyPointsDescription": {
+    "description": "Recording AI notes: detail under the Key points action.",
+    "message": "One idea per bullet, in order"
+  },
+  "recordings.notes.action.summary": {
+    "description": "Recording AI notes: action that writes a short summary of the transcript.",
+    "message": "Summary"
+  },
+  "recordings.notes.action.summaryDescription": {
+    "description": "Recording AI notes: detail under the Summary action.",
+    "message": "The main point in a few lines"
+  },
+  "recordings.notes.addToDailyFailed": {
+    "description": "Recording AI notes: error toast when adding a section to today's daily note failed.",
+    "message": "Couldn't add to daily note"
+  },
+  "recordings.notes.addToInboxFailed": {
+    "description": "Recording AI notes: error toast when sending a section to the inbox failed.",
+    "message": "Couldn't add to inbox"
+  },
+  "recordings.notes.addedToDaily": {
+    "description": "Recording AI notes: toast after a section was added to today's daily note.",
+    "message": "Added to daily note"
+  },
+  "recordings.notes.addedToInbox": {
+    "description": "Recording AI notes: toast after a section was sent to the inbox.",
+    "message": "Added to inbox"
+  },
+  "recordings.notes.ask": {
+    "description": "Recording AI notes: accessibility label for the send button of the question field.",
+    "message": "Ask"
+  },
+  "recordings.notes.askCustom": {
+    "description": "Recording AI notes: chip that opens the field for a custom question.",
+    "message": "Ask…"
+  },
+  "recordings.notes.askDescription": {
+    "description": "Recording AI notes tab: explains where AI answers go.",
+    "message": "Answers are saved in the note, above the transcript."
+  },
+  "recordings.notes.askPlaceholder": {
+    "description": "Recording AI notes: placeholder of the field for a custom question about the recording.",
+    "message": "Ask anything…"
+  },
+  "recordings.notes.askTitle": {
+    "description": "Recording AI notes tab: heading above the AI actions and question field.",
+    "message": "Ask about this recording"
+  },
+  "recordings.notes.copied": {
+    "description": "Recording AI notes: toast after a section was copied.",
+    "message": "Copied"
+  },
+  "recordings.notes.emptyResponse": {
+    "description": "Recording AI notes: error toast when the AI model returned nothing.",
+    "message": "The model returned an empty response."
+  },
+  "recordings.notes.menu.addToDaily": {
+    "description": "Recording AI notes section menu: adds the section to today's daily note.",
+    "message": "Add to daily note"
+  },
+  "recordings.notes.menu.addToInbox": {
+    "description": "Recording AI notes section menu: sends the section to the inbox as a capture.",
+    "message": "Add to inbox"
+  },
+  "recordings.notes.menu.askAgain": {
+    "description": "Recording AI notes section menu: rewrites the section.",
+    "message": "Ask again"
+  },
+  "recordings.notes.menu.copy": {
+    "description": "Recording AI notes section menu: copies the section's text.",
+    "message": "Copy"
+  },
+  "recordings.notes.menu.remove": {
+    "description": "Recording AI notes section menu: removes the section from the note.",
+    "message": "Remove"
+  },
+  "recordings.notes.open": {
+    "description": "Recording AI notes: action on the confirmation toast that opens where the section went.",
+    "message": "Open"
+  },
+  "recordings.notes.requestFailed": {
+    "description": "Recording AI notes: error toast when the AI request failed without a message.",
+    "message": "AI request failed"
+  },
+  "recordings.notes.sectionActions": {
+    "description": "Recording AI notes: accessibility label for the ••• button on a section. {heading} is the section's heading, e.g. Summary.",
+    "message": "{heading} actions"
+  },
+  "recordings.notes.setup.action": {
+    "description": "Recording AI notes tab: link to the AI settings.",
+    "message": "Set up AI"
+  },
+  "recordings.notes.setup.body": {
+    "description": "Recording AI notes tab: explains what setting up AI enables. \"Key\" is the AI provider's API key.",
+    "message": "Connect an AI provider to write summaries, key points and action items from your transcripts. Your key stays on this device."
+  },
+  "recordings.notes.setup.title": {
+    "description": "Recording AI notes tab: heading when no AI provider is set up.",
+    "message": "Turn recordings into notes"
+  },
+  "recordings.notes.waitingForTranscript": {
+    "description": "Recording AI notes tab: shown before the recording has a transcript.",
+    "message": "AI notes become available once the transcript is ready."
+  },
+  "recordings.notes.writing": {
+    "description": "Recording AI notes: accessibility label for the placeholder shown while the AI writes a section.",
+    "message": "Writing"
+  },
+  "recordings.page.actions.copyTranscript": {
+    "description": "Recording actions sheet: copies the transcript text.",
+    "message": "Copy transcript"
+  },
+  "recordings.page.actions.delete": {
+    "description": "Recording actions sheet: asks to delete the recording.",
+    "message": "Delete recording"
+  },
+  "recordings.page.actions.openInEditor": {
+    "description": "Recording actions sheet: opens the recording's note in the editor.",
+    "message": "Open in editor"
+  },
+  "recordings.page.actions.shareAudio": {
+    "description": "Recording actions sheet: shares the audio file.",
+    "message": "Share audio"
+  },
+  "recordings.page.actions.stopTranscribing": {
+    "description": "Recording actions sheet: stops the transcription in progress.",
+    "message": "Stop transcribing"
+  },
+  "recordings.page.actions.transcribeAgain": {
+    "description": "Recording actions sheet: redoes the transcript.",
+    "message": "Transcribe again"
+  },
+  "recordings.page.actions.transcribeNow": {
+    "description": "Recording actions sheet: starts transcribing a recording without a transcript.",
+    "message": "Transcribe now"
+  },
+  "recordings.page.back": {
+    "description": "Recording screen: accessibility label for the back button.",
+    "message": "Back"
+  },
+  "recordings.page.deleteConfirm.cancel": {
+    "description": "Button that closes the delete confirmation without deleting.",
+    "message": "Cancel"
+  },
+  "recordings.page.deleteConfirm.confirm": {
+    "description": "Confirm button that deletes the recording.",
+    "message": "Delete recording"
+  },
+  "recordings.page.deleteConfirm.description": {
+    "description": "Body of the confirmation before deleting a recording.",
+    "message": "The note and its audio file will be deleted. This can't be undone."
+  },
+  "recordings.page.deleteConfirm.title": {
+    "description": "Title of the confirmation before deleting a recording.",
+    "message": "Delete this recording?"
+  },
+  "recordings.page.deleteFailed": {
+    "description": "Recording screen: error toast when deleting failed.",
+    "message": "Couldn't delete the recording"
+  },
+  "recordings.page.goBack": {
+    "description": "Recording screen: link back when the recording wasn't found.",
+    "message": "Go back"
+  },
+  "recordings.page.hideSuggestions": {
+    "description": "Recording screen: accessibility label for the ✕ that hides the suggested titles.",
+    "message": "Hide suggested titles"
+  },
+  "recordings.page.invalidName": {
+    "description": "Recording screen: error toast when the new name has characters file names can't use. Keep the characters as they are.",
+    "message": "Name can't contain < > : \" / \\ | ? *"
+  },
+  "recordings.page.moreActions": {
+    "description": "Recording screen: accessibility label for the ••• button.",
+    "message": "More actions"
+  },
+  "recordings.page.nameLabel": {
+    "description": "Recording screen: accessibility label for the title field.",
+    "message": "Recording name"
+  },
+  "recordings.page.namePlaceholder": {
+    "description": "Recording screen: placeholder of the title field.",
+    "message": "Name this recording"
+  },
+  "recordings.page.nameTaken": {
+    "description": "Recording screen: error toast when another recording already has that name. {name} is the name typed.",
+    "message": "\"{name}\" already exists"
+  },
+  "recordings.page.noSuggestions": {
+    "description": "Recording screen: error toast when the AI suggested no titles.",
+    "message": "No titles came back."
+  },
+  "recordings.page.notFound": {
+    "description": "Recording screen: heading when the recording's note doesn't exist.",
+    "message": "Recording not found"
+  },
+  "recordings.page.notFoundDescription": {
+    "description": "Recording screen: explanation when the recording's note doesn't exist.",
+    "message": "It may have been moved or deleted."
+  },
+  "recordings.page.openInEditor": {
+    "description": "Recording screen: accessibility label for the header button that opens the recording's note in the editor.",
+    "message": "Open in editor"
+  },
+  "recordings.page.recordedAt": {
+    "description": "Recording screen: when it was recorded, above the title. {date} is e.g. Mon, Mar 4; {time} is e.g. 9:30 AM.",
+    "message": "{date} · {time}"
+  },
+  "recordings.page.renameFailed": {
+    "description": "Recording screen: error toast when renaming failed.",
+    "message": "Couldn't rename the recording"
+  },
+  "recordings.page.suggestFailed": {
+    "description": "Recording screen: error toast when asking the AI for titles failed.",
+    "message": "Couldn't suggest titles"
+  },
+  "recordings.page.suggestTitle": {
+    "description": "Recording screen: button that asks the AI to suggest titles.",
+    "message": "Suggest a title"
+  },
+  "recordings.page.suggestedTitles": {
+    "description": "Recording screen: heading above AI-suggested titles.",
+    "message": "Suggested titles"
+  },
+  "recordings.page.suggesting": {
+    "description": "Recording screen: button label while the AI suggests titles.",
+    "message": "Thinking of titles…"
+  },
+  "recordings.page.tab.notes": {
+    "description": "Recording screen: tab with AI notes about the recording.",
+    "message": "Notes"
+  },
+  "recordings.page.tab.transcript": {
+    "description": "Recording screen: tab with the transcript.",
+    "message": "Transcript"
+  },
+  "recordings.page.transcriptCopied": {
+    "description": "Recording screen: toast after the transcript was copied.",
+    "message": "Transcript copied"
+  },
+  "recordings.page.views": {
+    "description": "Recording screen: accessibility label for the Notes/Transcript tabs.",
+    "message": "Recording views"
+  },
+  "recordings.pill.open": {
+    "description": "Floating recording pill: accessibility label for the pill that reopens the recorder while recording continues.",
+    "message": "Open recorder"
+  },
+  "recordings.pill.pause": {
+    "description": "Floating recording pill: accessibility label for the pause button.",
+    "message": "Pause recording"
+  },
+  "recordings.pill.resume": {
+    "description": "Floating recording pill: accessibility label for the resume button.",
+    "message": "Resume recording"
+  },
+  "recordings.player.back": {
+    "description": "Recording player: accessibility label for the button that skips back. {count} is the number of seconds (15).",
+    "message": {
+      "one": "Back {count} second",
+      "other": "Back {count} seconds"
+    }
+  },
+  "recordings.player.cannotPlay": {
+    "description": "Recording player: error under the controls when the audio file can't be played.",
+    "message": "This recording can't be played."
+  },
+  "recordings.player.forward": {
+    "description": "Recording player: accessibility label for the button that skips ahead. {count} is the number of seconds (15).",
+    "message": {
+      "one": "Forward {count} second",
+      "other": "Forward {count} seconds"
+    }
+  },
+  "recordings.player.jumpToMark": {
+    "description": "Recording player: accessibility label for a marked moment. {time} is its position, e.g. 3:25.",
+    "message": "Jump to mark at {time}"
+  },
+  "recordings.player.marks": {
+    "description": "Recording player: accessibility label for the row of dots marking moments flagged while recording.",
+    "message": "Marked moments"
+  },
+  "recordings.player.pause": {
+    "description": "Recording player: accessibility label for the button that pauses playback.",
+    "message": "Pause"
+  },
+  "recordings.player.play": {
+    "description": "Recording player: accessibility label for the button that plays the recording.",
+    "message": "Play"
+  },
+  "recordings.player.position": {
+    "description": "Recording player: accessibility label for the waveform that works as a seek bar.",
+    "message": "Playback position"
+  },
+  "recordings.player.speed": {
+    "description": "Recording player: accessibility label for the speed button. {rate} is the speed multiplier, e.g. 1.5.",
+    "message": "Playback speed {rate}×"
+  },
+  "recordings.player.stop": {
+    "description": "Floating now-playing pill: accessibility label for the ✕ that stops playback.",
+    "message": "Stop playback"
+  },
+  "recordings.recorder.discard": {
+    "description": "Voice recorder: accessibility label for the trash button.",
+    "message": "Discard recording"
+  },
+  "recordings.recorder.discardConfirm.confirm": {
+    "description": "Confirm button that throws away the recording in progress.",
+    "message": "Discard"
+  },
+  "recordings.recorder.discardConfirm.description": {
+    "description": "Body of the confirmation before throwing away the recording in progress.",
+    "message": "The audio recorded so far will be deleted. This can't be undone."
+  },
+  "recordings.recorder.discardConfirm.title": {
+    "description": "Title of the confirmation before throwing away the recording in progress.",
+    "message": "Discard this recording?"
+  },
+  "recordings.recorder.done": {
+    "description": "Voice recorder: label under the stop button that finishes and saves the recording.",
+    "message": "Done"
+  },
+  "recordings.recorder.hint.interrupted": {
+    "description": "Voice recorder: hint at the bottom when another app interrupted the recording.",
+    "message": "Another app took the microphone. Resume when you're ready."
+  },
+  "recordings.recorder.hint.paused": {
+    "description": "Voice recorder: hint at the bottom while paused.",
+    "message": "Everything so far is saved."
+  },
+  "recordings.recorder.hint.recording": {
+    "description": "Voice recorder: hint at the bottom while recording.",
+    "message": "Keeps recording when your phone is locked."
+  },
+  "recordings.recorder.label": {
+    "description": "Accessibility label of the full-screen voice recorder.",
+    "message": "Voice recorder"
+  },
+  "recordings.recorder.mark": {
+    "description": "Voice recorder: label under the bookmark button before anything is marked.",
+    "message": "Mark"
+  },
+  "recordings.recorder.markMoment": {
+    "description": "Voice recorder: accessibility label for the bookmark button that flags the current moment.",
+    "message": "Mark this moment"
+  },
+  "recordings.recorder.marked": {
+    "description": "Voice recorder: label under the bookmark button. {count} is how many moments were marked.",
+    "message": {
+      "one": "{count} marked",
+      "other": "{count} marked"
+    }
+  },
+  "recordings.recorder.minimize": {
+    "description": "Voice recorder: accessibility label for the chevron that hides the recorder while it keeps recording.",
+    "message": "Keep recording in the background"
+  },
+  "recordings.recorder.pause": {
+    "description": "Voice recorder: button that pauses recording.",
+    "message": "Pause"
+  },
+  "recordings.recorder.resume": {
+    "description": "Voice recorder: button that resumes a paused recording.",
+    "message": "Resume"
+  },
+  "recordings.recorder.saving": {
+    "description": "Voice recorder: label under the stop button while saving.",
+    "message": "Saving"
+  },
+  "recordings.recorder.startedAt": {
+    "description": "Voice recorder: when the recording started, under the timer. {date} is e.g. Monday, Mar 4; {time} is e.g. 9:30 AM.",
+    "message": "{date} · {time}"
+  },
+  "recordings.recorder.status.interrupted": {
+    "description": "Voice recorder: status when another app (e.g. a call) took the microphone.",
+    "message": "Paused by another app"
+  },
+  "recordings.recorder.status.paused": {
+    "description": "Voice recorder: status while the recording is paused.",
+    "message": "Paused"
+  },
+  "recordings.recorder.status.recording": {
+    "description": "Voice recorder: status above the timer while recording.",
+    "message": "Recording"
+  },
+  "recordings.recorder.status.saving": {
+    "description": "Voice recorder: status above the timer while the recording is being saved.",
+    "message": "Saving"
+  },
+  "recordings.recorder.status.starting": {
+    "description": "Voice recorder: status while the recording starts.",
+    "message": "Starting"
+  },
+  "recordings.recorder.stopAndSave": {
+    "description": "Voice recorder: accessibility label for the stop button that finishes and saves the recording.",
+    "message": "Stop and save"
+  },
+  "recordings.recorder.title": {
+    "description": "Voice recorder: title at the top. \"Minutes\" is the name of the recordings feature (as in meeting minutes).",
+    "message": "Minutes"
+  },
+  "recordings.status.failed": {
+    "description": "Recordings list: status when transcription failed.",
+    "message": "Transcription failed"
+  },
+  "recordings.status.needsModel": {
+    "description": "Recordings list: status when the speech-to-text model hasn't been downloaded.",
+    "message": "Needs a transcription model"
+  },
+  "recordings.status.transcribing": {
+    "description": "Recordings list: status of a recording being transcribed, before progress is known.",
+    "message": "Transcribing…"
+  },
+  "recordings.status.transcribingProgress": {
+    "description": "Recordings list: status of a recording being transcribed. {percent} is how far along it is, 0–100.",
+    "message": "Transcribing · {percent}%"
+  },
+  "recordings.status.waiting": {
+    "description": "Recordings list: status of a recording waiting for another transcription to finish.",
+    "message": "Waiting to transcribe"
+  },
+  "recordings.transcript.failed": {
+    "description": "Recording transcript: heading when transcription failed. The technical error may be shown below it.",
+    "message": "Transcription didn't finish"
+  },
+  "recordings.transcript.language": {
+    "description": "Recording transcript: note above the transcript. {language} is the detected language's name, e.g. English.",
+    "message": "Transcribed in {language}"
+  },
+  "recordings.transcript.needsModel.body": {
+    "description": "Recording transcript: explains the model download. Whisper is the speech-to-text model's name. {model} is the model size ID (tiny, base or small); {size} is its download size, e.g. 142 MB. \"Settings › Dictation\" is the path to the setting.",
+    "message": "Octarine transcribes with Whisper, privately on this device. The {model} model is a one-time {size} download; you can change it in Settings › Dictation."
+  },
+  "recordings.transcript.needsModel.download": {
+    "description": "Recording transcript: button that downloads the model and then transcribes.",
+    "message": "Download and transcribe"
+  },
+  "recordings.transcript.needsModel.downloading": {
+    "description": "Recording transcript: download button while the model downloads.",
+    "message": "Downloading…"
+  },
+  "recordings.transcript.needsModel.title": {
+    "description": "Recording transcript: heading when the speech-to-text model isn't installed yet.",
+    "message": "Download the transcription model"
+  },
+  "recordings.transcript.noSpeech": {
+    "description": "Recording transcript: shown when transcription found no speech.",
+    "message": "No speech was detected in this recording."
+  },
+  "recordings.transcript.privacy": {
+    "description": "Recording transcript: reassurance while transcribing.",
+    "message": "Your audio never leaves your phone. You can leave this screen; the transcript appears in the note when it's done."
+  },
+  "recordings.transcript.queuedBehind": {
+    "description": "Recording transcript: explains why it is waiting. {title} is the name of the recording being transcribed now.",
+    "message": "Recordings are transcribed one at a time. This one starts when “{title}” finishes."
+  },
+  "recordings.transcript.queuedBehindAnother": {
+    "description": "Recording transcript: explains why it is waiting, when the other recording has no name.",
+    "message": "Recordings are transcribed one at a time. This one starts when another recording finishes."
+  },
+  "recordings.transcript.retry": {
+    "description": "Recording transcript: button that retries a failed transcription.",
+    "message": "Try again"
+  },
+  "recordings.transcript.running": {
+    "description": "Recording transcript: status while the recording is being transcribed.",
+    "message": "Transcribing on this device"
+  },
+  "recordings.transcript.stop": {
+    "description": "Recording transcript: button that stops the transcription in progress.",
+    "message": "Stop transcribing"
+  },
+  "recordings.transcript.stopBlocker": {
+    "description": "Recording transcript: button that stops the other recording's transcription so this one can start.",
+    "message": "Stop that one"
+  },
+  "recordings.transcript.viewBlocker": {
+    "description": "Recording transcript: button that opens the recording being transcribed now.",
+    "message": "View it"
+  },
+  "recordings.transcript.waiting": {
+    "description": "Recording transcript: status while the recording waits for another transcription to finish.",
+    "message": "Waiting to transcribe"
+  },
+  "recordings.untitled": {
+    "description": "Name shown for a recording that has neither its own name nor a transcript yet.",
+    "message": "Voice note"
+  }
+}

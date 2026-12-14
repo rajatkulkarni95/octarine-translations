@@ -1,0 +1,182 @@
+{
+  "properties.add": {
+    "message": "Ajouter",
+    "sourceHash": "1131e7b0617e2b6f34f7782408e0e94f0858c81def655e260e51580afe22287e"
+  },
+  "properties.addProperty": {
+    "message": "Ajouter une propriété",
+    "sourceHash": "da19f4c317579e4746ba2446552dc1dc8de4f85c3857bd57b1e0edc55e55038b"
+  },
+  "properties.createNamed": {
+    "message": "Créer « {name} »",
+    "sourceHash": "ec7a828f74101d61ea6e2b171a30bcfa0e697dfea3f789845099c9350b77286e"
+  },
+  "properties.empty.editable": {
+    "message": "Ajoutez une propriété pour réutiliser les métadonnées de la note.",
+    "sourceHash": "0fa5383de00bf4b481daaca27e17e2f1f80dab4073de05c283fbce28a0ce9ef4"
+  },
+  "properties.empty.readOnly": {
+    "message": "Cette note n’a aucune propriété visible.",
+    "sourceHash": "1714409d15d65de267f1a5839a959a0c2147a73295623fe3d1223b793d8857ae"
+  },
+  "properties.error.exists": {
+    "message": "La propriété existe déjà.",
+    "sourceHash": "f77cc6104efb50b8e4cf01391b0c338e76a2f5e240f52b857e9d8a4589ef284b"
+  },
+  "properties.error.invalidNumber": {
+    "message": "Nombre non valide.",
+    "sourceHash": "435708e648cf1d1114ea53f052334204901757d93a8778affa4121d9f5757937"
+  },
+  "properties.error.reservedName": {
+    "message": "Nom de propriété réservé.",
+    "sourceHash": "da931a9ce0954bd8ab52aa15112763f1678a74c59257c93a0fbf4976a7a69232"
+  },
+  "properties.keyPlaceholder": {
+    "message": "Propriété",
+    "sourceHash": "aae80f990a2d70ccea47e889d6eced10ec1832441ade58cd410769186cb95b87"
+  },
+  "properties.locked": {
+    "message": "Cette note est verrouillée. Les propriétés sont en lecture seule.",
+    "sourceHash": "59bdc5c1dfc8585f677707c8180cb825b20b0112e499343b7e5d6d11f0830fdd"
+  },
+  "properties.noteType.label": {
+    "message": "Type",
+    "sourceHash": "73848badc2118192fa1483c3ceee58e6db435ade937c5341d37264b5d1d85f35"
+  },
+  "properties.noteType.noType": {
+    "message": "Aucun type",
+    "sourceHash": "6882783db03a2e5692187ce2936f1216a138933c4de83139a10fb335b4c2c1cc"
+  },
+  "properties.noteType.none": {
+    "message": "Aucun",
+    "sourceHash": "bd18b0858bc6fd55df32765b121e3fc4fc6e5654829a7a347ac9a29d585885de"
+  },
+  "properties.noteType.picker": {
+    "message": "Type de note",
+    "sourceHash": "a6000bb683d71eecaaf82a947111b459dbe6c6ce6e789d8a4d02c0700bcd4fee"
+  },
+  "properties.noteType.unknown": {
+    "message": "Type inconnu",
+    "sourceHash": "7fceaaf24be59cc76c8fdb3284a46cd64b4ef5619c099caaa2537d7820384bb2"
+  },
+  "properties.page.back": {
+    "message": "Retour aux propriétés",
+    "sourceHash": "e89842d9ad91d369ce33af8ed99ee1b201aae83321ef736f1194830e7d1e2683"
+  },
+  "properties.page.empty": {
+    "message": "Aucune propriété trouvée.",
+    "sourceHash": "599f26a3e9d522e095f65761b8b91510723befed42aaedc427bdf0bfde37307d"
+  },
+  "properties.page.filterPlaceholder": {
+    "message": "Filtrer les propriétés…",
+    "sourceHash": "e86a847d811ce52eb05688fa91656e310a6d8349500d2ed79815f0f67176de69"
+  },
+  "properties.page.noMatches": {
+    "message": "Aucune propriété ne correspond à votre recherche.",
+    "sourceHash": "68313229680dd9beb192a8096f81324fed195398dad449e8a61efd3aae7b8ad6"
+  },
+  "properties.page.searchPlaceholder": {
+    "message": "Rechercher des propriétés...",
+    "sourceHash": "150cd5578c62c3a0f78ce061fe56c0df3ecb6b44abe39d29f37b8d2c17c7b30a"
+  },
+  "properties.page.switchTitle": {
+    "message": "Changer de propriété",
+    "sourceHash": "d8eb548abc056b3a22ccaa3962c7cd4a9570394352684cfb3f5a0d4482d3b82a"
+  },
+  "properties.page.title": {
+    "message": "Propriétés",
+    "sourceHash": "32d9b0179255e8a46a6f2ec951fce171ef556dbd7f81972d74a0b257c77b8072"
+  },
+  "properties.remove": {
+    "message": "Supprimer la propriété",
+    "sourceHash": "a0b00bdd9ce8784040a73fba9149982853a6fe06c6c792bd9e05619ec4dd63f2"
+  },
+  "properties.suggestionsEmpty": {
+    "message": "Saisissez pour créer ou réutiliser une propriété",
+    "sourceHash": "0a56142a3db529a42123442118d4cb23bd922aa75165588bddc828d30ec9b9ed"
+  },
+  "properties.summary.count": {
+    "message": {
+      "one": "{count} propriété",
+      "many": "{count} propriétés",
+      "other": "{count} propriétés"
+    },
+    "sourceHash": "2bb891bb0e4ff46b266f273e9395fd2963e27afea96aa0fad689ae30229a4d87"
+  },
+  "properties.summary.undo": {
+    "message": "Annuler la modification de propriété",
+    "sourceHash": "85819e48e14e01adcd278594accd631335c55f2cdb198e44c6d073c4a44e04fd"
+  },
+  "properties.title": {
+    "message": "Propriétés",
+    "sourceHash": "0bf1a08dbdc4befbca6f68aa64911376a2c45fe5e277ccc7dd1e215b4bdbd938"
+  },
+  "properties.type.checkbox": {
+    "message": "Case à cocher",
+    "sourceHash": "081f42c41866983d429ed28c7caee68ecb739c1a19bf6f84353d34e7d0c13a29"
+  },
+  "properties.type.date": {
+    "message": "Date",
+    "sourceHash": "54a5bd5adcefd86f3403ddc6e386418e3be32ad0c2d28ceee8e6a6266477c55b"
+  },
+  "properties.type.dateTime": {
+    "message": "Date et heure",
+    "sourceHash": "4f0fbba67673820d4993bcfdc240686101f78a1fa50a5dca16e460bab7f13e76"
+  },
+  "properties.type.files": {
+    "message": "Fichiers",
+    "sourceHash": "39fbedc32a797eb0b02860887a64e4257395381012e4c721f0ec39e766f5d7e8"
+  },
+  "properties.type.list": {
+    "message": "Liste",
+    "sourceHash": "b4514486aefe3b60bd48e0dce8d3471f8462c4eef410d330c5c38107561e2c18"
+  },
+  "properties.type.number": {
+    "message": "Nombre",
+    "sourceHash": "125ec8e6cdea2704b339f0fef98b87b97f32d33f64bc5b8440bc0a00a0d31d8d"
+  },
+  "properties.type.tags": {
+    "message": "Tags",
+    "sourceHash": "c6a68a76e5f28cc09b924ac38bf9bdf6be015f5e36685d4110b41a473d5a0013"
+  },
+  "properties.type.text": {
+    "message": "Texte",
+    "sourceHash": "39d2c82412b108bd8257baf629831328dfd433bb65184701b61db9397d8b992c"
+  },
+  "properties.typePicker": {
+    "message": "Type de propriété",
+    "sourceHash": "c6a584fee785d247a43c49878a926d38305f3c98f9e0ede4d4b08bc8ad1c0d1e"
+  },
+  "properties.value.addPlaceholder": {
+    "message": "Ajouter",
+    "sourceHash": "4c36bee7778316aeffc6aac1ca0701a7e49c8198c4ec80dec40f5a53bff72287"
+  },
+  "properties.value.empty": {
+    "message": "Vide",
+    "sourceHash": "de5a0fb93ac3fc3ae4b2078de8be07d61b1036271b80938493568ad5de8f5a94"
+  },
+  "properties.value.no": {
+    "message": "Non",
+    "sourceHash": "03660450ba3e481fcb0ae6062ebb080faad5f29b67093102b51e1638c2c68061"
+  },
+  "properties.value.nonePlaceholder": {
+    "message": "Aucun",
+    "sourceHash": "181004e9264e0ecf4b60c2c1d025da81f6477ba81b65936fc51f4e71b959fed5"
+  },
+  "properties.value.off": {
+    "message": "Désactivé",
+    "sourceHash": "fe647cfc0be6a670e23410769d2d26c98227dea79874bb7cbb8df356879e3577"
+  },
+  "properties.value.on": {
+    "message": "Activé",
+    "sourceHash": "c9338034b13130e7d8ab535067ebac37b5c1e3f74b06c250fe1d386bc0b4fa29"
+  },
+  "properties.value.removeItem": {
+    "message": "Supprimer {item}",
+    "sourceHash": "5718b512d71a5d28c75088e78d55949365a857aa2c3a87ea7785efb72528eda6"
+  },
+  "properties.value.yes": {
+    "message": "Oui",
+    "sourceHash": "a4ac38acbe8679aa33c6ad76e1a3fc38ac4ab28ca3705279b8c95b16a8178be5"
+  }
+}

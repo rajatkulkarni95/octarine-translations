@@ -1,0 +1,506 @@
+{
+  "library.action.changeIcon": {
+    "description": "Library long-press actions for a folder: opens the sheet for choosing the folder's icon.",
+    "message": "Change Icon"
+  },
+  "library.action.changeReminder": {
+    "description": "Library long-press actions for a note that already has a reminder: opens the reminder sheet to change it.",
+    "message": "Change reminder"
+  },
+  "library.action.copyOctarineUrl": {
+    "description": "Library long-press actions for a note or template: copies the octarine:// link that opens it. \"Octarine\" is the product name.",
+    "message": "Copy Octarine URL"
+  },
+  "library.action.delete": {
+    "description": "Library long-press actions for a note or folder: asks to delete it.",
+    "message": "Delete"
+  },
+  "library.action.deleteFolder": {
+    "description": "Folder actions sheet (… button in a Library folder): asks to delete the current folder.",
+    "message": "Delete Folder"
+  },
+  "library.action.duplicate": {
+    "description": "Library long-press actions for a note: makes a copy of the note.",
+    "message": "Duplicate"
+  },
+  "library.action.keepAtTop": {
+    "description": "Library long-press actions for a note: keeps the note at the top of its folder's list.",
+    "message": "Keep at top"
+  },
+  "library.action.moveToFolder": {
+    "description": "Library long-press actions for a note: opens the folder picker to move it. Also the title of that picker.",
+    "message": "Move to Folder"
+  },
+  "library.action.newFolder": {
+    "description": "Library actions for a folder: creates a folder inside it.",
+    "message": "New Folder"
+  },
+  "library.action.newNote": {
+    "description": "Library actions for a folder: creates a note inside it. Also the title of the sheet for creating a note in a folder.",
+    "message": "New Note"
+  },
+  "library.action.pin": {
+    "description": "Library long-press actions for a note or folder: pins it to the top of the Library.",
+    "message": "Pin"
+  },
+  "library.action.remindMe": {
+    "description": "Library long-press actions for a note: opens the sheet for setting a reminder about the note.",
+    "message": "Remind me"
+  },
+  "library.action.rename": {
+    "description": "Library long-press actions for a note or folder: opens the rename dialog.",
+    "message": "Rename"
+  },
+  "library.action.renameFolder": {
+    "description": "Folder actions sheet (… button in a Library folder): opens the rename dialog for the current folder.",
+    "message": "Rename Folder"
+  },
+  "library.action.sortFolder": {
+    "description": "Folder actions sheet in a Library folder: opens the sort order options. Also the title of those options.",
+    "message": "Sort this folder"
+  },
+  "library.action.sortWorkspace": {
+    "description": "Folder actions sheet at the top level of the Library: opens the sort order options. Also the title of those options.",
+    "message": "Sort workspace"
+  },
+  "library.action.stopKeepingAtTop": {
+    "description": "Library long-press actions for a note kept at the top of its folder: returns it to the normal sort order.",
+    "message": "Stop keeping at top"
+  },
+  "library.action.unpin": {
+    "description": "Library long-press actions for a pinned note or folder: removes the pin.",
+    "message": "Unpin"
+  },
+  "library.attachments.copyWikilink": {
+    "description": "Attachments screen, actions for an attachment: copies a [[wikilink]] to the file.",
+    "message": "Copy Wikilink"
+  },
+  "library.attachments.delete": {
+    "description": "Attachments screen, actions for an attachment: deletes the file.",
+    "message": "Delete Attachment"
+  },
+  "library.attachments.deleteFailed": {
+    "description": "Attachments screen: notification when deleting an attachment fails.",
+    "message": "Failed to delete attachment"
+  },
+  "library.attachments.deleted": {
+    "description": "Attachments screen: notification after an attachment is deleted.",
+    "message": "Attachment deleted"
+  },
+  "library.attachments.empty": {
+    "description": "Attachments screen: shown when the workspace has no attachments.",
+    "message": "No attachments found."
+  },
+  "library.attachments.noMatches": {
+    "description": "Attachments screen: shown when the search matches no attachments.",
+    "message": "No attachments match your search."
+  },
+  "library.attachments.searchPlaceholder": {
+    "description": "Attachments screen: placeholder in the search field.",
+    "message": "Search attachments..."
+  },
+  "library.attachments.title": {
+    "description": "Attachments screen: page title. The screen lists files attached to notes.",
+    "message": "Attachments"
+  },
+  "library.attachments.wikilinkCopied": {
+    "description": "Attachments screen: notification after a [[wikilink]] to an attachment is copied.",
+    "message": "Wikilink copied"
+  },
+  "library.browse.emptyProperties": {
+    "description": "Tags & Properties screen, Properties tab: shown when no notes have properties.",
+    "message": "No properties found."
+  },
+  "library.browse.emptyTags": {
+    "description": "Tags & Properties screen, Tags tab: shown when no notes have #tags.",
+    "message": "No tags found."
+  },
+  "library.browse.filterProperties": {
+    "description": "Tags & Properties screen, Properties tab: placeholder in the filter field.",
+    "message": "Filter properties..."
+  },
+  "library.browse.filterTags": {
+    "description": "Tags & Properties screen, Tags tab: placeholder in the filter field.",
+    "message": "Filter tags..."
+  },
+  "library.browse.noPropertyMatches": {
+    "description": "Tags & Properties screen, Properties tab: shown when the filter matches no properties.",
+    "message": "No properties match your search."
+  },
+  "library.browse.noTagMatches": {
+    "description": "Tags & Properties screen, Tags tab: shown when the filter matches no tags.",
+    "message": "No tags match your search."
+  },
+  "library.browse.properties": {
+    "description": "Tags & Properties screen: tab listing note properties (frontmatter fields).",
+    "message": "Properties"
+  },
+  "library.browse.subtitle": {
+    "description": "Tags & Properties screen: small page subtitle when no tag or property is selected.",
+    "message": "Browse"
+  },
+  "library.browse.tags": {
+    "description": "Tags & Properties screen: tab listing #tags used in notes.",
+    "message": "Tags"
+  },
+  "library.browse.title": {
+    "description": "Tags & Properties screen: page title when no tag or property is selected.",
+    "message": "Tags & Properties"
+  },
+  "library.deleteDialog.confirm": {
+    "description": "Library delete confirmation for a note, template or folder: button that deletes it.",
+    "message": "Yes, Delete"
+  },
+  "library.deleteDialog.fileDescription": {
+    "description": "Delete confirmation for a note in the file tree.",
+    "message": "Are you sure you want to delete this file? This action cannot be undone."
+  },
+  "library.deleteDialog.folderDescription": {
+    "description": "Delete confirmation for a Library folder.",
+    "message": "Are you sure you want to delete this folder? All notes inside this will also be deleted. This action cannot be undone."
+  },
+  "library.deleteDialog.folderTitle": {
+    "description": "Title of the delete confirmation for a Library folder. {name} is the folder's name.",
+    "message": "Delete {name} folder?"
+  },
+  "library.deleteDialog.noteDescription": {
+    "description": "Delete confirmation for a note in the Library.",
+    "message": "Are you sure you want to delete this note? This action cannot be undone."
+  },
+  "library.deleteDialog.noteTitle": {
+    "description": "Title of the delete confirmation for a note. {name} is the note's name.",
+    "message": "Delete {name} note?"
+  },
+  "library.deleteDialog.templateDescription": {
+    "description": "Delete confirmation for a note template on the Templates screen.",
+    "message": "Are you sure you want to delete this template? This action cannot be undone."
+  },
+  "library.deleteDialog.templateTitle": {
+    "description": "Title of the delete confirmation for a note template. {name} is the template's name.",
+    "message": "Delete {name} template?"
+  },
+  "library.entityDialog.cancel": {
+    "description": "Library name dialog (create or rename a note or folder): closes the dialog without saving.",
+    "message": "Cancel"
+  },
+  "library.entityDialog.namePlaceholder": {
+    "description": "Library name dialog: default placeholder in the name field.",
+    "message": "Name"
+  },
+  "library.entityDialog.save": {
+    "description": "Library name dialog (create or rename a note or folder): saves the name.",
+    "message": "Save"
+  },
+  "library.entityDialog.saveFailed": {
+    "description": "Library name dialog: error shown under the name field when saving fails unexpectedly.",
+    "message": "Failed to save"
+  },
+  "library.folderNotFound.back": {
+    "description": "Shown when a Library folder no longer exists: button returning to the top of the Library.",
+    "message": "Back to Notes"
+  },
+  "library.folderNotFound.title": {
+    "description": "Shown when a Library folder no longer exists (e.g. it was renamed or deleted). The folder's path appears below it.",
+    "message": "Folder not found"
+  },
+  "library.list.emptyFolder": {
+    "description": "Library: shown in a folder with no notes or folders.",
+    "message": "Empty Folder"
+  },
+  "library.list.noMatches": {
+    "description": "Library: shown when a search in the folder finds nothing.",
+    "message": "No matches"
+  },
+  "library.list.notes": {
+    "description": "Library: heading above the folder's notes and folders, below the Pinned section.",
+    "message": "Notes"
+  },
+  "library.list.pinned": {
+    "description": "Library: collapsible heading above pinned notes, folders and projects.",
+    "message": "Pinned"
+  },
+  "library.list.searchFolder": {
+    "description": "Library: placeholder in the search field inside a folder.",
+    "message": "Search in this folder..."
+  },
+  "library.list.searchNotes": {
+    "description": "Library: placeholder in the search field at the top level of the Library.",
+    "message": "Search for a note..."
+  },
+  "library.list.searchTemplates": {
+    "description": "Templates screen: placeholder in the search field.",
+    "message": "Search templates..."
+  },
+  "library.nameField.folder": {
+    "description": "Placeholder in the dialog for naming or renaming a folder.",
+    "message": "Folder name"
+  },
+  "library.nameField.note": {
+    "description": "Placeholder in the dialog for renaming a note.",
+    "message": "Note name"
+  },
+  "library.nameField.template": {
+    "description": "Placeholder in the dialog for renaming a note template.",
+    "message": "Template name"
+  },
+  "library.newFolderDialog.defaultName": {
+    "description": "Name suggested in the Create New Folder dialog before the person types one. It becomes the new folder's name if left unchanged.",
+    "message": "New Folder"
+  },
+  "library.newFolderDialog.title": {
+    "description": "Title of the dialog for creating a Library folder.",
+    "message": "Create New Folder"
+  },
+  "library.newNote.blank": {
+    "description": "Sheet for creating a note in a Library folder: creates an empty note.",
+    "message": "Blank Note"
+  },
+  "library.newNote.createIn": {
+    "description": "Accessibility label for the + button in a Library folder's header. {folder} is the folder's name, or \"Notes\" at the top level.",
+    "message": "Create note in {folder}"
+  },
+  "library.newNote.fromTemplate": {
+    "description": "Sheet for creating a note in a Library folder: option to start from a template. Also the title of the template list.",
+    "message": "From Template"
+  },
+  "library.newNote.loadingTemplates": {
+    "description": "Sheet for creating a note from a template: shown while templates load.",
+    "message": "Loading templates..."
+  },
+  "library.newNote.noTemplates": {
+    "description": "Sheet for creating a note from a template: shown when there are no templates.",
+    "message": "No templates found."
+  },
+  "library.newNote.savingTo": {
+    "description": "Sheet for creating a note in a Library folder: says where the note will be saved. {folder} is the folder's name, shown emphasized.",
+    "message": "Saving to: {folder}"
+  },
+  "library.noteList.empty": {
+    "description": "List of notes with a tag or property: shown when no notes match.",
+    "message": "No notes found."
+  },
+  "library.noteList.filterPlaceholder": {
+    "description": "List of notes with a tag or property: placeholder in the filter field.",
+    "message": "Filter notes..."
+  },
+  "library.noteList.noDate": {
+    "description": "List of notes with a tag or property: section heading for notes with no modified date.",
+    "message": "No date"
+  },
+  "library.noteList.previous30Days": {
+    "description": "List of notes with a tag or property: section heading for notes modified 8 to 30 days ago.",
+    "message": "Previous 30 days"
+  },
+  "library.noteList.previous7Days": {
+    "description": "List of notes with a tag or property: section heading for notes modified 2 to 7 days ago.",
+    "message": "Previous 7 days"
+  },
+  "library.noteList.today": {
+    "description": "List of notes with a tag or property: section heading for notes modified today.",
+    "message": "Today"
+  },
+  "library.noteList.yesterday": {
+    "description": "List of notes with a tag or property: section heading for notes modified yesterday.",
+    "message": "Yesterday"
+  },
+  "library.notes.backToParent": {
+    "description": "Accessibility label for the back button in a Library folder's header.",
+    "message": "Back to parent folder"
+  },
+  "library.notes.folderActions": {
+    "description": "Accessibility label for the … button in the Library header that opens the folder actions sheet.",
+    "message": "Note folder actions"
+  },
+  "library.notes.library": {
+    "description": "Library screen: title at the top level, and the first entry in the folder switcher. The Library holds the workspace's folders and notes.",
+    "message": "Library"
+  },
+  "library.notes.loadingFolders": {
+    "description": "Library folder switcher: shown while folders load.",
+    "message": "Loading folders..."
+  },
+  "library.notes.root": {
+    "description": "Name used for the top level of the Library, e.g. the title of its actions sheet and where a new note is saved.",
+    "message": "Notes"
+  },
+  "library.notes.switchFolder": {
+    "description": "Title of the sheet for jumping to another Library folder.",
+    "message": "Switch folder"
+  },
+  "library.renameDialog.folder": {
+    "description": "Title of the dialog for renaming a folder.",
+    "message": "Rename Folder"
+  },
+  "library.renameDialog.note": {
+    "description": "Title of the dialog for renaming a note.",
+    "message": "Rename Note"
+  },
+  "library.renameDialog.template": {
+    "description": "Title of the dialog for renaming a note template.",
+    "message": "Rename Template"
+  },
+  "library.row.keptAtTop": {
+    "description": "Accessibility label for the icon on a note kept at the top of its folder.",
+    "message": "Kept at top of folder"
+  },
+  "library.row.kindFolder": {
+    "description": "Accessibility label for the icon marking a pinned item as a folder.",
+    "message": "Folder"
+  },
+  "library.row.kindNote": {
+    "description": "Accessibility label for the icon marking a pinned item as a note.",
+    "message": "Note"
+  },
+  "library.row.kindProject": {
+    "description": "Accessibility label for the icon marking a pinned item as a Tasks project.",
+    "message": "Project"
+  },
+  "library.searchTarget.attachments": {
+    "description": "What the header search button searches on the Attachments screen, inserted into its accessibility label (\"Search attachments\" / \"Hide attachments search\"). Lowercase noun.",
+    "message": "attachments"
+  },
+  "library.searchTarget.notes": {
+    "description": "What the header search button searches on Library and note list screens, inserted into its accessibility label (\"Search notes\" / \"Hide notes search\"). Lowercase noun.",
+    "message": "notes"
+  },
+  "library.searchTarget.tags": {
+    "description": "What the header search button searches on the Tags screen, inserted into its accessibility label (\"Search tags\" / \"Hide tags search\"). Lowercase noun.",
+    "message": "tags"
+  },
+  "library.searchTarget.tagsAndProperties": {
+    "description": "What the header search button searches on the Tags & Properties screen, inserted into its accessibility label (\"Search tags and properties\"). Lowercase noun phrase.",
+    "message": "tags and properties"
+  },
+  "library.searchTarget.templates": {
+    "description": "What the header search button searches on the Templates screen, inserted into its accessibility label (\"Search templates\" / \"Hide templates search\"). Lowercase noun.",
+    "message": "templates"
+  },
+  "library.sort.createdAsc": {
+    "description": "Library folder sort option: by creation date, oldest first.",
+    "message": "Created (old to new)"
+  },
+  "library.sort.createdDesc": {
+    "description": "Library folder sort option: by creation date, newest first.",
+    "message": "Created (new to old)"
+  },
+  "library.sort.modifiedAsc": {
+    "description": "Library folder sort option: by last modified date, oldest first.",
+    "message": "Modified (old to new)"
+  },
+  "library.sort.modifiedDesc": {
+    "description": "Library folder sort option: by last modified date, newest first.",
+    "message": "Modified (new to old)"
+  },
+  "library.sort.nameAsc": {
+    "description": "Library folder sort option: by name, alphabetically.",
+    "message": "Name (A to Z)"
+  },
+  "library.sort.nameDesc": {
+    "description": "Library folder sort option: by name, reverse alphabetically.",
+    "message": "Name (Z to A)"
+  },
+  "library.tags.backToTags": {
+    "description": "Tags screen: accessibility label for the back button shown while a tag is selected.",
+    "message": "Back to tags"
+  },
+  "library.tags.empty": {
+    "description": "Tags screen and its tag switcher: shown when no notes have #tags.",
+    "message": "No tags found."
+  },
+  "library.tags.filterPlaceholder": {
+    "description": "Tags screen: placeholder in the filter field above the tag list.",
+    "message": "Filter tags..."
+  },
+  "library.tags.noMatches": {
+    "description": "Tags screen: shown when the filter matches no tags.",
+    "message": "No tags match your search."
+  },
+  "library.tags.searchPlaceholder": {
+    "description": "Tags screen, tag switcher sheet: placeholder in the search field.",
+    "message": "Search tags..."
+  },
+  "library.tags.settings": {
+    "description": "Tags screen: title of the settings sheet, and accessibility label for the button that opens it.",
+    "message": "Tag settings"
+  },
+  "library.tags.sort.alphabeticalAsc": {
+    "description": "Tag settings, Sort by: tags in alphabetical order.",
+    "message": "Alphabetically (A–Z)"
+  },
+  "library.tags.sort.alphabeticalDesc": {
+    "description": "Tag settings, Sort by: tags in reverse alphabetical order.",
+    "message": "Alphabetically (Z–A)"
+  },
+  "library.tags.sort.countAsc": {
+    "description": "Tag settings, Sort by: least used tags first.",
+    "message": "Used count (low–high)"
+  },
+  "library.tags.sort.countDesc": {
+    "description": "Tag settings, Sort by: most used tags first.",
+    "message": "Used count (high–low)"
+  },
+  "library.tags.sortBy": {
+    "description": "Tag settings sheet: heading above the tag sort options.",
+    "message": "Sort by"
+  },
+  "library.tags.switchTag": {
+    "description": "Tags screen: title of the sheet for jumping to another tag.",
+    "message": "Switch tag"
+  },
+  "library.tags.title": {
+    "description": "Tags screen: page title. The screen lists #tags used in notes.",
+    "message": "Tags"
+  },
+  "library.templates.create": {
+    "description": "Templates screen: accessibility label for the + button that creates a note template.",
+    "message": "Create new template"
+  },
+  "library.templates.title": {
+    "description": "Templates screen: page title. The screen lists note templates.",
+    "message": "Templates"
+  },
+  "library.validation.checkFailed": {
+    "description": "Library rename dialog: error when the app can't check whether the new name is already taken.",
+    "message": "Error checking existence"
+  },
+  "library.validation.createFolderFailed": {
+    "description": "Create New Folder dialog: error when creating the folder fails.",
+    "message": "Failed to create folder"
+  },
+  "library.validation.fileExists": {
+    "description": "Library rename dialog: error when a note with that name already exists in the folder.",
+    "message": "File already exists"
+  },
+  "library.validation.fileNameEmpty": {
+    "description": "Library rename dialog: error when the note name is empty.",
+    "message": "File name cannot be empty"
+  },
+  "library.validation.folderCheckFailed": {
+    "description": "Create New Folder dialog: error when the app can't check whether the folder name is already taken.",
+    "message": "Error checking folder existence"
+  },
+  "library.validation.folderExists": {
+    "description": "Folder name dialog: error when a folder with that name already exists.",
+    "message": "Folder already exists"
+  },
+  "library.validation.folderNameEmpty": {
+    "description": "Folder name dialog: error when the folder name is empty.",
+    "message": "Folder name cannot be empty"
+  },
+  "library.validation.invalidFileName": {
+    "description": "Library rename dialog: error when the note name contains characters a file name can't have.",
+    "message": "Invalid file name"
+  },
+  "library.validation.invalidFolderName": {
+    "description": "Folder name dialog: error when the name contains characters a folder name can't have.",
+    "message": "Invalid folder name"
+  },
+  "library.validation.renameFailed": {
+    "description": "Library rename dialog: error when renaming a note or folder fails.",
+    "message": "Failed to rename"
+  },
+  "library.validation.renameFolderFailed": {
+    "description": "Rename Folder dialog in the folder actions sheet: error when renaming fails.",
+    "message": "Failed to rename folder"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "native.permission.camera": {
+    "message": "Octarine používá fotoaparát k pořizování fotografií a jejich přidávání do poznámek.",
+    "sourceHash": "0c7ba2de25ecfe0fb5c4a0d6a111b0c2c747c7cef2a697481b50311baa4b1a98"
+  },
+  "native.permission.localNetwork": {
+    "message": "Octarine používá přístup k místní síti pro připojení k vlastním poskytovatelům AI.",
+    "sourceHash": "9d0c4e6b5c51fab0ed50e6fec5453194f9752969df03118def3cf36b90eece6f"
+  },
+  "native.permission.microphone": {
+    "message": "Octarine používá mikrofon k nahrávání hlasových poznámek a diktování, přepis probíhá na vašem zařízení.",
+    "sourceHash": "787393c4b4f2cc08263fc45cfbb8d3158b73cf0c284e31492762e1b82335a058"
+  }
+}

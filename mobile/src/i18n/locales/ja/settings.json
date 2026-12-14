@@ -1,0 +1,1640 @@
+{
+  "settings.about.getInTouch": {
+    "message": "お問い合わせ",
+    "sourceHash": "4961bba704672bfa37acdd8937f143d2e0b164177908997bb2fc2331ff89781f"
+  },
+  "settings.about.joinDiscord": {
+    "message": "Discord に参加",
+    "sourceHash": "a5eebcca61f1bdcef585951eca413f031b06f816f9ee3264c7aa293196b6801d"
+  },
+  "settings.about.madeWithCare": {
+    "message": "Octarine が心を込めて作りました。",
+    "sourceHash": "aeb1a8fe005821e4d1e8f50c26082ddaf2409b9fc49880d2b61b873d7f1b0975"
+  },
+  "settings.about.version": {
+    "message": "バージョン {version}",
+    "sourceHash": "49859b03098b77fd8f7e8b8a46d63f74a488862ce458757e13912580a6003cff"
+  },
+  "settings.about.versionUnknown": {
+    "message": "不明",
+    "sourceHash": "0f6c0dc7a7af4b10d3217d6cc5e64498815cfe04d163571ca6cb4f7704146eeb"
+  },
+  "settings.appearance.appLanguage": {
+    "message": "言語",
+    "sourceHash": "083a4cba6ea8b052d8508483c2edd42d4da7cfb46b16a307947da98f52722e06"
+  },
+  "settings.appearance.appLanguageDescription": {
+    "message": "iOS の設定で選択します。変更すると Octarine が再起動します。",
+    "sourceHash": "a4f1f13571a8c224e12fcf785d52659b19cacbd4f43091cbcc7660b13c5d65fa"
+  },
+  "settings.appearance.font": {
+    "message": "フォント",
+    "sourceHash": "337d5204d128baa47a04f48a252d38041ff5870b6f7807ed663a6e5c56a4a298"
+  },
+  "settings.appearance.haptics": {
+    "message": "触覚フィードバック",
+    "sourceHash": "5dbe9ec0aa477ca7f28a2ffcff2cd01833fe94ad8268a4f4b63b9f01c5895609"
+  },
+  "settings.appearance.hapticsDescription": {
+    "message": "ボタンを押したときや戻るときに軽く振動します",
+    "sourceHash": "ab78347b174ee0a388cba878fed642a7d3573cf62c0433f33a72ee5b967e8748"
+  },
+  "settings.appearance.interface": {
+    "message": "インターフェース",
+    "sourceHash": "d173764aa1746e7b0121fa3c29a534e2c143da21a33c6f0dd3f09c8784a9e842"
+  },
+  "settings.appearance.language": {
+    "message": "言語",
+    "sourceHash": "f4f9fe52bc3bc02f57611bc6a1fd4517f7b04f06555e882227f04541282c50ff"
+  },
+  "settings.appearance.modeDark": {
+    "message": "ダーク",
+    "sourceHash": "428517129d4a7042de3e656a3607fe3a03d56e5e635a205466fc30a15fd1b0bd"
+  },
+  "settings.appearance.modeLight": {
+    "message": "ライト",
+    "sourceHash": "616ebf47ed458d7a58520875cd229fafb41ae5a3f262bfae157d336f6633e9d9"
+  },
+  "settings.appearance.textSize": {
+    "message": "文字サイズ",
+    "sourceHash": "72712d150bd4fe5e24bb19eced6907cdfb38b869ebaafe8ef7282aa113e718b9"
+  },
+  "settings.appearance.theme": {
+    "message": "テーマ",
+    "sourceHash": "b49115e9fb613a14d01c494ccb1fecb09e938e3c0053048faaa964800a1c237a"
+  },
+  "settings.appearance.themeCardLabel": {
+    "message": "{mode} テーマ: {theme}",
+    "sourceHash": "0f032f8489681debf0942c724edf3347c7dd15dcc0f52769d821ef73bb735f74"
+  },
+  "settings.appearance.themeFooter": {
+    "message": "{device} のライト/ダークモードに従います。枠線のあるテーマが現在使用中です。",
+    "sourceHash": "eb5fe9d8316e518938894790258b481052f4ea8089a6d60138c88371f639d302"
+  },
+  "settings.appearance.widgetColor": {
+    "message": "ウィジェットの色",
+    "sourceHash": "0159c4c8ca1c2baf08653b8398d1d3da4c29ef4b7e5975a14056dd125f724b28"
+  },
+  "settings.appearance.widgets": {
+    "message": "ウィジェット",
+    "sourceHash": "7867dffe94fc352ab42158e71362f3d83f7294f41d7612fdd691603274d04edc"
+  },
+  "settings.backTo": {
+    "message": "{page} に戻る",
+    "sourceHash": "21bdaef66158cba778e375dc4dd78165472e0165dba470ffd8a8ccfc936c775f"
+  },
+  "settings.closeSettings": {
+    "message": "設定を閉じる",
+    "sourceHash": "231b2999358623808187ecd2384ba1d15d5afad3fa73019a9303da93436c2cf6"
+  },
+  "settings.dateTime.calendar": {
+    "message": "カレンダー",
+    "sourceHash": "a70908bda8b50a4d10d6a98f3d36b4d3459fac177648d65d6490e606c78bfa81"
+  },
+  "settings.dateTime.dateFormat": {
+    "message": "日付の形式",
+    "sourceHash": "2435df1794da1123ba19b676b5147023fb54b9446c12b939fcbf003f8ac560c4"
+  },
+  "settings.dateTime.dateFormatFooter": {
+    "message": "date-fns のトークンを使用します。EEEE は曜日、MMMM は月を表します。",
+    "sourceHash": "6eeb969ebeb6d6e8d1cd0cac682fd2d09214e8a103cc99f700d6bd1e57fd6387"
+  },
+  "settings.dateTime.day.friday": {
+    "message": "金曜日",
+    "sourceHash": "7d4e05cacd047fe4408d2952044862f01be63d6bc8d8ae324eeaa3351ddd7666"
+  },
+  "settings.dateTime.day.monday": {
+    "message": "月曜日",
+    "sourceHash": "93c9d95cffca57e5aa5d874af9ef7bf6531353bbaafdd4db1d2c305e4cc0d639"
+  },
+  "settings.dateTime.day.saturday": {
+    "message": "土曜日",
+    "sourceHash": "1cbd2e4d1817f4cef58e65ceb2fdbf92856529d0a48fc177e83fa7d2a01907f1"
+  },
+  "settings.dateTime.day.sunday": {
+    "message": "日曜日",
+    "sourceHash": "83fdf1990d55da7be1f6cfc6e4e24cea5131910d336261b2cc803ae6d68bf438"
+  },
+  "settings.dateTime.day.thursday": {
+    "message": "木曜日",
+    "sourceHash": "34e50a572f308d4595469f5cde9a7400beb80a456c0383f0fd333029e6c0cf60"
+  },
+  "settings.dateTime.day.tuesday": {
+    "message": "火曜日",
+    "sourceHash": "e116a04b69cde94fcecbabbbb6b30061c9234ec5ee1bde114ca86bea0890052a"
+  },
+  "settings.dateTime.day.wednesday": {
+    "message": "水曜日",
+    "sourceHash": "d81cc827d7a65d250256f7e9a3efd4ffbb5b2efb3f0a77d55bc21859ff26806a"
+  },
+  "settings.dateTime.invalidFormat": {
+    "message": "無効な形式",
+    "sourceHash": "7a362e4865616c3d7b8b24c42a73f4ac1f5e03136cd8259269438a2f0b3f4291"
+  },
+  "settings.dateTime.preview": {
+    "message": "プレビュー",
+    "sourceHash": "691e8609b7c6d826b79247b6e1ef7dffac0191198167f5fb9dcb2eee1b625ca0"
+  },
+  "settings.dateTime.time": {
+    "message": "時刻",
+    "sourceHash": "e67288c1355ae91ab4cfbec1d183617be78863f1f20467c3f407d9aef5bc53bf"
+  },
+  "settings.dateTime.twentyFourHour": {
+    "message": "24 時間表記",
+    "sourceHash": "e9dd72d263d6ac2ac5ea0b25e47cfec33ccddcbb68a9a69d87c95a4e8784d941"
+  },
+  "settings.dateTime.weekStartsOn": {
+    "message": "週の開始曜日",
+    "sourceHash": "e2bfd234815b58bf7a7812203f93dd3d4182f5221af26c4f098ef3ce81691ca6"
+  },
+  "settings.deleteWorkspace.deleting": {
+    "message": "削除中…",
+    "sourceHash": "6dad265d7553589c94cf3079736c0265ad5e45b43ba7bf3cec79269ec40e4ca2"
+  },
+  "settings.deleteWorkspace.failed": {
+    "message": "ワークスペースの削除に失敗しました",
+    "sourceHash": "e7c5c24af4c47c250ddd4d425908381188997dd3131778bae5065237628c38ee"
+  },
+  "settings.deleteWorkspace.typeToConfirm": {
+    "message": "{name} と入力して確認",
+    "sourceHash": "f5d5a7217d4d3593e846e04e8256e041c2f1622ec1bfafd07d532e998c305b30"
+  },
+  "settings.deleteWorkspace.warning": {
+    "message": "この {device} から {name} フォルダと、その中のすべてのノートを完全に削除します。元に戻せません。",
+    "sourceHash": "5397080b6a906b76aeb668c5c2e82ed6e2794d962ea2a9a715e9af34ad50c3fa"
+  },
+  "settings.editor.autocorrect": {
+    "message": "自動修正",
+    "sourceHash": "76ce87ce051d378a974e8d1de592ec8738ab74a207d8284ea219769cb9042806"
+  },
+  "settings.editor.font": {
+    "message": "フォント",
+    "sourceHash": "9f53debe6f085fc262ac31892ebd946fee8d0717d444e33c0549e8d461b28b36"
+  },
+  "settings.editor.inYourNotes": {
+    "message": "ノートの表示",
+    "sourceHash": "c86d52cfdf2cb164554649f6074a3cc7b2f46169c0c4de9f4a9a2304ee3424f8"
+  },
+  "settings.editor.insights": {
+    "message": "インサイト",
+    "sourceHash": "a212be969d24a996b126c5ae0c78723c2af225c0e1441b69545e6a1b51d69661"
+  },
+  "settings.editor.insightsDescription": {
+    "message": "ノートヘッダーの「Ask Octarine」ボタン",
+    "sourceHash": "c81c42c674989c9338f7bf0c88dc39600a3f5f9dda6aa8bd6e350467dc439abc"
+  },
+  "settings.editor.letterSpacing": {
+    "message": "字間",
+    "sourceHash": "39894329f3ddb464dc6e08ac5b9a80130ef96a3af144501002277d3ac56bdd9b"
+  },
+  "settings.editor.lineHeight": {
+    "message": "行の高さ",
+    "sourceHash": "b21dc7d9ef6b238d10ba9bb67be599ffeff04176522a3fb21d45cb96fbc7a464"
+  },
+  "settings.editor.lineWidth": {
+    "message": "行の幅",
+    "sourceHash": "e35a4c8066dbdb932d66b245c1be6186740d327ba01f00c3d1f74a55f775134a"
+  },
+  "settings.editor.lineWidthDescription": {
+    "message": "iPad のみ",
+    "sourceHash": "b1b68e7063d0ba96c588e8a4d0198c09a1bca055288cb9f77a1d40941cec6925"
+  },
+  "settings.editor.sampleBody": {
+    "message": "受信箱はデッキ形式になりました。右にスワイプしてメモを完了、左にスワイプしてスヌーズします。",
+    "sourceHash": "6cb8d3fffefa26f3dc232b3822a9a357ca2c9258a50331a03303939d46bb93ac"
+  },
+  "settings.editor.sampleTitle": {
+    "message": "ビルド 77",
+    "sourceHash": "7783d990c235e168159118e7c3e8805b7f8a2f729b9fd5a6e01b0a15c9e13e6f"
+  },
+  "settings.editor.size": {
+    "message": "サイズ",
+    "sourceHash": "809487fde5387b8889e06090ed81fe846dcf2666cc0c041a9d5494c69ffe89cf"
+  },
+  "settings.editor.slashCommands": {
+    "message": "スラッシュコマンド",
+    "sourceHash": "af09c6bf991f68076e637f6000d648a003833e22789de983bac7d1fd37e7512c"
+  },
+  "settings.editor.slashCommandsDescription": {
+    "message": "/ を入力してブロックを挿入",
+    "sourceHash": "98115c693df48e6860f05ff4810b416dded336d217ab49160821b6e23e7235b2"
+  },
+  "settings.editor.spellcheck": {
+    "message": "スペルチェック",
+    "sourceHash": "3b67cb7eb9e91856497ed6c83501662761193c6c71848ac771c347a811e81eca"
+  },
+  "settings.editor.strikeDoneTasks": {
+    "message": "完了したタスクに取り消し線",
+    "sourceHash": "a05cab22c6b141cf96bce8bcdf401c098ed7b765640f52321abfc7c0b5ca8ccd"
+  },
+  "settings.editor.text": {
+    "message": "テキスト",
+    "sourceHash": "f668e3300e958d3eb079bbc048084bbc948e279982f164712fd9caa4b0f38bc5"
+  },
+  "settings.editor.whileYouWrite": {
+    "message": "入力中",
+    "sourceHash": "bb8cab49b2fe4c1f698e378f4bfa208afce1504062ab8ce23d90ecc153438f4a"
+  },
+  "settings.editorWidth.full": {
+    "message": "全体",
+    "sourceHash": "de160b79c96778d787f8169a181f79dbdbda101bedef91326fc8aa0b25dc4bb2"
+  },
+  "settings.editorWidth.narrow": {
+    "message": "狭い",
+    "sourceHash": "eedd6499a9cb78b31bd3626972542c14b3840a61397398f5d9e304c7ca28fbea"
+  },
+  "settings.editorWidth.wide": {
+    "message": "ワイド",
+    "sourceHash": "c2b3bdf46595a0d89489cf35c3afa1916ea74f05c4d65868bba2e446813119c6"
+  },
+  "settings.feedback.add": {
+    "message": "追加",
+    "sourceHash": "fb4bf8b282eddc2570330c63ecf6186428c4e1731a5d4912ddd68158c9515c8f"
+  },
+  "settings.feedback.addScreenshot": {
+    "message": "スクリーンショットを追加",
+    "sourceHash": "892f34136d6cb892cb9d4bf952fcdbe9f722ec976b90f6f912391b06bb7d1fbc"
+  },
+  "settings.feedback.details": {
+    "message": "詳細",
+    "sourceHash": "d1e533579efda8f8bf2847c36f00dfefff784597976f7bc7eb6552d03ae6fd1f"
+  },
+  "settings.feedback.messagePlaceholder": {
+    "message": "何が起きたか、期待していたこと、Octarine をより良くするアイデアなどをお聞かせください。",
+    "sourceHash": "36b740a6a880d3ae9e12563557a9d284f4c29aa23eeb26deabc62c1b4a6ff296"
+  },
+  "settings.feedback.messageTooLong": {
+    "message": {
+      "other": "メッセージは {count} 文字以内にしてください。"
+    },
+    "sourceHash": "b87fb1887d6a50de56d853adfc3a0a1c15c843b237bc47690b5cc97046f4ce98"
+  },
+  "settings.feedback.messageTooShort": {
+    "message": {
+      "other": "{count} 文字以上で入力してください。"
+    },
+    "sourceHash": "2e559e94e2ee697cccb3ab114c279e65f79a4e7538434ba63ffe057aedb5dde6"
+  },
+  "settings.feedback.optional": {
+    "message": "（任意）",
+    "sourceHash": "6005f31630e38b9fc889e27804a107e7fe7de24898dde74de7b07d5d72ee3930"
+  },
+  "settings.feedback.rateLimited": {
+    "message": "最近、メッセージを数件送信されました。しばらくしてから再度お試しください。",
+    "sourceHash": "0d3972537170185a46424e02584b6c422e84bb5d0bf1b97b8ab32d004115a256"
+  },
+  "settings.feedback.removeScreenshot": {
+    "message": "スクリーンショットを削除",
+    "sourceHash": "89b2d8c5f113c46b05c506ed0489c7320003992dff8977dcf5ac6d6e19ceac25"
+  },
+  "settings.feedback.screenshot": {
+    "message": "スクリーンショット {optional}",
+    "sourceHash": "4e86c35296e2a7320b2fdfe95e0b6b4c1f28482ed806b72e001374c41afa871d"
+  },
+  "settings.feedback.screenshotTooLarge": {
+    "message": "そのスクリーンショットは空か、10 MB を超えています。",
+    "sourceHash": "40693a7b6112dae33c52c83d75e4fd9f9136324808e5cbd24498b96568aef0fa"
+  },
+  "settings.feedback.sendFailed": {
+    "message": "フィードバックを送信できませんでした。接続を確認して、もう一度お試しください。",
+    "sourceHash": "3b7bb5f130e41ab3f28de354301b235509253c7e82192f829686689b7346ff7f"
+  },
+  "settings.feedback.sending": {
+    "message": "送信中…",
+    "sourceHash": "c231a9c47b8ce175adce9188673f242c547fbaffef2decc39b764f28d44eea50"
+  },
+  "settings.feedback.sent": {
+    "message": "フィードバックを送信しました。ありがとうございます！",
+    "sourceHash": "92a89ce3833f741929a56248cca1349e2b13c8ca77828d89f9d6ea29b010a0e0"
+  },
+  "settings.feedback.sentWithoutScreenshot": {
+    "message": "フィードバックを送信しましたが、スクリーンショットを添付できませんでした。",
+    "sourceHash": "5e3aa2e020f036b5a097351a9073e3318616cb5a1880b5a12ab61f6f18b4ca51"
+  },
+  "settings.feedback.type.bug": {
+    "message": "バグ",
+    "sourceHash": "378af5109680e60fd3e6a00d96773309f3ce4d4dcdd1213c5502fd6118da7093"
+  },
+  "settings.feedback.type.feedback": {
+    "message": "フィードバック",
+    "sourceHash": "d696e24baf686bb14a385d82071da45773483b93fbbfb6ff998d68b18a72f95e"
+  },
+  "settings.feedback.type.idea": {
+    "message": "アイデア",
+    "sourceHash": "5ca3120e0fe59fffa5fd50784394449198375fb14f205df8ca5f16ede8d17c85"
+  },
+  "settings.feedback.type.question": {
+    "message": "質問",
+    "sourceHash": "1242adfd427122aee8939686fdf026870de34965ac89ce9f6efad4f9cd2b8f37"
+  },
+  "settings.feedback.typeLabel": {
+    "message": "どのようなご意見ですか？",
+    "sourceHash": "b2093b7cbb03ad3bef6508f5add773cbadef78c513e810118e6e365b91a18289"
+  },
+  "settings.feedback.unsupportedScreenshot": {
+    "message": "PNG、JPEG、WebP のスクリーンショットを選択してください。",
+    "sourceHash": "6983093b91b16dd3c994d37d750f5c14b52d01f663b07e174673e97733539324"
+  },
+  "settings.feedback.validationError": {
+    "message": "メッセージを確認して、もう一度お試しください。",
+    "sourceHash": "7c9cbeed5356be502f95888278169f9d07a7f8a9be87e976fd70fc029e9c131e"
+  },
+  "settings.home.clearSearch": {
+    "message": "検索をクリア",
+    "sourceHash": "352492fe906b561ee85c9d4f094c49678f7ec385cd68ac504398e330e389d844"
+  },
+  "settings.home.inICloudDrive": {
+    "message": "iCloud Drive 内",
+    "sourceHash": "e51fd5497583e0717af4149dd9785955e9166eff372467983f46b92ebce7be16"
+  },
+  "settings.home.noResults": {
+    "message": "「{query}」に一致する設定はありません",
+    "sourceHash": "3c55eb2ae5e6d92c4c894005696a4237d038e8afcc1275c42b1cb570eb35eca3"
+  },
+  "settings.home.onThisDevice": {
+    "message": "この {device} のみ",
+    "sourceHash": "f7eed3cae6a9c258ddcb9e3aad7bc527463baf0318dc23678ee95d2880e731b6"
+  },
+  "settings.home.searchPlaceholder": {
+    "message": "設定を検索",
+    "sourceHash": "0b8f701ca94000b613d4c4efa57fdee0678d56457162939070e814c04f992942"
+  },
+  "settings.home.syncNeedsAttention": {
+    "message": "同期に確認が必要です",
+    "sourceHash": "e10641f1d64351db5c1a1afa37512b8c28d40e7d3803f6bb4eecdd4f2195b49e"
+  },
+  "settings.library.choose": {
+    "message": "選択",
+    "sourceHash": "a463b08b949ea69f155f6d75c9a1ad39783c659f10511202767ab44a72c207fc"
+  },
+  "settings.library.clearSearch": {
+    "message": "検索をクリア",
+    "sourceHash": "4da3bf68fa0e4903fa01b051685bf7682ebc2898215da579a7ff54e16a1959d3"
+  },
+  "settings.library.empty": {
+    "message": "まだ何もありません",
+    "sourceHash": "2794167cba40a0940402f7192fa6074185825b53b8861da6d8f9e69ba75e481f"
+  },
+  "settings.library.files": {
+    "message": "ファイル",
+    "sourceHash": "81c5a9c81cc12cb0e28d6d6a67015ecd3bb45ff198fbe77dd6e398de7e479ca5"
+  },
+  "settings.library.library": {
+    "message": "ライブラリ",
+    "sourceHash": "cedbd5241f9b7cb43775367cd9103d7693dac740fd5036783a44bc064d183450"
+  },
+  "settings.library.newNotesGoTo": {
+    "message": "新しいノートの保存先",
+    "sourceHash": "db53d31535cf90e22354d1e8106b12e0b6e2f78e853dca98d4cdd9f0eaa88152"
+  },
+  "settings.library.newNotesGoToDescription": {
+    "message": "フォルダのメニューから作成したノートは、引き続きそのフォルダに入ります",
+    "sourceHash": "b0e25e1b3101a9d6a626dd1e84baf38c06410787f5f751313a729e45c7079282"
+  },
+  "settings.library.noMatches": {
+    "message": "「{query}」に一致するものはありません",
+    "sourceHash": "6f1bc0d5c6a316f0d22bbe6ee680f2cea32455e16e929b1855f990bdc7cbb774"
+  },
+  "settings.library.note": {
+    "message": "ノート",
+    "sourceHash": "9b3af53f5bf12964c6d87742914b8f9aa500cabcfb8410de3723595ce7e25319"
+  },
+  "settings.library.notePreviews": {
+    "message": "ノートのプレビュー",
+    "sourceHash": "0d2a6f8a647da3be273a46519295f068197323999570d175976e5922b9ec406c"
+  },
+  "settings.library.notePreviewsDescription": {
+    "message": "各ノートの下に冒頭の数行を表示",
+    "sourceHash": "99e8892be105160cb6df3422d4b78fc10c4612ebfa9b98e265399d1f13c3b2f2"
+  },
+  "settings.library.openTo": {
+    "message": "起動時に開く",
+    "sourceHash": "d59f74be3a24eea52b874f27bac8484c82560f72f2bd2284311b4ff1957f8d69"
+  },
+  "settings.library.openToNote": {
+    "message": "開くノート",
+    "sourceHash": "9d90759e5ec373f1025f29db60feda36d8b23dd2d393cb36dac7783842afcda6"
+  },
+  "settings.library.openToProject": {
+    "message": "開くプロジェクト",
+    "sourceHash": "03fa0b8ae708c2ec00201b1c495b88804ae6c1cfcec64097d950c44289d8742a"
+  },
+  "settings.library.project": {
+    "message": "プロジェクト",
+    "sourceHash": "bace9f6e5f58287ef0b35f42d20a590cdd42b36299f605d2c381b5971a1b532e"
+  },
+  "settings.library.root": {
+    "message": "/ ルート",
+    "sourceHash": "e7bf4d7a8f79ff71503295871069711c8626b3530f89951141ea8cff7681aab2"
+  },
+  "settings.library.searchFolders": {
+    "message": "フォルダを検索...",
+    "sourceHash": "fa9e87337bffc32ebeb4737cbed6fc344c5217713bf49e62ae9aa36183dcf535"
+  },
+  "settings.library.searchNotes": {
+    "message": "ノートを検索...",
+    "sourceHash": "0c41bb1b3419f21d72fcf7a69b6c108a9ad6ae66b2abf32520294b5cb7c5ddac"
+  },
+  "settings.library.searchProjects": {
+    "message": "プロジェクトを検索...",
+    "sourceHash": "35f1d67f082897286398faa987ef97ba82092c663552cf441f519212c28e3c22"
+  },
+  "settings.library.showDotFolders": {
+    "message": "ドットフォルダを表示",
+    "sourceHash": "ced61c3013e93a802e55a837b4605bf03d605ef385c2efced42f29ebebcbc722"
+  },
+  "settings.library.showDotFoldersDescription": {
+    "message": ".obsidian や .github などのフォルダ",
+    "sourceHash": "5dec8c471f03cf11eae9478b10c042df4ca693a19a91a27c9b5222be8cc58237"
+  },
+  "settings.library.sidebarNavigation": {
+    "message": "サイドバーのナビゲーション",
+    "sourceHash": "237e8178848ed88a1c888a3df75283367a940d7b5f1b663febe7cd0ecdb0a4e8"
+  },
+  "settings.library.sidebarNavigationDescription": {
+    "message": "左端からスワイプすると、戻る代わりにコンパクトなファイルツリーを表示",
+    "sourceHash": "a91d6ecfd171f16e75ffc0a333fe91b6c239754e774ca13ef00ea034b1297395"
+  },
+  "settings.library.whenOctarineOpens": {
+    "message": "Octarine の起動時",
+    "sourceHash": "c73aa714a29b932fffb7634f4cc903c02787c7eb0b589683906eb05585df08c1"
+  },
+  "settings.license.active": {
+    "message": "未処理",
+    "sourceHash": "4949ca084b3a1e6da16243540e0bbb9731e3bca0a4713dfd0694f9c316b2db34"
+  },
+  "settings.license.confirm": {
+    "message": "無効化",
+    "sourceHash": "609c7c90e9aa5465f0c1091b0901f1891d6ccd6e003d609fc81b167e4f34997e"
+  },
+  "settings.license.confirmDescription": {
+    "message": "この {device} では、キーで再度有効化するまで Octarine はロックされます。",
+    "sourceHash": "3712936345935bf3957acb2a3523c69177cdeb7bf6acea494792ab40ea84737a"
+  },
+  "settings.license.confirmTitle": {
+    "message": "ライセンスを無効にしますか？",
+    "sourceHash": "5b9ea788fba3e5f81b0124c649dd3e19718d97bf4e1438b5dbcb55ef02c02e1f"
+  },
+  "settings.license.deactivateFailed": {
+    "message": "無効化できませんでした。接続を確認して、もう一度お試しください。",
+    "sourceHash": "6a6ba91be646e24f7a19522ce5ae404038573e9f6fde52604100a7cd12c12793"
+  },
+  "settings.license.deactivateOnDevice": {
+    "message": "この {device} で無効化",
+    "sourceHash": "de128d34eedf1dea68661d6a21fa894bd265ffeed64c5af60bfedc024d736a15"
+  },
+  "settings.license.deactivating": {
+    "message": "無効化しています…",
+    "sourceHash": "0d83db83bd099c66765c170e4cb94c3656460f081d40b445e01974d286e29054"
+  },
+  "settings.license.footer": {
+    "message": "ノートはディスクに残ります。再度有効化するにはキーが必要です。",
+    "sourceHash": "2bcb600053c05cf86028a55c109fa365ea319304858e4fe6ede502509366886e"
+  },
+  "settings.license.inactive": {
+    "message": "無効",
+    "sourceHash": "5074bdb0109785c0a8dcb650f8133c35ef8b3a5f3d3f34960094ecdc66c890f5"
+  },
+  "settings.notifications.dailyNote": {
+    "message": "デイリーノート",
+    "sourceHash": "bee1b7e618135c6eef560b4733c236e8d3872c41136dfbc68e3f7e572ab31df0"
+  },
+  "settings.notifications.days": {
+    "message": "曜日",
+    "sourceHash": "23afdc2e76c729867ead1b78a0bf3c1a2e66d092c367a2406e92404ef500ef14"
+  },
+  "settings.notifications.deniedBody": {
+    "message": "以下の設定は保持されますが、iOS の設定で通知を許可するまで通知は届きません。",
+    "sourceHash": "a0ac63bd4bd588a6ad000e69c7a12ae42a9a3e814d98e813504ed66722bc3c11"
+  },
+  "settings.notifications.deniedTitle": {
+    "message": "Octarine の通知がオフになっています",
+    "sourceHash": "74caec12e058283d7672ed57eb268682c6fc9d64fd1ed769655ae2770132b9e0"
+  },
+  "settings.notifications.dueToday": {
+    "message": "今日が期日",
+    "sourceHash": "65587cf34e1a55ef9d821691851f3939f0cfb9af22538708786bd3e85d0db5c4"
+  },
+  "settings.notifications.dueTodayDescription": {
+    "message": "期日が今日のものと期限切れのものを、1 件の通知でお知らせします。",
+    "sourceHash": "062cd8e56a06ac67ee6ac4e4bc90e4ed8fed596fa7561ca80ffea3ae17fba0b2"
+  },
+  "settings.notifications.footer": {
+    "message": "リマインダーはこの {device} で設定されます。別のデバイスでタスクを変更した場合、Octarine はこちらで次に開いたときにリマインダーを更新します。",
+    "sourceHash": "828dc66914ecdb4a60e51fcb880ebdcd5b523646067a42518590878ea495186e"
+  },
+  "settings.notifications.inbox": {
+    "message": "受信箱",
+    "sourceHash": "748613ffe44a5d959cd0df6b72731aa97c31b0f0a9ec957060eb9baf61983ee3"
+  },
+  "settings.notifications.openIOSSettings": {
+    "message": "iOS の設定を開く",
+    "sourceHash": "27c42194ae7d1e954568c1491937c69c0e448814579fef2cfc318e6b80c69ce3"
+  },
+  "settings.notifications.recordingStopped": {
+    "message": "録音の停止",
+    "sourceHash": "b1d05564b2468c64a64e7de6d81980281060ba87c95732c378063cacedf265bb"
+  },
+  "settings.notifications.recordingStoppedDescription": {
+    "message": "通話や別のアプリによって録音が中断されたときにお知らせします。",
+    "sourceHash": "11c22f5266a4eba1aeb75992e8ff7ac49025ee741fe6f9206cb5bc1c5ba9c445"
+  },
+  "settings.notifications.recordings": {
+    "message": "録音",
+    "sourceHash": "7dfe181e466078fbff96c09aa8a2dce614c64b9ac8d966bd8ccd72024409ced9"
+  },
+  "settings.notifications.remindMe": {
+    "message": "リマインド",
+    "sourceHash": "c368ae24ff9efa12f1e1ce2ada180cfb1192b1479a9d6e9c1fc95923b26f0321"
+  },
+  "settings.notifications.remindMeDescription": {
+    "message": "ノート、タスク、メモに設定したリマインダーです。",
+    "sourceHash": "672ff53a54ab02e4b5ae0972e437aba902c6647cdf04471a7840cddedbac1610"
+  },
+  "settings.notifications.reminders": {
+    "message": "リマインダー",
+    "sourceHash": "9ed61a38be4dfd71c9162077f40e09240eda4c8b5986eb02ea5c392ab7f131d6"
+  },
+  "settings.notifications.snoozedCaptures": {
+    "message": "スヌーズしたメモ",
+    "sourceHash": "087bf523a3ec8ca0d70f5a8e2e6fe53cffd58fc14cc1ad6668698db73b7ebffd"
+  },
+  "settings.notifications.snoozedCapturesDescription": {
+    "message": "スヌーズしたものが受信箱に戻ってきたときにお知らせします。",
+    "sourceHash": "db944a2ee78958fb6202560525cea1bcdeb76df814bfb69faf750ea55c925f0b"
+  },
+  "settings.notifications.tasks": {
+    "message": "タスク",
+    "sourceHash": "29d22b656d21602bd2b527945bd9bf11e46267d5219a8975d1c1f514dc988f70"
+  },
+  "settings.notifications.time": {
+    "message": "時刻",
+    "sourceHash": "7244b9f6cd91fe0501f2f71f1291f50329018c749f5c5632e3536ef713446149"
+  },
+  "settings.notifications.upcoming": {
+    "message": "次",
+    "sourceHash": "e8740e7bcaf15ffc7ed0a9b955e45e91891bb72e5ccfd35fa99375d527374032"
+  },
+  "settings.notifications.weeklyTriage": {
+    "message": "週次の整理",
+    "sourceHash": "29c6fa1d8b7a23b964fcb3cf74eea23d22fdcedf1478d452060565c95dd83db1"
+  },
+  "settings.notifications.weeklyTriageDescription": {
+    "message": "日曜の夕方、振り分け待ちのメモがあるときにお知らせします。",
+    "sourceHash": "5037ae34bbf5fed45ea7c23d16cb1de61dcd72dab3f4c8d31af1370fa795f793"
+  },
+  "settings.notifications.writeTodaysNote": {
+    "message": "今日のノートを書く",
+    "sourceHash": "d03e29760235f4f4205e28d2aadac233abef33a4344d2ca7caaa60294fbb0646"
+  },
+  "settings.notifications.writeTodaysNoteDescription": {
+    "message": "今日のノートを開き、すぐに入力できる状態にします。",
+    "sourceHash": "54482622c65bbf2a9c9e806c18c8acefaf47fcc59f9c9f92fadf410be8aa92bf"
+  },
+  "settings.page.about": {
+    "message": "アプリについて",
+    "sourceHash": "c9839bcbc4bc2309b054e502842395d782fc173ea6e9760e881b4771c649b20a"
+  },
+  "settings.page.addProvider": {
+    "message": "プロバイダを追加",
+    "sourceHash": "8f0b80e9e6270f008c85757b9b85a01b6fff13eaeb0c71ccea4e2b704016c5e5"
+  },
+  "settings.page.ai": {
+    "message": "AI",
+    "sourceHash": "1f2484cb0d15ee75a2ac2a9b8ab80b4f18b722c534c5c757a03d6f0149026987"
+  },
+  "settings.page.aiModel": {
+    "message": "AI モデル",
+    "sourceHash": "606efb79ccbdaab917a6bfa2f82bff28c09452a0d3682f1ddbbad2d9865ed032"
+  },
+  "settings.page.appearance": {
+    "message": "外観",
+    "sourceHash": "edcc338748d90fd78fc61a919cb6fba5263b0e05062f9da1e5399230732b178d"
+  },
+  "settings.page.customProvider": {
+    "message": "カスタムプロバイダ",
+    "sourceHash": "4376cff153214d8d51f5cf12ed74e8ddcb00e50ff4a93bf899cdd9560e591d29"
+  },
+  "settings.page.darkTheme": {
+    "message": "ダークテーマ",
+    "sourceHash": "b29c74cc050963cc757b1d9a8aeec6875f66e566b821250ba9f9bb541b2840f1"
+  },
+  "settings.page.dateTime": {
+    "message": "日付と時刻",
+    "sourceHash": "0e455172a35741a3704f3f6c27a2bc6cff664bb37257197416cee3d1d9dd3a71"
+  },
+  "settings.page.deleteWorkspace": {
+    "message": "ワークスペースを削除",
+    "sourceHash": "3c6a39df6d9930f15f218d758458501a6d0a4d856b0082a9c8b7c110d3e86514"
+  },
+  "settings.page.dictation": {
+    "message": "音声入力",
+    "sourceHash": "e2dbe4b937de2c26220bc8c569467694efdd3e79e00a084682a8c689a5448116"
+  },
+  "settings.page.editor": {
+    "message": "エディタ",
+    "sourceHash": "e5bcb91abf716134f2b33e67745d39955373476da8a4adab92e9f18614beb246"
+  },
+  "settings.page.feedback": {
+    "message": "フィードバックを送信",
+    "sourceHash": "79bee48f00cf133c1d374a57088552b06c85fbcd467adb446ce7cb24bd799f9e"
+  },
+  "settings.page.gitSync": {
+    "message": "Git 同期",
+    "sourceHash": "ad4b21e2bda62111b430d066fc2f2f7a53a587d5a2b5325ebaa9e0aa0752b85c"
+  },
+  "settings.page.inbox": {
+    "message": "受信箱",
+    "sourceHash": "3c9d33a6bf4af4aaa773f11e6f4bd94bc19d3375db59566a16e6dab6b1fd87de"
+  },
+  "settings.page.library": {
+    "message": "ライブラリとファイル",
+    "sourceHash": "8601edad4a1edbece4e6e60ac64c778970352c62aa45285b5f4fee19747f86de"
+  },
+  "settings.page.license": {
+    "message": "ライセンス",
+    "sourceHash": "9d686302f69d136073eeb4495444c8eb3a5f39db8ac83ec3d635f0c89b161119"
+  },
+  "settings.page.lightTheme": {
+    "message": "ライトテーマ",
+    "sourceHash": "6dd54f8ec431acbe4c6078c565f1957b8e7ef1784543bc15f7e1a94881b9e1c9"
+  },
+  "settings.page.manual": {
+    "message": "手動",
+    "sourceHash": "61c645287407cfe834c3bfc6000d7328b300cfc4662112c56b6d80600e1212fb"
+  },
+  "settings.page.newCommand": {
+    "message": "新しいコマンド",
+    "sourceHash": "2b97bafe2be03035f746cc8290554b78f75d86d82526ac31b25e5e4aa6a1b02a"
+  },
+  "settings.page.notifications": {
+    "message": "通知",
+    "sourceHash": "ca3a55dd26d976c3094da119bf02404dbc079735da91264b455464ab2124fd34"
+  },
+  "settings.page.quickActions": {
+    "message": "クイックアクション",
+    "sourceHash": "0027515842abac60d93261e73338197251062e595d07525c781fb706b179e747"
+  },
+  "settings.page.rewriteCommands": {
+    "message": "書き換えコマンド",
+    "sourceHash": "3dec98f441d8027de470766ea35fa37a310ecc892c3d3d8de6a1420662ee6ce1"
+  },
+  "settings.page.sharing": {
+    "message": "共有",
+    "sourceHash": "3d9f10aeb278b5129b4e4a1169e282d67e7fd56d7d7419024c517ec3ab2eb84f"
+  },
+  "settings.page.tasks": {
+    "message": "タスク",
+    "sourceHash": "3a0b732a6c83f9fcac780141fab8878cc6bda08188e84e2e2779c87e9ddc09be"
+  },
+  "settings.page.toolbar": {
+    "message": "ツールバー",
+    "sourceHash": "4835d01e914119ab8349844b5a2eb27d5e202f3dcdac460a1ee340ac3a80a4b6"
+  },
+  "settings.page.upcoming": {
+    "message": "次",
+    "sourceHash": "af83703aba37d5b3accca1fd3018333ac0b0bd76dd4d6663270d60791eb882fc"
+  },
+  "settings.page.workspace": {
+    "message": "ワークスペース",
+    "sourceHash": "d6e6ce6f94857442de4fdaf1eb90fa875c87f0ae8b7d7b06431588e1a47fe915"
+  },
+  "settings.reorder.moveDown": {
+    "message": "{item} を下に移動",
+    "sourceHash": "386344b327ecb0cbb07ca01655247e79193ea3335878a78e90c3d29ef7e29003"
+  },
+  "settings.reorder.moveUp": {
+    "message": "{item} を上に移動",
+    "sourceHash": "a5bddaab9466ccc44e56d36f497db96e671c4aac184cd5d0fa43e19f1edcf682"
+  },
+  "settings.reorder.remove": {
+    "message": "{item} を削除",
+    "sourceHash": "14bc4a1eb389b07435e81d768adbc54411018eadb058a030be95215f9221ba9c"
+  },
+  "settings.rewriteCommands.caption": {
+    "message": "AI の書き換えメニューに表示されます。モバイルでは閲覧のみです。編集はデスクトップで行ってください。",
+    "sourceHash": "cf4e8df4324baed097e2a71c7a11d552c9a56ce4285c519c18af41b3f8135d99"
+  },
+  "settings.rewriteCommands.empty": {
+    "message": "書き換えコマンドはまだありません。",
+    "sourceHash": "09ce7aec94eb3e43e4ff6d292237a88166ddc3432e17595bfcd83b8b2c2f5399"
+  },
+  "settings.rewriteCommands.loading": {
+    "message": "書き換えコマンドを読み込んでいます…",
+    "sourceHash": "d24f5833d1a139645ca70b146c5be0f9fa14e2101526513a090711025e67d107"
+  },
+  "settings.row.decrease": {
+    "message": "{setting} を減らす",
+    "sourceHash": "c1d06bae5ea8a4b6b6402dd8059cbb0068db9fde256b52a928817624df8b712d"
+  },
+  "settings.row.increase": {
+    "message": "{setting} を増やす",
+    "sourceHash": "4f13ed4957934e86fe23f1b578872b134f8f6366c022c2c0f71d11a981f635a2"
+  },
+  "settings.search.accessToken": {
+    "message": "アクセストークン",
+    "sourceHash": "0ee686eec774a90466db0187c8f42019a326ba91ff74265b36cd7b650d078ba4"
+  },
+  "settings.search.accessTokenKeywords": {
+    "message": "パスワード, トークン, 認証, ログイン",
+    "sourceHash": "4225f1c1d68a4ec558b91bdeee987d00696c97a5425f3d9dd17aeed7860ac03c"
+  },
+  "settings.search.aiModel": {
+    "message": "AI モデル",
+    "sourceHash": "296126b8eae1f54cdf82c92d586114ea3014f7dcf18d88e6c90bc513d7c7974c"
+  },
+  "settings.search.aiModelKeywords": {
+    "message": "プロバイダ, 提供元, モデル, 切り替え, OpenAI, Anthropic, Claude",
+    "sourceHash": "a7bff6ebb99e2365347642450353ba6aefafb10d9fc1c5cb3e49b9a2dafd2212"
+  },
+  "settings.search.autoSync": {
+    "message": "自動同期",
+    "sourceHash": "59fdf1a6ef40ca4f4f61a40cdeb5384149c0103ac58b4e8c1c03d9349185cf1f"
+  },
+  "settings.search.autoSyncKeywords": {
+    "message": "間隔, 頻度, 定期, 自動, 時間",
+    "sourceHash": "9b489258143b680bf232e3bd5beed96e86e4677972aba999ace10a6aa01f45a8"
+  },
+  "settings.search.autocorrect": {
+    "message": "自動修正",
+    "sourceHash": "750dc6cdcc1130e1ef6f68035ffffaa24c0931f8e1c1f6c3e07178dab1b5e9e2"
+  },
+  "settings.search.captureTags": {
+    "message": "メモのタグ",
+    "sourceHash": "e7eab1970854e2ea1bf9b8c4e1f73c1bbd6c17d26149d7b8301176ef4adf801c"
+  },
+  "settings.search.cursorArrows": {
+    "message": "カーソルの矢印",
+    "sourceHash": "34d323c4f26e8e9ab382ef0ca26a54a46248ff71d63c2f637b610f041cf17343"
+  },
+  "settings.search.cursorArrowsKeywords": {
+    "message": "キーボード, 操作, 移動, 方向キー, ショートカット",
+    "sourceHash": "874014e1024dcba67911669f00c57b974192e12d191ea23cd4654e4e18029669"
+  },
+  "settings.search.darkTheme": {
+    "message": "ダークテーマ",
+    "sourceHash": "ad7121951384d24eba8c0bd016742067afa862a25955bdce79e4043c8970a623"
+  },
+  "settings.search.darkThemeKeywords": {
+    "message": "配色, カラー, ダーク, 夜間, 暗い, テーマ, モード",
+    "sourceHash": "354cb9ac6d6cddab05bed545bdf4bc943bc1e659f0a1397b8e5bfb78673d52e0"
+  },
+  "settings.search.dateFormat": {
+    "message": "日付の形式",
+    "sourceHash": "a37ceaf4273e4dcd99b2f63ac2d84b0d374eececef88804785f020148f4b190b"
+  },
+  "settings.search.deactivateLicense": {
+    "message": "ライセンスを無効化",
+    "sourceHash": "44b3ae33f43baac938b6eafe2560514ce61f6a668dac2e370c97df79ba1bb8b2"
+  },
+  "settings.search.deactivateLicenseKeywords": {
+    "message": "Pro, ライセンスキー, 解除, 認証解除",
+    "sourceHash": "f0dbb76de32c4bddae05269bfaeb9daf0b23e3903b9a7da24166a2376a36d92b"
+  },
+  "settings.search.deleteWorkspace": {
+    "message": "ワークスペースを削除",
+    "sourceHash": "3ff213d65cc39597f88a725977d22c9644785f17363c5b940283c9fcf5cb1cfd"
+  },
+  "settings.search.deleteWorkspaceKeywords": {
+    "message": "削除,取り除く,消去,除去,外す",
+    "sourceHash": "a82677f6e3fc84afe35eb4c6f8f5ef1606527037297ca1000daaf24ad2ae18c3"
+  },
+  "settings.search.dictationLanguage": {
+    "message": "音声入力の言語",
+    "sourceHash": "6d82a0b04498120be87999596510e7e2365f3512c13287aaae0356f60065d79e"
+  },
+  "settings.search.dictationLanguageKeywords": {
+    "message": "ウィスパー, 音声認識, 音声入力, 言語",
+    "sourceHash": "df68d11ddc032bba9afeac0f908090ed8ac150425785899cd6c7b1daa6248edd"
+  },
+  "settings.search.dictationModel": {
+    "message": "音声入力モデル",
+    "sourceHash": "29c8ef0facf8eef797ed518bed0c19f96fa59d3e724b7f5615a57cc77a08d7c6"
+  },
+  "settings.search.dictationModelKeywords": {
+    "message": "ウィスパー, ダウンロード, 音声認識, モデル",
+    "sourceHash": "cd104548dc742b63cb1187df8a7a600454890d7a8ccf4acd6c6636b01e1b2f9a"
+  },
+  "settings.search.dueToday": {
+    "message": "今日が期日",
+    "sourceHash": "be96f3d7608e399374ce436a8d61091d3497431d6f57a5993ac98905cd944401"
+  },
+  "settings.search.dueTodayKeywords": {
+    "message": "タスク, 期日, 今日, リマインダー, 通知, アラート",
+    "sourceHash": "85875cb02d798fb936551dd6a6815afbc4be310a51fa9b5a055dde286b378f02"
+  },
+  "settings.search.editorFont": {
+    "message": "エディタのフォント",
+    "sourceHash": "69bf4ab150d7c08e5f5ef7b53d10f61f300af04fa5a4d69a64b4529eebf57958"
+  },
+  "settings.search.editorFontKeywords": {
+    "message": "書体, 字体, 文字, 活字",
+    "sourceHash": "35cddc495ebc1224f2b53f96859715890cae085cc503b45279c9eafb3c901dac"
+  },
+  "settings.search.haptics": {
+    "message": "触覚フィードバック",
+    "sourceHash": "aa5f79e3c8eedd7e0febd57108322c272609f5af89c6c1c6cb0770b995f944bc"
+  },
+  "settings.search.hapticsKeywords": {
+    "message": "振動, バイブ, 触覚, ハプティクス, 感触",
+    "sourceHash": "4287ab37f21f882786bdc410b0a243c304b44978d30016b87310b7a909c5b678"
+  },
+  "settings.search.inboxBadge": {
+    "message": "受信箱のバッジ",
+    "sourceHash": "d58179a09af527dcb66f3fe993ea536fdf9396fc69d0e63028e24e77e0ebd804"
+  },
+  "settings.search.inboxBadgeKeywords": {
+    "message": "件数, 数, 数字, タブ",
+    "sourceHash": "11304f7559638595027cdf4f250f13c8de1573527b4e9711ec3cab9a53dc7a32"
+  },
+  "settings.search.insights": {
+    "message": "インサイト",
+    "sourceHash": "3c9930f28a3b161601da38ac286b4a5281233af5f283450d914ec25102a53c82"
+  },
+  "settings.search.insightsKeywords": {
+    "message": "質問,尋ねる,聞く,アシスタント,チャット",
+    "sourceHash": "8c8fff31c3721f587c3326ea84dcb4737e76949703dd3a30f4f47b4a26359c2f"
+  },
+  "settings.search.interfaceFont": {
+    "message": "インターフェースのフォント",
+    "sourceHash": "43908e3158eed70759b9618daf21f2af09cb40ac6065781b0a510d3de4d47c2a"
+  },
+  "settings.search.interfaceFontKeywords": {
+    "message": "書体, 字体, 文字, 活字",
+    "sourceHash": "74e82ced2d060a805758f46131fe8612f493b988a9a8bf876cb85f38b65acf1b"
+  },
+  "settings.search.interfaceTextSize": {
+    "message": "インターフェースの文字サイズ",
+    "sourceHash": "5519a18514100091f29f6164fd9e13d5832865f7234dbd06a2a9b3316e1c90e9"
+  },
+  "settings.search.interfaceTextSizeKeywords": {
+    "message": "フォントサイズ、文字サイズ、文字の大きさ、字の大きさ",
+    "sourceHash": "e6e7d3a999c47a46fc8a57ddee86bedcc8d35d3bb966eefb42855cd283f73993"
+  },
+  "settings.search.letterSpacing": {
+    "message": "文字間隔",
+    "sourceHash": "25b77ad048c9045b4b270b2d6a710a76347eb6a0985d6507e1881194f60a57d4"
+  },
+  "settings.search.letterSpacingKeywords": {
+    "message": "字間, 字送り, トラッキング",
+    "sourceHash": "c11cdd8229d6bcb391db2e5e526e3deeb3cea99bd0d6d355d2eb2ada6dc4b055"
+  },
+  "settings.search.lightTheme": {
+    "message": "ライトテーマ",
+    "sourceHash": "a5ee584cdde4742157a032cd4ba761b6162b6f6957024c4cd651666519cbef2e"
+  },
+  "settings.search.lightThemeKeywords": {
+    "message": "配色, カラー, ライト, 明るい, モード",
+    "sourceHash": "f852c648a6747353053dbc65f1c2f441c3b49660524f5a1bf6bf9cccf105200f"
+  },
+  "settings.search.lineHeight": {
+    "message": "行の高さ",
+    "sourceHash": "d543f9c39b0f0a5c71bbb68f3a63bca765a8d90a50188888b732dd00fc7d1671"
+  },
+  "settings.search.lineHeightKeywords": {
+    "message": "行間, 行送り, 間隔",
+    "sourceHash": "8269e858eef79c0b6f9c06c8f5650a784da42a08c507d11e5a85cb2e02b67bd6"
+  },
+  "settings.search.lineWidth": {
+    "message": "行幅",
+    "sourceHash": "52bd34aa0e4f6752d56d5392fcebb5f4b27d6e4335b78a50726f02dd26479aac"
+  },
+  "settings.search.lineWidthKeywords": {
+    "message": "エディタ幅, 幅, 横幅, アイパッド",
+    "sourceHash": "d8c8880c35642dc935d086750d5a35e1cdbcbc13ed9c6fe75e784493e4af5087"
+  },
+  "settings.search.newNotesFolder": {
+    "message": "新規ノートのフォルダ",
+    "sourceHash": "ae0a2ec3aae0d37e6c0ba7485b55e26eb9c6e2bdaa3be5a24ff2439f8322173c"
+  },
+  "settings.search.newNotesFolderKeywords": {
+    "message": "デフォルトフォルダ,初期フォルダ,既定のフォルダ,保存先,標準フォルダ",
+    "sourceHash": "75d9eacef2370eab1bf425d39adf2919c063417ef8e055cc4b888ef5c6bf7e72"
+  },
+  "settings.search.notePreviews": {
+    "message": "ノートのプレビュー",
+    "sourceHash": "19274ff998cf80670ca0eacaf9f4d495382a0111b755f343da3cbbb2b216ea5a"
+  },
+  "settings.search.notePreviewsKeywords": {
+    "message": "非表示, 隠す, 表示しない",
+    "sourceHash": "3ad360989b0a06d6fd6954c1ab2b698ce234a207ea78baa1233a6f86421ecf13"
+  },
+  "settings.search.openTo": {
+    "message": "起動時に開く",
+    "sourceHash": "3009ba58bee25046d79434ae329333c41d32452abd65e95fbd4d721deeb646e4"
+  },
+  "settings.search.openToKeywords": {
+    "message": "起動, 立ち上げ, 開始, タスク, プロジェクト, ノート, ホーム画面, 初期画面",
+    "sourceHash": "56ff6df54c7d18aada97754fcf40aaaf096a7f2947f4dca098f301159e03fe60"
+  },
+  "settings.search.publicLinks": {
+    "message": "公開リンク",
+    "sourceHash": "b6e9aa4668e4a80a0bf65c4963aa600dace5e5f6a0d1cc4b9b4f54cb7fec08a5"
+  },
+  "settings.search.publicLinksKeywords": {
+    "message": "公開, 共有, 発行, 公開リンク",
+    "sourceHash": "2817087e67af55fbfd4f206a8a6e514538cc11a7ab9bec13e588a405d09bed03"
+  },
+  "settings.search.quickActions": {
+    "message": "クイックアクション",
+    "sourceHash": "79fb30023fc4edd3159884149e794048b14e08874854fee263c929ebd5ed979e"
+  },
+  "settings.search.quickActionsKeywords": {
+    "message": "執筆アシスタント, 書き換え, 言い換え, コマンド, ボタン",
+    "sourceHash": "252e1bd3f59080d198ab65790087e660ddbaa815e3e12ba0b36b997c79e1c004"
+  },
+  "settings.search.recordingStopped": {
+    "message": "録音が停止",
+    "sourceHash": "51afe97d227bfe64a6f04c8d92d276655026b2a56d8c5fa111f398e3dceaa1d6"
+  },
+  "settings.search.recordingStoppedKeywords": {
+    "message": "録音, 中断, 通話, 通知",
+    "sourceHash": "338bf8a415117ece1dce2ab18a1a18d8bf1a8efa7444bdc83780f762ac8bef98"
+  },
+  "settings.search.renameWorkspace": {
+    "message": "ワークスペース名を変更",
+    "sourceHash": "4ade0ce358e53d53fe18cceac48e1899a9ae971fa7c3579276606e623ef2d587"
+  },
+  "settings.search.renameWorkspaceKeywords": {
+    "message": "名前, 名称, 色, カラー",
+    "sourceHash": "a5824c624392f4e7d7ea1fa9761534a9cffd658b43c2ccbdbf986b27938b7513"
+  },
+  "settings.search.rewriteCommands": {
+    "message": "書き換えコマンド",
+    "sourceHash": "c83399bb33ae48b709aad21269470465fbc4e5bf5eb4021d64968ee915fefd80"
+  },
+  "settings.search.rewriteCommandsKeywords": {
+    "message": "スラッシュ, プロンプト, 指示, コマンド",
+    "sourceHash": "0837df22d882503ccad2a14b6682b3492b231daa191f4dbec49d7aae2b0ff66c"
+  },
+  "settings.search.showDotFolders": {
+    "message": "ドットフォルダを表示",
+    "sourceHash": "314e8cc7e7d16527abf8bc789314d67467abe7cefae7eea84b7d009db26b5f63"
+  },
+  "settings.search.showDotFoldersKeywords": {
+    "message": "隠し, 非表示, 隠しフォルダ, ドットフォルダ, .obsidian",
+    "sourceHash": "cb1dc20bad3c76f42770c866196959a9068efe6afb93d97c981e502793ef9c22"
+  },
+  "settings.search.showToolbar": {
+    "message": "ツールバーを表示",
+    "sourceHash": "b1ee82f7a9fd2bf7636685cc7416f68d91e89088931eaac37d8acd679e94e77b"
+  },
+  "settings.search.showToolbarKeywords": {
+    "message": "キーボード, 入力補助, ショートカット",
+    "sourceHash": "830b1c77aa80aaeece0a43f00d3f9fa965fac01e18b1ce2e190ce10e17d7a05d"
+  },
+  "settings.search.sidebarNavigation": {
+    "message": "サイドバーのナビゲーション",
+    "sourceHash": "d49be166207e6a7c579b68b5b4a20eddbefa832b3c968c4aa0901d63f312cd22"
+  },
+  "settings.search.sidebarNavigationKeywords": {
+    "message": "ファイルツリー, フォルダ, 階層, 一覧",
+    "sourceHash": "b0b8053c5eca6bd9e84683fcc83e95904bfd08a7d5c053ad3d95f6a3bfd60ab5"
+  },
+  "settings.search.slashCommands": {
+    "message": "スラッシュコマンド",
+    "sourceHash": "a2dbc23eaf1ef7dae4728e1907a73e4a2e8881cbe4b5e0ae7bc131af1e1a62ef"
+  },
+  "settings.search.snoozedCaptures": {
+    "message": "スヌーズ中のメモ",
+    "sourceHash": "8127b773ab595ba11305a86c13c8ae9253188c9678281e4e97d5df1aae803a50"
+  },
+  "settings.search.snoozedCapturesKeywords": {
+    "message": "受信箱, スヌーズ, 通知, 後で, 再通知",
+    "sourceHash": "4e653b41b869325cb7d8ed8d3fbc052e889a3fbb31e50e67fd4195928411b559"
+  },
+  "settings.search.spellcheck": {
+    "message": "スペルチェック",
+    "sourceHash": "cf22c8de5675565e15c79fe215dcda6f8018163a48467b5fc38b673e7ebc7cc8"
+  },
+  "settings.search.spellcheckKeywords": {
+    "message": "スペル, つづり, 誤字脱字, 校正",
+    "sourceHash": "55b71e34c55f919dcde2174b17588736cac4fd913f5003cb7ceb5e60210ef6ae"
+  },
+  "settings.search.strikeThroughDoneTasks": {
+    "message": "完了したタスクに取り消し線",
+    "sourceHash": "ecaf1e435da1e9ed047d52e8f64e7e4b88c3f00f0f69d8389609785c99320134"
+  },
+  "settings.search.strikeThroughDoneTasksKeywords": {
+    "message": "完了, 済, 取り消し線, 打ち消し線, チェック",
+    "sourceHash": "61bfa2e73f26a26aa9cc3742d32dfb3bbd83921cc8392cf56e854ffb4fec7bcd"
+  },
+  "settings.search.taskLinks": {
+    "message": "タスクのリンク",
+    "sourceHash": "62f1c1260777fb48ee677a6ca29715fc4e463aea70854a24319daed94002770b"
+  },
+  "settings.search.taskLinksKeywords": {
+    "message": "タスクリンク, リンク表示, 短い, 大きい, ID, タイトル, ウィキリンク, チップ",
+    "sourceHash": "7f094889bac3b6b9bc8797f4d7082b004ab79a8cdc80b81b2fb3e1cd5d9a21b3"
+  },
+  "settings.search.textSize": {
+    "message": "文字サイズ",
+    "sourceHash": "e5e56428b29947b8ba13cde5bc45d587de079374d504c8849efb379c67528386"
+  },
+  "settings.search.textSizeKeywords": {
+    "message": "フォントサイズ、文字サイズ、文字の大きさ、字の大きさ",
+    "sourceHash": "29d71619c57d6123a2230a37bb412ed32e9322cfa7cc38822db182725175a62f"
+  },
+  "settings.search.toolbarButtons": {
+    "message": "ツールバーのボタン",
+    "sourceHash": "b6fcf717376c7cf2f49bd81c795dff368bfb439b9a921a9d2d06e92f4a2c52d6"
+  },
+  "settings.search.toolbarButtonsKeywords": {
+    "message": "並べ替え, 並び替え, 順番, 追加, 削除",
+    "sourceHash": "a2111309173ed9304c40d426c19809b3c24241641e00a3f41d539b1f38a90e28"
+  },
+  "settings.search.twentyfourhourTime": {
+    "message": "24時間表記",
+    "sourceHash": "002a42fec375ef79fdfc0626ddc8efe3e0a6a6a6390d6e85efede7365f83521c"
+  },
+  "settings.search.twentyfourhourTimeKeywords": {
+    "message": "時計, 時刻, 時間表示, 12時間",
+    "sourceHash": "e72b43706cf5ccc7dcc115120b72229f230b43e2c914b5c1d9b8ff92d1dca5de"
+  },
+  "settings.search.upcomingReminders": {
+    "message": "今後のリマインダー",
+    "sourceHash": "72e1bbc0c0cd5942138f0c460aaf406dffb30666a54e161c28081867e38addf8"
+  },
+  "settings.search.upcomingRemindersKeywords": {
+    "message": "リマインド, 通知, お知らせ, アラーム, 通知設定",
+    "sourceHash": "89caed096ea96dd84c77c2ddbf0614c6cd2c90653325e68f34aa6b847ece7212"
+  },
+  "settings.search.weekStartsOn": {
+    "message": "週の開始曜日",
+    "sourceHash": "19737b9351561df77a05ed009ac4184e89d493add44dea84e5dda4554eb27033"
+  },
+  "settings.search.weekStartsOnKeywords": {
+    "message": "週の始まり, 週始め, 月曜, 日曜, カレンダー, 開始曜日",
+    "sourceHash": "ad632566a0348843b26c4404e12e255acc1b834f0e0bab28a50c3da79100996c"
+  },
+  "settings.search.weeklyTriage": {
+    "message": "週次の受信箱整理",
+    "sourceHash": "27c794bca020c1eda5e094cb5303d765d34969fad6bc58b6feabb4396647d74a"
+  },
+  "settings.search.weeklyTriageKeywords": {
+    "message": "整理, 振り分け, 日曜日, お知らせ, 週次",
+    "sourceHash": "a310db21ab80e4e67cd5b9dcee1d8a3feaf4b15d440594932046883a2363bb80"
+  },
+  "settings.search.widgetColor": {
+    "message": "ウィジェットの色",
+    "sourceHash": "cc93b22292157e826732124c1a8d522829877b422aaf939e770884014b6cba2c"
+  },
+  "settings.search.widgetColorKeywords": {
+    "message": "色, カラー, ホーム画面, 配色, テーマ色",
+    "sourceHash": "776286a243fbfe35644cb50fc35a49f025f647e892de0d2d63a96814fb800d98"
+  },
+  "settings.search.writeTodaysNote": {
+    "message": "今日のノートを書く",
+    "sourceHash": "2b00ae9a2fe1eb99f1ac19220cd20be7415f010c603679902d37647321350c81"
+  },
+  "settings.search.writeTodaysNoteKeywords": {
+    "message": "デイリーノート, 毎日, リマインダー, 通知, 日記, 日次",
+    "sourceHash": "3f030e516976678fb91ba827d4eb39cc7bb172ec893217127d5ce79de4d59ba6"
+  },
+  "settings.section.captureAndAI": {
+    "message": "メモと AI",
+    "sourceHash": "c402d719b36ae576eff711580ffc1b3f2bf11e68fd3d95bb68869ed3eaef873e"
+  },
+  "settings.section.lookAndFeel": {
+    "message": "外観と操作感",
+    "sourceHash": "72c6637965cc86dd7ede9217ecf595faaf5fbabb1e5a80b9f4ab3db48e4b8a23"
+  },
+  "settings.section.notesAndSync": {
+    "message": "ノートと同期",
+    "sourceHash": "e94767493885fb5b0d956863cd922ea71d31119d6088d35ef5b93d9df6b02490"
+  },
+  "settings.startup.dailyNote": {
+    "message": "今日のノート",
+    "sourceHash": "f48e1105a40be63bdbae4580683bb713f8508acbbfdf25337cb7585fb0cf6e06"
+  },
+  "settings.startup.inbox": {
+    "message": "受信箱",
+    "sourceHash": "e553545c55c2be4716c1f47fd632080ea0e2620ceb2c8cdbc70799a36e1a5d94"
+  },
+  "settings.startup.lastViewedNote": {
+    "message": "前回開いていたノート",
+    "sourceHash": "c0d35b75de67b8871c0a868f3bb5aa429bedcc7319d39db7c5debdfed9b63b02"
+  },
+  "settings.startup.library": {
+    "message": "ライブラリ",
+    "sourceHash": "6a86a8b817860374d291fd0839b7d99f860bbe154fbb7c3791cbb8a71bb5fff3"
+  },
+  "settings.startup.note": {
+    "message": "特定のノート",
+    "sourceHash": "a1418576adf8677a5d10be879986c81f683f1ab3c293e6b88e7c6f9ab92a0f91"
+  },
+  "settings.startup.project": {
+    "message": "特定のプロジェクト",
+    "sourceHash": "7069eeb38558709a8d36b45f978178d96d959d44b4dba27c52982cc086162d1d"
+  },
+  "settings.startup.properties": {
+    "message": "プロパティ",
+    "sourceHash": "2400801678625119add5c825d2abe831c0ffc37083386105e9ae18c998c7328f"
+  },
+  "settings.startup.search": {
+    "message": "検索",
+    "sourceHash": "9323f043a049a70ab46b587e0db0a2e98e9b20812fbed026269a4d42a62e9dd2"
+  },
+  "settings.startup.tags": {
+    "message": "タグ",
+    "sourceHash": "932b196f3b9b97a02430342c488874163ae1d1d5585b9f64f29b4bada731d410"
+  },
+  "settings.startup.tasks": {
+    "message": "タスク",
+    "sourceHash": "64fedd37852478fde0a87c6ad4822fd92252c7c7208b1e7df44ee0bba4498432"
+  },
+  "settings.theme.ayuDark": {
+    "message": "Ayu Dark",
+    "sourceHash": "1acdecde18f2f38f715e135e4e0991e1edcae8bf0a2f967427e80c6abfb475dc"
+  },
+  "settings.theme.ayuLight": {
+    "message": "Ayu ライト",
+    "sourceHash": "ae0e9140f69287467b1ff72e5a6d3dfac144ebfa5714099eb477217d21c59a7c"
+  },
+  "settings.theme.brightLight": {
+    "message": "Bright ライト",
+    "sourceHash": "9214d111f73aa79fe78804fbf604f7daad17d1dca2a92af87fe4e10684fda3df"
+  },
+  "settings.theme.catppuccinFrappe": {
+    "message": "Catppuccin Frappé",
+    "sourceHash": "9e9394e4242b3514373bfb9b07c1574da73a1baefa481d7dd06f085f03aaeca3"
+  },
+  "settings.theme.catppuccinLatte": {
+    "message": "Catppuccin Latte",
+    "sourceHash": "f78067c1abaefd68b71bfe979777a5b45cbdf18c1310e85d5fa656041f313833"
+  },
+  "settings.theme.catppuccinMacchiato": {
+    "message": "Catppuccin Macchiato",
+    "sourceHash": "bb52b75072ab9bafcae7cefc260502ee647f4037aef8873109448617503a9e4c"
+  },
+  "settings.theme.catppuccinMocha": {
+    "message": "Catppuccin Mocha",
+    "sourceHash": "6d06d6dc17f5752e9b8aa5678248d850677e88d93378aabdf49388965dc8642c"
+  },
+  "settings.theme.cyberpunk": {
+    "message": "サイバーパンク",
+    "sourceHash": "ccb1e340413178105a177d9cbbe926f6281426fc5cbdb2f27c441323c17ff1b5"
+  },
+  "settings.theme.dark": {
+    "message": "ダーク",
+    "sourceHash": "b0c19247da545fff8c34cb1ebb065468f59e12ad853e0f52ec69c9b6a6b66b72"
+  },
+  "settings.theme.dimDark": {
+    "message": "Dim ダーク",
+    "sourceHash": "1ac9ca49aaf2e911f483f5dea3a3351fbdf87bfd8425c0094a341320f24dcdea"
+  },
+  "settings.theme.dracula": {
+    "message": "Dracula",
+    "sourceHash": "23f8e6a38547e36a75550526cb7c6935e9d01264dd1cc6a34a0b6b781206e095"
+  },
+  "settings.theme.forestDark": {
+    "message": "フォレストダーク",
+    "sourceHash": "32de9b3c302511e5fd60152905c8e35707026700ecbb99fc4514bf2a2dc2be98"
+  },
+  "settings.theme.forestLight": {
+    "message": "フォレストライト",
+    "sourceHash": "aee3b7fc95fe42b2b4163951997122a61fa3be0be0d502103551e814da1eaade"
+  },
+  "settings.theme.gruvboxDark": {
+    "message": "Gruvbox Dark",
+    "sourceHash": "19c9a3b9831f71293503e5b965a45171357fd0c49af2fc64edacb44aca23b15f"
+  },
+  "settings.theme.gruvboxLight": {
+    "message": "Gruvbox Light",
+    "sourceHash": "7c500f6a9dc5729a1d23b16a09607f1db9b50b56e932a29968d485daab381522"
+  },
+  "settings.theme.light": {
+    "message": "ライト",
+    "sourceHash": "f616fbb7226d5238093acccfa452168c2363f7a35f067ccc76bdbcfb13c3404b"
+  },
+  "settings.theme.monokaiPro": {
+    "message": "Monokai Pro",
+    "sourceHash": "dc6cf8ea0178f65eb908258f48e7254af5e15689f845f0dd412098264501fa5d"
+  },
+  "settings.theme.monokaiProMachine": {
+    "message": "Monokai Pro Machine",
+    "sourceHash": "426685788d05e203a1a045be4d8e394b9b05bf3633d70e2b8f161d82d7e9303a"
+  },
+  "settings.theme.monokaiProSpectrum": {
+    "message": "Monokai Pro Spectrum",
+    "sourceHash": "8e716e1adf57c54d5cee11dada883c1a8f7f183e5f3d76667c0eca8b5b72a298"
+  },
+  "settings.theme.olive": {
+    "message": "オリーブ",
+    "sourceHash": "b08c840faddc438d4e4364b1bb702ce15264c9a16d706e1a10f2aeb16910361d"
+  },
+  "settings.theme.rose": {
+    "message": "ローズ",
+    "sourceHash": "a280465e86e5c52c8937605dd5ff619cfa349e40d54223f83a0988e706af7a5b"
+  },
+  "settings.theme.rosepine": {
+    "message": "Rosepine",
+    "sourceHash": "4214650293baa6c2a87b3aefa968e03c8e644ac3abb4d60ecf079ba50be53754"
+  },
+  "settings.theme.rosepineDawn": {
+    "message": "Rosepine Dawn",
+    "sourceHash": "643f61601db4e0657962ab4674576ae3e0ecf8534d3eada028d2e2d43f24ccf9"
+  },
+  "settings.theme.rosepineMoon": {
+    "message": "Rosepine Moon",
+    "sourceHash": "65ca06de293d5870ded5545b3205c93d5b6907fe7eed3d00066eaf7f7d7f7361"
+  },
+  "settings.theme.solarized": {
+    "message": "Solarized",
+    "sourceHash": "5ddf29adb4cae794452c43c1969423689c6819efcb461243086d64e67210668b"
+  },
+  "settings.theme.synthwave": {
+    "message": "Synthwave",
+    "sourceHash": "a0300350eab827f91818cd6eb9abc2e1dce5447a0007c0264d6de88b44993d59"
+  },
+  "settings.theme.synthwaveLight": {
+    "message": "Synthwave Light",
+    "sourceHash": "c68465d11769b75648bca75bbf29e34a195617778766705b4208b5f81aab48c7"
+  },
+  "settings.theme.trueDark": {
+    "message": "トゥルーダーク",
+    "sourceHash": "2e72d4c191125962ca1ac80d3a708bad77d3d7a37bd848ee7ab9061046c3e255"
+  },
+  "settings.theme.vesper": {
+    "message": "Vesper",
+    "sourceHash": "eef1e0460e03eedf7839c3e71fde5b5d501f66fc30dba6f7ca0f2dea6baec2cf"
+  },
+  "settings.theme.vesperDusk": {
+    "message": "Vesper Dusk",
+    "sourceHash": "ce53253139e99bfd197cb184fa352d933a3bb6e1b24fd14e314ddacf7dbd61f1"
+  },
+  "settings.theme.vesperLight": {
+    "message": "Vesper Light",
+    "sourceHash": "c80a937e606bafa445134b07b1670a9664cfbe369f0ccc6c6d54a3cc27529945"
+  },
+  "settings.theme.xcodeDark": {
+    "message": "Xcode Dark",
+    "sourceHash": "d789c8f0751a4321c58a3e647572f72a4369776fb7df0eb177090f56ffe5452e"
+  },
+  "settings.theme.xcodeDusk": {
+    "message": "Xcode Dusk",
+    "sourceHash": "34d6c014db2304647197c9c36c306e4b36ddada25eca784dac20bc4a77d5e608"
+  },
+  "settings.theme.xcodeLight": {
+    "message": "Xcode Light",
+    "sourceHash": "5fd87e268cc4d2a104ffa474bdea71ec2ac35616f654db541e2b67fc86774a7c"
+  },
+  "settings.theme.xcodeMidnight": {
+    "message": "Xcode Midnight",
+    "sourceHash": "dd131fad8877e150e84086e530b9d0ca7a3adb10f0ee57af8c082962b47cd6ae"
+  },
+  "settings.theme.xcodeSunset": {
+    "message": "Xcode Sunset",
+    "sourceHash": "f57ee04311cf5d952a2f889e1998249e9396dcba358836c59aadf1ad1137c90e"
+  },
+  "settings.themePicker.darkThemes": {
+    "message": "ダークテーマ",
+    "sourceHash": "c8511c4b815442e97b8ecbae0e5e0c248c17b6143df06ac1c58ae4ad60f28895"
+  },
+  "settings.themePicker.lightThemes": {
+    "message": "ライトテーマ",
+    "sourceHash": "ffd766cbc94ad211fb8c3dd8eea5780d0b6c8ca5dfadedea9a899c9d9dd9150f"
+  },
+  "settings.themePicker.noResults": {
+    "message": "「{query}」に一致するテーマはありません",
+    "sourceHash": "6d225ce8b46e34eb3fa3225c3bee8c6a256fe16617a75148669647bf99c882de"
+  },
+  "settings.themePicker.search": {
+    "message": "テーマを検索",
+    "sourceHash": "f8642f724feb86d65a5e057a9a4247a172775815c14b76acddd790648414be35"
+  },
+  "settings.themePreview.editor": {
+    "message": "WYSIWYG エディタ",
+    "sourceHash": "c968686607341b24640753d6a890156460ca7a233c57efcd53f3e98d8ddb69eb"
+  },
+  "settings.themePreview.lighter": {
+    "message": "90% 軽量",
+    "sourceHash": "c670bb9bb16d7c465236e9378ed2bf5249cdb403ba39827f2b69b1dfcbf6baea"
+  },
+  "settings.themePreview.opinionatedTool": {
+    "message": "こだわりのツール",
+    "sourceHash": "f0b74367671c8d28e6ca9925fa4bb456e339698c03c3a2524dcbc453054880ac"
+  },
+  "settings.themePreview.purpose": {
+    "message": "ノートやタスク、思考の整理",
+    "sourceHash": "3f295045447665e2ed1316572efec59337f3735a8293b79f3228b2343e358479"
+  },
+  "settings.themePreview.sample": {
+    "message": "{tagline} Octarine は、{purpose}のための{opinionatedTool}です。{editor} などを備え、他のノートアプリより{lighter}。",
+    "sourceHash": "dc99123a0ed2a4cf58e839cb767deaaa24e498f4179f3d7305b8ccd243df1c8b"
+  },
+  "settings.themePreview.tagline": {
+    "message": "つぎはぎを減らし、書くことに集中。",
+    "sourceHash": "53545aeaca3632f9db69e3a407b7e07fffcf2f1e97ab65b932a4d9ce5ec2bf2b"
+  },
+  "settings.title": {
+    "message": "設定",
+    "sourceHash": "4661e8361b46aef0c2e2acafae7bf086b8094de3c90836855bb22897f8f141fa"
+  },
+  "settings.toolbar.add": {
+    "message": "{button} を追加",
+    "sourceHash": "3b3af8af7e15c0b11678ed8746b4c4a76bb9bf43392900f59508f705fbbb9a7d"
+  },
+  "settings.toolbar.caption": {
+    "message": "「Aa」はキーボードをスタイル、見出し、リストに切り替えます。「+」はブロック、画像、日付、テンプレートを挿入します。",
+    "sourceHash": "dce9d48800f76ad9df6ca18f1d71f00a4f8bdc8fc882c6113e1c3dd6a7d03885"
+  },
+  "settings.toolbar.cursorArrows": {
+    "message": "カーソル矢印",
+    "sourceHash": "045208deb71b5d82c1e08c0171abe1e31121da3bfc01072a6ec3a2464fa52209"
+  },
+  "settings.toolbar.cursorArrowsDescription": {
+    "message": "矢印キーでカーソルを移動",
+    "sourceHash": "d0ccedc5de459bb4a4383e41bed5c5e634868298165c91f4409565c716c6ed7f"
+  },
+  "settings.toolbar.empty": {
+    "message": "ボタンがまだありません。下から追加してください。",
+    "sourceHash": "8137657ce1b89e22dd4407db38a9a336e19c9b09ebe1ef13109464f62328cc38"
+  },
+  "settings.toolbar.hiddenCaption": {
+    "message": "キーボードの上にはキーボタンのみ表示されます。",
+    "sourceHash": "84354241fa538aeb884ca8abdc4dd010c648aaa96fd520e95d36a8ad79dd8d92"
+  },
+  "settings.toolbar.holdToReorder": {
+    "message": "長押しで並べ替え",
+    "sourceHash": "86a91dcfdfd7681994406b3ff08b501be4bed49dc534e2559bbbcfed54164376"
+  },
+  "settings.toolbar.inTheToolbar": {
+    "message": "ツールバーに表示",
+    "sourceHash": "0c144e259573bb8ef0d30a28f0b3845e716e184c0c5b17ca73f5a20663a3ad11"
+  },
+  "settings.toolbar.moreButtons": {
+    "message": "その他のボタン",
+    "sourceHash": "5fa318de05c358d0d704510ad36660ab381d31dfe9efe52db87c8a59c9714e29"
+  },
+  "settings.toolbar.preview": {
+    "message": "ツールバーのプレビュー",
+    "sourceHash": "ba65090b77a99b816db7fd3026c9dcb5388a8e178b5e4adcd290a4b70d988438"
+  },
+  "settings.toolbar.reset": {
+    "message": "リセット",
+    "sourceHash": "dd9c5e6bd3eb69c2ad5d137422a525c5a09cb06ac507f6de4b254cd258fbf3e8"
+  },
+  "settings.toolbar.showToolbar": {
+    "message": "ツールバーを表示",
+    "sourceHash": "05d443aac9523c7ec4172009ab66ca4bef5fc18ec199ceb91e32741cf99c2d6d"
+  },
+  "settings.typography.closeDoubleQuote": {
+    "message": "閉じ二重引用符",
+    "sourceHash": "4f8a5845abf18f06037555d72bc3d7a93b0a9f22016f8b303a14accb7dd00406"
+  },
+  "settings.typography.closeSingleQuote": {
+    "message": "閉じ単一引用符",
+    "sourceHash": "db5e218f8b68b0bebbc0fae2fcd34528ec38ea750f3773c712463d0d357eb0ad"
+  },
+  "settings.typography.copyright": {
+    "message": "著作権記号",
+    "sourceHash": "2de45339855602d92e667f3fad70bd673c10ca123c7022cac69062e2e1d03f70"
+  },
+  "settings.typography.ellipsis": {
+    "message": "省略記号",
+    "sourceHash": "f529822baa1bc31131473862b794ae509427803b2c469d1b5cec234f857f6be3"
+  },
+  "settings.typography.emDash": {
+    "message": "長いダッシュ",
+    "sourceHash": "12debbf2a50952c7401495f26aefc9946b18c92c9770ca01dd3b6a810b39b08d"
+  },
+  "settings.typography.laquo": {
+    "message": "左二重山括弧",
+    "sourceHash": "81c1c51527751dcc7cde372a518b2f9303fb32f60d20d3f97da38beec935e0c7"
+  },
+  "settings.typography.leftArrow": {
+    "message": "左矢印",
+    "sourceHash": "f839397da0d3cdcc02b43cf607811a19e67a3c232500997201fcf109891abb84"
+  },
+  "settings.typography.multiplication": {
+    "message": "乗算記号",
+    "sourceHash": "4be5f9c7d02dcb0b749d21455c0017c193c063d161a68d5de1e8b5ef477228fb"
+  },
+  "settings.typography.notEqual": {
+    "message": "不等号",
+    "sourceHash": "a8c25c76a4f86396423c91bd52258298c5efee3d12e745c0ed21f9c58e7edd55"
+  },
+  "settings.typography.oneHalf": {
+    "message": "2分の1",
+    "sourceHash": "91a0134b45b3bf3411f05dc4970ed2cc06d91b1e38251dd43766ba36c4723752"
+  },
+  "settings.typography.oneQuarter": {
+    "message": "4分の1",
+    "sourceHash": "02d8ac5a7a6a278ef9b6af3af65240cc5473bc2fc7c2b128245a47d8d34fc655"
+  },
+  "settings.typography.openDoubleQuote": {
+    "message": "開き二重引用符",
+    "sourceHash": "d0c1dade48795ea63bf9b714b2aae3cfb8de85657067b592326a91c25a116eed"
+  },
+  "settings.typography.openSingleQuote": {
+    "message": "開き単一引用符",
+    "sourceHash": "204196cadf1e4e34b5e52e0838d13aa298a9e687f1a1ab0acb860c435c71e5db"
+  },
+  "settings.typography.plusMinus": {
+    "message": "プラスマイナス",
+    "sourceHash": "8f80d8e7d1338b63cad34af5c19bf08aeff8f2e932305252a3ce1cafb70fc97e"
+  },
+  "settings.typography.raquo": {
+    "message": "右二重山括弧",
+    "sourceHash": "7e81c88135286014ff550a86e289cc5c9cc91308c45feaac26503b3c86b97f23"
+  },
+  "settings.typography.registeredTrademark": {
+    "message": "登録商標記号",
+    "sourceHash": "35d26caba0fb3e559095dd0a4c6916ec3a0082ed0d9030214e5333e5d486d7af"
+  },
+  "settings.typography.rightArrow": {
+    "message": "右矢印",
+    "sourceHash": "74857a52abd16df5a358ed6bd9d719bad26bfa18402e51901a8f94250288f5f4"
+  },
+  "settings.typography.servicemark": {
+    "message": "サービスマーク",
+    "sourceHash": "0fc1c72c10132eaa8279465b60f727093d039e9a81f3f5decdac1861440eaff9"
+  },
+  "settings.typography.superscriptThree": {
+    "message": "Superscript Three",
+    "sourceHash": "4aad66bd447d5fd3c2654e338b93ca9e421f38c306d85d678c8ca3f35f4b7a78"
+  },
+  "settings.typography.superscriptTwo": {
+    "message": "Superscript Two",
+    "sourceHash": "4151172e2ac7292c3d51941a9e1ec8d8af7761484f63e0124c8afd671be4dd96"
+  },
+  "settings.typography.threeQuarters": {
+    "message": "4分の3",
+    "sourceHash": "e1647c14742297cfdda4ff12f260398481b8452e1481de5be3890b2c5cbecad8"
+  },
+  "settings.typography.trademark": {
+    "message": "トレードマーク",
+    "sourceHash": "ce496c359fe3ff8bae59752edf8a6cabc28934c223790140f9ec93dab10a3981"
+  },
+  "settings.upcoming.empty": {
+    "message": "今後の予定はありません。ノートの ⋯ メニューからリマインダーを設定するか、受信箱のメモをスヌーズしてください。",
+    "sourceHash": "96559b7b6338f5bce36e7ab01eca1054b3609f8b7b6defef69363b472084a89d"
+  },
+  "settings.upcoming.hint": {
+    "message": "リマインダーを左にスワイプすると削除できます。タップすると対象を開きます。",
+    "sourceHash": "d68f490c20243f11c0a3920c6a131d0254bb07d78e9d06598d1ac1dda3372651"
+  },
+  "settings.upcoming.kind.capture": {
+    "message": "記録",
+    "sourceHash": "abdb0b69f81fd7880cb804a6a1e86c6a2a7a83ab9f5597206307e1e00e5e2e10"
+  },
+  "settings.upcoming.kind.note": {
+    "message": "ノート",
+    "sourceHash": "30855405473c026c6f658d545dd19550fe4593a153e856a1b9b51bfeda4bb8c0"
+  },
+  "settings.upcoming.kind.task": {
+    "message": "タスク",
+    "sourceHash": "b5ff1677eb40ce30800cb4e05db13dfe9a93b573ae60bb3fb5660afe9e4667dd"
+  },
+  "settings.upcoming.kindDetail": {
+    "message": "{kind} · {detail}",
+    "sourceHash": "ff8b9e6fbca33c27edce80f67cc7c0873e41a0c2f90788bfc9a40ac08a7a5b28"
+  },
+  "settings.upcoming.removeReminder": {
+    "message": "{title} のリマインダーを削除",
+    "sourceHash": "07c68740fdab92cb909fe6a29f3bd7a96a0261a6176ad28408b13cf350accc7c"
+  },
+  "settings.upcoming.snoozedCapture": {
+    "message": "スヌーズ中のメモ",
+    "sourceHash": "4be60018f4116f7140661177276deaaf3f68b1f55c82cf21102c9490fe485d1b"
+  },
+  "settings.value.aiNotSetUp": {
+    "message": "未設定",
+    "sourceHash": "53eedfe74cf380c4cbb0ad4f52f281817d1ffa4820d5c6f7d70c52f9df32c5e3"
+  },
+  "settings.value.inboxTags": {
+    "message": {
+      "other": "{count} 個のタグ"
+    },
+    "sourceHash": "230d78744fd7e303c82c9fcdfab181de0ca213792cdf611df910774c02329368"
+  },
+  "settings.value.notSyncedYet": {
+    "message": "未同期",
+    "sourceHash": "15c8969808795af4506070edefc2a0c1c7912793e61102cc5c0653f60754c34b"
+  },
+  "settings.value.notificationsOn": {
+    "message": {
+      "other": "{count} 件オン"
+    },
+    "sourceHash": "f60031aeb8ac19fbfcb01dc9c71a9a1be13d4f1230372e316d2708c382b29b25"
+  },
+  "settings.value.off": {
+    "message": "オフ",
+    "sourceHash": "c333e4b6c2c132c1dfbde33ea2c697f0713bf0aa7f1e56344ba6bd8c2e091b98"
+  },
+  "settings.value.on": {
+    "message": "オン",
+    "sourceHash": "f15b163d704ab9d0c01be23334d7f4010c198b5fa82dd901aeeafb79feb7a0cc"
+  },
+  "settings.value.opensTo": {
+    "message": "起動時: {destination}",
+    "sourceHash": "7aee012b9ee296e8c307e327d37a9506122c2413b588f083eb884cf190dd8b8f"
+  },
+  "settings.value.syncedAgo": {
+    "message": "{time}に同期済み",
+    "sourceHash": "e101229ac35b6533780697cda824edf9a36a8eebe4a6e96f4e6f60cc4a41fd29"
+  },
+  "settings.value.taskLinksIds": {
+    "message": "リンクは ID を表示",
+    "sourceHash": "f5cb3753516a42250dfb7529de462e2571e2d4ad352a2753cf90c8f96c47bb9d"
+  },
+  "settings.value.taskLinksTitles": {
+    "message": "リンクはタイトルを表示",
+    "sourceHash": "48d7fc0d1e1947c2513e62d1114a70dd4d73deb5251a843271335dc7d8bf013f"
+  },
+  "settings.value.toolbarButtons": {
+    "message": {
+      "other": "{count} 個のボタン"
+    },
+    "sourceHash": "a6813802a98cea547a9ed93668ed3c7c078342c3a5b448fac2a0206ed849120f"
+  },
+  "settings.value.toolbarHidden": {
+    "message": "非表示",
+    "sourceHash": "2c44c6d25003bddd48e7b5909398bf9c2aab2375ed6f5e7f0f191408ad4f812b"
+  },
+  "settings.widgetTheme.ayu": {
+    "message": "Ayu",
+    "sourceHash": "b1f85dc7b39d957ed14daa65a64c171791a7eb74abc07d02c20981bac887290f"
+  },
+  "settings.widgetTheme.dawn": {
+    "message": "Dawn",
+    "sourceHash": "e4a928a673d328b324cceb2d7bf8a50b91769dfff4e51b421786f415b8cda2a9"
+  },
+  "settings.widgetTheme.forest": {
+    "message": "Forest",
+    "sourceHash": "73ac90440b21ce3375212bb05f3c94b3196a8f066eb5dc60a98ada7163a69b1c"
+  },
+  "settings.widgetTheme.gruvbox": {
+    "message": "Gruvbox",
+    "sourceHash": "f378b77fc6f1c8b84063517ffedf7a88f0dcb9fd43b508afc16b6426826bd73a"
+  },
+  "settings.widgetTheme.rosePine": {
+    "message": "Rosé Pine",
+    "sourceHash": "277bcd8d8631ad974501ce1480df0b1ca6a7e8c91d47ca862670c688d06c64dd"
+  },
+  "settings.widgetTheme.vesper": {
+    "message": "Vesper",
+    "sourceHash": "853e3c79439fa82f6ca1943d3fc920eb7045434ba84fa523cb7f3c39276d45fa"
+  },
+  "settings.workspace.deleteFooter": {
+    "message": "この{device}から{name}フォルダとその中のすべてのノートを完全に削除します。",
+    "sourceHash": "9d4b28260a1eb683b616829aca798f1e20d999d45b925c98bfa985b26f9ec552"
+  },
+  "settings.workspace.folder": {
+    "message": "フォルダ",
+    "sourceHash": "4a76e19e116cdf9511330528962b410b3518d692580ca6d4c60d6c03b5e41de5"
+  },
+  "settings.workspace.location": {
+    "message": "場所",
+    "sourceHash": "dab3f62376bf9a0fac434cf921f54e44db71c19ae0de93b00d91f5fde8a1b9cf"
+  },
+  "settings.workspace.manageWorkspaces": {
+    "message": "ワークスペースを管理",
+    "sourceHash": "fa032f4013d97c253ce1708dbc1c1f6dc3851e978f834a1f566a2f63039a1688"
+  },
+  "settings.workspace.manageWorkspacesDescription": {
+    "message": "ワークスペースを開く、作成、複製",
+    "sourceHash": "68c02e038adf523ad670cc47344f98721f4c3fc6c2e5c9bc41ca55992f461bcd"
+  },
+  "settings.workspace.name": {
+    "message": "名前",
+    "sourceHash": "3dc139a249b8f4448a26d9abccde13c303d50e68fcdb6ca00f87685d06231f7a"
+  },
+  "settings.workspace.onThisDevice": {
+    "message": "この{device}に保存",
+    "sourceHash": "0d86ef0c959b055f905a29a604d0424fa8c987c488b5791ce0e19bfd0f242ac3"
+  },
+  "settings.workspace.removeConfirm": {
+    "message": "はい、削除します",
+    "sourceHash": "a9ba0f96f68068cfa927755d5425870ae56ef0cf7ffcb37a1761a2e7fa78b872"
+  },
+  "settings.workspace.removeDescription": {
+    "message": "フォルダは{place}に残ります。「フォルダを開く」からもう一度開けます。",
+    "sourceHash": "6a6fe592797b46cdf6d730954afd085b297c26f3590c6e13317a3df9974e3e1a"
+  },
+  "settings.workspace.removeFromList": {
+    "message": "リストから削除",
+    "sourceHash": "3e10b3699c1065d0680400440b1932bcf0e0a7129745c32f5c21803ffd450f59"
+  },
+  "settings.workspace.removeLinkedFooter": {
+    "message": "Octarine はこのフォルダを忘れます。フォルダとそのノートは{place}に残ります。",
+    "sourceHash": "15c82a997afc86e2e08cf454001a64aec97417e1e8a77ecb3cccf1fa8f7bc311"
+  },
+  "settings.workspace.removeTitle": {
+    "message": "{name} をリストから削除しますか？",
+    "sourceHash": "23e534c179d25c49626279017b0bee7d3dff81372fb6b0451cc7974f183b488f"
+  },
+  "settings.workspace.switchWorkspace": {
+    "message": "ワークスペースを切り替え",
+    "sourceHash": "51a69a2810e580113a72d796dabf448af3decacb4c20bad51dde969a6762c7d3"
+  },
+  "settings.workspace.syncedWith": {
+    "message": "{location}、{service} と同期",
+    "sourceHash": "a487e34e04c9269bc7a64fbabf7660c160034e5a32c0029d017f2aad5f1a143f"
+  },
+  "settings.workspaceFallback": {
+    "message": "ワークスペース",
+    "sourceHash": "778e2c551296e5a7fa39cb94f793d58dc59c80bf83e0c005a6681b1381ce51ca"
+  }
+}

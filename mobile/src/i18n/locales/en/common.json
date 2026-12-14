@@ -1,0 +1,189 @@
+{
+  "common.back": {
+    "description": "Accessible name of the back button at the top left of a page.",
+    "message": "Back"
+  },
+  "common.codeLanguage.plainText": {
+    "description": "Code block language picker: the option for text with no syntax highlighting.",
+    "message": "Plain Text"
+  },
+  "common.createFolder.create": {
+    "description": "Folder picker: row that creates the folder typed in the search field. {name} is the new folder's name.",
+    "message": "Create \"{name}\""
+  },
+  "common.createFolder.creating": {
+    "description": "Folder picker: the create-folder row while the folder is being created. {name} is the new folder's name.",
+    "message": "Creating \"{name}\"..."
+  },
+  "common.createFolder.failed": {
+    "description": "Error toast when a folder typed in the folder picker couldn't be created.",
+    "message": "Couldn't create folder"
+  },
+  "common.createFolder.inFolder": {
+    "description": "Folder picker: under the create-folder row, where the new folder will go. {folder} is the parent folder path, or \"Workspace Root\".",
+    "message": "in {folder}"
+  },
+  "common.createFolder.inNewFolder": {
+    "description": "Folder picker: under the create-folder row, where the new folder will go when its parent folders are created too. {folder} is the parent folder path.",
+    "message": "in {folder} (new)"
+  },
+  "common.fileName.exists": {
+    "description": "Error under the file name field when a file with the new name already exists.",
+    "message": "File already exists"
+  },
+  "common.fileName.invalid": {
+    "description": "Error under the file name field when the name contains characters files can't have.",
+    "message": "Invalid file name"
+  },
+  "common.folder.noneFound": {
+    "description": "Move to folder picker: empty state when no folder matches the search.",
+    "message": "No folders found"
+  },
+  "common.folder.searchPlaceholder": {
+    "description": "Move to folder picker: placeholder of the folder search field.",
+    "message": "Search folders..."
+  },
+  "common.folder.workspaceRoot": {
+    "description": "Folder pickers: the top level of the workspace, outside any folder. Also matched when searching folders.",
+    "message": "Workspace Root"
+  },
+  "common.iconColor.allIcons": {
+    "description": "Icon and colour sheet: heading above the full icon grid.",
+    "message": "All icons"
+  },
+  "common.iconColor.colour": {
+    "description": "Icon and colour sheet: accessible name of the group of colour swatches.",
+    "message": "Colour"
+  },
+  "common.iconColor.defaultColour": {
+    "description": "Icon and colour sheet: name shown for the chosen colour when it isn't one of the swatches.",
+    "message": "Default"
+  },
+  "common.iconColor.done": {
+    "description": "Icon and colour sheet: button that closes the sheet.",
+    "message": "Done"
+  },
+  "common.iconColor.folder": {
+    "description": "Icon and colour sheet: preview line when a folder has no icon of its own, so it shows as a folder.",
+    "message": "Folder"
+  },
+  "common.iconColor.noIcon": {
+    "description": "Icon and colour sheet: preview line when no icon is chosen.",
+    "message": "No icon"
+  },
+  "common.iconColor.previewFallback": {
+    "description": "Icon and colour sheet: preview title when the item being given an icon has no name.",
+    "message": "Icon"
+  },
+  "common.iconColor.randomIcon": {
+    "description": "Icon and colour sheet: accessible name of the shuffle button that picks a random icon for a folder.",
+    "message": "Choose a random icon"
+  },
+  "common.iconColor.reset": {
+    "description": "Icon and colour sheet: button that clears the chosen icon and colour.",
+    "message": "Reset"
+  },
+  "common.iconColor.searchLabel": {
+    "description": "Icon and colour sheet: accessible name of the icon search field.",
+    "message": "Search icons"
+  },
+  "common.iconColor.searchPlaceholder": {
+    "description": "Icon and colour sheet: placeholder of the icon search field. {count} is how many icons there are.",
+    "message": {
+      "one": "Search {count} icon",
+      "other": "Search {count} icons"
+    }
+  },
+  "common.iconColor.suggested": {
+    "description": "Icon and colour sheet: heading above a few suggested icons.",
+    "message": "Suggested"
+  },
+  "common.iconColor.summary": {
+    "description": "Icon and colour sheet: preview line under the name. {icon} is the icon's name, \"Folder\" or \"No icon\"; {colour} is the colour's name.",
+    "message": "{icon} · {colour}"
+  },
+  "common.iconColor.title": {
+    "description": "Title of the sheet for choosing an icon and colour for a folder, space or filter.",
+    "message": "Icon and colour"
+  },
+  "common.iconPicker.noIcons": {
+    "description": "Icon picker: empty state when no icon matches the search.",
+    "message": "No icons found."
+  },
+  "common.pageSearch.attachments.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for attachments.",
+    "message": "Hide attachments search"
+  },
+  "common.pageSearch.attachments.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the attachments on this page.",
+    "message": "Search attachments"
+  },
+  "common.pageSearch.items.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for items.",
+    "message": "Hide items search"
+  },
+  "common.pageSearch.items.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the items on this page.",
+    "message": "Search items"
+  },
+  "common.pageSearch.notes.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for notes.",
+    "message": "Hide notes search"
+  },
+  "common.pageSearch.notes.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the notes on this page.",
+    "message": "Search notes"
+  },
+  "common.pageSearch.properties.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for properties.",
+    "message": "Hide properties search"
+  },
+  "common.pageSearch.properties.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the properties on this page.",
+    "message": "Search properties"
+  },
+  "common.pageSearch.recordings.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for recordings.",
+    "message": "Hide recordings search"
+  },
+  "common.pageSearch.recordings.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the recordings on this page.",
+    "message": "Search recordings"
+  },
+  "common.pageSearch.tags.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for tags.",
+    "message": "Hide tags search"
+  },
+  "common.pageSearch.tags.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the tags on this page.",
+    "message": "Search tags"
+  },
+  "common.pageSearch.tagsAndProperties.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for tags and properties.",
+    "message": "Hide tags and properties search"
+  },
+  "common.pageSearch.tagsAndProperties.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the tags and properties on this page.",
+    "message": "Search tags and properties"
+  },
+  "common.pageSearch.templates.hide": {
+    "description": "Accessible name of the page header search button while the search field is open: hides the search for templates.",
+    "message": "Hide templates search"
+  },
+  "common.pageSearch.templates.show": {
+    "description": "Accessible name of the page header search button: opens a search field for the templates on this page.",
+    "message": "Search templates"
+  },
+  "common.search.clear": {
+    "description": "Accessible name of the button in a search field that clears the text.",
+    "message": "Clear search"
+  },
+  "common.search.close": {
+    "description": "Accessible name of the button in a search field that clears it and closes the search.",
+    "message": "Close search"
+  },
+  "common.search.placeholder": {
+    "description": "Default placeholder of a search field.",
+    "message": "Search..."
+  }
+}
