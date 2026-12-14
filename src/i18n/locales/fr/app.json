@@ -1231,10 +1231,6 @@
     },
     "sourceHash": "4a1823f4365e876ddff688dcdcfa019c481ba9bfe67ceac47faad8ed601ea5dd"
   },
-  "app.askOctarine.promptBox.tokensUsedBreakdown": {
-    "message": "{input} jetons en entrée et {output} en sortie dans cette conversation",
-    "sourceHash": "a74b3fa0e772f99113f41b3849dbaea55bbb395415ccf90c44976c946352dd9c"
-  },
   "app.askOctarine.skillSelector.createSkill": {
     "message": "Créer une compétence…",
     "sourceHash": "7d78b2bbc646994df42f3a50bd692da7f0bfd2f03c29fcdbf20112b37a13e79d"

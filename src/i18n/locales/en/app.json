@@ -1229,10 +1229,6 @@
     },
     "description": "askOctarine / promptBox: total tokens the open chat has used, shown below the composer. {value} is the count already formatted compactly (e.g. 2.3M); {count} selects the plural form."
   },
-  "app.askOctarine.promptBox.tokensUsedBreakdown": {
-    "message": "{input} input and {output} output tokens in this chat",
-    "description": "askOctarine / promptBox: tooltip on the token count below the composer. {input} and {output} are formatted numbers."
-  },
   "app.askOctarine.skillSelector.createSkill": {
     "message": "Create skill…",
     "description": "SkillSelector (components/AskOctarine/SkillSelector.tsx): visible text."
@@ -1272,6 +1268,66 @@
   "app.askOctarine.taskMentions.view": {
     "message": "View",
     "description": "askOctarine / taskMentions: application-owned label or notification."
+  },
+  "app.askOctarine.tokenUsage.cacheHit": {
+    "message": "{value} cache hit",
+    "description": "askOctarine / tokenUsage: share of input tokens served from the prompt cache. {value} is a formatted percentage such as 98%."
+  },
+  "app.askOctarine.tokenUsage.cacheReads": {
+    "message": "Cache reads",
+    "description": "askOctarine / tokenUsage: token type: prompt tokens read from the provider cache."
+  },
+  "app.askOctarine.tokenUsage.cacheWrites": {
+    "message": "Cache writes",
+    "description": "askOctarine / tokenUsage: token type: prompt tokens written to the provider cache."
+  },
+  "app.askOctarine.tokenUsage.cost": {
+    "message": "Cost",
+    "description": "askOctarine / tokenUsage: column header for the estimated cost per model."
+  },
+  "app.askOctarine.tokenUsage.details": {
+    "message": "Token usage details",
+    "description": "askOctarine / tokenUsage: accessible name of the token count button below the composer that opens the usage breakdown."
+  },
+  "app.askOctarine.tokenUsage.estimatedApiValue": {
+    "message": "Est. API value",
+    "description": "askOctarine / tokenUsage: label for what the chat would cost at the provider API list prices (estimate)."
+  },
+  "app.askOctarine.tokenUsage.free": {
+    "message": "Free",
+    "description": "askOctarine / tokenUsage: cost shown for local models that cost nothing to run."
+  },
+  "app.askOctarine.tokenUsage.input": {
+    "message": "Input",
+    "description": "askOctarine / tokenUsage: token type: uncached prompt tokens."
+  },
+  "app.askOctarine.tokenUsage.model": {
+    "message": "Model",
+    "description": "askOctarine / tokenUsage: column header naming the AI model in the usage breakdown."
+  },
+  "app.askOctarine.tokenUsage.output": {
+    "message": "Output",
+    "description": "askOctarine / tokenUsage: token type: generated response tokens."
+  },
+  "app.askOctarine.tokenUsage.plan": {
+    "message": "Plan",
+    "description": "askOctarine / tokenUsage: tag after a model used through the user subscription plan (Claude Code, Codex) instead of paid API tokens."
+  },
+  "app.askOctarine.tokenUsage.reasoning": {
+    "message": "Reasoning",
+    "description": "askOctarine / tokenUsage: token type: output tokens spent on model reasoning."
+  },
+  "app.askOctarine.tokenUsage.tokenTypes": {
+    "message": "Token types",
+    "description": "askOctarine / tokenUsage: toggle that expands the breakdown by token type (input, cache, output, reasoning)."
+  },
+  "app.askOctarine.tokenUsage.tokens": {
+    "message": "Tokens",
+    "description": "askOctarine / tokenUsage: label for the total token count and the tokens column in the usage breakdown."
+  },
+  "app.askOctarine.tokenUsage.unknownCost": {
+    "message": "—",
+    "description": "askOctarine / tokenUsage: placeholder shown when the cost cannot be estimated because prices are unknown."
   },
   "app.askOctarine.writeApprovalDecision.allow": {
     "message": "Allow",
