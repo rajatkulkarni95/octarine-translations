@@ -1,0 +1,96 @@
+{
+  "nav.customize.fourthTab": {
+    "message": "Vierter Tab",
+    "sourceHash": "708a64412991d6bca1faa1289232222e21cf206a45cb377eaab26a4137daecb8"
+  },
+  "nav.customize.fourthTabDescription": {
+    "message": "Aus lässt 3 Tabs in der Leiste; der Rest wandert in „Mehr“.",
+    "sourceHash": "af4d164a13b3a3b28a929b2c9b821f686cceef257856f6f65f1ed29e4284fb72"
+  },
+  "nav.customize.hidden": {
+    "message": "Ausgeblendet",
+    "sourceHash": "21a8cca67dac9efaaef8999e6e2a7e9169624911c3967cb2c26b229c0df0690d"
+  },
+  "nav.customize.minimumVisible": {
+    "message": {
+      "one": "Mindestens {count} Element muss sichtbar bleiben",
+      "other": "Mindestens {count} Elemente müssen sichtbar bleiben"
+    },
+    "sourceHash": "7ed51232795f34898de111fddf7af4f9c07867720f244236c0c33c364f0ef739"
+  },
+  "nav.customize.title": {
+    "message": "Anpassen",
+    "sourceHash": "f5d121afa073464bd90e5f07f505e7a4868bdbfb7dcd53657565bd6f7d0d6dc5"
+  },
+  "nav.customizeNavigation": {
+    "message": "Navigation anpassen",
+    "sourceHash": "399904198bcb04542b10de3a848ae789dd26e16f4d7a9f9251e3df7038d66cf4"
+  },
+  "nav.item.askOctarine": {
+    "message": "Ask Octarine",
+    "sourceHash": "6ca299e72400c430b537a785f948127533555985e230685079bc44f29fe01c37"
+  },
+  "nav.item.attachments": {
+    "message": "Anhänge",
+    "sourceHash": "d4df12bff50be225c25b133cd787bf84f9aac161a1ea23b71133dc3ef42121b7"
+  },
+  "nav.item.inbox": {
+    "message": "Eingang",
+    "sourceHash": "1c3def517493597d824106d3e22a5cbca2c4ab430f02bb7b88de5bdea84d2636"
+  },
+  "nav.item.library": {
+    "message": "Bibliothek",
+    "sourceHash": "b4ba7dbc222ec08cd534aba24e759766965e98b83bfe86c37f823cbcd7f01408"
+  },
+  "nav.item.minutes": {
+    "message": "Protokolle",
+    "sourceHash": "44c95df412d042eb9bdd9c8820120071b1a98a3329da345b4a753ffa458a17a9"
+  },
+  "nav.item.properties": {
+    "message": "Eigenschaften",
+    "sourceHash": "d2aaa23710ee269f55ebcd245e952d41ee77dc9e543a70909b8e4870acc363eb"
+  },
+  "nav.item.search": {
+    "message": "Suchen",
+    "sourceHash": "55ad0e885b6f7687a3bd25395453379c710317e6dfe9258d9827ce43e65e3638"
+  },
+  "nav.item.settings": {
+    "message": "Einstellungen",
+    "sourceHash": "89ac270528bec8ee779f82b4ed75263f973c9a512fdcaf821ee55bde270db4a6"
+  },
+  "nav.item.tags": {
+    "message": "Tags",
+    "sourceHash": "c67f0296ec29d68ce12380e3da9906f9ca950453fe53cf3a00fe61931aedd1af"
+  },
+  "nav.item.tasks": {
+    "message": "Aufgaben",
+    "sourceHash": "0f6f099095f14981f6ad382690c4ff9fe2717f57f848456c04df04f222e7782f"
+  },
+  "nav.item.templates": {
+    "message": "Vorlagen",
+    "sourceHash": "c325a98e6c752a86335f6023df50960459f5eb0ba84a43a4f9ea661ad23a866a"
+  },
+  "nav.itemWaiting": {
+    "message": {
+      "one": "{item}, {count} ausstehend",
+      "other": "{item}, {count} ausstehend"
+    },
+    "sourceHash": "d391db3915838e003cdcd56dcf93fc571f89a087af4d664d264c4eccff6c598c"
+  },
+  "nav.quickCapture": {
+    "message": "Schnell in den Eingang erfassen",
+    "sourceHash": "d76467eaaa5cf60799f306e2d677e1e3b8e948db9a84e3090c5910df672743d2"
+  },
+  "nav.sendFeedback": {
+    "message": "Feedback senden",
+    "sourceHash": "118338b821ba115ba01f4b246003e4cc37c3ad2b84355a610f2e39bfd743274d"
+  },
+  "nav.switchWorkspace": {
+    "message": "Arbeitsbereich wechseln (aktuell: {workspace})",
+    "sourceHash": "8553071704c8da85a33db4e9f68235afe81d79bc8dc9d4cfa780119e17899c5b"
+  },
+  "nav.workspaceFallback": {
+    "message": "Arbeitsbereich",
+    "sourceHash": "79ab2e9326e0cd01d9329e7412aee93acf0801ade46ca0274c93e9ab4b063f88"
+  }
+}

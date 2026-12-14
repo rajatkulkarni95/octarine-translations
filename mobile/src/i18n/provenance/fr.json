@@ -1,0 +1,17 @@
+[
+  {
+    "at": "2026-12-14T10:49:59.151Z",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "sourceCommit": "40680a3405d202cc2aa3bcaf98ff01238165d0b9",
+    "glossarySha256": "6a97f7ad400de0d4e8e3336bf7f657eeed8b9cc8f6b834fa61137804494dc90a",
+    "reused": 0,
+    "translated": 1794,
+    "failed": 0,
+    "usage": {
+      "input_tokens": 147959,
+      "output_tokens": 157644,
+      "cache_read_input_tokens": 70464
+    }
+  }
+]

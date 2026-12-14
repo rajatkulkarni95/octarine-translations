@@ -1,0 +1,46 @@
+{
+  "reminders.pill.accessibilityLabel": {
+    "message": "Erinnerung: {when}",
+    "sourceHash": "6b2ea530dce7d2f79daacf0294a52c9907ebf9218a880791085464c16a69c937"
+  },
+  "reminders.pill.changeTime": {
+    "message": "Zeit ändern",
+    "sourceHash": "cc2138bd3cf122b910a60bf4769600c27118717b13350cf1225972e13ea7061e"
+  },
+  "reminders.pill.menuLabel": {
+    "message": "Erinnerung",
+    "sourceHash": "e9937c6c7b1aee19b3bb85216fc22bcce1803a67f8cd130893c36e88bc41c945"
+  },
+  "reminders.pill.remove": {
+    "message": "Erinnerung entfernen",
+    "sourceHash": "d9d0c13e175588d2069b6cb16a3903f70c24aa360fc2961d39cdd595a81993b9"
+  },
+  "reminders.remindMe.pickDateTime": {
+    "message": "Datum und Uhrzeit wählen",
+    "sourceHash": "f1a5c7ef9505ffbf598b0147cb6731d79f4232559134dd78399e3a4a08f7fc60"
+  },
+  "reminders.remindMe.title": {
+    "message": "Erinnern",
+    "sourceHash": "39d240781da89272259475b93931814b34f96b053d210110c0043e8434eef229"
+  },
+  "reminders.toast.later": {
+    "message": "Erinnerung {when}",
+    "sourceHash": "acc00dc1f61d63f2ece5c9f8dae4e0ce8168208c1d9ea64de3cd36979e5585ac"
+  },
+  "reminders.toast.notificationsOff": {
+    "message": "Mitteilungen für Octarine sind deaktiviert",
+    "sourceHash": "819d991629917b0a61b9fcbb653ba7d4eecccdb23a52265d6ccf1a8f5fd911e3"
+  },
+  "reminders.toast.openSettings": {
+    "message": "Einstellungen",
+    "sourceHash": "82ab70b4878f77cad9f73b766bdf70e05cf30639f4b648a103cc2aed3ecf7661"
+  },
+  "reminders.toast.soon": {
+    "message": "Erinnerung {relative}, um {time}",
+    "sourceHash": "300d530cf0d387d93bce8360828197eafe09813d2429cb7fb3d75755bb495148"
+  },
+  "reminders.toast.undo": {
+    "message": "Rückgängig",
+    "sourceHash": "8b44601e1b5ae999ddafeaac438d8526f79aa04831c6a2a9304920b37ee110e3"
+  }
+}

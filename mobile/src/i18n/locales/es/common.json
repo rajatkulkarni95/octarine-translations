@@ -1,0 +1,190 @@
+{
+  "common.back": {
+    "message": "Atrás",
+    "sourceHash": "db396876c8b6c9a697a129c2c0486286f79545561f0ed3b12d16540d77ca3ad6"
+  },
+  "common.codeLanguage.plainText": {
+    "message": "Texto plano",
+    "sourceHash": "0bd2e150788b34cb311964bd933df33a0f8c5c2692681861118025e0c49dfc14"
+  },
+  "common.createFolder.create": {
+    "message": "Crear “{name}”",
+    "sourceHash": "26d35c23895b23131edee818c96c4f1ab13a07e8dba12e559509ab071f273ce1"
+  },
+  "common.createFolder.creating": {
+    "message": "Creando “{name}”...",
+    "sourceHash": "7f53cd0681d6b2197d27925d7eae192b7cc16498d861c176a302d55aee6c0f66"
+  },
+  "common.createFolder.failed": {
+    "message": "No se pudo crear la carpeta",
+    "sourceHash": "df782cc32a79bbcacdf5978a05b9dc4fbe93a765241723a96145b2e0a61ded4e"
+  },
+  "common.createFolder.inFolder": {
+    "message": "en {folder}",
+    "sourceHash": "ea319029474b36984e63280010494ec0594883ec686d0068cc917b6b823ebcb6"
+  },
+  "common.createFolder.inNewFolder": {
+    "message": "en {folder} (nueva)",
+    "sourceHash": "7701c217545cd234f7d12456ea838e21e86fbb386bcccb396e3b83fcb928f212"
+  },
+  "common.fileName.exists": {
+    "message": "El archivo ya existe",
+    "sourceHash": "5c1b1b867abfcd760ad04bb01c02d971ab2a3ae9cb3a2f7ad8e8979b75e99733"
+  },
+  "common.fileName.invalid": {
+    "message": "Nombre de archivo no válido",
+    "sourceHash": "9c7ba2d4dd836db1576e76da1c7771b22da51be3b82363a2d61abf937b6596bd"
+  },
+  "common.folder.noneFound": {
+    "message": "No se han encontrado carpetas",
+    "sourceHash": "ecc1ddb8ae236737ef6dcf1b1a08d2d6a0a7575035d99f100af501e6a4ceb044"
+  },
+  "common.folder.searchPlaceholder": {
+    "message": "Buscar carpetas...",
+    "sourceHash": "689af6aa8860f09d53f20530ebaafa31e2baac55a5bcdcd2456072c415908592"
+  },
+  "common.folder.workspaceRoot": {
+    "message": "Raíz del espacio de trabajo",
+    "sourceHash": "68a16fea91b1036798b41b86ebbd7d9844a4930afc617967658e9a477ccceabc"
+  },
+  "common.iconColor.allIcons": {
+    "message": "Todos los iconos",
+    "sourceHash": "5cca491c17013e299038e3bb01d57e0e8f980d1a1043e36ab78f15cc9dcd39e2"
+  },
+  "common.iconColor.colour": {
+    "message": "Color",
+    "sourceHash": "8798db11d3e383e30662358edda0addc54dea5afe94e0b03d53a5d8c177f38a1"
+  },
+  "common.iconColor.defaultColour": {
+    "message": "Predeterminado",
+    "sourceHash": "c41a80284819e7d145403e366c59e03971a29ea18fb1c99bf2ecd5c69a8e236b"
+  },
+  "common.iconColor.done": {
+    "message": "Hecho",
+    "sourceHash": "abdf8bbee7abc29bf4ea6c33def5e64e65498335a00b18771a2cdb9e721f8d25"
+  },
+  "common.iconColor.folder": {
+    "message": "Carpeta",
+    "sourceHash": "4d3f747462404b998d3b923505c76add785ad9fe7a8a793ad49f622612f20202"
+  },
+  "common.iconColor.noIcon": {
+    "message": "Sin icono",
+    "sourceHash": "b63283b73a7622b1bd091380c0989ce301be65672431e7f445e1ce1447b13f1b"
+  },
+  "common.iconColor.previewFallback": {
+    "message": "Icono",
+    "sourceHash": "cc80f7c878bd6da775397c1d3422084adb8389d90580461fb2177c18f1edc53b"
+  },
+  "common.iconColor.randomIcon": {
+    "message": "Elegir un icono aleatorio",
+    "sourceHash": "58a3f831e3975d72c893c128bc068dd38835061d7e6c1030a5dd0e394a50e88b"
+  },
+  "common.iconColor.reset": {
+    "message": "Restablecer",
+    "sourceHash": "be3ffdecfe9436331472a88cae92e3f0c2c9fdc05aae8cf5d438672ac7992da1"
+  },
+  "common.iconColor.searchLabel": {
+    "message": "Buscar iconos",
+    "sourceHash": "132752388771a7f61f5b8772d90ba0886aaf90d9380b893c1208489b9b82e46a"
+  },
+  "common.iconColor.searchPlaceholder": {
+    "message": {
+      "one": "Buscar {count} icono",
+      "many": "Buscar {count} iconos",
+      "other": "Buscar {count} iconos"
+    },
+    "sourceHash": "7fd66025c36ceb078bcd4683a2fac23956a2fa31482369ac0253e2961c2a1536"
+  },
+  "common.iconColor.suggested": {
+    "message": "Sugeridos",
+    "sourceHash": "f166cb949146097bb073a92b8c5a0d4b78058f415cfadb6761fa8af6b7ea1357"
+  },
+  "common.iconColor.summary": {
+    "message": "{icon} · {colour}",
+    "sourceHash": "6015d2579eeb32e99417276259792a018d525b4231519c91821d7042e50ecc58"
+  },
+  "common.iconColor.title": {
+    "message": "Icono y color",
+    "sourceHash": "7f6670a2f1ec12a9c7d9e76a5947b80a6895d118c73ceb4e642f782317ed04a4"
+  },
+  "common.iconPicker.noIcons": {
+    "message": "No se encontraron iconos.",
+    "sourceHash": "84630b803e8fea1fa213bf0b4891166ff20bcde331adc647271011e524818d33"
+  },
+  "common.pageSearch.attachments.hide": {
+    "message": "Ocultar búsqueda de adjuntos",
+    "sourceHash": "0d3adcc1439f379c6a7f08e847e3521fa75eba11f7549032bbd8479bcb0c3e7e"
+  },
+  "common.pageSearch.attachments.show": {
+    "message": "Buscar adjuntos",
+    "sourceHash": "c29976fa6c0c6738e2b6ed83384c244110deccfa47b89f57a7aa866b2575b2bd"
+  },
+  "common.pageSearch.items.hide": {
+    "message": "Ocultar búsqueda de elementos",
+    "sourceHash": "df7a8e459ec7b06ddd20ee5fd217e86fd80d54671c38829655a36e93c845ad9d"
+  },
+  "common.pageSearch.items.show": {
+    "message": "Buscar elementos",
+    "sourceHash": "ecc6ce5d42392ee0a4fd3fbd5ae7191ff3f6be01b978a55ddae9b25c4d1ec407"
+  },
+  "common.pageSearch.notes.hide": {
+    "message": "Ocultar búsqueda de notas",
+    "sourceHash": "735e2eeef741da98e4c53d6d9848226c2595674ead901854aaeff108585f1c0c"
+  },
+  "common.pageSearch.notes.show": {
+    "message": "Buscar notas",
+    "sourceHash": "1718159065417b20f792c908f2db9a73369d4f4e030db57fc5ab2016d317d097"
+  },
+  "common.pageSearch.properties.hide": {
+    "message": "Ocultar búsqueda de propiedades",
+    "sourceHash": "1dd376b7d4479573d46b16d3ef71c247a5601e7548724648999fcf61ea3f8977"
+  },
+  "common.pageSearch.properties.show": {
+    "message": "Buscar propiedades",
+    "sourceHash": "046150de7ce8950112457c38cf630b7958429bc3d4ac1844d5da73d7233318dd"
+  },
+  "common.pageSearch.recordings.hide": {
+    "message": "Ocultar búsqueda de grabaciones",
+    "sourceHash": "38e52aec037860a028f5bedb205284029bd4e841700d1b7fab31f8f7e91b851b"
+  },
+  "common.pageSearch.recordings.show": {
+    "message": "Buscar grabaciones",
+    "sourceHash": "ee2822bc73ebfdc44a522a2b71b0f228479b7a599162f894475f3f4f834209fa"
+  },
+  "common.pageSearch.tags.hide": {
+    "message": "Ocultar búsqueda de etiquetas",
+    "sourceHash": "574e00fe8c3ae59b5ca8e1e3637325c94125cbfc650ecbcfd4e280d2b6f2167c"
+  },
+  "common.pageSearch.tags.show": {
+    "message": "Buscar etiquetas",
+    "sourceHash": "4a7691b5ced9a4fddc57c97948bc9680e208ada88276d0d84c5c23b735fd483c"
+  },
+  "common.pageSearch.tagsAndProperties.hide": {
+    "message": "Ocultar búsqueda de etiquetas y propiedades",
+    "sourceHash": "168976c207ed9818d7d0ecc46763fa1e27395adead4992666a2b1f31b139a731"
+  },
+  "common.pageSearch.tagsAndProperties.show": {
+    "message": "Buscar etiquetas y propiedades",
+    "sourceHash": "1e2e06f9209ee27e96f0d37d0f140a744de107494ad6160556484b2a312be3ac"
+  },
+  "common.pageSearch.templates.hide": {
+    "message": "Ocultar búsqueda de plantillas",
+    "sourceHash": "830a9184cbe0ab82879a5fdd1c293fe3fe1c72886c71d3a766d2d96f2b8f651f"
+  },
+  "common.pageSearch.templates.show": {
+    "message": "Buscar plantillas",
+    "sourceHash": "81823b4e34b63d981d9c52c629ff2021ff2a7fbf96e97689d19589980b05f4c7"
+  },
+  "common.search.clear": {
+    "message": "Borrar búsqueda",
+    "sourceHash": "8a460eec17621480047cf6126f1c6e549f281b8dc4e45c76d2d24922163fa28e"
+  },
+  "common.search.close": {
+    "message": "Cerrar búsqueda",
+    "sourceHash": "022a08e66ac0ca6a31b4353e34e8620fea126bbb722c1cdb6a7a895016cf6364"
+  },
+  "common.search.placeholder": {
+    "message": "Buscar...",
+    "sourceHash": "1bec93185b6c8e4286747dda8e68664fbdf2b0c0350888bdee66af130e78e632"
+  }
+}

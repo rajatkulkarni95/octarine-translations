@@ -1,0 +1,164 @@
+{
+  "capture.addMedia": {
+    "message": "メディアを追加",
+    "sourceHash": "e9545ceae20475d1b414d4fb9317450f6356ddd3b077d2941f840b5f446ed500"
+  },
+  "capture.addTask": {
+    "message": "タスクを追加",
+    "sourceHash": "30d1a26bb926f06d091d576e4fc38629cc938d1a934ef3efac9a632c64ded58f"
+  },
+  "capture.addedToDaily": {
+    "message": "デイリーノートに追加しました",
+    "sourceHash": "361218945e13861debee2ed98195692d22eb7273c2988513266458d23556c123"
+  },
+  "capture.attachImageFailed": {
+    "message": "画像を添付できませんでした: {error}",
+    "sourceHash": "1e6e3862edf0cd8047ae658ce332e3963af7671291916f7a00ba5d3701a50a65"
+  },
+  "capture.capturedThoughts": {
+    "message": {
+      "other": "{count} 件のメモを受信箱に記録しました"
+    },
+    "sourceHash": "a00b87d5acff847c0f67ba2265c320641cfbdd5e2bc3aad3147c87bef8bb8fdb"
+  },
+  "capture.capturedToInbox": {
+    "message": "受信箱に記録しました",
+    "sourceHash": "91f61526753803dc633873aec27e3b54c6004df7299bef4c7dd5996db2d01e48"
+  },
+  "capture.changeTag": {
+    "message": "タグを変更（現在: {tag}）",
+    "sourceHash": "01fd6f4f2e8f32ed51ff725f1cda63d133f876afa63f21001e4a4aa5fa21e7f6"
+  },
+  "capture.chooseFromLibrary": {
+    "message": "ライブラリから選択",
+    "sourceHash": "1a0f2731c458b6160e6b825c1519ccd766b30de6a63c254a25d450c60eee79d7"
+  },
+  "capture.close": {
+    "message": "閉じる",
+    "sourceHash": "e43570fbc64de8129d050b00c61b81cf0d257ec25725727df41116daf65feb11"
+  },
+  "capture.destination.daily": {
+    "message": "デイリーノート",
+    "sourceHash": "1816f1013d064950be8eda38900e8f0226f13933913b0d16e0df0ffeab6b1685"
+  },
+  "capture.destination.inbox": {
+    "message": "受信箱",
+    "sourceHash": "b070bf1496415c369be15ff885a5d6c0c5de7e4b56ba6976b4c5924860c8ecbf"
+  },
+  "capture.destination.task": {
+    "message": "タスク",
+    "sourceHash": "9fbb96e367098ff16bf36ab2f175ea2a1d458faf894fd0d8ab57a6f870075570"
+  },
+  "capture.dictate": {
+    "message": "音声入力",
+    "sourceHash": "64b1fe9ccc2eb4f9a72fc52dcb14bc3be1e380dcf6d2593da1f09051a796cc9a"
+  },
+  "capture.discardDraft": {
+    "message": "破棄",
+    "sourceHash": "911486ca8e5f059c2a6e6ea4ee106575dd54a5547178eec2c29fdc2d6f0e8e85"
+  },
+  "capture.discardRestoredDraft": {
+    "message": "復元した下書きを破棄",
+    "sourceHash": "d7da9426188e8d6c4bc6e91f0f44d221cab76017f9dc536d723034d70985b760"
+  },
+  "capture.done": {
+    "message": "完了",
+    "sourceHash": "80c42c8c86a40d44ef6f32742d029eec72b7ab015891c6975fad0e1dc098d511"
+  },
+  "capture.draftDiscarded": {
+    "message": "下書きを破棄しました",
+    "sourceHash": "0c2f190966cca1faef44d5dedd14074bf42927b914aad4094b24ed8fa8cf0eb3"
+  },
+  "capture.draftSaved": {
+    "message": "下書きを保存しました",
+    "sourceHash": "e6b607b5c2d7ce039c545af704c6ba51fecd8449c6849881ddd77eb5a0eeabe5"
+  },
+  "capture.noTag": {
+    "message": "タグなし",
+    "sourceHash": "1fe2502cfcec5b9f0b6dae1ae9106a3dbba0bbd32a64801f85c546c1590effab"
+  },
+  "capture.open": {
+    "message": "開く",
+    "sourceHash": "8051ea5bb725580e9fbdbae33a73c94a727bb707909861efcd610346b0241556"
+  },
+  "capture.pasteImageFailed": {
+    "message": "画像を貼り付けできませんでした: {error}",
+    "sourceHash": "90080da14961d1cd8dfe97d7ebf1381614df5c85a77c1702b503c1b4fd951dd2"
+  },
+  "capture.pauseDictation": {
+    "message": "音声入力を一時停止",
+    "sourceHash": "4c0fc5741540db19c4b2067fd6c15e7534abff4230b18e178377c85bf3e7bed5"
+  },
+  "capture.recordMinutes": {
+    "message": "Minutes を録音",
+    "sourceHash": "5883dce4f007f7a09f25c2a8620b62b53372b070f8ed3e25095548ccd15a94d1"
+  },
+  "capture.resumeDictation": {
+    "message": "音声入力を再開",
+    "sourceHash": "2adda7b71c0d549a66e5eb53c0c322e4510509d9f1196899600b2af38e1dc735"
+  },
+  "capture.save": {
+    "message": "メモを保存",
+    "sourceHash": "9372741c9d829ff029d37362c0166b469f499e3b0b59f6857aef4bd234b8b86c"
+  },
+  "capture.saveFailed": {
+    "message": "メモを保存できませんでした",
+    "sourceHash": "f84c1476cb2931f0168fb8557705a798f0aa60c7882493254848b7d2518cff55"
+  },
+  "capture.saving": {
+    "message": "メモを保存中",
+    "sourceHash": "4ae2f85f6612cfe159485646524f16e17c30dba286ff5159fe9d7ddab913159d"
+  },
+  "capture.setTag": {
+    "message": "タグを設定",
+    "sourceHash": "f17e2b4cf6c0941426136c40ea6166bb0f4c1799925c04ff80c3c673da86f33d"
+  },
+  "capture.split.off": {
+    "message": {
+      "other": "{count} 件のメモに分割"
+    },
+    "sourceHash": "604062a0c322e8c52b4007cb8cadceb15cc61eb72eec7ddd566dab114d40324d"
+  },
+  "capture.split.on": {
+    "message": {
+      "other": "{count} 件のメモとして保存中"
+    },
+    "sourceHash": "2c53c8176cc850e5c28b3121ec0a2e7ac0008ef87a1021444505e8717d7f52f8"
+  },
+  "capture.stopDictation": {
+    "message": "音声入力を停止",
+    "sourceHash": "f57bc7d2468d39ff28bb44c9e5cbf004f0b86d70d7bb7a0f6c7fab53956868c3"
+  },
+  "capture.switchDestination": {
+    "message": "{current} に記録中。{next} に切り替え",
+    "sourceHash": "78b6116f374ca91c972b3eec5e3f287e8c701f5cf5a0f2b6e89afbda8f8dd5a0"
+  },
+  "capture.takePhoto": {
+    "message": "写真を撮影",
+    "sourceHash": "b3cec2c2a7799d029ee20395c07c3b65fb590988c73bb516243c83bf37161d60"
+  },
+  "capture.takePhotoFailed": {
+    "message": "写真を撮影できませんでした: {error}",
+    "sourceHash": "a49defb73dddae199eba08c71db2cb2719291b3a605fa651433e618bd5a13e7d"
+  },
+  "capture.taskCreated": {
+    "message": "タスクを作成しました",
+    "sourceHash": "e11225cd8c1e0a3f757bd07a220cdb71223ae2535daa9ced694c91f81295edea"
+  },
+  "capture.taskCreatedWithId": {
+    "message": "{identifier} を作成しました",
+    "sourceHash": "cf4af175a32299801312c573a116b145d5a75870b98febed688540771548d439"
+  },
+  "capture.taskTitle": {
+    "message": "タスク名",
+    "sourceHash": "01873e43df385019944607b8355e6a7be0ec819271165126673ddf591ecd8c89"
+  },
+  "capture.titleLabel": {
+    "message": "メモのタイトル",
+    "sourceHash": "47e79f584fd884adac583b1c829ba9f25faf00b053031bd494118104e455852d"
+  },
+  "capture.titlePlaceholder": {
+    "message": "メモのタイトル",
+    "sourceHash": "4d8c2a4ba6a90e14dfc4a1e0fb8aef36775aee2fc25577953626bf079a951e61"
+  }
+}

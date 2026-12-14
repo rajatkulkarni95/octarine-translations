@@ -1,0 +1,154 @@
+{
+  "help.gettingAround.back.body": {
+    "message": "从屏幕左边缘开始。",
+    "sourceHash": "94402b9e6993fb51830870e21953c2dc7341ae924e6b6e5f3c19ba9d3218d1d0"
+  },
+  "help.gettingAround.back.title": {
+    "message": "从边缘滑动返回",
+    "sourceHash": "0789db32b13822b5a977ee23f2d3f1803f2f9c523995d342437da4f5d8b78922"
+  },
+  "help.gettingAround.description": {
+    "message": "适用于整个应用的手势。",
+    "sourceHash": "4d118541c556679fcb6c12157ee3e6144153c20e96ad8e37593464a28df8c5b6"
+  },
+  "help.gettingAround.jump.body": {
+    "message": "从顶部打开任意笔记或命令。",
+    "sourceHash": "4ce09265b92d12fb73803f2892bd87682c12efbf77fc026130e5310a6ddb3e2d"
+  },
+  "help.gettingAround.jump.title": {
+    "message": "下拉即可跳转到任意位置",
+    "sourceHash": "7b3d2d27a878c3dfe371f1f13581a235901e633a4cf9cb11cfb92fbc40d5f35e"
+  },
+  "help.gettingAround.longPress.body": {
+    "message": "提醒我、置顶、重命名、移动或删除。",
+    "sourceHash": "f4c1bc9103c6427da4cb0efae4b2025071635833122ae51dc50d032bad0fae92"
+  },
+  "help.gettingAround.longPress.title": {
+    "message": "长按查看更多",
+    "sourceHash": "caecaddae19a87e2bd71fc6099923a837bf152beade4c1d743a096c09f3dbb07"
+  },
+  "help.gettingAround.pin.body": {
+    "message": "它会显示在所在文件夹排序的上方。",
+    "sourceHash": "6e660d47fffe8906790bcb40dfc2f4b5ca66bcbafc32a2588b46b9d927aaa281"
+  },
+  "help.gettingAround.pin.title": {
+    "message": "将笔记置顶",
+    "sourceHash": "eeb9afc6b40aa93957f62de0ed0ecc304d98181404c71200b43bf363dd85191f"
+  },
+  "help.gettingAround.remind.body": {
+    "message": "即将到来会列出你设置的所有提醒。",
+    "sourceHash": "663e30318f7d3ce509f6500e8f26634c941a73307d48a5525097fb0a8dbfc735"
+  },
+  "help.gettingAround.remind.title": {
+    "message": "提醒我",
+    "sourceHash": "2b33b7da9982c469ce5ff4d2b24c30e581ca28175aa5fe91e19314d258abb61f"
+  },
+  "help.gettingAround.title": {
+    "message": "基本操作",
+    "sourceHash": "d9a556cd674cbb5a3a2e1179352cee612efddc583676723fa97fd8ed3f8c15c6"
+  },
+  "help.inbox.description": {
+    "message": "先速记，稍后再决定。",
+    "sourceHash": "3e18a7ee1adeb534072386e6a6104aabc343f50101a9944920e334d7e42431d1"
+  },
+  "help.inbox.file.body": {
+    "message": "转为笔记、加入今日，或暂存到以后再说。",
+    "sourceHash": "0803cc4254f428a4a9b360d6fc8a7932ffb26f00596e936455cd97219960d65b"
+  },
+  "help.inbox.file.title": {
+    "message": "点按即可归入",
+    "sourceHash": "b1fecaa3e4028f0dba46b5245509d239416c31f4dd9d9b71e253180ebc97a1c8"
+  },
+  "help.inbox.finish.body": {
+    "message": "标记为已完成。撤销按钮在提示中。",
+    "sourceHash": "7d2d958d47b9fec5d7a5e2526db440a438168f4bc19353d14d3a52903c431aea"
+  },
+  "help.inbox.finish.title": {
+    "message": "右滑即可完成",
+    "sourceHash": "d84b690ab2dc64638acad2b40433aa8f211463256e322703d885d5e39f442649"
+  },
+  "help.inbox.freshStart.body": {
+    "message": {
+      "other": "一次性将超过 {count} 天的速记移至以后再说。"
+    },
+    "sourceHash": "8fc79cd9c9077a423b14b8d3267eab3efe51e2509266af3e9a4276720f114738"
+  },
+  "help.inbox.freshStart.title": {
+    "message": "一键清理",
+    "sourceHash": "0b39cc2f2fe7758a1b6f4c2c94392eeba918412259556515369b97f5214cdc72"
+  },
+  "help.inbox.snooze.body": {
+    "message": "明天早上会重新出现。",
+    "sourceHash": "2afb11e71005127ab788134b6ea52c4a4f7525efd60eebd450e93a80d55e15d6"
+  },
+  "help.inbox.snooze.title": {
+    "message": "左滑稍后处理",
+    "sourceHash": "fb61e7987cc9dc55916f033ea0777fe08f13bb745dcb5590c5413a7264c4c533"
+  },
+  "help.inbox.stale.body": {
+    "message": {
+      "other": "超过 {count} 天的速记会被标记。"
+    },
+    "sourceHash": "865979b7c5f3b8a034e5bbb6bb769e0bed802083f14f409f66fa5051208cabd7"
+  },
+  "help.inbox.stale.bodyWeek": {
+    "message": "超过一周的速记会被标记。",
+    "sourceHash": "69e03aa253acf2d6bab3a70fd8158fd14b8a190f1558a31ea55379999f60ce04"
+  },
+  "help.inbox.stale.title": {
+    "message": "没有内容会永远等待",
+    "sourceHash": "e9c344d04eb35506792d5f273e350cc640682376bebe39d4471604b105697f27"
+  },
+  "help.inbox.title": {
+    "message": "收件箱的工作方式",
+    "sourceHash": "1aba912a02dc1a19b04b40e91a830c6a178d579f0a7a5c3b7137190f7ce3b90f"
+  },
+  "help.tasks.board.body": {
+    "message": "每列一个状态。看板位于项目的 ⋯ 菜单中。",
+    "sourceHash": "2893c1fdbc3aa32f757c2a4e1f1157ef1613fa7c0e8292904273f406942bfdce"
+  },
+  "help.tasks.board.title": {
+    "message": "左右滑动看板",
+    "sourceHash": "4c8b66d16b5a056b7717a7c60e508ac16b056f23b95656845e8a95bd920a3701"
+  },
+  "help.tasks.buckets.body": {
+    "message": "现在、以后、冰箱。每项任务只属于一个分栏。",
+    "sourceHash": "035874135cfe381a46bc3599ba5691f210728d3b6b15bbe4566d0cb0c0ec5d99"
+  },
+  "help.tasks.buckets.title": {
+    "message": "分栏就是你的任务泳道",
+    "sourceHash": "1b0c504c1dbab65c3cf9838c39a08e6107ca7321fe8dc7f20262f87f5ee83719"
+  },
+  "help.tasks.description": {
+    "message": "任务位于项目中，空间用于归类项目。",
+    "sourceHash": "82b54b2c3313df0a6dc71decbfb43a0a6befdd8f2f6f8c80e229b3c332e2961e"
+  },
+  "help.tasks.finish.body": {
+    "message": "再点一次即可重新打开任务。",
+    "sourceHash": "5fcef9b16f9f017982ab4e6c3c2c8148c80375a99f775af619146af1214a7365"
+  },
+  "help.tasks.finish.title": {
+    "message": "点按圆圈即可完成",
+    "sourceHash": "bc7a14cf0a89222564b38878d4cc0c2227c4227c633012314c4c7c92efeb4bcd"
+  },
+  "help.tasks.peek.body": {
+    "message": "不离开列表即可打开预览。",
+    "sourceHash": "3e5b26d4d276516b33b56c9778b44bbef9fa478070d62dc778181076bf684545"
+  },
+  "help.tasks.peek.title": {
+    "message": "长按预览",
+    "sourceHash": "d2c6947946f16b023542ce950a9b21ef56ca8c6e490bf75613200adbd04510f6"
+  },
+  "help.tasks.spaces.body": {
+    "message": "长按空间可打开其菜单。",
+    "sourceHash": "528d3f489ea0509a84b48b4ddfceae351df0cf06625ac3ec631c5b81fff93347"
+  },
+  "help.tasks.spaces.title": {
+    "message": "空间用于归类项目",
+    "sourceHash": "4a14f6c0c28bbfa96b764481ae4db14efd604a6970778a282f0b805843fece1d"
+  },
+  "help.tasks.title": {
+    "message": "任务的工作方式",
+    "sourceHash": "539376db43ee5f9de661b5a1233ed729138e6347ed9deec8c1dea70ebd3b8ff9"
+  }
+}

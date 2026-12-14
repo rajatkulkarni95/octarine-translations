@@ -1,0 +1,202 @@
+{
+  "notifications.daily.body": {
+    "message": "{date} hâlâ boş.",
+    "sourceHash": "59bd5274eece4eebea85508d3e7a0ad59611c9629f3087e5fc706e2e4682da71"
+  },
+  "notifications.daily.title": {
+    "message": "Bugünün notunu yaz",
+    "sourceHash": "cc36044b3dfe58fb5c4a1d25e848dbea8672694a5ef2d308dcecc69c201de1ee"
+  },
+  "notifications.day.today": {
+    "message": "Bugün",
+    "sourceHash": "0809e743880d32c81d6efe30bb352c082217ef71e60c44fb4623bfcf1d7a193f"
+  },
+  "notifications.day.tomorrow": {
+    "message": "Yarın",
+    "sourceHash": "5edcd1e3ef0dfc55c351e11f5ce6b0bc1a5cfda5966ced3bb5a9cc696aee5150"
+  },
+  "notifications.days.everyDay": {
+    "message": "Her gün",
+    "sourceHash": "4acbae6149a49a4c2a79015e92542b40239d41ec665e8fc9f4cadc420337217b"
+  },
+  "notifications.days.weekdays": {
+    "message": "Hafta içi",
+    "sourceHash": "ddfc97a2c5af1820686cd2602c13a9a1f7868cfa789d81ce2cbcfeb871a33950"
+  },
+  "notifications.days.weekends": {
+    "message": "Hafta sonu",
+    "sourceHash": "b7130984bd49d4914b30b949bd4904f5df537f5ac614609106c3671ace9eff41"
+  },
+  "notifications.due.dueToday": {
+    "message": {
+      "one": "Bugün bitiş tarihi olan {count} görev",
+      "other": "Bugün bitiş tarihi olan {count} görev"
+    },
+    "sourceHash": "10ae33d3f032775e52f1f68677b0ac2c33aad6428881e1bc412b5797850be749"
+  },
+  "notifications.due.list": {
+    "message": "{titles}.",
+    "sourceHash": "274b914f484ad26d4716104c2afd2d821e4529bd0eff52b269946a7770c0fd6b"
+  },
+  "notifications.due.listWithOverdue": {
+    "message": {
+      "one": "{titles}. {count} gecikmiş.",
+      "other": "{titles}. {count} gecikmiş."
+    },
+    "sourceHash": "584301f238dd21614310e6e0fdb94a74711548edf55993efe6bad52ea1c8c224"
+  },
+  "notifications.due.overdue": {
+    "message": {
+      "one": "{count} gecikmiş görev",
+      "other": "{count} gecikmiş görev"
+    },
+    "sourceHash": "d7fb7a5bc84c64bb6ce7d420563b60e7c501a1607fb129fa06c55320a58393fa"
+  },
+  "notifications.in.hours": {
+    "message": {
+      "one": "{count} sa içinde",
+      "other": "{count} sa içinde"
+    },
+    "sourceHash": "954d8065745ac8414c869c1d582130d9ff0a867a04d1f075c397e605a9db8e64"
+  },
+  "notifications.in.hoursMinutes": {
+    "message": "{hours} sa {minutes} dk içinde",
+    "sourceHash": "eb24a80d1078c6ab8a30f78ed303b38017e640217b72a6831c0fe76e79737739"
+  },
+  "notifications.in.minutes": {
+    "message": {
+      "one": "{count} dk içinde",
+      "other": "{count} dk içinde"
+    },
+    "sourceHash": "20c127d48e169a8397bbc539f04d5d83517f6b3ada42ec0471b81ea74834133f"
+  },
+  "notifications.list.more": {
+    "message": {
+      "one": "{first}, {second} ve {count} diğer",
+      "other": "{first}, {second} ve {count} diğer"
+    },
+    "sourceHash": "01674a624529c02652c2271169729bdace034eafaed5e16fd9e6b007e8d043a8"
+  },
+  "notifications.list.two": {
+    "message": "{first} ve {second}",
+    "sourceHash": "9b89336a8ca788f131d9645010f4467e098c93a399c8b5c974afbbca4568944f"
+  },
+  "notifications.preset.in15Minutes": {
+    "message": "15 dakika sonra",
+    "sourceHash": "d89192709f5a87fc84fc43c997b0a81c78290e90de83ab066ada3b845ed01576"
+  },
+  "notifications.preset.in1Hour": {
+    "message": "1 saat sonra",
+    "sourceHash": "0db7418040b5fc8ea49eeebce288865a165b53be4b7a810c18dcc2017c2c276a"
+  },
+  "notifications.preset.in30Minutes": {
+    "message": "30 dakika sonra",
+    "sourceHash": "98fb711d196f860a23aed1fa8a148a3f663ec49c74f2f93bb2da72a368671029"
+  },
+  "notifications.preset.in3Hours": {
+    "message": "3 saat sonra",
+    "sourceHash": "fba33e51c7c8686095c9a11db5da23457a46db46002013d5ec9c93b6c719643f"
+  },
+  "notifications.preset.nextWeek": {
+    "message": "Gelecek hafta",
+    "sourceHash": "0c7990f0a358082295a5f58841579748c4dd7189bd1cfe155cf74ddeac8f8ee3"
+  },
+  "notifications.preset.thisEvening": {
+    "message": "Bu akşam",
+    "sourceHash": "9d4060f746ef3c54665abbb306f91dd6c6be9d791821c98a51802a68cdb0415d"
+  },
+  "notifications.preset.tomorrowMorning": {
+    "message": "Yarın sabah",
+    "sourceHash": "55f3d252874c432d9181dec7c2a1061e825955ac3e6e33994ce32805d472a494"
+  },
+  "notifications.reminder.bodyWithSetAt": {
+    "message": "{reminder} {setAt}",
+    "sourceHash": "1b16a39c9bdb35f1e3bed98d5fbe80a96bdbfaa46088e9a7c9f3a4b971fec7be"
+  },
+  "notifications.reminder.lookAt": {
+    "message": "Şuna bakma zamanı: “{title}”.",
+    "sourceHash": "1a65acba283d6010d3809c1d9627b4ed5e02901dfd43eccf86cfd65e81ef253c"
+  },
+  "notifications.reminder.lookAtIn": {
+    "message": "{place} içindeki “{title}” öğesine bakma zamanı.",
+    "sourceHash": "db14e07fda8a9243f367b73e9de58970977082c162a459d3ef9ede5b04cd59bb"
+  },
+  "notifications.reminder.lookAtInInbox": {
+    "message": "Gelen Kutusu’ndaki “{title}” öğesine bakma zamanı.",
+    "sourceHash": "6f38e04ef82cc8652aaf711ebe7a5ecb73b0e3a22e0607991b0dd8cd9cee2102"
+  },
+  "notifications.reminder.setEarlierToday": {
+    "message": "Bunu bugün daha önce ayarladınız.",
+    "sourceHash": "f62fc676e8c649f0c52b81b3100ffa6ae78309a6312f8cd11cd164f61fbd6710"
+  },
+  "notifications.reminder.setOnDate": {
+    "message": "Bunu şu tarihte ayarladınız: {date}.",
+    "sourceHash": "3106905657f84092cf91afa028426571669deee0cf614aa14f1a6808afe16f19"
+  },
+  "notifications.reminder.setOnWeekday": {
+    "message": "Bunu şu gün ayarladınız: {weekday}.",
+    "sourceHash": "07413e20dcf98c3df56ff67757967f79cc9631cc7aa984b670cba01631b28948"
+  },
+  "notifications.reminder.setYesterday": {
+    "message": "Bunu dün ayarladınız.",
+    "sourceHash": "dfe23c65d0afcc24697ba6f1faec3129c7f5a67fe1fa5307307f1846f82d86ad"
+  },
+  "notifications.reminder.title": {
+    "message": "Hatırlatıcı",
+    "sourceHash": "92a2c6faa9ed57da4cdc1670694801047bdc3da614ab097210952270301670b8"
+  },
+  "notifications.reminder.untitled": {
+    "message": "Adsız",
+    "sourceHash": "32f65cebe197a3f83ac4660618312e9a56443b5599b3346e1d6a98bf6114070a"
+  },
+  "notifications.reminderAt.day": {
+    "message": "{day} saat {time}",
+    "sourceHash": "dfbe0fdd56ca21004eaf9585c4a3f7b3b5c502e4da778cfca6d4ab75f4d6c6ca"
+  },
+  "notifications.reminderAt.today": {
+    "message": "Bugün saat {time}, {in}",
+    "sourceHash": "a8aef30379d2e4ad06ffe681717a582e16358d1879a16c5673dd5cb60eefd581"
+  },
+  "notifications.reminderAt.tomorrow": {
+    "message": "Yarın saat {time}",
+    "sourceHash": "948eee153aace3139440b9ba401523fb3305009277be043c522dae0bcc80fde9"
+  },
+  "notifications.snooze.backFromSnooze": {
+    "message": "Ertelemeden döndü",
+    "sourceHash": "6555a0a2d4cec9e6f5170ad2637c2c7ee41c1cfb045f342c831e4dfd6dc8bc3a"
+  },
+  "notifications.snooze.capturesAreBack": {
+    "message": {
+      "one": "{count} kayıt geri döndü",
+      "other": "{count} kayıt geri döndü"
+    },
+    "sourceHash": "14002ba883ef0e991aad6abeb467af8e91c03567110c9db64d6b8d6d30721388"
+  },
+  "notifications.snooze.noTitle": {
+    "message": "Başlıksız",
+    "sourceHash": "53731e9055412321440ef765b49bf967d7dace98411f202ba8bf61b3a97554db"
+  },
+  "notifications.snooze.snoozedOn": {
+    "message": "{weekday} ertelendi",
+    "sourceHash": "84c6bdc82b12cb73d8717660bf9e497b6385acead9475eab1d568fbae83e0395"
+  },
+  "notifications.triage.body": {
+    "message": "Gelen Kutunuz sizi bekliyor. Şimdi birkaç dakika ayırmak haftayı düzenli tutar.",
+    "sourceHash": "db798d153a2222f9f169b4f59d8790449a4880ede3db0c6b4dd2567f3943606a"
+  },
+  "notifications.triage.title": {
+    "message": {
+      "one": "{count} kayıt sıralanacak",
+      "other": "{count} kayıt sıralanacak"
+    },
+    "sourceHash": "4efa505f6eed285e070b02925d61f9ba3dd220f8bc40530a075ec55ef42995ca"
+  },
+  "notifications.untitledTask": {
+    "message": "Adsız görev",
+    "sourceHash": "994a7d36dcddaf5eef27cfa3bee2f62723a9e860d63fb9109af0efb3a109febf"
+  },
+  "notifications.upcoming.untitledCapture": {
+    "message": "Kaydet",
+    "sourceHash": "975be5cba867de7632b34368601f342575b4376a17d3319d93ba875f97f0d3f5"
+  }
+}

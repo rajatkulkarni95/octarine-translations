@@ -1,0 +1,398 @@
+{
+  "sharing.expiry.days": {
+    "message": {
+      "other": "{count} 天"
+    },
+    "sourceHash": "fa859d34bfab387f9649518be2aac10281614f119e97f6fbac9988ae2c3fa09d"
+  },
+  "sharing.expiry.inDays": {
+    "message": {
+      "other": "{count} 天后"
+    },
+    "sourceHash": "61560ec650b90c9767f1f353ddb9b918bcbfbc345f26623f94250d14bdef3a84"
+  },
+  "sharing.expiry.never": {
+    "message": "从未",
+    "sourceHash": "89f453bca70d97a130eb9139283801edbf8628d5163e4d3d527e5cc0314caab0"
+  },
+  "sharing.expiry.unknown": {
+    "message": "未知",
+    "sourceHash": "3edc186390edce048ef9f35f19d56e7c07bff4c5f6eecd39221264c42efaeb61"
+  },
+  "sharing.onboarding.continue": {
+    "message": "继续分享",
+    "sourceHash": "db0c2865419475632fd6e2f7721d2bbbacf248c6c8a47333fffd35d1f5eac19c"
+  },
+  "sharing.onboarding.controlDescription": {
+    "message": "Octarine 会将此笔记及其链接的图片上传到分享服务。你可以随时更新或停止分享。新链接会根据你在“分享设置”中的设定自动过期。",
+    "sourceHash": "f3543ec8077f36f7f3cf8ab42a2743ba3fb912e8cd4067043c2e81facd3b4412"
+  },
+  "sharing.onboarding.controlTitle": {
+    "message": "由你掌控",
+    "sourceHash": "c517c15a2d018510ae1b8a455e8c6bdc9b19295756a3df76abff4db7bf28c286"
+  },
+  "sharing.onboarding.description": {
+    "message": "拥有链接的人都可以在浏览器中阅读此笔记。请选择要显示的内容，准备好后再分享。",
+    "sourceHash": "ca759717cc60fed7c9ddaac2486949eb9ed9a94eb6b9d3e825d3173ae2199a2b"
+  },
+  "sharing.onboarding.title": {
+    "message": "通过一个链接发布笔记",
+    "sourceHash": "e2417763b71b67eceb825e4a577c9d599604dded140de37dc82f376e1b3be417"
+  },
+  "sharing.panel.copyLink": {
+    "message": "复制链接",
+    "sourceHash": "9674c313acbe236c593fb23fbe7cd4f324c63cc69b0f56b7f0bb3c3075e982d0"
+  },
+  "sharing.panel.create": {
+    "message": "创建链接",
+    "sourceHash": "8eae8b1f8b340d5cc234f873a169d4c972bc026703df74c09f86173cf0427efb"
+  },
+  "sharing.panel.createNew": {
+    "message": "创建新链接",
+    "sourceHash": "e623a2845f47e831e7bf1a4ddf31e9c0d78f060de24f89596d899c9246293165"
+  },
+  "sharing.panel.creating": {
+    "message": "创建中...",
+    "sourceHash": "ef85c9b7a38da32b00120de81fb677c2a7974729cd0442869a8c4a37a0f74aa3"
+  },
+  "sharing.panel.defaultShareTitle": {
+    "message": "分享的笔记",
+    "sourceHash": "29c079dde9fb6e7259f61285926510b5dece6703c74d7010060b01305645562a"
+  },
+  "sharing.panel.description": {
+    "message": "任何拥有链接的人都可以在浏览器中阅读。",
+    "sourceHash": "d714d8db99e3ca324e6a981e513b7746d9118364b5bcc8cddac625d5eae75ad3"
+  },
+  "sharing.panel.expires": {
+    "message": "过期时间",
+    "sourceHash": "663cc1b7ad8719080e57c4f63fad147cac67d99ea219fb65876ba5c2b8c96459"
+  },
+  "sharing.panel.footer": {
+    "message": "将上传此笔记及其图片。你可以随时停止分享。",
+    "sourceHash": "95c4de8c0a54ed11ec768426f00d7b3b50847f693f583402e84bfcae06e4adec"
+  },
+  "sharing.panel.linkExpires": {
+    "message": "链接过期时间",
+    "sourceHash": "c38e17fa3dc4e096147f13f838d14bec13f43d0921023830e7331b38f2bcbb25"
+  },
+  "sharing.panel.loadFailed": {
+    "message": "无法加载此分享的详细信息。",
+    "sourceHash": "5db980e928e03e7d95b4ab989c6905da89402de4423a4a22329ef5426e76cf9f"
+  },
+  "sharing.panel.loading": {
+    "message": "加载中…",
+    "sourceHash": "d7a13714118371e4e8d21504bf137d75f7534a4ded755bb9cbbdf7debed271bb"
+  },
+  "sharing.panel.openHint": {
+    "message": "点按以在浏览器中打开",
+    "sourceHash": "7f7242c513261dbe74762612008777a4ff5d8107e67addb9ef50bcf1e15adb47"
+  },
+  "sharing.panel.otherAccount.description": {
+    "message": "此笔记有链接，但它不在此设备所用的分享账户中。它是通过团队席位或其他许可证创建的，或已被停止。",
+    "sourceHash": "9e5976bca8335d1533e9e2f54af51d38c9c6a7c7db30c0031573c1efe8db176e"
+  },
+  "sharing.panel.otherAccount.footer": {
+    "message": "旧链接会一直有效，直到在创建它的账户中停止。",
+    "sourceHash": "16bd0f2635581e0bf5dd9e8ce76285a54e8ef3b729a3288e198582daedf8d1da"
+  },
+  "sharing.panel.otherAccount.title": {
+    "message": "来自其他账户的分享",
+    "sourceHash": "963dcd8523d003a7a6a01d921ee2d6666efb062e55e3565350f5f2c36b5edba6"
+  },
+  "sharing.panel.retry": {
+    "message": "重试",
+    "sourceHash": "bd14aed6f142b8e150b2bcbf2759dfdce1e0e7d6031581c8fede5b5d7463e0eb"
+  },
+  "sharing.panel.save": {
+    "message": "保存更改",
+    "sourceHash": "8bab8efd7bb2134462de9eb6976d453d9c9a46ceb9f0f4ed94af658c22b41691"
+  },
+  "sharing.panel.saving": {
+    "message": "正在保存…",
+    "sourceHash": "bb83f1046093330363eb3c2eb5741e2c0b2e8aa5b997c16b62b2ddbb69088193"
+  },
+  "sharing.panel.shareLink": {
+    "message": "分享链接",
+    "sourceHash": "ddfa80f670894235594842823b882a9047e4bc4b475ca86599d62fff5ba8e6a0"
+  },
+  "sharing.panel.shareSheetFailed": {
+    "message": "无法打开分享面板",
+    "sourceHash": "af263c02f27ab84a03a9a25e3461b5f195803f39cf7d00c84efec357a53b279f"
+  },
+  "sharing.panel.sharedDescription": {
+    "message": "任何拥有链接的人都可以阅读。",
+    "sourceHash": "81a99e76b21fc56334cae30259a42815b943ce1aef7737f455e382bdb77398fb"
+  },
+  "sharing.panel.sharedTitle": {
+    "message": "已分享",
+    "sourceHash": "9080981dab559d7faa1eef9d18a8e6432e9c7dd7c3c7d03a72631cb08c014478"
+  },
+  "sharing.panel.showProperties": {
+    "message": "显示属性",
+    "sourceHash": "94c90fd349d931090b193ba3bcdb403c3ae7d06fff2c53307b5d0c3fe5187b0c"
+  },
+  "sharing.panel.showPropertiesDescription": {
+    "message": "标签、日期和其他字段",
+    "sourceHash": "2e7891473939e814d10facb86f5a3e2b292df6e676d2949ebcf82fbc47dba8ae"
+  },
+  "sharing.panel.stop": {
+    "message": "停止分享",
+    "sourceHash": "8345003afefb0b2c1d4cc346d5270c80a024e1da5b1231be54d50e6ea8608741"
+  },
+  "sharing.panel.stopping": {
+    "message": "正在停止…",
+    "sourceHash": "269331666df1d64ad0c66319558257f0dc86e2570710e5a3230cd5bace2a8ad9"
+  },
+  "sharing.panel.summaryLabel": {
+    "message": "摘要",
+    "sourceHash": "e3e76cd7651b93a028256bac6356c8c9f9231164e06e168e33ac1604b319c2a6"
+  },
+  "sharing.panel.summaryPlaceholder": {
+    "message": "可选。简述此笔记的内容。",
+    "sourceHash": "a07e23db1c4a2e720468714f216c3fd86bea56b1ae7e985772c1300138cf595f"
+  },
+  "sharing.panel.title": {
+    "message": "分享笔记",
+    "sourceHash": "44cfdb2c09ee1896e2e79a339a326b9e729887fab566983a2a5f6559ea72f627"
+  },
+  "sharing.panel.titleLabel": {
+    "message": "标题",
+    "sourceHash": "60fa5e64fcd2b4504ff5f11fbdad8031440f9e1096cd626c3f942467758b2894"
+  },
+  "sharing.panel.titlePlaceholder": {
+    "message": "笔记标题",
+    "sourceHash": "0c586b4f74514cbc8659bfceaeb264f00d38b6b1d3cac825cf74c226eb63ece0"
+  },
+  "sharing.settings.allSaved": {
+    "message": "已保存更改",
+    "sourceHash": "aa1c5923b7fed254d4ce2788f029a5825cac25e2edf68fecf791f89607488a11"
+  },
+  "sharing.settings.appearance": {
+    "message": "外观",
+    "sourceHash": "221e633a4bf4fc99ea59402c1b360350810f3a29e7576bf702decbf02fa83044"
+  },
+  "sharing.settings.darkTheme": {
+    "message": "深色主题",
+    "sourceHash": "e88a4f1d9890ed2165c572fb054791e5a9f5f5ff5a663207eef005e4379466e2"
+  },
+  "sharing.settings.defaults": {
+    "message": "默认设置",
+    "sourceHash": "028d36eaccc998477b03041cf13883b7845bffee823cedacb26fafb21d42b5f5"
+  },
+  "sharing.settings.defaultsFooter": {
+    "message": "应用于新链接。",
+    "sourceHash": "6acfed2a42185c108cfd7256c6d30beadd82f9ad9814eb5aaa95a52c7e8a44ae"
+  },
+  "sharing.settings.displayName": {
+    "message": "显示名称",
+    "sourceHash": "647a4a867d1286cd60da5e90feebd46f85f71fe2b2d7a1d24a72cef0c67708f5"
+  },
+  "sharing.settings.displayNamePlaceholder": {
+    "message": "你的名字",
+    "sourceHash": "a0a9ffb9d8c6df631949b8d4777382aaf8aecd580a96a541cc6c0748a1d23930"
+  },
+  "sharing.settings.expiresAfter": {
+    "message": "过期时间",
+    "sourceHash": "87fa6aea0b8fffa87eaa5b91e28abe81a398a97fce079fe4f6a438717bd115ea"
+  },
+  "sharing.settings.font": {
+    "message": "字体",
+    "sourceHash": "c068e74529da8a0d78312b9a656b5772536755d7dec4a17378720caf62815aa9"
+  },
+  "sharing.settings.identity": {
+    "message": "身份",
+    "sourceHash": "eabff1dcb38c5d3cfe99aa3ebb67913d2f93223a57b564327267858b912c27b7"
+  },
+  "sharing.settings.lightTheme": {
+    "message": "浅色主题",
+    "sourceHash": "3bf5a07afa9f0b79d4932090684689739f673698fcc647a0dea420708dbd37c2"
+  },
+  "sharing.settings.loadFailed": {
+    "message": "加载分享设置失败",
+    "sourceHash": "abda72ac58882c15efbdff2f7254d5f4da92b61d9eb92ac30c7466396ba2ec27"
+  },
+  "sharing.settings.loading": {
+    "message": "正在加载分享设置…",
+    "sourceHash": "e9ee2bb2f33075440d6198e95c8b3e84fbcfab2365bbd787dfd36a3e4e5b96b2"
+  },
+  "sharing.settings.save": {
+    "message": "保存更改",
+    "sourceHash": "86253a239e6391a9c8d620e60d4c32ad14233d5321b25748cc5f4adb1e1890f1"
+  },
+  "sharing.settings.saveFailed": {
+    "message": "保存分享设置失败",
+    "sourceHash": "fffb92b1905b15c14ee133ad224410f5411e3094b98b4a8bff80403c75d65fe8"
+  },
+  "sharing.settings.saved": {
+    "message": "分享设置已保存",
+    "sourceHash": "256d5cc19007c39b3856765fa6ca8840f2560db52a0755cc457ecbad6f4f80be"
+  },
+  "sharing.settings.saving": {
+    "message": "正在保存…",
+    "sourceHash": "49996fd28723b992b1daa59ce5203cf61a0917580f6239e1101601c526952101"
+  },
+  "sharing.settings.showAuthor": {
+    "message": "显示作者",
+    "sourceHash": "0ead5a51f2a0fcbf2d83d3d1467e5ad9c05899a0af691f453be2ae43560f0340"
+  },
+  "sharing.settings.showAuthorDescription": {
+    "message": "在共享笔记顶部显示你的公开名称",
+    "sourceHash": "55386989015aed7c9dac096cefec7031ad919a330e5446c857eb138c76bc31dc"
+  },
+  "sharing.settings.showProperties": {
+    "message": "显示属性",
+    "sourceHash": "42bbd90e8a7801e59435a5fa8847fab4d457e74efe0efff63c598cab919c9530"
+  },
+  "sharing.settings.showPropertiesDescription": {
+    "message": "包含可见的笔记属性",
+    "sourceHash": "41576d341bbd8af24ad44f0243e62b6be90306cfd47dc086945eb2864780a9b3"
+  },
+  "sharing.settings.signedInAs": {
+    "message": "登录账户",
+    "sourceHash": "cfb78d1c3945debeb4b08c99dc8bbb0f2d7a611cf1532aebccfbfc593386c7f3"
+  },
+  "sharing.settings.theme.ayuDark": {
+    "message": "Ayu 深色",
+    "sourceHash": "01d8e31ac7936f0bf88a885d779698a93168a42b16867e8bb5ba4f0de1a9ea1f"
+  },
+  "sharing.settings.theme.ayuLight": {
+    "message": "Ayu Light",
+    "sourceHash": "971afca52eb4cc9f82873d226e9557123bd46825092d67d729ac027436fd67a0"
+  },
+  "sharing.settings.theme.brightLight": {
+    "message": "明亮",
+    "sourceHash": "c5edf2d85a8fefedd14721a14c15a120444481ffe07caf4a033c108fbd2daa62"
+  },
+  "sharing.settings.theme.catppuccinFrappe": {
+    "message": "Catppuccin Frappé",
+    "sourceHash": "8226fa03e111f2b04ebc8304155e6b80da4c4f8e8a472299357e069c9342e252"
+  },
+  "sharing.settings.theme.catppuccinLatte": {
+    "message": "Catppuccin Latte",
+    "sourceHash": "70170f5471512e449e7de2fca9111331957c20364c6467cb7e0b72954c681738"
+  },
+  "sharing.settings.theme.catppuccinMacchiato": {
+    "message": "Catppuccin Macchiato",
+    "sourceHash": "5f0d6647f9f0da19b166cc154ac7a34732342516a7b9733003370ca8d56b7874"
+  },
+  "sharing.settings.theme.catppuccinMocha": {
+    "message": "Catppuccin Mocha",
+    "sourceHash": "0d764350a3badfc68823b6208c913a688a5f6b6124b4cf261bf756d9c1ab4166"
+  },
+  "sharing.settings.theme.cyberpunk": {
+    "message": "赛博朋克",
+    "sourceHash": "4a7718abc4dd08155a7aa9c9c11d49bfe9e5bf391b60dbd0e782c02b5efce0ca"
+  },
+  "sharing.settings.theme.defaultDark": {
+    "message": "深色",
+    "sourceHash": "becba609bd0dc601d79a0cfe11dfb07be7b60cb6ea2ad3ba0d0716ba5152d199"
+  },
+  "sharing.settings.theme.defaultLight": {
+    "message": "浅色",
+    "sourceHash": "525b57438bb15c8393e7412a5fc59effe9886953eb010c547ea2ad8d216b793a"
+  },
+  "sharing.settings.theme.dimDark": {
+    "message": "昏暗",
+    "sourceHash": "127994a6571da658f13c85ad51374e7559138ec8dfbea73c3fceaf6ddb09eabf"
+  },
+  "sharing.settings.theme.dracula": {
+    "message": "Dracula",
+    "sourceHash": "78bb6815cbc4aaed39333f44551b259488f12b3ace1b561a553467a83693fedf"
+  },
+  "sharing.settings.theme.forestDark": {
+    "message": "Forest 深色",
+    "sourceHash": "a1dac3133fa67dc34253344da72c676c08c2ad20b4433845720bc3b931b03b7d"
+  },
+  "sharing.settings.theme.forestLight": {
+    "message": "Forest 浅色",
+    "sourceHash": "482fc5c388945c75b017a23a8664bf1e89c4d8302ce41fe6bc396cce32b6bf2d"
+  },
+  "sharing.settings.theme.gruvboxDark": {
+    "message": "Gruvbox 深色",
+    "sourceHash": "dc8b6fa0e4a7f63598e374a01b7af57da10af85083695cfcddaefe2e5dcb3705"
+  },
+  "sharing.settings.theme.gruvboxLight": {
+    "message": "Gruvbox 浅色",
+    "sourceHash": "89d144424422c8805a5cc20559c63cd5a75daa4358951e5daa4a3eaa75d9da8b"
+  },
+  "sharing.settings.theme.monokaiPro": {
+    "message": "Monokai Pro",
+    "sourceHash": "70d38f44301056f1c748ca1471378c2d6634e8565e837e845920986a738057c5"
+  },
+  "sharing.settings.theme.monokaiProMachine": {
+    "message": "Monokai Pro Machine",
+    "sourceHash": "3ba1a60d26678c01f7fb1d3652cfc3c3f7746f1b0207f77bc7b24fe66d2a3978"
+  },
+  "sharing.settings.theme.monokaiProSpectrum": {
+    "message": "Monokai Pro Spectrum",
+    "sourceHash": "d22287c93d02f2bae4d053a3ddbfea62dc1a5cf85ce3e635f832137d184cf518"
+  },
+  "sharing.settings.theme.olive": {
+    "message": "橄榄",
+    "sourceHash": "8908b3a4d540f3e175de31e8160363db9f5f02fa01c546f6d13f325707b38c4c"
+  },
+  "sharing.settings.theme.rose": {
+    "message": "玫瑰",
+    "sourceHash": "7d39d6b783dd49d6d2574905ca10c80351bb0b76dfaec772c13c997447f044ac"
+  },
+  "sharing.settings.theme.rosepine": {
+    "message": "Rosé Pine",
+    "sourceHash": "fce7c47729fbe69bd5e519a674580c94a2c96bab6bee825984bd7e2513fb81b5"
+  },
+  "sharing.settings.theme.rosepineDawn": {
+    "message": "Rosé Pine Dawn",
+    "sourceHash": "90641114c675cef947081e572bd82454008318cfe179fe7211ee5df50bb419a1"
+  },
+  "sharing.settings.theme.rosepineMoon": {
+    "message": "Rosé Pine Moon",
+    "sourceHash": "015d88d0e8b0585669d1864118edb112564cddbad8b48848326d3421cfa3578b"
+  },
+  "sharing.settings.theme.solarized": {
+    "message": "Solarized",
+    "sourceHash": "e499d6782957f6f33bde6415f43986d9b456fcee00047b356055a37e2776091f"
+  },
+  "sharing.settings.theme.synthwave": {
+    "message": "Synthwave",
+    "sourceHash": "846e70ba2651d39772c909993cb0a476f7d326d43e07ec84fb2517c2d73d9251"
+  },
+  "sharing.settings.theme.synthwaveLight": {
+    "message": "Synthwave 浅色",
+    "sourceHash": "15cb13be26920faa630dd266c6710b0c463f44ac21d2fe6893456ca3ebb3bb20"
+  },
+  "sharing.settings.theme.trueDark": {
+    "message": "纯黑",
+    "sourceHash": "2bf70371b8cf96b5a0598491eb87bd7c0c004aa9a0510ac7dd5fc6be23e0f257"
+  },
+  "sharing.settings.theme.vesper": {
+    "message": "Vesper",
+    "sourceHash": "69623a79b0aa20a4380863d9c5b0725bbe00baf68ee7a8263e66c8ce2df45e43"
+  },
+  "sharing.settings.theme.vesperDusk": {
+    "message": "Vesper 黄昏",
+    "sourceHash": "6208e071ecd20fb61415cfe2852728fb885d9cc6facf71b86c45f40ec793f641"
+  },
+  "sharing.settings.theme.vesperLight": {
+    "message": "Vesper 浅色",
+    "sourceHash": "36dcdb61b93cac1c4a5922d98a29674ea7284bd70dc9f1e6107b94d1b9ff3253"
+  },
+  "sharing.settings.theme.xcodeDark": {
+    "message": "Xcode 深色",
+    "sourceHash": "6bf845f142cddade1da98c0c17ea79266bd11aea086e46adb34058cdcee7d1d5"
+  },
+  "sharing.settings.theme.xcodeDusk": {
+    "message": "Xcode 黄昏",
+    "sourceHash": "6cfbe3a7e383096ff7e45c869ca5824bd0901ac3e0e74ae2609ebe5fd32f82a6"
+  },
+  "sharing.settings.theme.xcodeLight": {
+    "message": "Xcode 浅色",
+    "sourceHash": "d8c0cdb4955886daab5b2a0fbf8cd1525583657a5d1abf076b86837b7b608273"
+  },
+  "sharing.settings.theme.xcodeMidnight": {
+    "message": "Xcode 午夜",
+    "sourceHash": "4055bb29a1d8ea64893ab5e8d7895c7f84d15741f8daaef99095a3db7583a4a7"
+  },
+  "sharing.settings.theme.xcodeSunset": {
+    "message": "Xcode 日落",
+    "sourceHash": "9f67787cd37a0aaa49712d2b1a68466c40c9a18945f49d10b1020e52abfeec90"
+  }
+}

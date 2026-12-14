@@ -1,0 +1,158 @@
+{
+  "help.gettingAround.back.body": {
+    "message": "Depuis le bord gauche de l’écran.",
+    "sourceHash": "94402b9e6993fb51830870e21953c2dc7341ae924e6b6e5f3c19ba9d3218d1d0"
+  },
+  "help.gettingAround.back.title": {
+    "message": "Balayez depuis le bord pour revenir",
+    "sourceHash": "0789db32b13822b5a977ee23f2d3f1803f2f9c523995d342437da4f5d8b78922"
+  },
+  "help.gettingAround.description": {
+    "message": "Gestes disponibles partout dans l’application.",
+    "sourceHash": "4d118541c556679fcb6c12157ee3e6144153c20e96ad8e37593464a28df8c5b6"
+  },
+  "help.gettingAround.jump.body": {
+    "message": "Ouvrez une note ou une commande depuis le haut.",
+    "sourceHash": "4ce09265b92d12fb73803f2892bd87682c12efbf77fc026130e5310a6ddb3e2d"
+  },
+  "help.gettingAround.jump.title": {
+    "message": "Tirez vers le bas pour aller partout",
+    "sourceHash": "7b3d2d27a878c3dfe371f1f13581a235901e633a4cf9cb11cfb92fbc40d5f35e"
+  },
+  "help.gettingAround.longPress.body": {
+    "message": "Rappeler, épingler, renommer, déplacer ou supprimer.",
+    "sourceHash": "f4c1bc9103c6427da4cb0efae4b2025071635833122ae51dc50d032bad0fae92"
+  },
+  "help.gettingAround.longPress.title": {
+    "message": "Appui prolongé pour plus",
+    "sourceHash": "caecaddae19a87e2bd71fc6099923a837bf152beade4c1d743a096c09f3dbb07"
+  },
+  "help.gettingAround.pin.body": {
+    "message": "Elle reste en haut du tri dans son dossier.",
+    "sourceHash": "6e660d47fffe8906790bcb40dfc2f4b5ca66bcbafc32a2588b46b9d927aaa281"
+  },
+  "help.gettingAround.pin.title": {
+    "message": "Garder une note en haut",
+    "sourceHash": "eeb9afc6b40aa93957f62de0ed0ecc304d98181404c71200b43bf363dd85191f"
+  },
+  "help.gettingAround.remind.body": {
+    "message": "À venir liste tous vos rappels.",
+    "sourceHash": "663e30318f7d3ce509f6500e8f26634c941a73307d48a5525097fb0a8dbfc735"
+  },
+  "help.gettingAround.remind.title": {
+    "message": "Me rappeler",
+    "sourceHash": "2b33b7da9982c469ce5ff4d2b24c30e581ca28175aa5fe91e19314d258abb61f"
+  },
+  "help.gettingAround.title": {
+    "message": "Gestes de base",
+    "sourceHash": "d9a556cd674cbb5a3a2e1179352cee612efddc583676723fa97fd8ed3f8c15c6"
+  },
+  "help.inbox.description": {
+    "message": "Capturez d’abord, décidez plus tard.",
+    "sourceHash": "3e18a7ee1adeb534072386e6a6104aabc343f50101a9944920e334d7e42431d1"
+  },
+  "help.inbox.file.body": {
+    "message": "Faites-en une note, ajoutez-la à aujourd’hui ou mettez-la dans Plus tard.",
+    "sourceHash": "0803cc4254f428a4a9b360d6fc8a7932ffb26f00596e936455cd97219960d65b"
+  },
+  "help.inbox.file.title": {
+    "message": "Touchez pour lui donner un emplacement",
+    "sourceHash": "b1fecaa3e4028f0dba46b5245509d239416c31f4dd9d9b71e253180ebc97a1c8"
+  },
+  "help.inbox.finish.body": {
+    "message": "Marque la capture comme terminée. Annuler figure dans la notification.",
+    "sourceHash": "7d2d958d47b9fec5d7a5e2526db440a438168f4bc19353d14d3a52903c431aea"
+  },
+  "help.inbox.finish.title": {
+    "message": "Balayez vers la droite pour terminer",
+    "sourceHash": "d84b690ab2dc64638acad2b40433aa8f211463256e322703d885d5e39f442649"
+  },
+  "help.inbox.freshStart.body": {
+    "message": {
+      "one": "Déplace les captures de plus de {count} jour vers Plus tard d’un coup.",
+      "many": "Déplace les captures de plus de {count} jours vers Plus tard d’un coup.",
+      "other": "Déplace les captures de plus de {count} jours vers Plus tard d’un coup."
+    },
+    "sourceHash": "8fc79cd9c9077a423b14b8d3267eab3efe51e2509266af3e9a4276720f114738"
+  },
+  "help.inbox.freshStart.title": {
+    "message": "Nouveau départ",
+    "sourceHash": "0b39cc2f2fe7758a1b6f4c2c94392eeba918412259556515369b97f5214cdc72"
+  },
+  "help.inbox.snooze.body": {
+    "message": "Elle revient demain matin.",
+    "sourceHash": "2afb11e71005127ab788134b6ea52c4a4f7525efd60eebd450e93a80d55e15d6"
+  },
+  "help.inbox.snooze.title": {
+    "message": "Balayez vers la gauche pour reporter",
+    "sourceHash": "fb61e7987cc9dc55916f033ea0777fe08f13bb745dcb5590c5413a7264c4c533"
+  },
+  "help.inbox.stale.body": {
+    "message": {
+      "one": "Les captures de plus de {count} jour sont signalées.",
+      "many": "Les captures de plus de {count} jours sont signalées.",
+      "other": "Les captures de plus de {count} jours sont signalées."
+    },
+    "sourceHash": "865979b7c5f3b8a034e5bbb6bb769e0bed802083f14f409f66fa5051208cabd7"
+  },
+  "help.inbox.stale.bodyWeek": {
+    "message": "Les captures de plus d’une semaine sont signalées.",
+    "sourceHash": "69e03aa253acf2d6bab3a70fd8158fd14b8a190f1558a31ea55379999f60ce04"
+  },
+  "help.inbox.stale.title": {
+    "message": "Rien n’attend éternellement",
+    "sourceHash": "e9c344d04eb35506792d5f273e350cc640682376bebe39d4471604b105697f27"
+  },
+  "help.inbox.title": {
+    "message": "Fonctionnement de la Boîte de réception",
+    "sourceHash": "1aba912a02dc1a19b04b40e91a830c6a178d579f0a7a5c3b7137190f7ce3b90f"
+  },
+  "help.tasks.board.body": {
+    "message": "Un statut par colonne. Le tableau est dans le ⋯ du projet.",
+    "sourceHash": "2893c1fdbc3aa32f757c2a4e1f1157ef1613fa7c0e8292904273f406942bfdce"
+  },
+  "help.tasks.board.title": {
+    "message": "Balayez le tableau latéralement",
+    "sourceHash": "4c8b66d16b5a056b7717a7c60e508ac16b056f23b95656845e8a95bd920a3701"
+  },
+  "help.tasks.buckets.body": {
+    "message": "Maintenant, Plus tard, Glacière. Une par tâche.",
+    "sourceHash": "035874135cfe381a46bc3599ba5691f210728d3b6b15bbe4566d0cb0c0ec5d99"
+  },
+  "help.tasks.buckets.title": {
+    "message": "Les colonnes organisent vos tâches",
+    "sourceHash": "1b0c504c1dbab65c3cf9838c39a08e6107ca7321fe8dc7f20262f87f5ee83719"
+  },
+  "help.tasks.description": {
+    "message": "Les tâches vivent dans des projets. Les espaces regroupent les projets.",
+    "sourceHash": "82b54b2c3313df0a6dc71decbfb43a0a6befdd8f2f6f8c80e229b3c332e2961e"
+  },
+  "help.tasks.finish.body": {
+    "message": "Appuyez à nouveau pour rouvrir la tâche.",
+    "sourceHash": "5fcef9b16f9f017982ab4e6c3c2c8148c80375a99f775af619146af1214a7365"
+  },
+  "help.tasks.finish.title": {
+    "message": "Touchez le cercle pour terminer",
+    "sourceHash": "bc7a14cf0a89222564b38878d4cc0c2227c4227c633012314c4c7c92efeb4bcd"
+  },
+  "help.tasks.peek.body": {
+    "message": "L’ouvre sans quitter la liste.",
+    "sourceHash": "3e5b26d4d276516b33b56c9778b44bbef9fa478070d62dc778181076bf684545"
+  },
+  "help.tasks.peek.title": {
+    "message": "Appui prolongé pour un aperçu",
+    "sourceHash": "d2c6947946f16b023542ce950a9b21ef56ca8c6e490bf75613200adbd04510f6"
+  },
+  "help.tasks.spaces.body": {
+    "message": "Appui prolongé sur un espace pour son menu.",
+    "sourceHash": "528d3f489ea0509a84b48b4ddfceae351df0cf06625ac3ec631c5b81fff93347"
+  },
+  "help.tasks.spaces.title": {
+    "message": "Les espaces regroupent les projets",
+    "sourceHash": "4a14f6c0c28bbfa96b764481ae4db14efd604a6970778a282f0b805843fece1d"
+  },
+  "help.tasks.title": {
+    "message": "Fonctionnement des Tâches",
+    "sourceHash": "539376db43ee5f9de661b5a1233ed729138e6347ed9deec8c1dea70ebd3b8ff9"
+  }
+}

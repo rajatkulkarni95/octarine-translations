@@ -1,0 +1,818 @@
+{
+  "workspace.choose.activatedAs": {
+    "message": "{email} olarak etkinleştirildi",
+    "sourceHash": "73f48cccd2ac16025c98b653ce6721cf61caca202afb7ad5213f6c92debb13f5"
+  },
+  "workspace.choose.description": {
+    "message": "Mevcut bir çalışma alanını açın ya da yenisini başlatın.",
+    "sourceHash": "af1ac3832a8426fa6369e0646eddfd88a9159d5198e6d0d0ef42c118a2651cbd"
+  },
+  "workspace.choose.descriptionOpen": {
+    "message": "{workspace} açık. Başka birine geçin ya da yenisini ekleyin.",
+    "sourceHash": "ad4b492a68a35a8cbe71f17324d89c8eeb27d90bdf132fd6f0a17ccba3d03d5a"
+  },
+  "workspace.choose.found": {
+    "message": {
+      "one": "{count} çalışma alanı bulduk",
+      "other": "{count} çalışma alanı bulduk"
+    },
+    "sourceHash": "2fbd8995116e89323fd060110091ed8ea0a001c2dbc48f589ce717ee4cf01287"
+  },
+  "workspace.choose.looking": {
+    "message": "iCloud Drive, bu iPhone ve Dropbox içinde aranıyor",
+    "sourceHash": "79a969ddf41bd9f7a18cc182adca7313ba85cf69bef948656b10aea3679691e0"
+  },
+  "workspace.choose.lookupFailed": {
+    "message": "Çalışma alanları aranamadı",
+    "sourceHash": "33d8eab3fcbfb8899ad76a4aa1e8668ed908879430cc6a834400e4c956c036a6"
+  },
+  "workspace.choose.new": {
+    "message": "Yeni çalışma alanı",
+    "sourceHash": "bd753f66a27097cc06f7cc5a97c84aaa77b6203a92ffb2db095c8161595001a2"
+  },
+  "workspace.choose.newDetail": {
+    "message": "Sıfırdan başlayın ya da notlarınızı getirin",
+    "sourceHash": "0e1fa5e38968b96fbc15c0345296c5ad4cae3082385e6887894880aac5c88716"
+  },
+  "workspace.choose.none": {
+    "message": "Henüz çalışma alanı yok",
+    "sourceHash": "1957c99eadfd841b580a997e45057108c5d94104a145fa3d3467ec1b27c82396"
+  },
+  "workspace.choose.openOneOf": {
+    "message": {
+      "one": "{count} çalışma alanınızdan birini açın",
+      "other": "{count} çalışma alanınızdan birini açın"
+    },
+    "sourceHash": "581e254e6659613dd9e408279b4d4bb32704dc645712950bed73f391c709018b"
+  },
+  "workspace.choose.title": {
+    "message": "Çalışma Alanları",
+    "sourceHash": "3d00419e68ceede06ebe449d28e6bfaff3a07cb8c6eed0b6baf380b3f0abb242"
+  },
+  "workspace.color.green": {
+    "message": "Yeşil",
+    "sourceHash": "b4966e38056422648654e9d0a2ace40e86761a2aff2cb6db1d5b98e9922e16f0"
+  },
+  "workspace.color.indigo": {
+    "message": "Çivit mavisi",
+    "sourceHash": "c5b90413585c658a8623a969c37108e113b4237818a9bccecf8ba489cdd6bb5c"
+  },
+  "workspace.color.label": {
+    "message": "Çalışma alanı rengi",
+    "sourceHash": "04096c63bf004726618e67ae0b655b918e1ff4225c8929c6b017c11a044f10e5"
+  },
+  "workspace.color.lime": {
+    "message": "Limon yeşili",
+    "sourceHash": "f49206526e380e7ceb82725dfdd3052a1f528013b2780246ac3ace9909805c62"
+  },
+  "workspace.color.magenta": {
+    "message": "Macenta",
+    "sourceHash": "132cf896e6514a6e16fdffa7437e393d05688d0aadba0dd65ada3cd42708cd07"
+  },
+  "workspace.color.orange": {
+    "message": "Turuncu",
+    "sourceHash": "f88ba2d39c5282def93c5d0dd9126b0961227d55239152da5795a336a16b8937"
+  },
+  "workspace.color.pink": {
+    "message": "Pembe",
+    "sourceHash": "1285fcaf3b8a27f15b869fe83a6ad5f93d849b245e9d35a1a66ccd65d43f7eae"
+  },
+  "workspace.color.purple": {
+    "message": "Mor",
+    "sourceHash": "56c179f9abad3b1a6ed95f21f3b197859f61999e4e838b5357e954e552b5a496"
+  },
+  "workspace.color.red": {
+    "message": "Kırmızı",
+    "sourceHash": "28a4e2a1e8289b74e24d1d32b724c54b17a642a470020a903794726479377788"
+  },
+  "workspace.color.silver": {
+    "message": "Gümüş",
+    "sourceHash": "3f597f131b3270a75c301d88719e574393201e54eb349bd651cbcbf72e17afcf"
+  },
+  "workspace.color.skyBlue": {
+    "message": "Gökyüzü mavisi",
+    "sourceHash": "612a25e3e6be897e09d76a696a00a81df85822097bb92066a655b5dd0f2ed1fd"
+  },
+  "workspace.color.teal": {
+    "message": "Turkuaz",
+    "sourceHash": "ff5f83dbd5738d5900f10636987094406689b1f5c7e414f379b1e88d0467fc6b"
+  },
+  "workspace.create.cloneFailed": {
+    "message": "Depo klonlanamadı.",
+    "sourceHash": "7b7ea2f6d3738d90fba5ec8aa572d21c88f1fd809a773d8d1472ed6cdbbd755a"
+  },
+  "workspace.create.cloneProgress.body": {
+    "message": "{repository} deposu ve geçmişi bu {device} cihazına kopyalanıyor. İşlem bitene kadar Octarine'ı açık tutun.",
+    "sourceHash": "62e736ddc10496be2c349969053ab6793309184490cea9671685f95b01f2ba45"
+  },
+  "workspace.create.cloneProgress.bodyUnnamed": {
+    "message": "Depo ve geçmişi bu {device} cihazına kopyalanıyor. İşlem bitene kadar Octarine'ı açık tutun.",
+    "sourceHash": "f1d09d0058b7a8f928005864a86c6893bb9d8f3d4975935d36bd9b4de757ddf4"
+  },
+  "workspace.create.cloneProgress.title": {
+    "message": "Notlar klonlanıyor",
+    "sourceHash": "2328255ed8d59363f43a4ad3896dcbdf3a2d4979cfaecdef61ade725e47e380f"
+  },
+  "workspace.create.dropboxChoice.connectedAs": {
+    "message": "Dropbox şu hesapla bağlandı: {email}",
+    "sourceHash": "6f3674b06116c8d1fff553b228a8ea61ce7a8bc96d83ce47a5e510cad18ca5a2"
+  },
+  "workspace.create.dropboxChoice.description": {
+    "message": "Boş bir çalışma alanı başlatın ya da Octarine'ın bilgisayarınızda kullandığı gibi Dropbox'taki bir not klasörünü açın.",
+    "sourceHash": "c3e0445ac1d912ef1dbf179523c12e750cbecfe80ed64576ca40421418808b25"
+  },
+  "workspace.create.dropboxChoice.new": {
+    "message": "Yeni çalışma alanı başlat",
+    "sourceHash": "b9a68d29471c8021106f1b37889aec8b46331f6459dc54a45a4da15d21ec5aae"
+  },
+  "workspace.create.dropboxChoice.newDetail": {
+    "message": "Dropbox › Octarine klasörüne kaydedilir",
+    "sourceHash": "4effc207b3c17ef0a56c0b245ff8e563a47bd8abc7ec0b2fd3aa9f69aa8dd103"
+  },
+  "workspace.create.dropboxChoice.open": {
+    "message": "Dropbox klasörü aç",
+    "sourceHash": "9753dcb6d4bdef5b0baaa6565f91838ba0fbd7d0a65781563d88bb27f561ccbe"
+  },
+  "workspace.create.dropboxChoice.openDetail": {
+    "message": "Zaten orada tuttuğunuz notlar",
+    "sourceHash": "3f913f6e26f8c6abd42859683b34e9290a348d3ec588825777de662307a688e3"
+  },
+  "workspace.create.dropboxChoice.switchAccount": {
+    "message": "Farklı bir Dropbox hesabı kullan",
+    "sourceHash": "eced2ffce7ba1d9414dd9087be78994c1f454ba86d982fa8e370a36eb519a118"
+  },
+  "workspace.create.dropboxChoice.title": {
+    "message": "Yeni mi, mevcut notlar mı?",
+    "sourceHash": "d508cfb31be288f34119de18d028aef962c7ab1f68753ec2f80b64624943f3e5"
+  },
+  "workspace.create.dropboxConnect.connect": {
+    "message": "Dropbox'ı bağla",
+    "sourceHash": "bc7b4fab026c66a5f4bd90e6d177efdaa11b2c7a81345ab557111ba96d36a6c6"
+  },
+  "workspace.create.dropboxConnect.connecting": {
+    "message": "Dropbox açılıyor…",
+    "sourceHash": "6122a861887f528ace3624b7f954b2d5bb2d6518dbe485a70c1285237b5632ef"
+  },
+  "workspace.create.dropboxConnect.description": {
+    "message": "Octarine bu çalışma alanını bir Dropbox klasöründe tutar, böylece aynı notlar bilgisayarınızda da açılır.",
+    "sourceHash": "489a2209105ccbf5cece1308c54f8b035c9c8446ae7912981c784d16ea7b9876"
+  },
+  "workspace.create.dropboxConnect.note": {
+    "message": "Octarine yalnızca seçtiğiniz klasörü eşitler.",
+    "sourceHash": "6683fb83de74881123dfbc2eab7c2b0422101c1ab260315f79fb11ccaae53a27"
+  },
+  "workspace.create.dropboxConnect.step1": {
+    "message": "Dropbox, Safari'de açılır. Oturum açın ve Octarine'a izin verin.",
+    "sourceHash": "4cae458eb69b4e23c303261c1bdcf3b11736b280c57b192da1dd9f9f99a70ec5"
+  },
+  "workspace.create.dropboxConnect.step2": {
+    "message": "Doğrudan buraya geri dönersiniz.",
+    "sourceHash": "7e60a67e84192d936b5a71939a89c9e5d5538748472ffa9f07e3f361cab71006"
+  },
+  "workspace.create.dropboxConnect.step3New": {
+    "message": "Yeni bir çalışma alanı başlatın ya da Dropbox'ta zaten bulunan notları açın.",
+    "sourceHash": "515321de68e8ba9b167888a0231665b8ce2483c92fdbae3bdcf481a3c48f9693"
+  },
+  "workspace.create.dropboxConnect.step3Open": {
+    "message": "Notlarınızın bulunduğu klasörü seçin.",
+    "sourceHash": "7fd384356eec0cc16907800caa55001624c3709cc12417d5eb84d2ba8a756df4"
+  },
+  "workspace.create.dropboxConnect.stepsTitle": {
+    "message": "Sonraki adımlar",
+    "sourceHash": "81f38f5cbb2a5ee176bca5db5d9905a73523822b3660cc63efe7a252e012246d"
+  },
+  "workspace.create.dropboxConnect.title": {
+    "message": "Dropbox'ı bağla",
+    "sourceHash": "11636069355cfe78123870e9bdca9337ec05731b422d57ee928bf41c656d4d4a"
+  },
+  "workspace.create.dropboxProgress.newBody": {
+    "message": "Yeni çalışma alanınız Dropbox'a kaydediliyor.",
+    "sourceHash": "90c8f5318ce5b0070e68a0323517f51b241ac60d9998c60664c0caf9ec599e97"
+  },
+  "workspace.create.dropboxProgress.newTitle": {
+    "message": "{workspace} hazırlanıyor",
+    "sourceHash": "02c1a098d2e326f1808898e25db0dc68d13c0c9b94ac0b4b656a3eb33b303b7a"
+  },
+  "workspace.create.dropboxProgress.openingBody": {
+    "message": "Notlarınız Dropbox'tan bu {device} cihazına kopyalanıyor. İşlem bitene kadar Octarine'ı açık tutun.",
+    "sourceHash": "97b42774f450d83e94c70e740a59a8b37db01725f553f10956cf8be655b82741"
+  },
+  "workspace.create.dropboxProgress.openingTitle": {
+    "message": "{workspace} içe aktarılıyor",
+    "sourceHash": "fa0496dc62855c2e67b5de8f0772bd9f77f53283fc9acdacc57ebe1022b3489d"
+  },
+  "workspace.create.gitAuth.clone": {
+    "message": "Depoyu klonla",
+    "sourceHash": "e631013f78dd2bb5ec28266c24a631ca3383db3c01965fb8f89c682c52f84650"
+  },
+  "workspace.create.gitAuth.description": {
+    "message": "Kullanıcı adınızı ve depoyu okuyup yazabilen bir erişim belirteci ekleyin. Bilgiler bu {device} cihazının Anahtar Zinciri'nde kalır.",
+    "sourceHash": "2471aef9e24fafe8c3c45dda2d33277b42479dafaa98d1cb96bfa8f33ce53dcf"
+  },
+  "workspace.create.gitAuth.failed": {
+    "message": "Bu kimlik bilgileri çalışmadı. Kullanıcı adını ve belirteci kontrol edin.",
+    "sourceHash": "dda35f6bccd051d26efbf4d441f3d6334352d2f3cc158135c66cdfcc1252e3fe"
+  },
+  "workspace.create.gitAuth.help": {
+    "message": "Belirteç nasıl oluşturulur",
+    "sourceHash": "ca52955b91e8b08d82680e33fefa0118735c30a1cbf03d36f3b75234f4f10b97"
+  },
+  "workspace.create.gitAuth.title": {
+    "message": "Bu depo özel",
+    "sourceHash": "28f0b6395122a9239596aa13a5870093194235cf5dab769f8967c0a2d4e486e1"
+  },
+  "workspace.create.gitAuth.token": {
+    "message": "Belirteç",
+    "sourceHash": "1aa3150a9173f7125dda0c67b4d46e5dba68a1c4c863a8c6920120fcd1e9618d"
+  },
+  "workspace.create.gitAuth.tokenPlaceholder": {
+    "message": "Erişim belirteci",
+    "sourceHash": "4fcfe613ab375f83b1b09fda094bb4ed9fef2c893d7454b36b6df64a987ce583"
+  },
+  "workspace.create.gitAuth.username": {
+    "message": "Kullanıcı adı",
+    "sourceHash": "1ecd51d9814a1347744f15819290d78d320c7f1c2fddc7482d59a60dcc1824dd"
+  },
+  "workspace.create.gitAuth.usernamePlaceholder": {
+    "message": "İsteğe bağlı",
+    "sourceHash": "54c2394ac2d2d2355115c6c3cbbe0fac15ef665dd1f17f45bd355b8853e372f8"
+  },
+  "workspace.create.gitLink.continue": {
+    "message": "Devam",
+    "sourceHash": "28e3432cb56ccbf2e7c1604ec83188344c691e0203ffdebe301dd9c518bf215b"
+  },
+  "workspace.create.gitLink.description": {
+    "message": "Klonlamak için kullanacağınız HTTPS bağlantısını yapıştırın. Her Git sunucusu çalışır.",
+    "sourceHash": "7bf02ad7a2c89d272b4f0fa0b5fe3c0e37ef2781ab3eee1baa0fbde18f3b06ab"
+  },
+  "workspace.create.gitLink.label": {
+    "message": "Depo bağlantısı",
+    "sourceHash": "d3ab2be1ea13bfa533c52fa9f4d21bfb6de93e255e7cb72a26ee0ed9b45d35bd"
+  },
+  "workspace.create.gitLink.pathFallback": {
+    "message": "depo",
+    "sourceHash": "706b32b75345115696eff458287c5279ea1ed2d84e243504e69b94e04ccc7224"
+  },
+  "workspace.create.gitLink.savedCredentials": {
+    "message": "Kayıtlı Git kimlik bilgileriniz kullanılacak.",
+    "sourceHash": "d72239058637e0d6fe363388bc565807ff9f81a9056b30663b6a6a0a572d7264"
+  },
+  "workspace.create.icloudOff.checkAgain": {
+    "message": "Yeniden kontrol et",
+    "sourceHash": "b1d540943f7605227ff7f34e24d071a65519baf7574928d080ac69b8c59ce624"
+  },
+  "workspace.create.icloudOff.description": {
+    "message": "Octarine bu {device} cihazında iCloud Drive'a ulaşamıyor, bu yüzden çalışma alanını henüz saklayacak bir yer yok.",
+    "sourceHash": "8b0ab3bd0052a4d26452323054da88b11a9c7d1f2b081b9422507d77a5c4ab90"
+  },
+  "workspace.create.icloudOff.step1": {
+    "message": "Adınıza, ardından iCloud'a dokunun.",
+    "sourceHash": "eef2fb5237c757fb3f30cb215c218e06bf5810633865932b893dddd5e7046904"
+  },
+  "workspace.create.icloudOff.step2": {
+    "message": "Drive'a dokunun ve {device} cihazında eşitlemeyi açın.",
+    "sourceHash": "b56fedb7f295f22b04879ea20b10dbd78521e892607d5838e596377e7c45c118"
+  },
+  "workspace.create.icloudOff.step3": {
+    "message": "Buraya geri dönün. Octarine kendiliğinden yeniden kontrol eder.",
+    "sourceHash": "9ce25488b07cd9706c8bc8987b736778f325d7a5af95c4b76ed09855d8764a6b"
+  },
+  "workspace.create.icloudOff.stepsTitle": {
+    "message": "Ayarlar uygulamasında",
+    "sourceHash": "2f25cbe739ca2dcdee1a61d07de4e50df129157faa7542571b1501f5fb4c7564"
+  },
+  "workspace.create.icloudOff.stillOff": {
+    "message": "iCloud Drive hâlâ kullanılamıyor.",
+    "sourceHash": "93414980249fdc7bfaebd721c06861728ae3fd3cdd51b721e485f14ec7aa01be"
+  },
+  "workspace.create.icloudOff.title": {
+    "message": "iCloud Drive'ı açın",
+    "sourceHash": "69883d7f19747a8d9b7ca648c6223668ee2865d47f4c950fc1c78a3915d4f02a"
+  },
+  "workspace.create.icloudOff.useDevice": {
+    "message": "Bunun yerine {device} cihazında tutun",
+    "sourceHash": "b14d66a299b8d9770c748dcf3805cc30127d24f876f1df89f0edc55db5800727"
+  },
+  "workspace.create.location.clone": {
+    "message": "Bir depoyu klonla",
+    "sourceHash": "f6b8347a879d925b5c09d56606bfbd000eb8b368262b350e0ded4841c5cc3e21"
+  },
+  "workspace.create.location.cloneDetail": {
+    "message": "Geçmişini koruyun ve eşitleyin",
+    "sourceHash": "e830404bddd8a680f7b3fd8a3b5311ae91c270c691acd10073c116aaf53438a5"
+  },
+  "workspace.create.location.description": {
+    "message": "Notlarınız klasörde düz Markdown dosyaları olarak tutulur. Bu klasörün nereye konacağını seçin.",
+    "sourceHash": "85b05745b74c4d27a225c9afac333089da049d049982931eaec2156e5f927ba6"
+  },
+  "workspace.create.location.device": {
+    "message": "Bu {device}",
+    "sourceHash": "0fc239574340665e1d856c8d5a5c12feaf6fce28b72cee905a972467468df580"
+  },
+  "workspace.create.location.deviceDetail": {
+    "message": "Burada kalır. Hiçbir şey eşitlenmez",
+    "sourceHash": "4902de99968fdcc31e053ac45d051bbc11c29764a78ead6355cc6a0ae5612ab9"
+  },
+  "workspace.create.location.dropboxDetail": {
+    "message": "Herhangi bir bilgisayarla eşitlenir",
+    "sourceHash": "2cef17b54f3db1718b7b8ba60bb00cf9ca58d94fbeb39f51babb085ad920b0a9"
+  },
+  "workspace.create.location.existing": {
+    "message": "Notlarınız zaten başka bir yerde mi?",
+    "sourceHash": "1a18c40a421aef3d31a54bc9ac496a71794c268519be99795df64355f288297c"
+  },
+  "workspace.create.location.icloudDetail": {
+    "message": "Apple cihazlarınızla eşitlenir",
+    "sourceHash": "3f3946cdcd6f390e35455f85def42bf5e1f6c90a590024600cf96cdfac3cbd94"
+  },
+  "workspace.create.location.openFolder": {
+    "message": "Klasör aç",
+    "sourceHash": "5bb0eb68d4fc0bb4b6580f3f50920974faeaaee7c3a49c380d28b13ee8432615"
+  },
+  "workspace.create.location.openFolderDetail": {
+    "message": "iCloud Drive'da ya da bu {device} cihazında",
+    "sourceHash": "5ce9f6b831b81fce404f484ee0315894c96b6874ca4f7d9e47b3faea28be6d20"
+  },
+  "workspace.create.location.title": {
+    "message": "Nerede tutulsun?",
+    "sourceHash": "cedc621eb364a587430a80c0f39eac55a657cb62e74a6835b0a51edb8f54546d"
+  },
+  "workspace.create.name.create": {
+    "message": "Çalışma alanı oluştur",
+    "sourceHash": "efb925e7eadfa71e2048edd720c19b480ce6b7069f78db5b1a497f1249bcae86"
+  },
+  "workspace.create.name.creating": {
+    "message": "Oluşturuluyor…",
+    "sourceHash": "1979e9bb90598a3a33327385a1a33c0bfc8fea7f664c000202806c56b4053885"
+  },
+  "workspace.create.name.deviceDescription": {
+    "message": "Bu {device} üzerinde bir klasör olur. Eşzamanlamayı daha sonra Ayarlar’dan açabilirsiniz.",
+    "sourceHash": "c8524e8917dfdea96e42af1fb5b263c84b6913b860a92a9df7d59451f5314ee5"
+  },
+  "workspace.create.name.dropboxDescription": {
+    "message": "Bir klasör olur, böylece daha sonra Dropbox’ta kolayca bulabilirsiniz.",
+    "sourceHash": "d08bbf1cb916a951fcce3740cb5acdc7afd76f6ee128399171d2eb8a6e06ea0d"
+  },
+  "workspace.create.name.icloudDescription": {
+    "message": "iCloud Drive’da bir klasör olur ve Mac’inizdeki Octarine’de görünür.",
+    "sourceHash": "4ce1df8d824bc8fba50f1278e2c1188a1649363894fa9bb472c8275a162f97ba"
+  },
+  "workspace.create.name.pathFallback": {
+    "message": "Çalışma alanı",
+    "sourceHash": "9a1987bddcb6ccca7d6d5ac64124bbd3974b17656d8f69bfa8f44095d0141110"
+  },
+  "workspace.create.name.title": {
+    "message": "Çalışma alanınızı adlandırın",
+    "sourceHash": "aed23c7d4aa2c77af1fb1c2436c8c8247844a78a3ef8d26d79df29d594ce3ee4"
+  },
+  "workspace.create.onMyDevice": {
+    "message": "Cihazım ({device})",
+    "sourceHash": "09a4c1ddb473235d8a24b599c28a642effc40c9eb0b70282250aaaac16a38796"
+  },
+  "workspace.create.progress.back": {
+    "message": "Geri",
+    "sourceHash": "fdc43fdb7e5e82bcea2c0d6a3d3fac8769052b1f3d8cf84c2cc1fdc2232a97d7"
+  },
+  "workspace.create.progress.connecting": {
+    "message": "Bağlanılıyor",
+    "sourceHash": "9b64ced8e1d6157e8ba5b28974f1fc326ce548f61bb1c6ed5615345dd10df007"
+  },
+  "workspace.create.progress.downloading": {
+    "message": "İndiriliyor",
+    "sourceHash": "c14dc459d6a797caccf53154e016b1b3e12ff17f4bb794fb50215e9f5458f7fd"
+  },
+  "workspace.create.progress.fallbackTitle": {
+    "message": "Hazırlanıyor",
+    "sourceHash": "4d3c56eb1b3b518d887df099e43ce4cd339df64b503575a5221805a725b6694d"
+  },
+  "workspace.create.progress.files": {
+    "message": {
+      "one": "{done} / {count} dosya",
+      "other": "{done} / {count} dosya"
+    },
+    "sourceHash": "9ef1fd1fa63d68b522716896293738528c67bce52def247ddc19d111fb14bab4"
+  },
+  "workspace.create.progress.gettingReady": {
+    "message": "Hazırlık yapılıyor",
+    "sourceHash": "12960acafb309dfe630597ae4fa6b0f6054428b0cf9bf6e152b7d7ae5218df0d"
+  },
+  "workspace.create.progress.indexing": {
+    "message": "Notlar dizinleniyor",
+    "sourceHash": "f5c6131cf8d61b4bef416d8fb87cbc3c0973c146bd22b18eba35d09e775b1149"
+  },
+  "workspace.create.progress.objects": {
+    "message": {
+      "one": "{done} / {count} nesne · {size}",
+      "other": "{done} / {count} nesne · {size}"
+    },
+    "sourceHash": "f79f8990fadd48b29355c636faa94ca0a28aa597cd163d5ff4c36181419c51d5"
+  },
+  "workspace.create.progress.resolving": {
+    "message": "Değişiklikler çözümleniyor",
+    "sourceHash": "83604f708d62e9a47d71b9ba37e7aad1ebf111187c702a037433e0a1c0ed53d2"
+  },
+  "workspace.create.progress.tryAgain": {
+    "message": "Yeniden dene",
+    "sourceHash": "207652e401d84a0cfd22cc22637c68989fa12cbb1771d1b738b5cb22b26b00ab"
+  },
+  "workspace.create.progress.uploading": {
+    "message": "Yükleniyor",
+    "sourceHash": "1f90242b232b7fab849dd319c2159704595e2c235376337f4a4a0646e3eb8226"
+  },
+  "workspace.create.progress.writing": {
+    "message": "Dosyalar yazılıyor",
+    "sourceHash": "f8d08be48a75f01863b3d210314ba0143b3c40df0a036dca4fed680c57601fad"
+  },
+  "workspace.deleted.confirm": {
+    "message": "Anladım",
+    "sourceHash": "075d3ed576eb94d7f665bb436c7619154b9cfffd2f058fb1c409144f888701dc"
+  },
+  "workspace.deleted.description": {
+    "message": "{path} konumundaki çalışma alanı dosya sisteminden silindi, bu yüzden Octarine’de kullanılamıyor.\n\nDevam ettiğinizde Octarine ayarlarını temizleyip çalışma alanları listesinden kaldıracak.",
+    "sourceHash": "cdc8de389c0beb0e9a11fa21950ab48aff6a3f86ab8c0757d6eb90654c71d8a9"
+  },
+  "workspace.deleted.descriptionUnknownPath": {
+    "message": "Önceki konumundaki çalışma alanı dosya sisteminden silindi, bu yüzden Octarine’de kullanılamıyor.\n\nDevam ettiğinizde Octarine ayarlarını temizleyip çalışma alanları listesinden kaldıracak.",
+    "sourceHash": "652b5e4792a0fe229401e3b09a98bc5fcc8782c1a95ea9495586c2c695ffc805"
+  },
+  "workspace.deleted.title": {
+    "message": "Çalışma alanı artık mevcut değil",
+    "sourceHash": "e311d7d93d6d8f68ab7dfc03220b070689ff4cc6b23fc3832677af6e6a30b37e"
+  },
+  "workspace.edit.nameLabel": {
+    "message": "Ad",
+    "sourceHash": "15f9dd947c5032a5f396349b908acfc2dd6c0833ae72d7e4746eb5aeacb63e64"
+  },
+  "workspace.edit.renameHint": {
+    "message": "Yeniden adlandırma yalnızca Octarine’deki adı değiştirir. Diskteki klasörünüzün adı {folder} olarak kalır.",
+    "sourceHash": "ef82af534a67311a1d976a8a40f8006715b3900b44e6789e34e5080a2148e51b"
+  },
+  "workspace.edit.save": {
+    "message": "Kaydet",
+    "sourceHash": "7609b64da529d9c49bba785bcbc406e8ecf132e1a43ceef86c6d3a19ee3d76b7"
+  },
+  "workspace.edit.title": {
+    "message": "Çalışma Alanını Düzenle",
+    "sourceHash": "f7054bdd6e57088a946fbd6148d2514f02a8c292a2ba91eb1fc98ada6d561c1f"
+  },
+  "workspace.folderContents.folderCount": {
+    "message": {
+      "one": "{count} klasör",
+      "other": "{count} klasör"
+    },
+    "sourceHash": "b99f30ea955a477bcfd31140f24955f3b0d9865c6268f72bc08d5030300fa3e2"
+  },
+  "workspace.folderContents.noteCount": {
+    "message": {
+      "one": "{count} not",
+      "other": "{count} not"
+    },
+    "sourceHash": "63cf9b776aed37d7312eeb0974eb51889da7c6d99d02105864843598fc6a88f9"
+  },
+  "workspace.folderContents.notes": {
+    "message": {
+      "one": "{count} not",
+      "other": "{count} not"
+    },
+    "sourceHash": "f75afddc0d12a2923c8bb496cb50b0c3f1eb18d2748206019540b603b6df1cba"
+  },
+  "workspace.folderContents.notesEdited": {
+    "message": {
+      "one": "{count} not · {time} düzenlendi",
+      "other": "{count} not · {time} düzenlendi"
+    },
+    "sourceHash": "600a498a75f92cf398a58c0ae5f424f654cf1dfc2422becde861e64dc3bd3631"
+  },
+  "workspace.folderContents.notesInFolders": {
+    "message": "{notes}, {folders} içinde",
+    "sourceHash": "482232d539753065b644c4499bc44f645a4ca52418dbbe68979a4932da19400f"
+  },
+  "workspace.folderContents.notesInFoldersEdited": {
+    "message": "{notes}, {folders} içinde · {time} düzenlendi",
+    "sourceHash": "504abc8ecbb7dfc715c8ba45e5d9cc2d2a482eb63b625fa67a6b3f4f0158c4d3"
+  },
+  "workspace.folderPicker.failed.title": {
+    "message": "Bu klasör açılamıyor",
+    "sourceHash": "b1c046dc6a91b2420a3a101cd67a5b963da569398e45472ef9cc6e019e874645"
+  },
+  "workspace.folderPicker.notWritable.description": {
+    "message": "Octarine buraya yazamadı. iCloud Drive’dan veya bu {device} üzerinden bir klasör seçin.",
+    "sourceHash": "a1a6dcc9ff6f4fc69cacf19631b226f9f2ae47d5c76dd2054906e711cb97dac1"
+  },
+  "workspace.folderPicker.notWritable.title": {
+    "message": "Bu klasöre not kaydedilemiyor",
+    "sourceHash": "bce9a11450417f45fc1ddf82d342745a84c96b2027c25899c7819ff67b75a20f"
+  },
+  "workspace.folderPicker.octarineRoot.description": {
+    "message": "Her çalışma alanı bunun içinde bir klasördür. Bunlardan birini veya başka bir klasör seçin.",
+    "sourceHash": "832c485cbb33dafdd1b739e7e3ac0efc0c72c83cad9192edc61caab9d9c0533d"
+  },
+  "workspace.folderPicker.octarineRoot.title": {
+    "message": "Bu Octarine klasörü",
+    "sourceHash": "28ce2770c1318bfc8a553c0096c057ccff88ead87844d5aa3348265e5ddc1e45"
+  },
+  "workspace.folderPicker.pickAnother": {
+    "message": "Başka Seç",
+    "sourceHash": "74cb1c7ed3996721920a2a6dcaafcca4bca139a648fea3ac49de89123638aa2f"
+  },
+  "workspace.folderPicker.unsupported.description": {
+    "message": "Octarine, iCloud Drive’daki veya bu {device} üzerindeki klasörleri açabilir.",
+    "sourceHash": "493c6f03235efd8e93d7cfbfe2a7bdb54b0f5480094a1d09509e858d4dca9617"
+  },
+  "workspace.folderPicker.unsupported.title": {
+    "message": "Bu klasör henüz açılamıyor",
+    "sourceHash": "07f1c89c62c57142958a6df842ec51a1b3b4f7f6918812e6788804ae3b9b41bb"
+  },
+  "workspace.genericError": {
+    "message": "Bir sorun oluştu.",
+    "sourceHash": "ba7b89feed0835591807f4b061b356b58a7fe4504f9952509dc27562974229bb"
+  },
+  "workspace.name.label": {
+    "message": "Çalışma alanı adı",
+    "sourceHash": "e2e1a69a52f97410a6709974d1e0e3eaa8679b48ad99361c312d4a3f7dfdb13c"
+  },
+  "workspace.name.placeholder": {
+    "message": "Kişisel",
+    "sourceHash": "a7a0f14d19bc94550a70cb489b169aed6eee957d1e334045e101f7692fa7d552"
+  },
+  "workspace.openFolder.download.description": {
+    "message": "Bazı notlar yalnızca iCloud’da, henüz bu {device} üzerinde değil. Octarine, arama ve bağlantıların çalışması için bunları indiriyor.",
+    "sourceHash": "ec60bec8f5470e5149327feaa649fa48fe1e494aa5f2ddd60b84b856bb3a4755"
+  },
+  "workspace.openFolder.download.openNow": {
+    "message": "Şimdi aç, indirmeye devam et",
+    "sourceHash": "31490199065ce8e700f58a546794a40aeac7fa530a1bcf6f0fd342e05187d534"
+  },
+  "workspace.openFolder.download.progress": {
+    "message": {
+      "one": "{done} / {count} not",
+      "other": "{done} / {count} not"
+    },
+    "sourceHash": "a81fdd323f22c9dedee7e2fd3f89fb1f78073afdcdcf3e30da289ea6d8f28760"
+  },
+  "workspace.openFolder.download.title": {
+    "message": "{workspace} açılıyor",
+    "sourceHash": "7e3009170f90c5a5f105aba0401e393512ac731859cdd9bb162819f55f0424e9"
+  },
+  "workspace.openFolder.existing": {
+    "message": "Zaten bir Octarine çalışma alanı",
+    "sourceHash": "75111860e989bfb16294342b884d2e7ccb9f9aa57be41f3469d9310cb309e767"
+  },
+  "workspace.openFolder.existingDescription": {
+    "message": "Ayarları, görünümleri ve görevleri birlikte gelir; bu yüzden Mac’inizdekiyle aynı görünür.",
+    "sourceHash": "f4f5b90357dc49d2b502476ec0d85346733a1ddd12c23d4002f71f9d415cf156"
+  },
+  "workspace.openFolder.hiddenFolder": {
+    "message": "Mac’teki Octarine gibi ayarlar için gizli bir .octarine klasörü ekler",
+    "sourceHash": "9f7e46c7e3e229bb91fa618ee8f0bc4f1b01655a20ca114d1a81465a788a756b"
+  },
+  "workspace.openFolder.newDescription": {
+    "message": "Octarine bu notlarla olduğu yerde çalışır. Hiçbir şey kopyalanmaz veya taşınmaz.",
+    "sourceHash": "b01eb59448b88f6ff51b47cf6e2221526635e033b14817ca659d5b48dbde5c16"
+  },
+  "workspace.openFolder.open": {
+    "message": "Çalışma alanını aç",
+    "sourceHash": "23a592b2d7c29d13a759f2fc859879047efe2e1c7c40fbedc3ccd4fef23e5dc2"
+  },
+  "workspace.openFolder.opening": {
+    "message": "Açılıyor…",
+    "sourceHash": "338624301c06f3649982c8d35f03794e0e9c7264737837ea7e137c2d977b8367"
+  },
+  "workspace.openFolder.title": {
+    "message": "“{folder}” aç",
+    "sourceHash": "6d66189e65b7a325abf3dfbb8b39ca5db055ede90ab07e3374577cd53f2c5a52"
+  },
+  "workspace.picker.lookupFailed": {
+    "message": "Çalışma alanları aranamadı. {error}",
+    "sourceHash": "b6ba184a90843ac42d7b3af392b29203ecb603d041da58c5a0bad32d5772fb71"
+  },
+  "workspace.picker.missingHelp": {
+    "message": "Eksik olan var mı? Octarine’in nerelere baktığına bakın",
+    "sourceHash": "2ae3761f6f21dd84f3f832aa6b955b071cf0a68f21ddfa78a338a2266aa6adb3"
+  },
+  "workspace.picker.noteCount": {
+    "message": {
+      "one": "{count} not",
+      "other": "{count} not"
+    },
+    "sourceHash": "94c99747269c42c5909b9cb8540fc0cc7411faf3ca13020ec87c23b897090ad8"
+  },
+  "workspace.picker.noteCountEdited": {
+    "message": {
+      "one": "{count} not · {time} düzenlendi",
+      "other": "{count} not · {time} düzenlendi"
+    },
+    "sourceHash": "41f948fe76e3c445271492d9ffc7f652cffaacb62d07f1556cf72bebe52cf1b5"
+  },
+  "workspace.picker.unreachable": {
+    "message": "{place} konumuna ulaşılamıyor",
+    "sourceHash": "24630768883de0012dd7e11e67548276ea57b1fb3f7fb3f1adca087f9fe0b6bd"
+  },
+  "workspace.progress.failed": {
+    "message": "İşlem başarısız oldu",
+    "sourceHash": "d08432ce65995b987d4d1af6dab42426425b374437d1b9bd5f99c6049dbdb156"
+  },
+  "workspace.sidebar.close": {
+    "message": "Kenar çubuğunu kapat",
+    "sourceHash": "bcf1c86de250110fc0ecdf34942a4b61b9c0408b4c142fe675c830a5cef9c115"
+  },
+  "workspace.sidebar.createNote": {
+    "message": "Not oluştur",
+    "sourceHash": "6c995ff4fdfd236922bd3833a98313d2c98c710edb1fc50a9906cf7ce0319b84"
+  },
+  "workspace.sidebar.emptyFolder": {
+    "message": "Klasör boş",
+    "sourceHash": "971ffec6b68e0bec073f063499c2430363c2aa28720b278df9645d65448ee33a"
+  },
+  "workspace.sidebar.files": {
+    "message": "Çalışma alanı dosyaları",
+    "sourceHash": "be7bc7a1e6a26139cabd816ce7b9491d83a5b2e6687c78b52369e3b7f226ad5b"
+  },
+  "workspace.sidebar.keptAtTop": {
+    "message": "Klasörün en üstünde tutuluyor",
+    "sourceHash": "c26b68f764d9ee584017678cdfcd2b0fbdaaf7cad477e5b012d2ef40c638ce21"
+  },
+  "workspace.sidebar.loading": {
+    "message": "Dosyalar yükleniyor…",
+    "sourceHash": "f489819c3cfd6a1cf0eead90f4e8169bfee1efec161837591279f7a1411b5a83"
+  },
+  "workspace.sidebar.noNotes": {
+    "message": "Henüz not yok.",
+    "sourceHash": "1ce6e2a1b9c588a5663b306f28922e52f5628bcae67300a7a0866eab053f1640"
+  },
+  "workspace.sidebar.notes": {
+    "message": "Notlar",
+    "sourceHash": "149c9c4928500233b945d33d3319910ac425edd58da91b9b9f41d760f87acbcd"
+  },
+  "workspace.sidebar.openDaily": {
+    "message": "Bugünün Günün Masası notunu aç",
+    "sourceHash": "bf3f5200eca64d54b9091aa0569203b08f0c640839b8ab5a8f011377d7d399c2"
+  },
+  "workspace.sidebar.openLibrary": {
+    "message": "Kitaplığı aç",
+    "sourceHash": "68de7657690007497f7a9197dcceb34cb190b994efc646ca971550fdab9fee97"
+  },
+  "workspace.sidebar.openSettings": {
+    "message": "Ayarları aç",
+    "sourceHash": "4a082c42e27341b2a73023dcb383c95b7022cd29cf5b96721ee4282aa2a9ef86"
+  },
+  "workspace.sidebar.pinned": {
+    "message": "Sabitlenmiş",
+    "sourceHash": "5afd80230c62f8019344daa8e3f19cc96593abc30e40a961c5032600b5b4e7fe"
+  },
+  "workspace.sidebar.title": {
+    "message": "Çalışma alanı kenar çubuğu",
+    "sourceHash": "cccd9d2793d91bd42ca3930d635163ac69c3c2e1fdf75ac75bb55b43776c84a9"
+  },
+  "workspace.sidebar.workspaceFallback": {
+    "message": "Çalışma alanı",
+    "sourceHash": "747af906cd8d354cee286fcb5d247f9b7c5f8943cdb0df42ecf0167c1c260824"
+  },
+  "workspace.switch.currentOpen": {
+    "message": "{workspace} şu anda açık.",
+    "sourceHash": "247e78392aa48770580f062832d23da145fe431292ef93374c11661d4e4bdf48"
+  },
+  "workspace.switch.foundDescription": {
+    "message": "Octarine klasörlerinizde bunları bulduk.",
+    "sourceHash": "d6210a089ab252f422fea996147bfa56bb89df4a56e3a70d697e0f7716a21889"
+  },
+  "workspace.switch.openTitle": {
+    "message": "Çalışma alanı aç",
+    "sourceHash": "55473a09581a167eda2e451f2681a719ace34a3e2921921cebd4c959feac9f5d"
+  },
+  "workspace.switch.title": {
+    "message": "Çalışma alanı değiştir",
+    "sourceHash": "2e37921192017dac7dbbf5da0d36ea81f07c0ea3532afd2d66128fd6ec625ee8"
+  },
+  "workspace.switcher.manage": {
+    "message": "Yönet",
+    "sourceHash": "bd030f9e8726b8114478a65e2491ddd941dd3b1d4270f630c28a1ded7f84275d"
+  },
+  "workspace.switcher.noMatch": {
+    "message": "“{query}” adlı çalışma alanı yok",
+    "sourceHash": "9a3b970d3dc2316ea868368966482c079fd152d7f7819bf0ad6aef68d3aa4214"
+  },
+  "workspace.switcher.open": {
+    "message": "Aç",
+    "sourceHash": "afafd1910d7677988b31d29f79775d08257b2c32b40d4414d640fcec7259e149"
+  },
+  "workspace.switcher.search": {
+    "message": "Çalışma alanı bul",
+    "sourceHash": "8b553c1c35037686943a4197806e859b8278e0b871020005fb67e096b7313ff8"
+  },
+  "workspace.unreachable.description": {
+    "message": "Önceden {place} konumundaydı. Taşınmış ya da silinmiş olabilir.",
+    "sourceHash": "fca05ff5e002a167e3c85e47d7028d48377062130cdabb0a47314e1820487b05"
+  },
+  "workspace.unreachable.descriptionICloud": {
+    "message": "Önceden {place} konumundaydı. Taşınmış ya da silinmiş olabilir veya bu {device} üzerinde iCloud Drive oturumu kapalı olabilir.",
+    "sourceHash": "e2c0fa267cc733032064b04bf9f98b586520ed5dd04e9581dbf41824447c681f"
+  },
+  "workspace.unreachable.eyebrow": {
+    "message": "Bu klasöre erişilemiyor",
+    "sourceHash": "a81c85e81a38d13da93ef6230c7b0f7d907eeeabcc294f923f3acaec7bd47970"
+  },
+  "workspace.unreachable.find": {
+    "message": "Klasörü bul",
+    "sourceHash": "e768784abd9a089bc152a6aeab9ed3115353843ddc6d033479a34519e0beaf9f"
+  },
+  "workspace.unreachable.findDetail": {
+    "message": "Dosyalar’da yeniden seçin",
+    "sourceHash": "cfc576fed2721fa9db47976a5eefc84d2487582aecb9129ef066c56297b005cf"
+  },
+  "workspace.unreachable.remove": {
+    "message": "Listeden kaldır",
+    "sourceHash": "b30e94058d2b0682630bd71247a520a228825f0ae5afdbb1473f5f01e3ec8dd6"
+  },
+  "workspace.unreachable.removeConfirm.confirm": {
+    "message": "Evet, kaldır",
+    "sourceHash": "2623875a10afec196a41a6c64708c421e865f071108aa104cc9c7d5bec946101"
+  },
+  "workspace.unreachable.removeConfirm.description": {
+    "message": "Klasör {place} konumunda kalır. Klasör aç seçeneğiyle onu yeniden açabilirsiniz.",
+    "sourceHash": "de68461972f77d32202d9a8d9163dc06f3fc23bff5e6bcfca0ab6fde7528232b"
+  },
+  "workspace.unreachable.removeConfirm.title": {
+    "message": "{workspace} listeden kaldırılsın mı?",
+    "sourceHash": "0d2cc30585e64df77f4ec3a79838f89b114d271ac1c5a9f92cba2b2f6c2cf089"
+  },
+  "workspace.unreachable.removeDetail": {
+    "message": "Notlarınız {place} konumunda kalır",
+    "sourceHash": "ac51ec23e9d7d21376d90473601e98ac4d2c0d1df3016730d30977df5e90c4f2"
+  },
+  "workspace.unreachable.title": {
+    "message": "{workspace} açılamıyor",
+    "sourceHash": "e72308ddff081cdef15bf9929b7de3393d27232311752e17771e89ce43942438"
+  },
+  "workspace.unreachable.tryAgain": {
+    "message": "Yeniden dene",
+    "sourceHash": "2555acb7151b18a21fbec770e81d0ba39c4c636d2e757370122820424ee25b95"
+  },
+  "workspace.unreachable.trying": {
+    "message": "Deneniyor…",
+    "sourceHash": "4f186c90a670073ea1113e6025b70426137744021118568b375d1f53de04bda4"
+  },
+  "workspace.welcome.start": {
+    "message": "Yazmaya başlayın",
+    "sourceHash": "226046268df0351db716bb78f979c9808e2c86ca0c40d70553f482fe7754bbfe"
+  },
+  "workspace.welcome.storage.dropbox": {
+    "message": "Her not, Dropbox’a kaydedilen düz bir Markdown dosyasıdır.",
+    "sourceHash": "878deb6999a38d0083e5e9fdbc4d63a6287280ef7506746c38adcacc75e5c3c4"
+  },
+  "workspace.welcome.storage.icloud": {
+    "message": "Her not, iCloud Drive’a kaydedilen düz bir Markdown dosyasıdır.",
+    "sourceHash": "16c5cb982a5ea4228af8a5e09a842b3140847a3361db887126da6cc87e801907"
+  },
+  "workspace.welcome.storage.linked": {
+    "message": "Notlarınız {place} konumunda olduğu yerde kalır. Hiçbir şey kopyalanmadı veya taşınmadı.",
+    "sourceHash": "4063f97e5dfe6ee809e8aef966a164de053f428111a30d5527c82f8a3d55ce3f"
+  },
+  "workspace.welcome.storage.phone": {
+    "message": "Her not, bu iPhone’a kaydedilen düz bir Markdown dosyasıdır.",
+    "sourceHash": "7b649e8ee651ac6b4df5375ce8bd28183b460c21d7ef314850cf331db73c9c0b"
+  },
+  "workspace.welcome.title": {
+    "message": "Hoş geldiniz: {workspace}",
+    "sourceHash": "831bd159d278ace747a6e83d47b421fb6847ac92586e9b9c8f5c290df957598b"
+  },
+  "workspace.welcome.tour.askOctarine.description": {
+    "message": "Yazdığınız her şey hakkında soru sorabilirsiniz.",
+    "sourceHash": "abfb067b10c9b7dc136cfe003e25209239ad83005a95cb1f2fbacf7f98f34d83"
+  },
+  "workspace.welcome.tour.askOctarine.title": {
+    "message": "Ask Octarine",
+    "sourceHash": "cca2fb4cc458fd90dcc71837b23a77cbecccb2182ab22e2bbe25df27ed6cfa6c"
+  },
+  "workspace.welcome.tour.inbox.description": {
+    "message": "Şimdi aklınıza geleni kaydedin, sonra bir nota yerleştirin.",
+    "sourceHash": "3ac5a7ea75f26298143913550a1b3f3562f7422c1b0340cc24273f049f6832f3"
+  },
+  "workspace.welcome.tour.inbox.title": {
+    "message": "Gelen Kutusu",
+    "sourceHash": "c9897b7b1b54c0741eb2a3d2e26d0c686fbe4cb04dfdf729b6e9bd1d69b82a8f"
+  },
+  "workspace.welcome.tour.library.description": {
+    "message": "Notlarınız ve klasörleriniz. Bugünün günlük notu şimdiden hazır.",
+    "sourceHash": "7a52efa050e349be91b2d65ddc382ca65f3430fde54064a9a754915cd3320129"
+  },
+  "workspace.welcome.tour.library.linked": {
+    "message": "Notlarınız ve klasörleriniz, Dosyalar’daki haliyle.",
+    "sourceHash": "d7b33dab1b7dddf4955f5cfa7b1378ee5d4a59ef7e6df1f41a5c6c1c12990a5a"
+  },
+  "workspace.welcome.tour.library.linkedNotes": {
+    "message": {
+      "one": "{count} not, Dosyalar’daki haliyle duruyor.",
+      "other": "{count} not, Dosyalar’daki haliyle duruyor."
+    },
+    "sourceHash": "140cbc5b9bf8b802616ca58050656516b48538e334558a244ef66a116b2d4853"
+  },
+  "workspace.welcome.tour.library.linkedNotesAndFolders": {
+    "message": "{notes} ve {folders}, Dosyalar’daki haliyle duruyor.",
+    "sourceHash": "b070001ad83f918fc6a5f51bbea8197f5a59275fd45b672db3b5902e1ae3b2db"
+  },
+  "workspace.welcome.tour.library.title": {
+    "message": "Kitaplık",
+    "sourceHash": "4876a97295aa3d6aef9bd6bc1d5ef522ef0ab556d21b256e1c2420d80af6d8d7"
+  }
+}

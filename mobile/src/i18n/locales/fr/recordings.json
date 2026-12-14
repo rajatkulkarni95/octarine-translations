@@ -1,0 +1,814 @@
+{
+  "recordings.context.importFailed": {
+    "message": "Impossible d’importer l’audio : {error}",
+    "sourceHash": "576cf12d07264e1b03480875d5cd4f419fd6af267076906d603caae0218ba8e3"
+  },
+  "recordings.context.noWorkspace": {
+    "message": "Aucun espace de travail sélectionné",
+    "sourceHash": "a5c3072f7cda62c38bbd780b8a2d218038c465566362d25cb5eafcf690939682"
+  },
+  "recordings.context.open": {
+    "message": "Ouvrir",
+    "sourceHash": "f6740dd2debe8f103a67ddf1d034101626f1a90368ac99cbae8c1667c61e4fa4"
+  },
+  "recordings.context.pauseFailed": {
+    "message": "Impossible de mettre en pause",
+    "sourceHash": "2d67703611ade5dca6d5520b3ee72604d89b37731cbc7e411924d1f48c8a46aa"
+  },
+  "recordings.context.resumeFailed": {
+    "message": "Impossible de reprendre",
+    "sourceHash": "f29e33701ff989bd03d9bd4fc18c5ff98e6b6901451b98258b2a1555573a5e35"
+  },
+  "recordings.context.saveFailed": {
+    "message": "Impossible de sauvegarder l’enregistrement",
+    "sourceHash": "5e1105b409db26bd57d5a72b13fb0384c4140485111ce803e91aa9e9fc1d1e3f"
+  },
+  "recordings.context.saved": {
+    "message": "Enregistrement sauvegardé",
+    "sourceHash": "b2daf075571aee160c50b587f5ce978079f05bff998b6a878162b229d08fac9a"
+  },
+  "recordings.context.savedMany": {
+    "message": {
+      "one": "{count} enregistrement sauvegardé",
+      "many": "{count} enregistrements sauvegardés",
+      "other": "{count} enregistrements sauvegardés"
+    },
+    "sourceHash": "30b301a1bbd224933cd2e69e58412080f0cb63274cbb3feb2b597564c29d3ae4"
+  },
+  "recordings.context.saving": {
+    "message": "Sauvegarde de l’enregistrement…",
+    "sourceHash": "c5932546da39e1f6d5b4b7f3e1785eeee7218976bbfdd0b075ed1213a589b337"
+  },
+  "recordings.context.startFailed": {
+    "message": "Impossible de démarrer l’enregistrement",
+    "sourceHash": "6885124526de004e0bbf6d80e133c8449e84f95a9ce45f4dca0f6e1c5a0e6ef5"
+  },
+  "recordings.context.transcriptionStopped": {
+    "message": "Transcription arrêtée.",
+    "sourceHash": "2a135778c6aa7b96f2d2262ee79627ba3dc1bc6d68a28b564f81c472acaec650"
+  },
+  "recordings.dictation.delete": {
+    "message": "Supprimer le modèle {model}",
+    "sourceHash": "a32be2f5bc65c1ac8eaa8c31d8bf4bf9707d1fe2de7b420a001566a3a3089fc6"
+  },
+  "recordings.dictation.deleteFailed": {
+    "message": "Échec de la suppression du modèle de dictée",
+    "sourceHash": "baf80206a4b61bf5cdc960a7e72b682dca4a43815ab8826deb6050726ca28ab5"
+  },
+  "recordings.dictation.deleteWithSize": {
+    "message": "Supprimer le modèle {model} ({size})",
+    "sourceHash": "9a8cdc17f44fbbb276b7accd001a6a295b195ad97e85603d8287923686ae501e"
+  },
+  "recordings.dictation.deleting": {
+    "message": "Suppression…",
+    "sourceHash": "845bcbe2925d3bc1f34c5c889f4df849fde9cd8d7ea80fefc9c49ad424e0370c"
+  },
+  "recordings.dictation.download": {
+    "message": "Télécharger le modèle {model}",
+    "sourceHash": "759e396c8dce9cff3cd117d4b61c9cd4eeaf67fc2a941510a6cb87a3cf2a1eba"
+  },
+  "recordings.dictation.downloadFailed": {
+    "message": "Échec du téléchargement du modèle de dictée",
+    "sourceHash": "a09feb423e9d294a9732d868c190133fde3fc4a806ed0a7bfcd3b3aefc2996d0"
+  },
+  "recordings.dictation.downloaded": {
+    "message": "Modèle {model} téléchargé",
+    "sourceHash": "916644562c3210fa9e759fc1286b201be3e7f243ac9906c4204227d6dc72646e"
+  },
+  "recordings.dictation.downloading": {
+    "message": "Téléchargement…",
+    "sourceHash": "03999663f309b56ec89d5fdde15b296e3f48ce9ba7354ef731b59d578bad026b"
+  },
+  "recordings.dictation.installed": {
+    "message": "Installé",
+    "sourceHash": "485edd7375855541996c0cedc2ca0ae1452c494ada95d366042da223315cf55a"
+  },
+  "recordings.dictation.intro": {
+    "message": "La dictée et les enregistrements Minutes sont transcrits sur cet appareil avec Whisper. Votre audio ne le quitte jamais.",
+    "sourceHash": "42d2aab28f1de5963cb28edd37711146c6e7801f3f02628e1d27ffb11b559ef4"
+  },
+  "recordings.dictation.language.auto": {
+    "message": "Détection automatique",
+    "sourceHash": "e4022b03e6a3eb57e056865508c9a6837cdb8d5bed51d8b3ad490479ceec79ff"
+  },
+  "recordings.dictation.language.cs": {
+    "message": "Tchèque",
+    "sourceHash": "a553e8157a5148b3adb31042e584521d3f3f35c88cb5e26fd64887ffb6241400"
+  },
+  "recordings.dictation.language.da": {
+    "message": "Danois",
+    "sourceHash": "ec9514aa7f788229485199f5e40b2596c03bab49f65e70478666103bdde39b86"
+  },
+  "recordings.dictation.language.de": {
+    "message": "Allemand",
+    "sourceHash": "7550076517f5c8f06f3cb0b0634ed1ec78a0de43f48bb046dfc4203adae216fc"
+  },
+  "recordings.dictation.language.en": {
+    "message": "Anglais",
+    "sourceHash": "7d9281b74eb88316247c1a1f4450f2e82669cb405aab12772f49a2ea2d014425"
+  },
+  "recordings.dictation.language.es": {
+    "message": "Espagnol",
+    "sourceHash": "28614a6e70576c92749af6aad0e4eb6f18ea3e738e59285265c152f3ddc10522"
+  },
+  "recordings.dictation.language.fi": {
+    "message": "Finnois",
+    "sourceHash": "b030811e6cebb3a5a4c4e8ccde8425522286846859b989a709dc11e29ce3e47b"
+  },
+  "recordings.dictation.language.fr": {
+    "message": "Français",
+    "sourceHash": "84a7b3aca3163b1ba0ebaa681f0ef6fd37544abd6a5fedd5695bdaddbc7a1118"
+  },
+  "recordings.dictation.language.it": {
+    "message": "Italien",
+    "sourceHash": "4bc3907c4b45fbddb818ee4425716ae5e63c04623a0248dc1b5ccaa39946dd50"
+  },
+  "recordings.dictation.language.nl": {
+    "message": "Néerlandais",
+    "sourceHash": "8e6ef97f3f4aa170c3ea4eac0f227b2789ddc931f51a808cc2b9060404a42c0f"
+  },
+  "recordings.dictation.language.pl": {
+    "message": "Polonais",
+    "sourceHash": "b1a0e94fbb2f08577920b6b53dae53c835cfd09b2fc862bea3e888ed0b293588"
+  },
+  "recordings.dictation.language.pt": {
+    "message": "Portugais",
+    "sourceHash": "45ce829a0ab976e08587200988c291eb1c507e83d25a564534e45100a8110a09"
+  },
+  "recordings.dictation.language.ru": {
+    "message": "Russe",
+    "sourceHash": "9042b7c8b0faa819a6d7c19495641805a3321e50649f94a0d140337afdc0eb4f"
+  },
+  "recordings.dictation.language.sv": {
+    "message": "Suédois",
+    "sourceHash": "a6c9762b6fae5fc58f0dd11acf2c5f6c0e56f1fac1a64ca2c7059842442713a8"
+  },
+  "recordings.dictation.language.uk": {
+    "message": "Ukrainien",
+    "sourceHash": "9ff774c9b45c639a298108c8e76f95fbe679ddf48861ecf2e93c71bcd2574685"
+  },
+  "recordings.dictation.languageHint": {
+    "message": "Small est recommandé pour les langues autres que l’anglais.",
+    "sourceHash": "f35ca086acf2a92e91b7471f05e61ddba8cfc18c961291e5b009d89c96f90b74"
+  },
+  "recordings.dictation.languageLabel": {
+    "message": "Langue",
+    "sourceHash": "064ec96c94be650b39a2e1e977b8838575ec50b0f11055b28c3d1bbab3124d9e"
+  },
+  "recordings.dictation.languageTitle": {
+    "message": "Langue",
+    "sourceHash": "1b114117e8aca576151be6665fcee669abd726b824ab9bca79f067c5b83a40b0"
+  },
+  "recordings.dictation.model.base": {
+    "message": "Base",
+    "sourceHash": "f4c4721140c964eee1cc5c5994c97bc265c88d88620a8d3e2e6e637f139d3729"
+  },
+  "recordings.dictation.model.baseDetail": {
+    "message": "Équilibré",
+    "sourceHash": "200fc0361e51f8fd56d52201f14d34ee5343214e8aebe33b1665608b9728d775"
+  },
+  "recordings.dictation.model.small": {
+    "message": "Petite",
+    "sourceHash": "7c91d1460b233fe944792eae7fc3af4dd0b736d689f568d01d7fd6835226d2f7"
+  },
+  "recordings.dictation.model.smallDetail": {
+    "message": "Le plus précis, plus lent",
+    "sourceHash": "06480bf2201ce093ea9e356936df48f6ab27b79c28ba75ad9e306386a00d902a"
+  },
+  "recordings.dictation.model.tiny": {
+    "message": "Tiny",
+    "sourceHash": "96f6ca0ee00617af21f7316ccfab3d4816c2994703123bdabe1f8d2445694f57"
+  },
+  "recordings.dictation.model.tinyDetail": {
+    "message": "Le plus rapide, le moins précis",
+    "sourceHash": "760705c7b4d54b76a21c808abeb95bd4ebdc489d293fea4e43d56e9171a81094"
+  },
+  "recordings.dictation.modelFooter": {
+    "message": "Les modèles plus grands sont plus précis, mais plus lents et occupent plus d’espace.",
+    "sourceHash": "0c0c0ded7dbd9a5595789b1c5e473837236c891f8b68ca922e56c1ad9f0ea721"
+  },
+  "recordings.dictation.modelLabel": {
+    "message": "{model} · {size}",
+    "sourceHash": "237d7fdae063ac6f147f35c671d1445bc6bf37553367237ef4106fed7a9f0277"
+  },
+  "recordings.dictation.modelTitle": {
+    "message": "Modèle",
+    "sourceHash": "193680c1daf215d290fdae5dff1c3774386fef5cdf43edafc9b6ae2803f95f47"
+  },
+  "recordings.dictation.notDownloaded": {
+    "message": "{model} n’est pas encore téléchargé.",
+    "sourceHash": "e26d8ca9bdbddc6f358dae66852ecde19ba34aacdefd24e32fe43f9816aec2b9"
+  },
+  "recordings.dictation.storageTitle": {
+    "message": "Stockage",
+    "sourceHash": "1df2d59047c1e9451eec81e4a6bee3e1517b01f59dd6f2633917a0ab47592696"
+  },
+  "recordings.dictation.storageUsed": {
+    "message": "{model} occupe {size} sur cet appareil. Vous pouvez le télécharger à nouveau à tout moment.",
+    "sourceHash": "b772cec1c3cdceb7c9c575def8330487daabe3f109feeedb7dd034a229a39ea1"
+  },
+  "recordings.dictation.toggle": {
+    "message": "Dictée",
+    "sourceHash": "bb02f523edc821e4b3d71221b549f58431f982a458f216884ad1f388305a7074"
+  },
+  "recordings.duration.hours": {
+    "message": {
+      "one": "{count} h",
+      "many": "{count} h",
+      "other": "{count} h"
+    },
+    "sourceHash": "166dd42ee4e2d84677d10608aa25054360925e7f5e2e8697d2d216f1575e2c4e"
+  },
+  "recordings.duration.hoursMinutes": {
+    "message": "{hours} h {minutes} min",
+    "sourceHash": "17f2b3f4df7607686211b6f2588d790baf5cb08e8ec178a79bf9aee56af68361"
+  },
+  "recordings.duration.minutes": {
+    "message": {
+      "one": "{count} min",
+      "many": "{count} min",
+      "other": "{count} min"
+    },
+    "sourceHash": "bd85518e3f4c09b1a3759ebbed639167585df36e833b07d37a4ec32cab371d74"
+  },
+  "recordings.duration.seconds": {
+    "message": {
+      "one": "{count}s",
+      "many": "{count}s",
+      "other": "{count}s"
+    },
+    "sourceHash": "ab7bce802a365e48edcb1d1c50604e9ed1e6b814d6ee829747eca958e58427bf"
+  },
+  "recordings.empty.body": {
+    "message": "Enregistrez aussi longtemps que vous voulez, même avec le téléphone verrouillé. Octarine transcrit sur cet appareil, et l’IA peut en faire un résumé ou une liste d’actions.",
+    "sourceHash": "31a381fed5220731268ba4cec3276fe6d99abd5098f674af419e3cb44a8b5011"
+  },
+  "recordings.empty.title": {
+    "message": "Pensez tout haut",
+    "sourceHash": "a8f569ff6e13e50ca4cf3f7307658b5255e7f781a605ed06d61aa57cb077c69a"
+  },
+  "recordings.list.earlier": {
+    "message": "Antérieurs",
+    "sourceHash": "07701a6cea87cb10e8c7bb9afc70ef093fc0ab4643921aad70b1ca7155ac1c78"
+  },
+  "recordings.list.hideSearch": {
+    "message": "Masquer la recherche d’enregistrements",
+    "sourceHash": "a3a45610309ef6b209af6e959c7e745ea832e17aec1892d0bcf8ca2812f8f7a7"
+  },
+  "recordings.list.import": {
+    "message": "Importer un fichier audio",
+    "sourceHash": "e92b0fb52c74865de38574e4bdfd420f8e87ebb51633723754949fb0d6d815a8"
+  },
+  "recordings.list.noMatches": {
+    "message": "Aucun enregistrement ne correspond à votre recherche.",
+    "sourceHash": "b3bdba59584f3576587771becd6ccc06f7fa80faaed0e86171a5e87fd5853fa3"
+  },
+  "recordings.list.pause": {
+    "message": "Mettre {title} en pause",
+    "sourceHash": "5685fbe30e57a7487e02713a99a35dab06ea018063aecb32f291cd686595dccc"
+  },
+  "recordings.list.play": {
+    "message": "Lire {title}",
+    "sourceHash": "fb0c75fa9034d519bbb435fec42b643f8359f58b05c2109748af41c91f3626b0"
+  },
+  "recordings.list.quote": {
+    "message": "« {excerpt} »",
+    "sourceHash": "2a7d113c41d9e21795504a8c73876c8066760798b106d6dfa659865b7ea1045c"
+  },
+  "recordings.list.search": {
+    "message": "Rechercher des enregistrements",
+    "sourceHash": "3cab4502d31488e56b920ee722c3336337815b5e924ceac69bc94e8381375098"
+  },
+  "recordings.list.searchPlaceholder": {
+    "message": "Rechercher des enregistrements…",
+    "sourceHash": "ab4411078ab2cc5a890bb0ae1f2dd41f1392fcc43933795a520ae19a793f6e76"
+  },
+  "recordings.list.start": {
+    "message": "Démarrer l’enregistrement",
+    "sourceHash": "798a312037814dc18ececf5d4fbed0701e7e4514ebcc242947762f6dd288f4f5"
+  },
+  "recordings.list.title": {
+    "message": "Minutes",
+    "sourceHash": "0b1b6fc8f5adf029d0247b1fa9987949ed195ec9073342741f37f1b9607df92f"
+  },
+  "recordings.list.today": {
+    "message": "Aujourd’hui",
+    "sourceHash": "010eb92da4155393f2e1667460f0505b3a27b94ce7baa7f16f9dfd8a2ad9847c"
+  },
+  "recordings.list.yesterday": {
+    "message": "Hier",
+    "sourceHash": "20b7b048679602abe7add585aba9bec78a5469eda918637c4a20345fd535f445"
+  },
+  "recordings.notes.action.actionItems": {
+    "message": "Actions à mener",
+    "sourceHash": "2dd9ffc09f670002a834da9ba210d62dc9f7b6be4e35284df76b151b0f8cd89f"
+  },
+  "recordings.notes.action.actionItemsDescription": {
+    "message": "Tâches et suivis sous forme de cases à cocher",
+    "sourceHash": "0a3f413d092851f4dc3189be28370ddd9c286d27324fc1fc357812b9674dfe36"
+  },
+  "recordings.notes.action.cleanUp": {
+    "message": "Mettre au propre",
+    "sourceHash": "f00669a43ae720c3fcd905c7b442b91ab486015a42bb2d655632ca517274f1e6"
+  },
+  "recordings.notes.action.cleanUpDescription": {
+    "message": "La transcription en texte lisible",
+    "sourceHash": "3883d33ac4ae62801396165ea5688d4bab1b47d07291b3f5e786480481975821"
+  },
+  "recordings.notes.action.keyPoints": {
+    "message": "Points clés",
+    "sourceHash": "a7f4c448e820285e7448cc7aef937a3df9234ef6e6ade62fad9a24f24abf4912"
+  },
+  "recordings.notes.action.keyPointsDescription": {
+    "message": "Une idée par puce, dans l’ordre",
+    "sourceHash": "6d2ed837360a31e428275b75e5cddad0f65e027a4fc4d19fda25b340b09f67f7"
+  },
+  "recordings.notes.action.summary": {
+    "message": "Résumé",
+    "sourceHash": "6dcc3dd5146ddf9a02105f3c17c350b4388397e7cfca1611b3bb6fb6d9242124"
+  },
+  "recordings.notes.action.summaryDescription": {
+    "message": "Le point principal en quelques lignes",
+    "sourceHash": "fd9c437493602af28fc585e57b3e6a712fc9e498cedcb7736d839c736b2d6b62"
+  },
+  "recordings.notes.addToDailyFailed": {
+    "message": "Impossible d’ajouter à la note du jour",
+    "sourceHash": "b4d48f4c025813467f38eafab146f094dfd21f79327c83f49ed939e28627e607"
+  },
+  "recordings.notes.addToInboxFailed": {
+    "message": "Impossible d’ajouter à la Boîte de réception",
+    "sourceHash": "4c464855b8f4135dd9e4ec3522df108f6ede728e22d0fd4f7239b596ca07b6eb"
+  },
+  "recordings.notes.addedToDaily": {
+    "message": "Ajouté à la note du jour",
+    "sourceHash": "29e7af4c4896e87c4bd314e8b69124a391fb547040294f72fec94516988c60e7"
+  },
+  "recordings.notes.addedToInbox": {
+    "message": "Ajouté à la Boîte de réception",
+    "sourceHash": "54da80f18ec1ba77b2c1a8ca10b735d72a894a3aeac64fb76b0f6c5234726abd"
+  },
+  "recordings.notes.ask": {
+    "message": "Demander",
+    "sourceHash": "0b946a687ab12ca2082a6210e2eba50d64632564b0545bad39051cd0d755914c"
+  },
+  "recordings.notes.askCustom": {
+    "message": "Demander…",
+    "sourceHash": "0e73c73e00c0c62ee149145b60af2103070968bad360ffe8c35ce14ceacf5af8"
+  },
+  "recordings.notes.askDescription": {
+    "message": "Les réponses sont enregistrées dans la note, au-dessus de la transcription.",
+    "sourceHash": "081c715f155e0ddd7a5ad8a1606185007d7a1092b60f589e159a6aeeb28793d9"
+  },
+  "recordings.notes.askPlaceholder": {
+    "message": "Posez une question…",
+    "sourceHash": "907e2f0b82dcbcdf0f37cc68bd3410fa6e83648739a05e133912cfa1f508bb65"
+  },
+  "recordings.notes.askTitle": {
+    "message": "Poser une question sur cet enregistrement",
+    "sourceHash": "76d7a41faadab21a1cacb6e79c85b1d20a5244affe9f4527ce51649682cfa98f"
+  },
+  "recordings.notes.copied": {
+    "message": "Copié",
+    "sourceHash": "b60695f3455cb7bbf43489952410874dbfe5b21a53f5564f54a51715ea50ca74"
+  },
+  "recordings.notes.emptyResponse": {
+    "message": "Le modèle a renvoyé une réponse vide.",
+    "sourceHash": "110262c54928f4c215fe074cee887137677a7728bed207cd60d35bba064652a6"
+  },
+  "recordings.notes.menu.addToDaily": {
+    "message": "Ajouter à la note du jour",
+    "sourceHash": "2157005c5fb7658d23e21ba50e0f22f6f2871d01cb8674b66f755e466e814522"
+  },
+  "recordings.notes.menu.addToInbox": {
+    "message": "Ajouter à la Boîte de réception",
+    "sourceHash": "2c1861e12d7b6c823f1b8feaa04d84f052b78ea5d07aaf6ccdd6bfe4acdd721f"
+  },
+  "recordings.notes.menu.askAgain": {
+    "message": "Demander à nouveau",
+    "sourceHash": "46846ebc664f69276a6ef5ea84f8ce9b9b465005f4f5a71983c490a545db283a"
+  },
+  "recordings.notes.menu.copy": {
+    "message": "Copier",
+    "sourceHash": "bb3e0ea70ba3bb381109ae3fd52c2cdb219de9aeda63e9f8036d17e08affdcc9"
+  },
+  "recordings.notes.menu.remove": {
+    "message": "Supprimer",
+    "sourceHash": "8347cae87206adeb764869e5be6ebd84fc6fb736f7b7fb13a59d204bccbdf77d"
+  },
+  "recordings.notes.open": {
+    "message": "Ouvrir",
+    "sourceHash": "8edac789115f41f6670438901cb268e921022370c6fb91f7ad8929db0c0242d3"
+  },
+  "recordings.notes.requestFailed": {
+    "message": "Échec de la requête IA",
+    "sourceHash": "b5cf6dcaa744a6092452951450ec97c016348a4797fe68a86d4f86be178cbd23"
+  },
+  "recordings.notes.sectionActions": {
+    "message": "Actions de {heading}",
+    "sourceHash": "31f84cb654cf2007db3de82668150a2b384dd2144e96cffc7443401009df0953"
+  },
+  "recordings.notes.setup.action": {
+    "message": "Configurer l’IA",
+    "sourceHash": "a905492fb3c0618b1bd63c5655a152aabe1116d51b2a6f509b6b239d1a8eea0a"
+  },
+  "recordings.notes.setup.body": {
+    "message": "Connectez un fournisseur d’IA pour rédiger des résumés, des points clés et des actions à mener à partir de vos transcriptions. Votre clé reste sur cet appareil.",
+    "sourceHash": "7ce20c8b15eb4a5517f851431e5588423d4531bb9daf749f71dafeee2286efc2"
+  },
+  "recordings.notes.setup.title": {
+    "message": "Transformez vos enregistrements en notes",
+    "sourceHash": "162a79703ecef3e9c74583018b6af7cd8193eed5dfd217cedc291bc0f647d7eb"
+  },
+  "recordings.notes.waitingForTranscript": {
+    "message": "Les notes IA seront disponibles une fois la transcription prête.",
+    "sourceHash": "93470187f6d39439d704f220dfd4ce1cc7634b785409574fff815d2f46265424"
+  },
+  "recordings.notes.writing": {
+    "message": "Rédaction",
+    "sourceHash": "186a1c104d7fd981129618312dcecf9fc868770d097dfb95eedb11e39e35af2b"
+  },
+  "recordings.page.actions.copyTranscript": {
+    "message": "Copier la transcription",
+    "sourceHash": "9354cefa005738c0ec6bd095b1bc4fdd80aa181c78b36c81ee8b9ef8a01e99d7"
+  },
+  "recordings.page.actions.delete": {
+    "message": "Supprimer l’enregistrement",
+    "sourceHash": "ec5e1559f00b9fc7d544eb486146bbf34339bf1cdae3ec2fa93b02e93fcfe149"
+  },
+  "recordings.page.actions.openInEditor": {
+    "message": "Ouvrir dans l’éditeur",
+    "sourceHash": "565f6e1730aa2ebea6f5479875ac18eea5c907c4b1b87f1b517ca42c5fc9430e"
+  },
+  "recordings.page.actions.shareAudio": {
+    "message": "Partager l’audio",
+    "sourceHash": "d76b72b937d1d43f1150833bd4bdb9ff2022198f134b781411f7473a845bf8bf"
+  },
+  "recordings.page.actions.stopTranscribing": {
+    "message": "Arrêter la transcription",
+    "sourceHash": "d60ae2e1d869011580db12c5f58e0d7a4dfa03679dcc21a2942a335016e55f06"
+  },
+  "recordings.page.actions.transcribeAgain": {
+    "message": "Transcrire à nouveau",
+    "sourceHash": "bf2d9edbb1cb64cb91cd386c196da03494e6e52b5f80d0a3d504cbe8242b2fea"
+  },
+  "recordings.page.actions.transcribeNow": {
+    "message": "Transcrire maintenant",
+    "sourceHash": "6f577732d53a4c6af385060118b7137c5ed14e07df84dc2f8eecc9eb137e259d"
+  },
+  "recordings.page.back": {
+    "message": "Retour",
+    "sourceHash": "b2b1a1eff38e72ef23dc8d403be9c84ef0d3f6070dd85a20d19d1b36b8795f05"
+  },
+  "recordings.page.deleteConfirm.cancel": {
+    "message": "Annuler",
+    "sourceHash": "0f21bff181bed1074a9b85fc00657c4d59c8baa97f92188c41a9f85227f0ef61"
+  },
+  "recordings.page.deleteConfirm.confirm": {
+    "message": "Supprimer l’enregistrement",
+    "sourceHash": "36868a91e6ede428b346bf3b91508f07535eb443e8e77a791ad140fd0358652e"
+  },
+  "recordings.page.deleteConfirm.description": {
+    "message": "La note et son fichier audio seront supprimés. Cette action est irréversible.",
+    "sourceHash": "793bc5cd09523c0c75146324acc4a95d3729c0c2d38e4d418cc4535fd5476a67"
+  },
+  "recordings.page.deleteConfirm.title": {
+    "message": "Supprimer cet enregistrement ?",
+    "sourceHash": "ad7b5f8219287051470abbcd1848edc28310ab3050baf38374b6c1256ddd18bb"
+  },
+  "recordings.page.deleteFailed": {
+    "message": "Impossible de supprimer l’enregistrement",
+    "sourceHash": "a691955703d94579fbbbab2c341f5902a0b31a68f32bf5ffc4bc54b23c911d63"
+  },
+  "recordings.page.goBack": {
+    "message": "Retour",
+    "sourceHash": "845413df31ee579538f1c717e6a61552650b6ec466ddcfdd66c7e3035ff8ab84"
+  },
+  "recordings.page.hideSuggestions": {
+    "message": "Masquer les titres suggérés",
+    "sourceHash": "c2483d81b1c21453c0a8201e20da99c15e7a47749f7aaef87614301bad8089df"
+  },
+  "recordings.page.invalidName": {
+    "message": "Le nom ne peut pas contenir < >  : \" / \\ |  ? *",
+    "sourceHash": "0e1ef5c9312253233d6a0a7b1bdeb528c27972c8e6a488854493acf9216c223d"
+  },
+  "recordings.page.moreActions": {
+    "message": "Plus d’actions",
+    "sourceHash": "0a124f47f44f945a42769b464dc1e36d8ef1ec79464d314bbdc00bde0f225d56"
+  },
+  "recordings.page.nameLabel": {
+    "message": "Nom de l’enregistrement",
+    "sourceHash": "8e4a5f835ef5b740de0142fdd4ab1ed07f3622b1d504cfd2cd5cf59687c5ee15"
+  },
+  "recordings.page.namePlaceholder": {
+    "message": "Nommer cet enregistrement",
+    "sourceHash": "6bb5d2b0b99087fa845a1a506f59ced9d1e6eea467cda1becdef643da9765528"
+  },
+  "recordings.page.nameTaken": {
+    "message": "« {name} » existe déjà",
+    "sourceHash": "24c2872340e8958f9495f263eb37eb1db4d2953beb478c806cfedffda0d334b8"
+  },
+  "recordings.page.noSuggestions": {
+    "message": "Aucun titre n’a été généré.",
+    "sourceHash": "17150c8e096baf50ddf4ac79853ced0d864e0730c752d9078143e5a3c0b2fb2e"
+  },
+  "recordings.page.notFound": {
+    "message": "Enregistrement introuvable",
+    "sourceHash": "185ff3c491172a3c531eaa8f534b20d7eacd4941e425ed2d055849632f7a5d85"
+  },
+  "recordings.page.notFoundDescription": {
+    "message": "Il a peut-être été déplacé ou supprimé.",
+    "sourceHash": "844f39495c8e0e44209acd6a4ded51948d226a0eceae7fafdce784b85fe8cb95"
+  },
+  "recordings.page.openInEditor": {
+    "message": "Ouvrir dans l’éditeur",
+    "sourceHash": "6fe0fc6cb751cfec7bb7ee1cb1f6d536b54b22cd5ef5bfcb565c91d13db92fda"
+  },
+  "recordings.page.recordedAt": {
+    "message": "{date} · {time}",
+    "sourceHash": "1242db73d71eb0f363b87933a8becc5a40bb4796006a01d614bf47bcd137f92b"
+  },
+  "recordings.page.renameFailed": {
+    "message": "Impossible de renommer l’enregistrement",
+    "sourceHash": "d777943aa48da3cdcccd58cbb98882266997c65f361e384d644620a17f4babe8"
+  },
+  "recordings.page.suggestFailed": {
+    "message": "Impossible de suggérer des titres",
+    "sourceHash": "456b5f60e891c4845dd3d62766f030d4fc97347ab67bbfd3b5e0972a08470fac"
+  },
+  "recordings.page.suggestTitle": {
+    "message": "Suggérer un titre",
+    "sourceHash": "aa2b6e1740a743210ce96ae198f28e9e2050b886aa78caaf530cbe15934cb88d"
+  },
+  "recordings.page.suggestedTitles": {
+    "message": "Titres suggérés",
+    "sourceHash": "dededc7c8e0af6cc7d9a67aede46b8ed5c754fcae072bc1fe78bcda244d30ac0"
+  },
+  "recordings.page.suggesting": {
+    "message": "Recherche de titres…",
+    "sourceHash": "bca5fb298082cfdb40afa854354f6a8b669ade1310dccc6050fe8e3775411e41"
+  },
+  "recordings.page.tab.notes": {
+    "message": "Notes",
+    "sourceHash": "f2fa77cc78322bc6ccd07f21b5064e13b67d36ed6cfa1b9428ce03fa06e5aace"
+  },
+  "recordings.page.tab.transcript": {
+    "message": "Transcription",
+    "sourceHash": "5ff6ead48102ee21b5aced7455b44a8f3afb51fae41a794d7631a2b8d9d9cd96"
+  },
+  "recordings.page.transcriptCopied": {
+    "message": "Transcription copiée",
+    "sourceHash": "a21d0e840b7007f294291ba10c8cb88f34fd17935ec9652dce6739bddbb09435"
+  },
+  "recordings.page.views": {
+    "message": "Vues de l’enregistrement",
+    "sourceHash": "b8fd289e5917e04d0f4b02b2bceb99591993331efd91bb7fd6c8bc77681f75cd"
+  },
+  "recordings.pill.open": {
+    "message": "Ouvrir l’enregistreur",
+    "sourceHash": "6377c9f9f660b2c8086c44a7143f29261d453109e9c597aa7a51f09377630c03"
+  },
+  "recordings.pill.pause": {
+    "message": "Mettre en pause l’enregistrement",
+    "sourceHash": "7e122a7917dbdd8a3b471e01f87f36754c66db68a5e2dfb1a6f9dadc58cdcfa3"
+  },
+  "recordings.pill.resume": {
+    "message": "Reprendre l’enregistrement",
+    "sourceHash": "3db295a57130bc15ca325e0f64637440a93db6f69df1918ffb207f94d0fa1329"
+  },
+  "recordings.player.back": {
+    "message": {
+      "one": "Reculer de {count} seconde",
+      "many": "Reculer de {count} secondes",
+      "other": "Reculer de {count} secondes"
+    },
+    "sourceHash": "579652b6ddd2e99398bc116baaf461aa480b82790b3ce8c4132c8c9f098b3dc6"
+  },
+  "recordings.player.cannotPlay": {
+    "message": "Cet enregistrement ne peut pas être lu.",
+    "sourceHash": "f8b7c0217245990d2feb0201b5965fe97680ad8bc4c541868f8e1cee75dfe42c"
+  },
+  "recordings.player.forward": {
+    "message": {
+      "one": "Avancer de {count} seconde",
+      "many": "Avancer de {count} secondes",
+      "other": "Avancer de {count} secondes"
+    },
+    "sourceHash": "2e5f6d40fe8e97513fa6582a3047357acc2a03dc7527a639b342f568d9a67063"
+  },
+  "recordings.player.jumpToMark": {
+    "message": "Aller au repère à {time}",
+    "sourceHash": "52de5c616b8451cd351bf0a51a0f3bd11c342c5ed57ba9e9aa25f0b582c9f41a"
+  },
+  "recordings.player.marks": {
+    "message": "Moments marqués",
+    "sourceHash": "f23abf24fa113db4d8a57fdb1c9990b785d94d018c46c003b00a25d6f43e7b6f"
+  },
+  "recordings.player.pause": {
+    "message": "Mettre en pause",
+    "sourceHash": "4f75079f7b4f29631f94ef5edcecf5217ad9cbb463c426df00cead8a109f22e4"
+  },
+  "recordings.player.play": {
+    "message": "Lire",
+    "sourceHash": "b04ffa247bd961cde034032bf3b5f6b751c639c7d84024fdfbe871724d85688d"
+  },
+  "recordings.player.position": {
+    "message": "Position de lecture",
+    "sourceHash": "d8aa68e4c085e924e52bbc3449ec38547c4b07f829265fe99a1e2ed87741f066"
+  },
+  "recordings.player.speed": {
+    "message": "Vitesse de lecture {rate}×",
+    "sourceHash": "256da84d9603d1a2fe209b59e47e706fb3c0ba576ce3986f829e7f7d0993b5e7"
+  },
+  "recordings.player.stop": {
+    "message": "Arrêter la lecture",
+    "sourceHash": "a3f311ca022b93de9429c8273decec688a77b32163682d8d17c7289a53b6f6bb"
+  },
+  "recordings.recorder.discard": {
+    "message": "Supprimer l'enregistrement",
+    "sourceHash": "cafcf57a6e40a4c1649f36fec6d9b28cd12cc4b84c7b3bf5eacea445aaa09a3a"
+  },
+  "recordings.recorder.discardConfirm.confirm": {
+    "message": "Supprimer",
+    "sourceHash": "a444740e7f3501bdfb4f83df4d22c5dc703df069bbce94fca959ff8ecad88e07"
+  },
+  "recordings.recorder.discardConfirm.description": {
+    "message": "L'audio enregistré jusqu'ici sera supprimé. Action irréversible.",
+    "sourceHash": "9288d4d8a26bdce8feeb396407d0cefab3b45bcddf5221a9b4b5760b3c9d8dfa"
+  },
+  "recordings.recorder.discardConfirm.title": {
+    "message": "Supprimer cet enregistrement ?",
+    "sourceHash": "3d0dcae29d2025b59ede7588a81114b623a6cb1e48f8a75eb3c803840ae573fd"
+  },
+  "recordings.recorder.done": {
+    "message": "Terminé",
+    "sourceHash": "3c24c26a78e82609cb2ddd607f51a9bf2510407b95c76cca25e7ac9fa3ba9561"
+  },
+  "recordings.recorder.hint.interrupted": {
+    "message": "Une autre app a pris le micro. Reprenez quand vous voulez.",
+    "sourceHash": "9d21a3e420a588e87284de5fda9a81fa99548198fc65642ba1704e49fa8f47ef"
+  },
+  "recordings.recorder.hint.paused": {
+    "message": "Tout jusqu'ici est enregistré.",
+    "sourceHash": "c63d31edf362bdefd674346ba9273780704c772ae994a6d80f0a544cd3d5ec18"
+  },
+  "recordings.recorder.hint.recording": {
+    "message": "Continue d'enregistrer lorsque le téléphone est verrouillé.",
+    "sourceHash": "c2d154bbb5c1956e642024060fc9528e25f39e1d6c49c4f833c55660b1a95ec2"
+  },
+  "recordings.recorder.label": {
+    "message": "Dictaphone",
+    "sourceHash": "c18ebf5fcdbb51b0baba9357ac6fb039dc9274a8f292e7ba6f85ebfee344beb3"
+  },
+  "recordings.recorder.mark": {
+    "message": "Marquer",
+    "sourceHash": "41580c95efab25e9eb101fc5a88383131d9e0d1ca28b944583fda5843edd799f"
+  },
+  "recordings.recorder.markMoment": {
+    "message": "Marquer ce moment",
+    "sourceHash": "0fe88003830ae68402a9f7501b7f6ed3db0bb640800837911e7e7e0c0f3a2cdc"
+  },
+  "recordings.recorder.marked": {
+    "message": {
+      "one": "{count} marqué",
+      "many": "{count} marqués",
+      "other": "{count} marqués"
+    },
+    "sourceHash": "30b7fcf1098d3bcb1e1fba2a5b8b15e84c2adb2a7c6472476139cfda48282594"
+  },
+  "recordings.recorder.minimize": {
+    "message": "Continuer l'enregistrement en arrière-plan",
+    "sourceHash": "cbfbadf971e360ebdbc5db429e29a034a8bf514556349911f9adc2f1c0235c62"
+  },
+  "recordings.recorder.pause": {
+    "message": "Mettre en pause",
+    "sourceHash": "4781e55ad2f60f0af188e75117cd6de38c530bf8776ca4ef5aa2f84b4037a043"
+  },
+  "recordings.recorder.resume": {
+    "message": "Reprendre",
+    "sourceHash": "e43ba2fa5f4026c27a87ea07e83dfa1c33496699c858880d0a97d4908ad80a31"
+  },
+  "recordings.recorder.saving": {
+    "message": "Sauvegarde",
+    "sourceHash": "4b5886f495c2a87162a93e22eddbc26f4c5deb59524c59bcb661ed088dd76e60"
+  },
+  "recordings.recorder.startedAt": {
+    "message": "{date} · {time}",
+    "sourceHash": "e63916739e5541e0c0fb9583197f5284bb32405409bfacf8a669add9c5970ff3"
+  },
+  "recordings.recorder.status.interrupted": {
+    "message": "Mis en pause par une autre app",
+    "sourceHash": "87128da7cfe123ee3f7e36c1138aa22613a4dca3bec6353599e50784a2662230"
+  },
+  "recordings.recorder.status.paused": {
+    "message": "En pause",
+    "sourceHash": "81efe9ca8b8b4ec168b01c8b3d84032ef744cf288ac591589c63131c6de86084"
+  },
+  "recordings.recorder.status.recording": {
+    "message": "Enregistrement",
+    "sourceHash": "4bd49e4c9137464b386e816221f1f929d1902eda344bf1c89f7faf28bd8bc86c"
+  },
+  "recordings.recorder.status.saving": {
+    "message": "Sauvegarde en cours",
+    "sourceHash": "8c7f86a3f978f115a6ac476fb1c0fad5fb7f3162f27de10bf27a4c5d6c2ce8a2"
+  },
+  "recordings.recorder.status.starting": {
+    "message": "Démarrage",
+    "sourceHash": "307d225ffef30bfccd334fbc724b1e6ee89311680b41adb388e0ed75c71564a5"
+  },
+  "recordings.recorder.stopAndSave": {
+    "message": "Arrêter et enregistrer",
+    "sourceHash": "b7c94b0cac0ad7ca9af4d541ce9b7877d397ff17b900da425dc17b2600564904"
+  },
+  "recordings.recorder.title": {
+    "message": "Minutes",
+    "sourceHash": "b62466b62af0a031b58962fe7a968123c9006c66e022992a6e23aa9cc53bbf37"
+  },
+  "recordings.status.failed": {
+    "message": "Échec de la transcription",
+    "sourceHash": "83927a51118c79183a5e36c8900e6ca6a84b86c4d42c848fa7d1f9b2424ee1a4"
+  },
+  "recordings.status.needsModel": {
+    "message": "Modèle de transcription requis",
+    "sourceHash": "fb03acd147fe37202b6a3ba4842ec98dc456a0417f9ee95c1620fdd03a5bfebd"
+  },
+  "recordings.status.transcribing": {
+    "message": "Transcription en cours…",
+    "sourceHash": "de9f3d45f837562a51abe95463a8073087a319675d84b1a1cba9518cbdaf2019"
+  },
+  "recordings.status.transcribingProgress": {
+    "message": "Transcription · {percent} %",
+    "sourceHash": "12f88424a0f53e63863a2a1026e95e284c0aa4c7b39b4edaa4b14fa015762450"
+  },
+  "recordings.status.waiting": {
+    "message": "En attente de transcription",
+    "sourceHash": "f43e63de932d1e508d6104ca203bda69b31b85119ea2b5c927f255c9a5d70224"
+  },
+  "recordings.transcript.failed": {
+    "message": "La transcription a échoué",
+    "sourceHash": "14b2fbe39ab27f8230f902a21088358f6fe6e42be703c6f98015513f9a0916de"
+  },
+  "recordings.transcript.language": {
+    "message": "Transcrit en {language}",
+    "sourceHash": "0d89f3a7555da37f7f7e8a14bf172bc1894648bf97726a0077ea087e67a577e7"
+  },
+  "recordings.transcript.needsModel.body": {
+    "message": "Octarine transcrit avec Whisper, en privé sur cet appareil. Le modèle {model} se télécharge une seule fois ({size}) ; vous pouvez le changer dans Réglages › Dictée.",
+    "sourceHash": "985de772e7d5ab57d77819aab7772c2a03334a8363d2374f0df9ce5cdd8f62b2"
+  },
+  "recordings.transcript.needsModel.download": {
+    "message": "Télécharger et transcrire",
+    "sourceHash": "c1bb2f7cc808f5ab83a867065c7217aaee84e08fa704e7999d470b6e832edb1d"
+  },
+  "recordings.transcript.needsModel.downloading": {
+    "message": "Téléchargement…",
+    "sourceHash": "20fc5381198aa4e0d48f249884d4258725c9081bb29c23139f9d4e4de6738505"
+  },
+  "recordings.transcript.needsModel.title": {
+    "message": "Télécharger le modèle de transcription",
+    "sourceHash": "7516d21af3e2a094ee8c373c88c8cb9f909de617b52d9360268deb99fc453075"
+  },
+  "recordings.transcript.noSpeech": {
+    "message": "Aucune parole détectée dans cet enregistrement.",
+    "sourceHash": "ed4cfa7535dcce0f9ea2fe29ddc04fa4e850cb0bfa0d1e184f65fde992cb24ba"
+  },
+  "recordings.transcript.privacy": {
+    "message": "Votre audio ne quitte jamais votre téléphone. Vous pouvez quitter cet écran : la transcription apparaît dans la note une fois terminée.",
+    "sourceHash": "b9549ff041dcf9956dcf89cfa906200f8fdb473045f9a5b53803ace2d997bd04"
+  },
+  "recordings.transcript.queuedBehind": {
+    "message": "Les enregistrements sont transcrits un à la fois. Celui-ci démarre quand « {title} » est terminé.",
+    "sourceHash": "d820dd9a1d5875b65c196fa9a3e1c8e054bec0048ece39cc492d7d53ffdd5293"
+  },
+  "recordings.transcript.queuedBehindAnother": {
+    "message": "Les enregistrements sont transcrits un à la fois. Celui-ci démarre quand un autre enregistrement est terminé.",
+    "sourceHash": "a8f20efb1e7a85aa4eb2dfa2d73066e476ad2661505715bbcb29f645f0b88b88"
+  },
+  "recordings.transcript.retry": {
+    "message": "Réessayer",
+    "sourceHash": "d63e0322dac0123c1fe6620c265b6147a961acfee23276261830a79764467bdb"
+  },
+  "recordings.transcript.running": {
+    "message": "Transcription sur cet appareil",
+    "sourceHash": "9657121014f397896e420e1e86bee48b1b06202965e1898256bd4beb5079bfd5"
+  },
+  "recordings.transcript.stop": {
+    "message": "Arrêter la transcription",
+    "sourceHash": "bed124303cccb9476ed2aa15a420706a9336092f2814e869bcdc7eacd83da17f"
+  },
+  "recordings.transcript.stopBlocker": {
+    "message": "Arrêter celui-là",
+    "sourceHash": "54f87d0e9739f86614863a8e4c59273c33570c4c5d8a9e51ac2980979fb15d8e"
+  },
+  "recordings.transcript.viewBlocker": {
+    "message": "Voir",
+    "sourceHash": "0c91d6ffcd7facbcf6e600126d8bc5e8f2f4f650f3704e747892c981af7a6678"
+  },
+  "recordings.transcript.waiting": {
+    "message": "En attente de transcription",
+    "sourceHash": "f913eee2f17713c986d8e36ef07ee5ce381ad3bb542ed1dbf57e2f05a5c533cc"
+  },
+  "recordings.untitled": {
+    "message": "Note vocale",
+    "sourceHash": "6ac64ca9bfaf004c5ab083763d3675d6f14cb51c1402dccd0821fc64fbd55e17"
+  }
+}

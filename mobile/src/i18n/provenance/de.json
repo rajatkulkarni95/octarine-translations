@@ -1,0 +1,32 @@
+[
+  {
+    "at": "2026-12-14T10:40:20.536Z",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "sourceCommit": "40680a3405d202cc2aa3bcaf98ff01238165d0b9",
+    "glossarySha256": "29799c3403957ee194f505ccd2e0404bb08e65475f2ce879815bd12c0ceee827",
+    "reused": 0,
+    "translated": 1,
+    "failed": 0,
+    "usage": {
+      "input_tokens": 132,
+      "output_tokens": 40,
+      "cache_read_input_tokens": 0
+    }
+  },
+  {
+    "at": "2026-12-14T10:45:21.625Z",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "sourceCommit": "40680a3405d202cc2aa3bcaf98ff01238165d0b9",
+    "glossarySha256": "29799c3403957ee194f505ccd2e0404bb08e65475f2ce879815bd12c0ceee827",
+    "reused": 0,
+    "translated": 1793,
+    "failed": 0,
+    "usage": {
+      "input_tokens": 147306,
+      "output_tokens": 156901,
+      "cache_read_input_tokens": 83484
+    }
+  }
+]

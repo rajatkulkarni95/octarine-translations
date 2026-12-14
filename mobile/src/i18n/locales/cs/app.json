@@ -1,0 +1,86 @@
+{
+  "app.database.migratedChat": {
+    "message": "Přenesený chat",
+    "sourceHash": "19309688d55e20ec8fb5b2a6647bb7974e89d7372f521694ac4114b62148dc6b"
+  },
+  "app.errorBoundary.componentStack": {
+    "message": "Zásobník komponent:",
+    "sourceHash": "413b6ee91d1cb9b16778e4748855a698eea83d6e945731a15b512b9b34c22f55"
+  },
+  "app.errorBoundary.description": {
+    "message": "Při vykreslování této stránky došlo k chybě. Podrobnosti o chybě jsou zobrazeny níže.",
+    "sourceHash": "f2cfb610fe42c8360d90edb1772086241b1b544a93a6903cbabf0094925ea1be"
+  },
+  "app.errorBoundary.error": {
+    "message": "Chyba:",
+    "sourceHash": "6debc854606156a638f7efcee090c0499464fefb5b22d5d1296c68eeaa7b76a5"
+  },
+  "app.errorBoundary.reload": {
+    "message": "Znovu načíst stránku",
+    "sourceHash": "cb329122684d767f6715960e75a788156b2f74b5ec06f5536bdcbc6ef774345f"
+  },
+  "app.errorBoundary.title": {
+    "message": "Něco se pokazilo",
+    "sourceHash": "973f09c237ec1afd04cd4439ff867f3079b4abbde05db42a22f45ef18cb5d78e"
+  },
+  "app.home.pinnedNotes": {
+    "message": "Připnuté poznámky",
+    "sourceHash": "6320ad98020576b3ff1f7388472349ff6c6172a946076a3d0d1cfcf60e650629"
+  },
+  "app.home.recentlyViewed.clear": {
+    "message": "Vymazat",
+    "sourceHash": "b5af973dca5f031ab9ab17b8dba990f56328d181c4f2989360fcfac640bea04c"
+  },
+  "app.home.recentlyViewed.clearConfirm.confirm": {
+    "message": "Vymazat",
+    "sourceHash": "dbd1d6fe9ba79a8ae9bbc51eb0a42bcd05ce70b6c93980e079680d4344fc6c8e"
+  },
+  "app.home.recentlyViewed.clearConfirm.description": {
+    "message": "Tím se odstraní seznam naposledy zobrazených poznámek. Poznámky samotné zůstanou beze změny.",
+    "sourceHash": "a5bcc5947b77ad06821f6da4aaf3642be6a2b933cb8ffacabd37141cbd8e3e4f"
+  },
+  "app.home.recentlyViewed.clearConfirm.title": {
+    "message": "Vymazat naposledy zobrazené?",
+    "sourceHash": "b421350a04c98709b4247e582a53ea58788885a8b0a9540534497309514604bb"
+  },
+  "app.home.recentlyViewed.empty": {
+    "message": "Zatím nebyla otevřena žádná poznámka.",
+    "sourceHash": "73ac8c8f38bfa605800eb511b5648c1bd453a4565c36afa4b189b9b217121143"
+  },
+  "app.home.recentlyViewed.title": {
+    "message": "Naposledy zobrazené",
+    "sourceHash": "b07052a8cb9f150d41cb7f9499256805cda73204e0f8666a80be8d5b4d62f979"
+  },
+  "app.notFound.currentRoute": {
+    "message": "Aktuální cesta: {route}",
+    "sourceHash": "219fd0582271e9c6d073529f7f30fb8437c482879fa7a50d4e77e8eff3d5f88e"
+  },
+  "app.notFound.title": {
+    "message": "Stránka nenalezena",
+    "sourceHash": "c068f7bd815f81c36226387fc535f2bf4e22a738a8d336cfac116144d66adb5f"
+  },
+  "app.sidebar.open": {
+    "message": "Otevřít postranní panel",
+    "sourceHash": "adbdef92f4095be856fe583c1075286e37563acfe5bdaa7b088a36faeb1fe880"
+  },
+  "app.widget.today": {
+    "message": "Dnes",
+    "sourceHash": "a2317c26feff87dbfd8ec67b10d01c6a8c81ee80e95ef636360eff430cfba363"
+  },
+  "app.widget.untitledNote": {
+    "message": "Poznámka",
+    "sourceHash": "36d621a1230bce96f0c29c0c20281fb9fbfe572fd746ee721cfa7b5cf0cac00a"
+  },
+  "app.widget.untitledProject": {
+    "message": "Projekt bez názvu",
+    "sourceHash": "9d7ecd263d655d708e8655ac226ef7e9a150d468ea5c4ef1aac1d158ce522ea4"
+  },
+  "app.widget.untitledSpace": {
+    "message": "Oblast bez názvu",
+    "sourceHash": "7f95f0663274ab05189324b98dbad9a83842310681dc7f597f10c2e5b0d154af"
+  },
+  "app.widget.untitledTask": {
+    "message": "Úkol bez názvu",
+    "sourceHash": "32700dac1d7943cbc8d4ec2d3031b847db25837f4869b080553c1b75bbe1996b"
+  }
+}

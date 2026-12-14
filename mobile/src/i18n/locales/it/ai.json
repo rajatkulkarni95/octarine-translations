@@ -1,0 +1,1010 @@
+{
+  "ai.answer.inProgress": {
+    "message": "{activity}…",
+    "sourceHash": "b43a5d8d9a686a176f9458df668eb233ea6857a571d3e1c9610d6bef7c1fcbaa"
+  },
+  "ai.answer.readNote": {
+    "message": "Ha letto {note}",
+    "sourceHash": "ecab105cb6cd42684db585c58d282e95a276f4708d827f625ed0641a855388a8"
+  },
+  "ai.answer.thinking": {
+    "message": "Sto pensando…",
+    "sourceHash": "37fcb13c974f6ea9f3cb6138175e454e82d29ed2bb5bd741ee79359205285341"
+  },
+  "ai.answer.toolsUsed": {
+    "message": {
+      "one": "{count} strumento usato",
+      "many": "{count} strumenti usati",
+      "other": "{count} strumenti usati"
+    },
+    "sourceHash": "d3ac9345cc7bea306b375f78cf2cead9582aef406bbf56c88629819285052d7c"
+  },
+  "ai.answer.writingResponse": {
+    "message": "Scrittura della risposta…",
+    "sourceHash": "88f68243977eb39065d77e4bbeb795c873cb13e7dd3c72a408a8a0ccd2a6974d"
+  },
+  "ai.ask.backToNotes": {
+    "message": "Torna alle note",
+    "sourceHash": "d8a1dedd9e9bb94423de234482e20ae45d119dd6438f99795911b1d91e65b7cb"
+  },
+  "ai.ask.chatDeleted": {
+    "message": "Chat eliminata",
+    "sourceHash": "b84d5b2d00e70b77ccf3f607bceae1145c6340bb928a97a10bd4ce919d800610"
+  },
+  "ai.ask.chatHistory": {
+    "message": "Cronologia chat",
+    "sourceHash": "92ee85f9929bf5008d246ac4e34d6043005bde255f7268dc7939844ba9405f13"
+  },
+  "ai.ask.composerPlaceholder": {
+    "message": "Chiedi, crea o esplora le tue note",
+    "sourceHash": "695ebce3f6e21d2b78465ecbb00ebd40c9b2fedacd72f15d5f40e68d70299929"
+  },
+  "ai.ask.connectProvider": {
+    "message": "Collega un provider AI e scegli un modello per iniziare.",
+    "sourceHash": "48c0211116b145cc337af0afc44af22d834f29f5c37ba59fcb5f6e983507d887"
+  },
+  "ai.ask.copyResponse": {
+    "message": "Copia risposta",
+    "sourceHash": "1783cda8aca90958ae44769b97b503fa82ad155b2d807b6b51d9c03beb737e2e"
+  },
+  "ai.ask.emptyHint": {
+    "message": "Chiedi qualcosa sulle tue note.",
+    "sourceHash": "d7ed16731e0bbd1f99846a40c09237fead6e49cfe23fad3efc9dd1dec9d205f2"
+  },
+  "ai.ask.error.deleteChat": {
+    "message": "Impossibile eliminare la chat",
+    "sourceHash": "e43581e642e742bc34912789b55c8c80b330558d0bea625f794470e81600aa5c"
+  },
+  "ai.ask.error.findChat": {
+    "message": "Impossibile trovare quella chat",
+    "sourceHash": "8cdaa3d23ddb5f97a2828af96ba1313bb369f39ee2562dcc1e700dcb47c25e34"
+  },
+  "ai.ask.error.openChat": {
+    "message": "Impossibile aprire la chat",
+    "sourceHash": "667b263d04eec6a2e06c0c2485ff980ffc89d4fd51535ad268353207c6f38b1b"
+  },
+  "ai.ask.error.saveChat": {
+    "message": "Impossibile salvare questa chat. La risposta resta disponibile finché non esci.",
+    "sourceHash": "c523227dcede4ba3d0c2fda0364d1203cea3c10f18270a3931115a20189183fe"
+  },
+  "ai.ask.error.startChat": {
+    "message": "Impossibile avviare una nuova chat.",
+    "sourceHash": "65a2bf0c473b9a556fd48d20ca8f19de484af9d09f06d318be4bacf370b5dff0"
+  },
+  "ai.ask.greeting.afternoon": {
+    "message": "Buon pomeriggio",
+    "sourceHash": "a411743a5b35f917d16a7f984ce2875f748f26c8abe1aeb5d42eaa4ba6fcbb66"
+  },
+  "ai.ask.greeting.evening": {
+    "message": "Buonasera",
+    "sourceHash": "c0a9db7c3b0bc96034ffe0eb70e8004bfb87464319e05ebb8b04beba0a2a092a"
+  },
+  "ai.ask.greeting.morning": {
+    "message": "Buongiorno",
+    "sourceHash": "a3dc8443ae0218b0770c4d4abfd3d10e8be4a6374803883f8d4808131e8be581"
+  },
+  "ai.ask.index.building": {
+    "message": "Creazione dell’indice di ricerca privato…",
+    "sourceHash": "6c4210ed336f7810413528aa9b1ea047404372fa6660139b966680acead864c4"
+  },
+  "ai.ask.index.indexing": {
+    "message": "Indicizzazione delle note",
+    "sourceHash": "385959a17c58e8f10de7ec369c5ea68385153b02b86efa29bd0c88b78a47b329"
+  },
+  "ai.ask.index.pause": {
+    "message": "Pausa",
+    "sourceHash": "d0e0a6f90c172f02ce01b0813fe43119c771ab96f7c271761430ffdcb851b652"
+  },
+  "ai.ask.index.paused": {
+    "message": "Indicizzazione delle note in pausa",
+    "sourceHash": "4f042f28e5a9b81493b868af8289eaa9b310f0f6eba4bd38c1073dd5788cb63b"
+  },
+  "ai.ask.index.pausedDetail": {
+    "message": "Riprendi l’indicizzazione per iniziare una nuova conversazione.",
+    "sourceHash": "049dea993bf9a966bfb2d92e40aa58ffea4be3936c31de3feb55fa9c9ea07020"
+  },
+  "ai.ask.index.preparing": {
+    "message": "Preparazione dell’indice delle note",
+    "sourceHash": "26cb7bee4f4176f2cfcf90cb5939a46cb8a5529d62990df7d8d68d34d14bd401"
+  },
+  "ai.ask.index.preparingDetail": {
+    "message": "Puoi sfogliare le conversazioni precedenti mentre si prepara.",
+    "sourceHash": "1153c92aebe755b901d4c410097d5fc27195ffadbf7eb3f13ea57b2cb063550d"
+  },
+  "ai.ask.index.progress": {
+    "message": "{completed} di {total} indicizzate · Le chat passate restano disponibili.",
+    "sourceHash": "ed41b1b4890718f095d3438974f978612dbd75291bdf1b145462693012ed1f65"
+  },
+  "ai.ask.index.progressLabel": {
+    "message": "Avanzamento dell’indicizzazione delle note",
+    "sourceHash": "91348a0890947acdd57e20be786ffd25bed1655a47d0aaf5ba15c579c0e105fe"
+  },
+  "ai.ask.index.resume": {
+    "message": "Riprendi",
+    "sourceHash": "f66f5b7e2fbc24e8ebee970ffac904e5ebb9a95a0775a9f1eab240b4a3c21bc7"
+  },
+  "ai.ask.index.toast": {
+    "message": {
+      "one": "Indicizzazione di {completed} di {count} nota",
+      "many": "Indicizzazione di {completed} di {count} note",
+      "other": "Indicizzazione di {completed} di {count} note"
+    },
+    "sourceHash": "d0954f5149a490a0a295d5e66e16d6d598fea846898bac72b258354c8fac4db0"
+  },
+  "ai.ask.pressToCopy": {
+    "message": "Tieni premuto per copiare",
+    "sourceHash": "0a83259034efbcfb57dd39dffc62a525ad1b050f79e85887d93220bb2fd84dde"
+  },
+  "ai.ask.send": {
+    "message": "Invia",
+    "sourceHash": "1aab302d35655232dd7101a8059e42ad785a2f428a90c730ee1ccc7fa7d3c7ac"
+  },
+  "ai.ask.stop": {
+    "message": "Interrompi",
+    "sourceHash": "1ecbab95372a5ec760cd9e9293e6733bf8ce3a2e016187622272d2195c09b5f1"
+  },
+  "ai.attach.noRecent": {
+    "message": "Nessuna nota recente",
+    "sourceHash": "b856f2d880f32767f0639dd4389955ad88319f1b75aa23f314baba1bb3b44b1a"
+  },
+  "ai.attach.nothingMatches": {
+    "message": "Nessun risultato",
+    "sourceHash": "a88b5629b1915f3343be67743d5bcfa7859aeb244200b6ca36a851231c257863"
+  },
+  "ai.attach.recent": {
+    "message": "Recenti",
+    "sourceHash": "2adb9c08470e22213faccd8b6355c185df28089466a0d11542662fd9df3dd5fe"
+  },
+  "ai.attach.searchLabel": {
+    "message": "Cerca note, cartelle, progetti e aree",
+    "sourceHash": "2223b8a9e1eded56cf7d9e1975edfa1b9bc6bd1aa4d6526b89dd1ee4f7d7bb4a"
+  },
+  "ai.attach.searchPlaceholder": {
+    "message": "Cerca note, progetti e aree",
+    "sourceHash": "fb0779b9d483cdf886dcc543ad0523b52b26a94f4493f08a59e426d63853ccbc"
+  },
+  "ai.attach.title": {
+    "message": "Allega note, cartelle, progetti e aree",
+    "sourceHash": "692cca84836955923602b58f45e968f6df24b16003e19964eab2ae5abdf3fdeb"
+  },
+  "ai.chats.backToChat": {
+    "message": "Torna alla chat",
+    "sourceHash": "52a83cb560fe59695adcf59dd8e49e9911fdb189c25d5c54d0ba5c9369c25cda"
+  },
+  "ai.chats.delete": {
+    "message": "Elimina {title}",
+    "sourceHash": "de0136d9021416844c4797767a22d5c7bdd1175e393784a559af5e27036db27f"
+  },
+  "ai.chats.empty": {
+    "message": "Nessuna chat",
+    "sourceHash": "5f24dcf87a4b710b97838eac0e1b7612eb50e68fe133cabec25f2462724c4698"
+  },
+  "ai.chats.group.previous7Days": {
+    "message": "Ultimi 7 giorni",
+    "sourceHash": "50fb4f2054ee710a3f8f9bb24496c4aeba9a022c2ca6d8f8f6a54f90414344d6"
+  },
+  "ai.chats.group.today": {
+    "message": "Oggi",
+    "sourceHash": "5942f5482a5d4521ab6e99301cfbfdcbd2dca49292abf5fbc25ce464f4dfb7e7"
+  },
+  "ai.chats.group.yesterday": {
+    "message": "Ieri",
+    "sourceHash": "ca71c887331331f3a18d60acfdb2f7c6cf26eb467e2cf800e03e4dc192a087e2"
+  },
+  "ai.chats.moreMatches": {
+    "message": {
+      "one": "{count} altra corrispondenza",
+      "many": "{count} altre corrispondenze",
+      "other": "{count} altre corrispondenze"
+    },
+    "sourceHash": "dceecefcf7ee3520c13b27015ebf4d654fd45763d9ba60895e296b9a96af7c90"
+  },
+  "ai.chats.newChat": {
+    "message": "Nuova chat",
+    "sourceHash": "a5f465817d1d87e188d8929a535c09d1adfd5793140da0c40ef46b5692f32944"
+  },
+  "ai.chats.newChatUnavailable": {
+    "message": "Nuova chat non disponibile mentre le note vengono indicizzate",
+    "sourceHash": "bf5611ee4af95d1067bd5b5a17a0f5f983f4ae0ff85d392c7f160f57212cff78"
+  },
+  "ai.chats.noMatches": {
+    "message": "Nessuna chat corrisponde a “{query}”",
+    "sourceHash": "4d11a5aa964f1b0cd6bb71cfa6785416e412bb12718c50ef8f7b044dfd86beb3"
+  },
+  "ai.chats.resultCount": {
+    "message": {
+      "one": "{count} chat",
+      "many": "{count} chat",
+      "other": "{count} chat"
+    },
+    "sourceHash": "b89942073d5d7e924ff8340ed2fad107ac1d76733e263df331f572d9f17e81ad"
+  },
+  "ai.chats.search": {
+    "message": "Cerca chat",
+    "sourceHash": "46694bda2ac57cbbaa25ca43ec741b5b065932cf1faed29cff8f44ad12894ca5"
+  },
+  "ai.chats.time.now": {
+    "message": "Ora",
+    "sourceHash": "80b9ea18438098efc546ca8d42fcbdcc1d1d6ca493280a9d64a87003a66dc320"
+  },
+  "ai.chats.title": {
+    "message": "Chat",
+    "sourceHash": "20438c4ae5bae99b51c49a00d568a5c91b03da8c8eff09ec5fa3801ece4e7951"
+  },
+  "ai.chats.untitled": {
+    "message": "Nuova chat",
+    "sourceHash": "be2bcbefed25a611781b79f37d3d1400ea0634977de7b26b7c337884fd3a53d8"
+  },
+  "ai.commands.more": {
+    "message": "Altri comandi",
+    "sourceHash": "d67bd6212394af2604e41e6ad2dab9d6c751ee15b992400a976e6864d0b95292"
+  },
+  "ai.commands.quickActions": {
+    "message": "Azioni rapide",
+    "sourceHash": "fc85e446e90d07e7fbfcb52443a552f2f0aa245254cf358be18d1caf67ea5ecf"
+  },
+  "ai.context.dailyNote": {
+    "message": "Nota giornaliera",
+    "sourceHash": "233a4c7e4664b38d9d29a5414d25eeaa5dad472ebf6cd59299880dece40895a0"
+  },
+  "ai.context.noteCount": {
+    "message": {
+      "one": "{count} nota",
+      "many": "{count} note",
+      "other": "{count} note"
+    },
+    "sourceHash": "349526b1984065eed467f3c9c2bb33e1bacde233b7e3c4b9a486f7268098da02"
+  },
+  "ai.context.project": {
+    "message": "Progetto",
+    "sourceHash": "af495c7c39e2f44d48df210815493e4f4865927ab7d4d8a539963f7f8e31e15c"
+  },
+  "ai.context.space": {
+    "message": "Area",
+    "sourceHash": "ac755acda830ff5b949f460f53cc50cd0ecd2e7e3b3b9d38e0c2440bc9084e17"
+  },
+  "ai.context.today": {
+    "message": "Oggi",
+    "sourceHash": "3aaacc3ebfc2090ace677426297e353e5780dae95c7f1ebe410590e69b154981"
+  },
+  "ai.copy.copied": {
+    "message": "Copiato",
+    "sourceHash": "5e879ed9c4473f9a2a2b1cdf56f9b892be0a14ae7e21ec4f318cb3097a3e2ab9"
+  },
+  "ai.copy.copy": {
+    "message": "Copia",
+    "sourceHash": "c3c2989bcc7ddad3385f72906dd94dbed9599e8f105d4823dd40fed3cbc75ae8"
+  },
+  "ai.copy.failed": {
+    "message": "Impossibile copiare",
+    "sourceHash": "0308d7156391c85870cb6a4a78124d751640c82d5d35246350f01ec2e766ca67"
+  },
+  "ai.insights.askNext": {
+    "message": "Chiedi ancora",
+    "sourceHash": "ad7111ad1d934488e3d3d20d157ff75a8522f0a18536cc1c3b8f80204b6ee45a"
+  },
+  "ai.insights.changed.note": {
+    "message": "Nota modificata",
+    "sourceHash": "bc08cf585a338c1b75321678b8dee293a2477c433e1470273ac72511b9f09ccb"
+  },
+  "ai.insights.changed.project": {
+    "message": "Progetto modificato",
+    "sourceHash": "af09417197b164db71a3a7f80f9dee99dd401f0f31f865a7e6775861c17ab8ff"
+  },
+  "ai.insights.changed.space": {
+    "message": "Area modificata",
+    "sourceHash": "756a5db46f0984670700ce3155279688688634533a3f5d650e3d43600cb77ad7"
+  },
+  "ai.insights.changedSinceAnswer.note": {
+    "message": "Nota modificata dopo questa risposta",
+    "sourceHash": "ff352c49e8a40e6a134399b0ba3191df8f8d2329cfa7c77317b0cfd957f9cbb1"
+  },
+  "ai.insights.changedSinceAnswer.project": {
+    "message": "Progetto modificato dopo questa risposta",
+    "sourceHash": "b927ff140d250bd5265e20a0ae3cba617365a595f29181e7413cdfeabede4aac"
+  },
+  "ai.insights.changedSinceAnswer.space": {
+    "message": "Area modificata dopo questa risposta",
+    "sourceHash": "afb3fd384bb5fda0514fa3dc7d3c2a3777a910a83d64095c17c030dbb5e47914"
+  },
+  "ai.insights.chatTab": {
+    "message": "Chat",
+    "sourceHash": "fae70576559a6a3eef41eff821f0eeded6ebfb7bf213bf853420b6e2d3090c92"
+  },
+  "ai.insights.clear": {
+    "message": "Cancella",
+    "sourceHash": "d436e36a6f72c4f22915c8b28cbe6f5ed0293865d3755fbc13d8abec553f72be"
+  },
+  "ai.insights.clearChat": {
+    "message": "Cancella chat",
+    "sourceHash": "09e3091ac5f13182fc49525d363b1774289fc455ff19a0fbc8f0b8860d0418b7"
+  },
+  "ai.insights.clearChatDialog.description.note": {
+    "message": "Questo elimina le domande che hai fatto su questa nota. Non può essere annullato.",
+    "sourceHash": "da26e1cca2e57f6102024db5fef6fa239b001427125d55905854f5a70f10038c"
+  },
+  "ai.insights.clearChatDialog.description.project": {
+    "message": "Questo elimina le domande che hai fatto su questo progetto. Non può essere annullato.",
+    "sourceHash": "c66b5768da7e75af29c7f55d9fc8d8de3603ce500cd72386134d3184e6858a52"
+  },
+  "ai.insights.clearChatDialog.description.space": {
+    "message": "Questo elimina le domande che hai fatto su quest'area. Non può essere annullato.",
+    "sourceHash": "93c8a24282856296d3d9723c7c2398ee1fae35da6d9928c6e7a8cc7fc07b81bf"
+  },
+  "ai.insights.clearChatDialog.title": {
+    "message": "Cancellare questa chat?",
+    "sourceHash": "26c0d45da8c8c878e649ef0dd3b859df570cab6ecd36cf4d1573e1b080c291c9"
+  },
+  "ai.insights.clearHistory": {
+    "message": "Cancella cronologia",
+    "sourceHash": "ec1d7975fbc6d7de6a96d5c256dc956bc2f41365c1fb9480adce0207555ad006"
+  },
+  "ai.insights.clearHistoryDialog.description.note": {
+    "message": "Questo elimina le domande che hai fatto e le risposte salvate per questa nota. Non può essere annullato.",
+    "sourceHash": "e53ac3db222f1ccdb8455ea4ae61c931144fa6d855b020daafd2df94a8ff07bd"
+  },
+  "ai.insights.clearHistoryDialog.description.project": {
+    "message": "Questo elimina le domande che hai fatto e le risposte salvate per questo progetto. Non può essere annullato.",
+    "sourceHash": "72b8b65b1897ee73b98d9aaf16784b11e90909d186bcd13d6d784fc6f81259ec"
+  },
+  "ai.insights.clearHistoryDialog.description.space": {
+    "message": "Questo elimina le domande che hai fatto e le risposte salvate per quest'area. Non può essere annullato.",
+    "sourceHash": "ffe96c8aebbc48deb09bd8e6178eca3727b9201866fb49eee7a1144e7fdda07f"
+  },
+  "ai.insights.clearHistoryDialog.title": {
+    "message": "Cancellare la cronologia di Insights?",
+    "sourceHash": "c93a035f2059b8ae169b39705107f7a0322ca0afabc32f02dae5dc91b2d2f925"
+  },
+  "ai.insights.close": {
+    "message": "Chiudi Insights",
+    "sourceHash": "1d5e9d3f68c4db8655a93ec86b2d0c7466558127c16a10b8ff5984032ace878d"
+  },
+  "ai.insights.composerPlaceholder": {
+    "message": "Chiedi qualsiasi cosa su {title}…",
+    "sourceHash": "d564fd174648ab2c9ca191145ac4f1a8d355ea0a95c38632feedc30211b55eff"
+  },
+  "ai.insights.composerPlaceholderUntitled.note": {
+    "message": "Chiedi qualsiasi cosa su questa nota…",
+    "sourceHash": "bd400a6c785b7687cf21da0157c0617eb4c9f14a67e9f0833758b94c231da74d"
+  },
+  "ai.insights.composerPlaceholderUntitled.project": {
+    "message": "Chiedi qualsiasi cosa su questo progetto…",
+    "sourceHash": "0d286d594fc081260f6a7fd8f4d68a206a5f34984d19a277d63d7e8fa1bf1885"
+  },
+  "ai.insights.composerPlaceholderUntitled.space": {
+    "message": "Chiedi qualsiasi cosa su quest'area…",
+    "sourceHash": "ab0b99af48953b0501ad4b07bfd4d3daebe28b3c431df0f3ace7054ff7a18b14"
+  },
+  "ai.insights.day.earlier": {
+    "message": "Precedenti",
+    "sourceHash": "d4f799cf7585da2da4c69a45f07095c0875ff5b75db4e6b003c2a6ef50c83327"
+  },
+  "ai.insights.day.today": {
+    "message": "Oggi",
+    "sourceHash": "8aa5b5f09f8b0cece701707589b314cb351bd3ee105ba56e5b374e8f707f96e4"
+  },
+  "ai.insights.day.yesterday": {
+    "message": "Ieri",
+    "sourceHash": "2eb23dff569f5ed3efea108b30e0cd71577c9e0c1fe05842714688ae707f8d75"
+  },
+  "ai.insights.error.clearChat": {
+    "message": "Impossibile cancellare la chat",
+    "sourceHash": "42d7ad5a61bfa71c5c0571aa6144dea1b9ca47ca5caf3b780c9e2ea3a37ca7b3"
+  },
+  "ai.insights.error.clearHistory": {
+    "message": "Impossibile cancellare la cronologia",
+    "sourceHash": "43dd444b7f258f9c48c43bae780d383dbb6e13f0ae1b2d527c687d5a4b8b4752"
+  },
+  "ai.insights.error.restore": {
+    "message": "Impossibile ripristinare la cronologia della chat",
+    "sourceHash": "429a20ab7368a3e0b8ec75d1e6a9e0d29e5e917a5567411d859a308463f90bc1"
+  },
+  "ai.insights.error.save": {
+    "message": "Impossibile salvare la cronologia della chat",
+    "sourceHash": "e0d18daa5e0d0dd597b58005ede2156987074fbfbb114819226ee6c1f29ec6b1"
+  },
+  "ai.insights.error.saveAnswer": {
+    "message": "Impossibile salvare questa risposta",
+    "sourceHash": "90bc2ad156bf391ec0740109aea65510eccaf3da5ffecc932e8981c69fc0d71e"
+  },
+  "ai.insights.findingRelated": {
+    "message": "Ricerca di note correlate…",
+    "sourceHash": "cec3dfcfe013d9c5244b8da97ffdbcb042cd6345ea73646e10a0e1dba36a1e71"
+  },
+  "ai.insights.history": {
+    "message": "Cronologia",
+    "sourceHash": "de5af81d467371097ba25125e0f07693ba9965bbdab72539b7b562151d2aa326"
+  },
+  "ai.insights.insertIntoNote": {
+    "message": "Inserisci nella nota",
+    "sourceHash": "1d8a28944e0cf7299636d36868be29afbbdc83f5f592f82abc9810615f7ede09"
+  },
+  "ai.insights.inserted": {
+    "message": "Aggiunto alla fine della nota",
+    "sourceHash": "501ea803ba68a19cf8bab243f541c05826c59ef2b89e1f0743bccd822a83e4ce"
+  },
+  "ai.insights.lens.questions.description": {
+    "message": "Cosa resta irrisolto",
+    "sourceHash": "dd8e30aeff20eef94b59063528967ec91d9c3f73b7b352e1319671f28f42d017"
+  },
+  "ai.insights.lens.questions.title": {
+    "message": "Domande aperte",
+    "sourceHash": "1fed03fa475741461506937bfdcc737ff09871f5c9c7922fdc0f0982015df4c1"
+  },
+  "ai.insights.lens.related.description": {
+    "message": "Affini per significato",
+    "sourceHash": "10faef811f62bdc8ecc92899e27025b696b8abf6dbbedceb0d3c3d0df2c5b2a8"
+  },
+  "ai.insights.lens.related.tab": {
+    "message": "Correlate",
+    "sourceHash": "eda38c0cdbf18683e5f64951a592568df145eda8684a3893f1df6175580fe643"
+  },
+  "ai.insights.lens.related.title": {
+    "message": "Note correlate",
+    "sourceHash": "213bc912e47c62b434e87487b50ec77b74bb605fb4d64803a446de3017fadbbd"
+  },
+  "ai.insights.lens.steps.description": {
+    "message": "Attività che puoi aggiungere",
+    "sourceHash": "06e239c6735d056ee5e55a18abe9c8fb1986786710b180b50b041fd9d4a5f42d"
+  },
+  "ai.insights.lens.steps.title": {
+    "message": "Prossimi passi",
+    "sourceHash": "a6340341bfd16da6c92bfdec5fa9c3a2fd25d31adebc0f57f10c8b92b169fa93"
+  },
+  "ai.insights.lens.summary.description": {
+    "message": "I punti principali in poche righe",
+    "sourceHash": "880d1c8ddaedc2bac0d2a6734ab99cc2cd1fb2437d219d28ac7eda26e07be625"
+  },
+  "ai.insights.lens.summary.title": {
+    "message": "Riepilogo",
+    "sourceHash": "b05d5f26f6c25cc167817012fe66738bdc12a84e6d4e13c4ea810592395162b9"
+  },
+  "ai.insights.noModel.note": {
+    "message": "Scegli un modello AI per ottenere approfondimenti su questa nota.",
+    "sourceHash": "8f58c242bf8fe619a9ddc786ef20cd782b9a715067d4a9566bc7b0ada74e4177"
+  },
+  "ai.insights.noModel.project": {
+    "message": "Scegli un modello AI per ottenere approfondimenti su questo progetto.",
+    "sourceHash": "72b4ecc441a46d163dd34da41f55d519f4d510433e182fc2567f5986b7c3aaaa"
+  },
+  "ai.insights.noModel.space": {
+    "message": "Scegli un modello AI per ottenere approfondimenti su quest'area.",
+    "sourceHash": "a2ddc800802073ed2e56b441360491044333f3215a90445dd8c0bb9c25f40195"
+  },
+  "ai.insights.noRelated": {
+    "message": "Nessuna nota affine per ora.",
+    "sourceHash": "1f2d2ff0132f3c1747abe05d5a8222a5801786a38ef3ff48b6554eb67012907b"
+  },
+  "ai.insights.noRelatedPreview": {
+    "message": "Nessuna nota affine",
+    "sourceHash": "470dfe841cc849387f223ec6e6d67fef5b7fac85442c13d96ef964387680d51c"
+  },
+  "ai.insights.reading.note": {
+    "message": "Lettura della nota…",
+    "sourceHash": "580391988ae8261fa2dfa93542b1e4c3bde88ad819587d500ecbe7540fc83c4d"
+  },
+  "ai.insights.reading.project": {
+    "message": "Lettura del progetto…",
+    "sourceHash": "77d769e6b691ee5d924fe7e019c982836fd80384307f6f18e660178c17e12cbc"
+  },
+  "ai.insights.reading.space": {
+    "message": "Lettura dell'area…",
+    "sourceHash": "cc8011c0b9d217838258a3ab2012782ac22794d653a95a71f296b6c2df2900e0"
+  },
+  "ai.insights.savedWhen": {
+    "message": "{day}, {time}",
+    "sourceHash": "c0ffb36dc917fa830d6fa67220966a0ab200be1fb78c2f9b249e12bfc8308702"
+  },
+  "ai.insights.title": {
+    "message": "Approfondimenti",
+    "sourceHash": "77d7102375ec805341a141673a0bee81c7bad5434b73c5c859d0daed4ad5eb00"
+  },
+  "ai.insights.update": {
+    "message": "Aggiorna",
+    "sourceHash": "e09a0581267a6574e4d56d9ee1fbcb7a411fbc5afc1182030107290c21ee3403"
+  },
+  "ai.model.all": {
+    "message": "Tutti i modelli",
+    "sourceHash": "a8da4d5c0afb70809b182c859023b65063699717981866b29efcdeb08e30f6f8"
+  },
+  "ai.model.choose": {
+    "message": "Scegli modello",
+    "sourceHash": "6690fa768375f4c81cafe81258e676519a769462b380d5b195dfb46b1985bc5a"
+  },
+  "ai.model.noProvider": {
+    "message": "Configura un fornitore per scegliere un modello.",
+    "sourceHash": "5f6748de15f776c76ea105db16b437352f88f6f202e37033fff5947af1b68ee5"
+  },
+  "ai.model.noResults": {
+    "message": "Nessun modello trovato",
+    "sourceHash": "a0331d07a57637123dfd6f064f0230e49ab5bae1ae321764b3c9cd5884a99570"
+  },
+  "ai.model.recent": {
+    "message": "Modelli recenti",
+    "sourceHash": "9327e2fa7635eeff678e61573aa8893bc16165cca8d874acc276ab65066de9da"
+  },
+  "ai.model.searchPlaceholder": {
+    "message": "Cerca modelli...",
+    "sourceHash": "f1e600a0f53467497d66fe0b9ee21fa2e51e0ed723ad2946a2b4b084ffe5ab0a"
+  },
+  "ai.openSettings": {
+    "message": "Apri impostazioni AI",
+    "sourceHash": "8da9c0e4da7fb34f96f840fdd2ac7a5c4df386011a3717da5af0930892d22662"
+  },
+  "ai.quickAction.brainstorm": {
+    "message": "Fai brainstorming",
+    "sourceHash": "007bb809a606caf4e57627bbf6b2d9ebe7fdc265f0114b48998222a23f3781fd"
+  },
+  "ai.quickAction.continueWriting": {
+    "message": "Continua a scrivere",
+    "sourceHash": "02e0b8547a5f4e8b82b846e9c5f6bc65a7d25782716b646398abff3df86f6f77"
+  },
+  "ai.quickAction.fixGrammar": {
+    "message": "Correggi grammatica",
+    "sourceHash": "3ca9883898c692bcaf12b774bc1d706482f61d27d944220c5894665432f922fb"
+  },
+  "ai.quickAction.formalTone": {
+    "message": "Tono formale",
+    "sourceHash": "b03a798fa5944c984273c0916c2ab2d862149ff1d5a2e97e581bb3fa2c7a93e7"
+  },
+  "ai.quickAction.friendlyTone": {
+    "message": "Tono amichevole",
+    "sourceHash": "dcea2122cb4f1ac84fe5877917f90bff9659bd59226fd0a3d4d84ecbcd8f6535"
+  },
+  "ai.quickAction.improveClarity": {
+    "message": "Migliora chiarezza",
+    "sourceHash": "f8afd0091c0c3abc9fe4e13a673ade60ed96aa8fb143c9a26e677e6a6f879f9d"
+  },
+  "ai.quickAction.makeConcise": {
+    "message": "Rendi conciso",
+    "sourceHash": "db27c068cb195f7ad721f17bd86ad614977918c5d156e6a87cd7cab17eb11b2f"
+  },
+  "ai.quickAction.summariseAbove": {
+    "message": "Riassumi sopra",
+    "sourceHash": "c10f56011e12407ba32ab4dd55d065b7a841976e3cfd5dc2a7eff19968b33e70"
+  },
+  "ai.quickAction.todoList": {
+    "message": "Trasforma in elenco di attività",
+    "sourceHash": "2ec48620f8adf47bd425d5c646de61f874c945f4f2b6fcc6012524b007002de4"
+  },
+  "ai.reasoning.title": {
+    "message": "Ragionamento",
+    "sourceHash": "a9a96d9718d1a5001bab0c6d53dadc4449dee662e28cd321475d510d3fe3c8b8"
+  },
+  "ai.rewrite.accept": {
+    "message": "Accetta",
+    "sourceHash": "bdfced98bde37d6f8b1c1a31f472709ded44c1b5c927fb46e69f5b4e8604692b"
+  },
+  "ai.rewrite.accepted": {
+    "message": "Riscrittura accettata",
+    "sourceHash": "5fb8d4d49e47511db556366a3aad45c12976fd8e33038dccae5b9e19e99f99e0"
+  },
+  "ai.rewrite.allCommands": {
+    "message": "Tutti i comandi",
+    "sourceHash": "1cf9e92ebbd5d34abf49846b03ad464ab498f1d71fe67a845b203d7aa0cdbb96"
+  },
+  "ai.rewrite.askForChanges": {
+    "message": "Chiedi modifiche",
+    "sourceHash": "50aefc75b44b08853ed0b0f18e0e1f656f79e467905fe60e8be18d3275fb10e6"
+  },
+  "ai.rewrite.askForChangesPlaceholder": {
+    "message": "Chiedi modifiche…",
+    "sourceHash": "1936b43962615ca36a4eea90be5b362a2541780fdb35a1850df0ac55d12a2609"
+  },
+  "ai.rewrite.chooseModel": {
+    "message": "Scegli modello, attualmente {model}",
+    "sourceHash": "33f93073d5eaa7a3330bf8dc3794be5d71d6a5a17807a5ad833d844512ed9ef2"
+  },
+  "ai.rewrite.close": {
+    "message": "Chiudi Assistente di scrittura",
+    "sourceHash": "5c332b8b064dc687e3e5dfee7a84809f55af00c5644443b15d0e0803f35e5128"
+  },
+  "ai.rewrite.createWithAI": {
+    "message": "Crea con AI",
+    "sourceHash": "5b857061a8a26d60891901fece667ea9bf85ac2ec451b9a69666337b403a3bfb"
+  },
+  "ai.rewrite.describeChange": {
+    "message": "Descrivi la modifica",
+    "sourceHash": "35f4254393fcb603626acc92b710594d53026837cecedc7c268d2af713fd7876"
+  },
+  "ai.rewrite.describeCreate": {
+    "message": "Descrivi cosa creare",
+    "sourceHash": "860872c9c3b7a9f20020b078fd18732501c0b1321929e74b2e233473ce845174"
+  },
+  "ai.rewrite.dictate": {
+    "message": "Detta",
+    "sourceHash": "4142c01c398acb61d9956f443e17d618f90f0b3ab4791d4da13ef7489a790217"
+  },
+  "ai.rewrite.edit": {
+    "message": "Modifica",
+    "sourceHash": "4cfdfa7127ba350f03b9fabda679f299e2d87c3566cd196fdcbf8be14b78c147"
+  },
+  "ai.rewrite.error.empty": {
+    "message": "Il modello ha restituito una risposta vuota.",
+    "sourceHash": "e41158f475b79d9d851e7f07298b543ddb9314e47d73ed5ea3690ad127bd3637"
+  },
+  "ai.rewrite.error.selectionChanged": {
+    "message": "Il testo selezionato è cambiato mentre l'assistente lavorava. Selezionalo di nuovo e riprova.",
+    "sourceHash": "049fd6f1185b93505dd479c9201a52e195683d835550ad04bce5070f778e81d7"
+  },
+  "ai.rewrite.noMatchingCommands": {
+    "message": "Nessun comando corrispondente",
+    "sourceHash": "9febca81157c0e71342f4619a71f3dcf6e6f7744812c2e6ca3f4273ce8a876ec"
+  },
+  "ai.rewrite.noModel": {
+    "message": "Scegli un modello AI per usare l'Assistente di scrittura.",
+    "sourceHash": "3e858453e796cf561e1d2a827f6643f0b0752daa1132b900a9811e2ba3f2e4a3"
+  },
+  "ai.rewrite.noQuickActions": {
+    "message": "Nessuna azione ancora. Tocca Modifica per sceglierne alcune.",
+    "sourceHash": "b4831b11a6d0c10594a8dfa10d9717c6c70dcdb3b4cf5cde13e296307efd8972"
+  },
+  "ai.rewrite.rewriteWithAI": {
+    "message": "Riscrivi con AI",
+    "sourceHash": "f642ae95e6bac566e1733b2b4afd69875c012289ef98663dfe5e0d96db6b8700"
+  },
+  "ai.rewrite.rewriting": {
+    "message": "Riscrittura in corso…",
+    "sourceHash": "bc6516167eb8eccf150f68cc783661150e6c5ef303ea110b179d57baf4c76c64"
+  },
+  "ai.rewrite.selection": {
+    "message": "Selezione",
+    "sourceHash": "70b2ca6abf05932bee43e577832d54512db32392934ff20f4d2a253c048b3ccc"
+  },
+  "ai.rewrite.show": {
+    "message": "Mostra",
+    "sourceHash": "d2467f9dde9339c02347af1c424dc41e4f6018c35a79b32362810d3de4d029c8"
+  },
+  "ai.rewrite.slashCommands": {
+    "message": "Comandi slash",
+    "sourceHash": "4b3750d9569b5c557d118c3c08c531488d640792942a11fb86e884e57cfe40a5"
+  },
+  "ai.rewrite.stop": {
+    "message": "Interrompi Assistente di scrittura",
+    "sourceHash": "f0e96d583ab4db09083fc93fcf182fe69f4e4a69bdb242715d32f2b65cbadb64"
+  },
+  "ai.rewrite.stopDictation": {
+    "message": "Interrompi dettatura",
+    "sourceHash": "30da12ef145d2eddbf5932f5163d50c7bf52216185d2f9073c9a68053d6b29e2"
+  },
+  "ai.rewrite.textAdded": {
+    "message": "Testo aggiunto",
+    "sourceHash": "5d02e508bed35058e37dbdc072d76106978a2ee252c35cb853836c68411d0804"
+  },
+  "ai.rewrite.undo": {
+    "message": "Annulla",
+    "sourceHash": "9e02731b8203224209dfab0fa4983d616e9480c0045c32107eea77f1b9dd675e"
+  },
+  "ai.rewrite.view.changes": {
+    "message": "Modifiche",
+    "sourceHash": "dad884c1428afba95ce38d712c24cca8c66022e0ecc58b79cdb7ba9c91365d32"
+  },
+  "ai.rewrite.view.original": {
+    "message": "Originale",
+    "sourceHash": "33ca4629774ab4c36349caccef615f7524c94d8385aa8f8f06c8e42b18402331"
+  },
+  "ai.rewrite.view.rewrite": {
+    "message": "Riscrivi",
+    "sourceHash": "9cf286a2ecc760d453dc25407576b4598705404f6c43f3cc0925b6799fe4ae9e"
+  },
+  "ai.rewrite.wholeNote": {
+    "message": "Intera nota",
+    "sourceHash": "8490147270bd2b38a42cd98500f38b723ce2ffa8daf70d56f7b878712c52ee3f"
+  },
+  "ai.rewrite.writing": {
+    "message": "Scrittura in corso…",
+    "sourceHash": "d0beee8221170c2dd997dc70402895b0b940cba9bfc1048d1116d22ff98ade98"
+  },
+  "ai.settings.addProvider": {
+    "message": "Aggiungi un provider",
+    "sourceHash": "15db12f6eee65f895be5d5540d5c80dd9cc0958a968d12476c98d7c6e34a885a"
+  },
+  "ai.settings.connected": {
+    "message": "Connesso",
+    "sourceHash": "cc5beccbd37a7afe378adc73f8f188d54710e8e8b9c57d51fe6046d4b3eac118"
+  },
+  "ai.settings.custom.add": {
+    "message": "Aggiungi provider",
+    "sourceHash": "52f46dc3e7ade5c10521da204aa1beeec41503ddb3b3315b6d7e9eb927e5c60e"
+  },
+  "ai.settings.custom.apiFormat": {
+    "message": "Formato API",
+    "sourceHash": "2e4e46f59597142faa8fc5d988d85f7536c81d9402d8450bf4ecddce005d3a2f"
+  },
+  "ai.settings.custom.baseUrl": {
+    "message": "URL di base",
+    "sourceHash": "8352ce07952ed4d23157784f5dfe523cd07cdc2f2c720e6192e4528b9e239e23"
+  },
+  "ai.settings.custom.baseUrlHint": {
+    "message": "Non aggiungere la barra finale. Gli endpoint Anthropic aggiungono /v1 automaticamente.",
+    "sourceHash": "8b529ec0e7270dbfeca92049cc09f22cee28c344923a2364b11562d045d2cf0e"
+  },
+  "ai.settings.custom.error.baseUrlRequired": {
+    "message": "URL di base obbligatorio.",
+    "sourceHash": "41dea66e6b088cdc821211a2d357f964a548907cc1c649db8825db67a4a6cf93"
+  },
+  "ai.settings.custom.error.invalidUrl": {
+    "message": "Inserisci un URL di base valido.",
+    "sourceHash": "2d981fa4afb5b185c925b560a565b1de761721dd0a4ac221511f7925046592cc"
+  },
+  "ai.settings.custom.error.keyRequired": {
+    "message": "La chiave API è obbligatoria per gli endpoint remoti.",
+    "sourceHash": "1a69e7c61094cd2ff5c4677ffa115fe65f631c6e04298bc0a4eff37230be1501"
+  },
+  "ai.settings.custom.error.nameRequired": {
+    "message": "Il nome è obbligatorio.",
+    "sourceHash": "6744e8d5d0b66ecb7a74ac9f2b706ff8a61ad6b834db2f52ecbbbcaafc851e5b"
+  },
+  "ai.settings.custom.error.protocol": {
+    "message": "L’URL di base deve usare HTTP o HTTPS.",
+    "sourceHash": "07a126cd1f520ee415a3f825733ed4c80720395bf11418face7d86ef71788c76"
+  },
+  "ai.settings.custom.error.trailingSlash": {
+    "message": "L’URL di base non dovrebbe terminare con una barra.",
+    "sourceHash": "a84b2c1866ef530a1ec5a41cc2600b5567cf4e89f81a9a947d28e70e780e4698"
+  },
+  "ai.settings.custom.keepKey": {
+    "message": "Lascia vuoto per mantenere la chiave salvata",
+    "sourceHash": "55fbb7004958ec0c6e67b3f33cf89802a99a661c86a293ba72b9163cae7a1201"
+  },
+  "ai.settings.custom.keysChecked": {
+    "message": "Le chiavi vengono verificate e poi archiviate in modo sicuro su questo dispositivo.",
+    "sourceHash": "9975a9c55656ee23b64fdf58c867cc51ac9eed496ced2b99a4bf8c486c813413"
+  },
+  "ai.settings.custom.name": {
+    "message": "Nome",
+    "sourceHash": "5750fbcadd6d7cbaf259b8383966430c5d1a1e24dd0df476b519a6d90ee800ce"
+  },
+  "ai.settings.custom.namePlaceholder": {
+    "message": "Il mio provider",
+    "sourceHash": "657ecfd505ac915300ff8b6e61c52107d3bfdf3ba07178b7b5b099579e2c317c"
+  },
+  "ai.settings.custom.optionalHttp": {
+    "message": "Facoltativa per HTTP",
+    "sourceHash": "222ad5efc2ee66f7c6738381390e125b800ec53057d76c1bfd6dd31198736950"
+  },
+  "ai.settings.custom.remove": {
+    "message": "Rimuovi provider",
+    "sourceHash": "7a3b4dd721d2cc1d7469faf9ea71f62b177f1c0ab0545d578f3c2c989c22faa0"
+  },
+  "ai.settings.custom.removed": {
+    "message": "{provider} rimosso",
+    "sourceHash": "95af5e8048cdb93d503eeb6ce2c84a50182b173312b319d58ae51d9c0c64349f"
+  },
+  "ai.settings.custom.save": {
+    "message": "Salva modifiche",
+    "sourceHash": "d860cb4d19be8043637e984345bb7849a633ab87903d259bb6e0586bf35c95eb"
+  },
+  "ai.settings.customProvider": {
+    "message": "Provider personalizzato",
+    "sourceHash": "fe8f938226d98c098d19a7a0b057b3ca0466b62101db2b1f13eeffa78edd8202"
+  },
+  "ai.settings.customProviderSubtitle": {
+    "message": "Qualsiasi endpoint compatibile con OpenAI",
+    "sourceHash": "fd95909595f01ba04c036c2a100e276f466cfd80ea53dbed4afefca54b35b77f"
+  },
+  "ai.settings.keySaved": {
+    "message": "Chiave salvata",
+    "sourceHash": "844667bc3ea4cc8d197a1e6d11177df553c1eb24beb8b287e140bf200ddfb059"
+  },
+  "ai.settings.model.choose": {
+    "message": "Scegli un modello",
+    "sourceHash": "f6b69cabdf690beacdc719d5fb5bd3ed1c56c7f01e0eea856a5f52fcad8a92a5"
+  },
+  "ai.settings.model.connectFirst": {
+    "message": "Collega prima un provider",
+    "sourceHash": "7a50b0011acb49001d3e613572537dfda903cb3efce4bf3618bc79e236c98ed7"
+  },
+  "ai.settings.model.footer": {
+    "message": "Scegli un modello per completare la configurazione e attivare le funzioni AI.",
+    "sourceHash": "4131e2568015de67da6d40eecacf2ef59eaa9b2eeb8020d3a15368a85c7415b2"
+  },
+  "ai.settings.model.subtitle": {
+    "message": "{provider} · usato per riscrivere e per Ask Octarine",
+    "sourceHash": "c3a6d841651c2b2ad33e3b4f368740ae7066bafa78edc9e0dfe9fbd0031f7f61"
+  },
+  "ai.settings.model.title": {
+    "message": "Modello",
+    "sourceHash": "ddc21292450f79837e9771c7be228269f813ff2cfa7b7538ef1e4a388f5225c6"
+  },
+  "ai.settings.model.unknownProvider": {
+    "message": "Provider sconosciuto",
+    "sourceHash": "9b07abfa3a22856701cfd25fe63ab9bb284ecadd83f418746f95a4f0a102bda6"
+  },
+  "ai.settings.models.noMatches": {
+    "message": "Nessun modello corrisponde a “{query}”.",
+    "sourceHash": "28500dbaf5d10d2c53782e3420dda013d8c61bd6d3531f7b34a6b97fe5e55ee6"
+  },
+  "ai.settings.models.noProvider": {
+    "message": "Collega un provider per caricare i suoi modelli di testo.",
+    "sourceHash": "5fbba8e7385ae7e584b8481da04ff56400333244094101f3b157b1be2df3957a"
+  },
+  "ai.settings.models.refresh": {
+    "message": "Aggiorna modelli",
+    "sourceHash": "096186d8c5a090b421bd751211f782b1feb2451754592b7fa40ebe469fa7aa64"
+  },
+  "ai.settings.models.search": {
+    "message": "Cerca modelli",
+    "sourceHash": "20aa6b68b869ee35482fc5e8ba8cc2ba81dca1da03d1a978a7313fc709f4cda1"
+  },
+  "ai.settings.newCommand.add": {
+    "message": "Aggiungi comando",
+    "sourceHash": "97f856f1bccc7f4f181d59597520e8db00b329bdb0ba9f1a3231bf2e8ea89680"
+  },
+  "ai.settings.newCommand.added": {
+    "message": "{command} aggiunto",
+    "sourceHash": "7ffe0b34f0c0a6c2e8dd8a8db94d27350f9c106c1b1d24a28c5145c99eb81ce8"
+  },
+  "ai.settings.newCommand.adding": {
+    "message": "Aggiunta in corso…",
+    "sourceHash": "8284b5243f5672239b70c44569587e424300140e5f511f1d9c00e221c67bc830"
+  },
+  "ai.settings.newCommand.hintCursor": {
+    "message": "Viene eseguito al cursore, con l’intera nota come contesto. Viene aggiunto alle azioni rapide e a / su desktop.",
+    "sourceHash": "9d7c59b1cd4d361468a16c78e92f5b0bdb74b8a3fcdc32f61ea6182ea35f9a09"
+  },
+  "ai.settings.newCommand.hintSelection": {
+    "message": "Viene eseguito sul testo selezionato. Viene aggiunto alle azioni rapide e a / su desktop.",
+    "sourceHash": "065ecf7d9515cc1a098ceeea97846dc8a208b1f0d77f14c79908bb5b4e7d926b"
+  },
+  "ai.settings.newCommand.missing": {
+    "message": "Assegna al comando un nome e un prompt.",
+    "sourceHash": "66c8effcd740b648537d789bc60106fe9b2dcdcd7db347b46fd89417ce54196b"
+  },
+  "ai.settings.newCommand.name": {
+    "message": "Nome",
+    "sourceHash": "0f5732aad5d7c6da62cbc7d438ac7f5325867ca98d84435a1bd16d66244d5881"
+  },
+  "ai.settings.newCommand.namePlaceholder": {
+    "message": "Traduci in inglese",
+    "sourceHash": "e09cdefd9c70b647a8e5fe3f8e5025850d139622194c255bb49f2a65e510db61"
+  },
+  "ai.settings.newCommand.prompt": {
+    "message": "Prompt",
+    "sourceHash": "c8effca1184bb53c05d6fdf23b902dea0495616988eec959c92fe8ab544003f8"
+  },
+  "ai.settings.newCommand.promptPlaceholder": {
+    "message": "Traduci questo in inglese naturale. Mantieni la formattazione Markdown.",
+    "sourceHash": "2609a644b80a81938bb073e5c17f3dda439143577ab39c0e107df0ddfc872eb0"
+  },
+  "ai.settings.provider.apiKey": {
+    "message": "Chiave API",
+    "sourceHash": "dc7b4d072e92103534cfe0fa5e77ed3cfacc0ab0faa78088630e69d16a9690c2"
+  },
+  "ai.settings.provider.checkedFooter": {
+    "message": "La chiave viene verificata prima di essere salvata.",
+    "sourceHash": "c32c432d021dc52d49f3652644e6d5100d20bfe9848065936a81c3995327bd4e"
+  },
+  "ai.settings.provider.configured": {
+    "message": "{provider} configurato",
+    "sourceHash": "d1da4f7bae70f846328af42708a431af669f032fdee59597cfad4dd0eb48fb1b"
+  },
+  "ai.settings.provider.disconnected": {
+    "message": "{provider} disconnesso",
+    "sourceHash": "1c1696c69ff992fe590b723963ff0bfd68f82e078f983bd3548d4c1f15380339"
+  },
+  "ai.settings.provider.enterKey": {
+    "message": "Inserisci la chiave API",
+    "sourceHash": "729a8599998ff3b57ad47fdfa63d002898c16f786c1558a9229a74e3bbd3ddba"
+  },
+  "ai.settings.provider.intro": {
+    "message": "Collega la tua chiave API di {provider} per usare i suoi modelli per riscrivere e chattare sulle note. La chiave viene archiviata in modo sicuro su questo dispositivo.",
+    "sourceHash": "078328be5341f708b43bdabd235e7607aedc6e4605b89dc5086f4d80130ee3b1"
+  },
+  "ai.settings.provider.manageKey": {
+    "message": "Crea o gestisci la chiave API",
+    "sourceHash": "9a092ab62bac28c210e74967a48ecb62b9d51350ab68c88a941374fc1b3f7370"
+  },
+  "ai.settings.provider.notFound": {
+    "message": "Provider non trovato.",
+    "sourceHash": "42328dc40536711ea89f84352c8abf793b235fe54b92a6350e5b14f22c930481"
+  },
+  "ai.settings.provider.removeKey": {
+    "message": "Rimuovi chiave API",
+    "sourceHash": "c9c072517fe23cd0c059561dc0e636a0de133f7d93e66a184aa093451dc6a3d1"
+  },
+  "ai.settings.provider.removing": {
+    "message": "Rimozione…",
+    "sourceHash": "8b9cd2c9037ee646473bef72c5b01df2893622f520b211fd0819490f3d8fac27"
+  },
+  "ai.settings.provider.replaceFooter": {
+    "message": "Inserisci una nuova chiave solo se vuoi sostituire quella salvata.",
+    "sourceHash": "6e4d66b9bad134cda82c867a8f1cb2b44ccddf6c698344d11116d9d1b7abd9bb"
+  },
+  "ai.settings.provider.replaceKey": {
+    "message": "Sostituisci chiave",
+    "sourceHash": "86442aeaf0cc1c32de35f89e17273e06dfd60c31f2bd95f64fa01b072b69a72f"
+  },
+  "ai.settings.provider.saveKey": {
+    "message": "Salva chiave",
+    "sourceHash": "056f3d1c3d136a2a40e51d99140e756f6c1d802bb6cd3f8749b677b093563965"
+  },
+  "ai.settings.provider.validating": {
+    "message": "Verifica…",
+    "sourceHash": "53c12e33a3da5ad67b27ed22018347c8af34e15f8472a6377d167ad5c67aa6b7"
+  },
+  "ai.settings.quickActions.add": {
+    "message": "Aggiungi {command}",
+    "sourceHash": "257eb4f72cbd2f996a243c6a3f917cd8ab1b827608d4f71b480c5d45c9bcd6f0"
+  },
+  "ai.settings.quickActions.empty": {
+    "message": "Nessuna azione rapida. Aggiungine alcune qui sotto oppure usa / nell’assistente.",
+    "sourceHash": "5effae5ce1cd040a2ae11456bfa5a85d7c5c7166f1f21223634b32473a18776e"
+  },
+  "ai.settings.quickActions.footer": {
+    "message": "I comandi sono salvati nello spazio di lavoro, quindi compaiono anche su desktop.",
+    "sourceHash": "4415dc317800c763f063a4823fae138a47d8e22c0a4cb3badac30bfcec31a04b"
+  },
+  "ai.settings.quickActions.holdToReorder": {
+    "message": "Tieni premuto per riordinare",
+    "sourceHash": "9b886e0706ae05195a01b80832a466791a97ac28deb9490276301641e9dc17e0"
+  },
+  "ai.settings.quickActions.inQuickActions": {
+    "message": "Nelle azioni rapide",
+    "sourceHash": "2cf3666e206aac16a5034e35dd33674538c5e29365cf6668fa39ab7bc363f09c"
+  },
+  "ai.settings.quickActions.loading": {
+    "message": "Caricamento dei comandi…",
+    "sourceHash": "effbfa97365ebb2624546f15393f07c7341b8818b8a84aae2b03de22ca8cf44d"
+  },
+  "ai.settings.quickActions.mode.cursor": {
+    "message": "Al cursore",
+    "sourceHash": "d8217daec1dfa505d213f633f50f2c564bb476f039f9e725dc96a7aca3df6cff"
+  },
+  "ai.settings.quickActions.mode.selection": {
+    "message": "Testo selezionato",
+    "sourceHash": "c82a10809073d79cf91bd67e581dc4a7bedee6686a447346567ab928094d2bbc"
+  },
+  "ai.settings.quickActions.newCommand": {
+    "message": "Nuovo comando…",
+    "sourceHash": "f3f4418ce083d97f2cfa6ccfa3b1c719f75309e0cbaf84dbb3ea70474c10e6ed"
+  },
+  "ai.settings.quickActions.preview": {
+    "message": "Anteprima delle azioni rapide",
+    "sourceHash": "7795fef76bc620e821791ff5367190c0059bbfae6eb7c8725ce544d38a4b128e"
+  },
+  "ai.settings.quickActions.previewCaption": {
+    "message": "Un tocco sopra l’assistente di scrittura. Tocca / per tutti i comandi, inclusi quelli che aggiungi su desktop.",
+    "sourceHash": "3065cefbf3628cc453865c0be9f8db1f187eac89fa7068725a28bcd1ca79fc05"
+  },
+  "ai.settings.quickActions.reset": {
+    "message": "Ripristina",
+    "sourceHash": "2a1ee76e15a941205bfc654b54bffebe31adebfb9c43cada25c84be2a1cc04d3"
+  },
+  "ai.settings.quickActions.showFor": {
+    "message": "Mostra azioni rapide per",
+    "sourceHash": "cc29c1a8dfc67d2b93c029cab525eff8183f7fb498264bc11f8b5f6d5d531013"
+  },
+  "ai.settings.rewriteCommands.empty": {
+    "message": "Nessun comando di riscrittura.",
+    "sourceHash": "74ffa94a4006ad653c47a75232368e65f62bf7e442dd9d02508f3da542cdd2cd"
+  },
+  "ai.settings.rewriteCommands.footer": {
+    "message": "Mostrati nel menu di riscrittura AI. Aggiungili da Azioni rapide, modificali su desktop.",
+    "sourceHash": "970ad28583fef5147f860fec2d48a9f036e68c9adeb0f034f71fa95c135bf99c"
+  },
+  "ai.settings.rewriteCommands.loading": {
+    "message": "Caricamento dei comandi di riscrittura…",
+    "sourceHash": "41611322297539e41cbddc05c4b54cf2fada9bb47630a821819c21f7728b2e27"
+  },
+  "ai.settings.rewriteCommands.showAll": {
+    "message": {
+      "one": "Mostra {count}",
+      "many": "Mostra tutti i {count}",
+      "other": "Mostra tutti i {count}"
+    },
+    "sourceHash": "724b1d3b121a7de860aeb14762b956c20eea3459850fd3500c4a4996b9d96c58"
+  },
+  "ai.settings.rewriteCommands.title": {
+    "message": "Comandi di riscrittura",
+    "sourceHash": "e8d68664df702a31de434429b5a0fbdd6cbaabbf4b0da8d0dee57e13a08de388"
+  },
+  "ai.settings.writingAssistant": {
+    "message": "Assistente di scrittura",
+    "sourceHash": "dcdb7dc3f4d402ca3dee25d304ae38768a2ab51d40787dc5ee1c7943f94ddf20"
+  },
+  "ai.tryAgain": {
+    "message": "Riprova",
+    "sourceHash": "a764510a94d000dee2071c18e9cf20a9449d54826fd1b0e5525e263debf31a2b"
+  }
+}

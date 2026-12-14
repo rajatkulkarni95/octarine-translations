@@ -19,6 +19,14 @@
     "description": "About page: shown as the version number when it can't be read.",
     "message": "Unknown"
   },
+  "settings.appearance.appLanguage": {
+    "description": "Settings row showing the language the app is in. Tapping it opens the iOS Settings app, where the language is chosen.",
+    "message": "Language"
+  },
+  "settings.appearance.appLanguageDescription": {
+    "description": "Explains that the app language is an iOS setting, and that changing it restarts the app.",
+    "message": "Chosen in iOS Settings. Changing it restarts Octarine."
+  },
   "settings.appearance.font": {
     "description": "Appearance page: the font used across the app interface.",
     "message": "Font"
@@ -34,6 +42,10 @@
   "settings.appearance.interface": {
     "description": "Appearance page: heading above the app font, text size and haptics settings.",
     "message": "Interface"
+  },
+  "settings.appearance.language": {
+    "description": "Heading of the settings group that holds the app language row.",
+    "message": "Language"
   },
   "settings.appearance.modeDark": {
     "description": "Appearance page: the dark mode, used in the theme card label \"{mode} theme: {theme}\".",

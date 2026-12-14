@@ -1,0 +1,918 @@
+{
+  "sync.conflict.back": {
+    "message": "Indietro",
+    "sourceHash": "be096f3f52ec4f5259b6fce625ffb3a2397e638eebca45867b930d9a807ef943"
+  },
+  "sync.conflict.bulk.keepBoth": {
+    "message": "Mantieni entrambe",
+    "sourceHash": "898cd1d12fae580613080f658a04efef07dff5fdc9c93255424dee3d9dc09ad3"
+  },
+  "sync.conflict.bulk.keepBothForAll": {
+    "message": {
+      "one": "Mantieni entrambe per {count} nota",
+      "many": "Mantieni entrambe per {count} note",
+      "other": "Mantieni entrambe per {count} note"
+    },
+    "sourceHash": "bfa7b43987996e22fc9b62661288762bf15e2ce247c717298f20bb484a97c046"
+  },
+  "sync.conflict.bulk.keepDevice": {
+    "message": "Quella di questo {device}",
+    "sourceHash": "cf5e31bcf1a86f615777e6e393e46d9a83d465bcda13b093c885c10b2c95e5df"
+  },
+  "sync.conflict.bulk.keepDeviceForAll": {
+    "message": {
+      "one": "Quella di questo {device} per {count} nota",
+      "many": "Quella di questo {device} per {count} note",
+      "other": "Quella di questo {device} per {count} note"
+    },
+    "sourceHash": "297a2f2c7d0b597b07de5e2bfaffd03f9579543f0f3b91997d78d0ca46f0a6f9"
+  },
+  "sync.conflict.bulk.keepRemote": {
+    "message": "Tieni remota",
+    "sourceHash": "3539cbcd39baaed215e6fc1e6674c9c0cd6066e01f6d4a0cfc2d9edc615a727b"
+  },
+  "sync.conflict.bulk.keepRemoteForAll": {
+    "message": {
+      "one": "Tieni remota per {count} nota",
+      "many": "Tieni remota per {count} note",
+      "other": "Tieni remota per {count} note"
+    },
+    "sourceHash": "fe0ad5882c6180d157a8d3bf7a4911f602d6b39473b2efbabaa380241d8a6f74"
+  },
+  "sync.conflict.busy": {
+    "message": "Sincronizzazione in corso, riprova tra poco",
+    "sourceHash": "bb51f7e75c916b074cad37f92e16a679115afb409d3da56af23ba441cbcfd69d"
+  },
+  "sync.conflict.choose": {
+    "message": "Scegli",
+    "sourceHash": "e18724aaff6f0f554439e1e43290e2b42b0e62e964e0c08b975247ef8185c676"
+  },
+  "sync.conflict.chooseSide": {
+    "message": "Scegli una versione",
+    "sourceHash": "ddd6ca8767f591e29a66afdd0b9748f116527d713507b87b81a3ab77b7275227"
+  },
+  "sync.conflict.chooseWhatToKeep": {
+    "message": "Alcune note sono state modificate in due posti. Scegli quali versioni tenere.",
+    "sourceHash": "f831e1943bf879adb7d1160f958607e55e70147c09c84f6175913470578863c6"
+  },
+  "sync.conflict.compare": {
+    "message": "Confronta versioni",
+    "sourceHash": "83363317f2ec322622c1cb95094c4de25cbc128000c5b3844271bcba6e703588"
+  },
+  "sync.conflict.confirm.deleteIt": {
+    "message": "Elimina",
+    "sourceHash": "7215bb22246bdfa15d05efd8e0883ca4f29d83d86447d301a7a43021c72e3ed8"
+  },
+  "sync.conflict.confirm.deleteItAndSync": {
+    "message": "Elimina e sincronizza",
+    "sourceHash": "0a41bc21d0940f3adb2bd6dd9cb34f0e699471e1a64a4383d90b09198ffc05be"
+  },
+  "sync.conflict.confirm.deleteItNext": {
+    "message": "Elimina · Nota successiva",
+    "sourceHash": "966b2f6ebf730daaada2b76d85987efc7e6429f69b60687318b695c4c596065e"
+  },
+  "sync.conflict.confirm.keepBoth": {
+    "message": "Mantieni entrambe",
+    "sourceHash": "53ba4eb270f4df31ac721a890aa7324fbd125961e16c2a9ef1262d40ddc70c58"
+  },
+  "sync.conflict.confirm.keepBothAndSync": {
+    "message": "Mantieni entrambe e sincronizza",
+    "sourceHash": "087e600cbfe6def858b60adf52a9dc18fce1890b6465c722abab1f2f162cd62c"
+  },
+  "sync.conflict.confirm.keepBothNext": {
+    "message": "Mantieni entrambe · Nota successiva",
+    "sourceHash": "c3c10ed402ee1f2da11179be92c8de2965935cec33f05255e8671962bac865a2"
+  },
+  "sync.conflict.confirm.keepDevice": {
+    "message": "Mantieni {device}",
+    "sourceHash": "14d9bc8c420f6af2446f8185f8b3d56c5a7742ec7bab4a647f3bfb65e411267a"
+  },
+  "sync.conflict.confirm.keepDeviceAndSync": {
+    "message": "Mantieni {device} e sincronizza",
+    "sourceHash": "def2811e011b221288a26258f2a83c6c6a4f49f3904092f4e06e94f364488107"
+  },
+  "sync.conflict.confirm.keepDeviceNext": {
+    "message": "Mantieni {device} · Nota successiva",
+    "sourceHash": "e72d278d9df603982f4c48e89a54706fa606ba3239dac58624754c71347ac436"
+  },
+  "sync.conflict.confirm.keepNote": {
+    "message": "Mantieni nota",
+    "sourceHash": "687734c50f527d14b6d86f7e9128515cf570b9103b794540d0a191ca04845058"
+  },
+  "sync.conflict.confirm.keepNoteAndSync": {
+    "message": "Mantieni nota e sincronizza",
+    "sourceHash": "2f2da43d35d473aadb73b4b3d86178f3f4cfccd90400c14527c3b015ecc3e2fc"
+  },
+  "sync.conflict.confirm.keepNoteNext": {
+    "message": "Mantieni nota · Nota successiva",
+    "sourceHash": "6a3303ffe29c59141279d70791311ec39a6ec5c1dd79612e9a7c743f8280e3cf"
+  },
+  "sync.conflict.confirm.keepRemote": {
+    "message": "Mantieni remota",
+    "sourceHash": "6e53e63f7e299d3e68035fd76a675315a7bf1a2289c38e41dd8747a87e3038b4"
+  },
+  "sync.conflict.confirm.keepRemoteAndSync": {
+    "message": "Mantieni remota e sincronizza",
+    "sourceHash": "e4b5fb1307d412e3ab04c844ebc76e840376b2c15c309e7b432d9bad306a16db"
+  },
+  "sync.conflict.confirm.keepRemoteNext": {
+    "message": "Mantieni remota · Nota successiva",
+    "sourceHash": "68f622ff18f70c8149e8ae340371f0f6fb111ad79fbb60e61ae5b9906672cd8d"
+  },
+  "sync.conflict.counts.changed": {
+    "message": "ha modificato",
+    "sourceHash": "83c28a66eca2df635ea3eb4b5b20ee9f31689dfab81c71cb1f40cc9a48c9ef95"
+  },
+  "sync.conflict.counts.deleted": {
+    "message": "eliminata",
+    "sourceHash": "85761cf9b16518795207868a0a79116ce0c1ed2d9ba5b534d16891d050e9e3c3"
+  },
+  "sync.conflict.description.multiple": {
+    "message": "Queste note sono cambiate su questo {device} e sul remoto. Controllale una per una oppure mantieni un lato per tutte.",
+    "sourceHash": "909f830ca28208ea10584b88d6ee6996c5bb0ccdc86480b1b369b3c82c75936f"
+  },
+  "sync.conflict.description.single": {
+    "message": "Entrambe le versioni sono al sicuro. Scegli quella da tenere e Octarine finirà di sincronizzare.",
+    "sourceHash": "c834215773d25569436e3889449e8e57244e37f18f1c0e1f101b1e257a93f83e"
+  },
+  "sync.conflict.description.unknown": {
+    "message": "Alcune note sono cambiate su questo {device} e sul remoto. Scegli quale lato tenere.",
+    "sourceHash": "003070c78b36266326f99ff121588b6eda830dcda9664fa855240962db5aebb2"
+  },
+  "sync.conflict.editedOnDevice": {
+    "message": "Modificata su questo dispositivo",
+    "sourceHash": "4b60bee4b18d1a6058bde3511ecc667f5c9cb32a02328d3cd1cc12782e51f2ce"
+  },
+  "sync.conflict.editedOnRemote": {
+    "message": "Modificata sul remoto",
+    "sourceHash": "c918cbb2921f57efc02e1bccea9583cd173d2194b73a7908478593e79dc977ca"
+  },
+  "sync.conflict.keep": {
+    "message": "Mantieni",
+    "sourceHash": "731eeb6ccf046be0111cc0308b34632830b190315c092e2b727f0318f2e86274"
+  },
+  "sync.conflict.keepForAll": {
+    "message": {
+      "one": "Oppure mantieni per {count} nota",
+      "many": "Oppure mantieni per {count} note",
+      "other": "Oppure mantieni per {count} note"
+    },
+    "sourceHash": "a4378f434e4357f205368afe86bf0a9859fa84f6f1157f37f869d73aef5f44c7"
+  },
+  "sync.conflict.keptBoth.conflicting": {
+    "message": "Mantenute entrambe le versioni delle note in conflitto",
+    "sourceHash": "334ddf45a81dddad1b93f8138a08d63a0bb53fb8ec32e66a32e1c154d36f5b6d"
+  },
+  "sync.conflict.keptBoth.note": {
+    "message": "Mantenute entrambe le versioni di {note}",
+    "sourceHash": "21a8cca7ae30e65ce733c9d2d5d31325e75c3bdda4a4f865753919792f2b4037"
+  },
+  "sync.conflict.keptBoth.notes": {
+    "message": {
+      "one": "Mantenute entrambe le versioni di {count} nota",
+      "many": "Mantenute entrambe le versioni di {count} note",
+      "other": "Mantenute entrambe le versioni di {count} note"
+    },
+    "sourceHash": "6ca466f84a907fdecdb76cc0bb255c0300c16f0854ee00545ec60f1cc46e306a"
+  },
+  "sync.conflict.keptDevice.conflicting": {
+    "message": "Mantenuta la versione di questo {device} delle note in conflitto",
+    "sourceHash": "78c67b6251fdbc632ab4b3bdf1c9fbf18966830dec6a7000b644820d0e6e86e3"
+  },
+  "sync.conflict.keptDevice.note": {
+    "message": "Mantenuta la versione di questo {device} di {note}",
+    "sourceHash": "5fb53b1a0a76f99f351c3aadcf80a3fd1303d8d9dc03bcb1af32980f3f44f935"
+  },
+  "sync.conflict.keptDevice.notes": {
+    "message": {
+      "one": "Mantenuta la versione di questo {device} di {count} nota",
+      "many": "Mantenuta la versione di questo {device} di {count} note",
+      "other": "Mantenuta la versione di questo {device} di {count} note"
+    },
+    "sourceHash": "4955f8c63cdad87140e102535d4ab7d0de8d1a355ccc5a14e4ebeffa1e47caef"
+  },
+  "sync.conflict.keptRemote.conflicting": {
+    "message": "Mantenuta la versione remota delle note in conflitto",
+    "sourceHash": "d13af5a68bda14e062f6fae8644259345f9231d88a6163b70d4ac19f26fc6a86"
+  },
+  "sync.conflict.keptRemote.note": {
+    "message": "Mantenuta la versione remota di {note}",
+    "sourceHash": "590780cf5a4c8cd0435dd0aaa2c425809278dcbed016b2049276165ad2a3aae0"
+  },
+  "sync.conflict.keptRemote.notes": {
+    "message": {
+      "one": "Mantenuta la versione remota di {count} nota",
+      "many": "Mantenuta la versione remota di {count} note",
+      "other": "Mantenuta la versione remota di {count} note"
+    },
+    "sourceHash": "c7902615e4a57b96b827398715065cd66efe5dbbc56f5e76af8b0ba0b6cd2f47"
+  },
+  "sync.conflict.label.device": {
+    "message": "Questo {device}",
+    "sourceHash": "38f4ba769ef2526021bb836dc248bb50ba119ea583520aa25e1bb717ac19087b"
+  },
+  "sync.conflict.label.remote": {
+    "message": "Remoto",
+    "sourceHash": "f6cb70cf62bc14231c3d0dcab5b48dedf892958a48b50af6ede1be9059282473"
+  },
+  "sync.conflict.label.remoteAuthor": {
+    "message": "Remoto · {author}",
+    "sourceHash": "a0dd7b25c24e209ed60b35607de4f5f491cee2c53a2f12d0a6f970764047f847"
+  },
+  "sync.conflict.later": {
+    "message": "Decidi dopo",
+    "sourceHash": "3035e4707d86d90b94c7e80991b6e90b174b6496d712b260a177ec636106dfbe"
+  },
+  "sync.conflict.list.remote": {
+    "message": "Remoto {counts}",
+    "sourceHash": "045bba8508afd8e798b7167376c0a579e0b2a61f6b1e74190a4ffc6062494019"
+  },
+  "sync.conflict.loading": {
+    "message": "Caricamento di entrambe le versioni…",
+    "sourceHash": "ed3580f309c280948b469928404cfbb185f50bd1bbc4cb9f58b93175ad003bb4"
+  },
+  "sync.conflict.noteProgress": {
+    "message": {
+      "one": "Nota {index} di {count}",
+      "many": "Nota {index} di {count}",
+      "other": "Nota {index} di {count}"
+    },
+    "sourceHash": "248c5d1bb0698aca06df55842262fa2cb6f712a1392d476ba28bd3d9bceea027"
+  },
+  "sync.conflict.option.both": {
+    "message": "Entrambe",
+    "sourceHash": "24a20a43691838dc7def680c62f71e86ecfdc35f3e639185bc72f883a7895e26"
+  },
+  "sync.conflict.option.deleteIt": {
+    "message": "Elimina",
+    "sourceHash": "d5e24d06ab2e07cab05d1e2e5337c7b2543567307a4155b649f2e125fe89999e"
+  },
+  "sync.conflict.option.device": {
+    "message": "Questo {device}",
+    "sourceHash": "f71b8baf3e087b21c6f66338dafcf37e821c69e1e093c7ffb126453b719b2e30"
+  },
+  "sync.conflict.option.keepNote": {
+    "message": "Mantieni nota",
+    "sourceHash": "918580b118b4b05810557a21d121f284307186214308ecd81d7e062a3a00efcb"
+  },
+  "sync.conflict.option.remote": {
+    "message": "Remoto",
+    "sourceHash": "244545f50e429db1d4d8e215d61b9eb8f425ae3c0ba99b5ebfe8fc7915f74b89"
+  },
+  "sync.conflict.outcome.bringBack": {
+    "message": "Riporta {note} con le modifiche remote.",
+    "sourceHash": "fb6f089d980d1e74588033977b54ce7cdac302b4d9195ce66b64def9dd1311a3"
+  },
+  "sync.conflict.outcome.keepBoth": {
+    "message": "La versione remota resta in cima. Le tue modifiche su {device} vengono aggiunte sotto, così potrai sistemarle dopo.",
+    "sourceHash": "5a95f2bab327c4e5fbd4a2ee14b7e63aa16e2b7fe930948d762e0654c1227377"
+  },
+  "sync.conflict.outcome.keepBothFile": {
+    "message": "Mantiene il file remoto e salva la copia di questo {device} accanto ad esso.",
+    "sourceHash": "dea7deb18ec0b5282db33a8903b954f814be1c43ba465571ada8d7f7f48607ce"
+  },
+  "sync.conflict.outcome.keepDevice": {
+    "message": "Mantiene la versione di questo {device}. Le modifiche remote vengono sostituite.",
+    "sourceHash": "35080f60d078587167ec4516ebe605c1bd8d8f23e1cac20f2e27b62aec1aa6cb"
+  },
+  "sync.conflict.outcome.keepRemote": {
+    "message": "Mantiene la versione remota. Le tue modifiche su {device} vengono sostituite.",
+    "sourceHash": "cbbd021ff3418cac1a5a387f39ae9609e0aa7389ff08c26292d1d4872c1ef32a"
+  },
+  "sync.conflict.outcome.removeFromDevice": {
+    "message": "Rimuove {note} anche da questo {device}.",
+    "sourceHash": "1008622464bf36c5f119e25a11e98d6d6dc84651c67088be5ff8b0839033a759"
+  },
+  "sync.conflict.outcome.removeFromRemote": {
+    "message": "Rimuove {note} anche dal remoto.",
+    "sourceHash": "1eef0c0674062aa4f8c1c7373527890b756dbfceda51f6b3bd3fa3d6083d53f4"
+  },
+  "sync.conflict.outcome.restoreOnRemote": {
+    "message": "Ripristina {note} sul remoto con le tue modifiche da {device}.",
+    "sourceHash": "0c0f445ec29ebb719d4b96e9d8a75e29ed8de89b06b6e1b61559a193d747940b"
+  },
+  "sync.conflict.paused": {
+    "message": {
+      "one": "Sincronizzazione in pausa per {count} nota",
+      "many": "Sincronizzazione in pausa per {count} note",
+      "other": "Sincronizzazione in pausa per {count} note"
+    },
+    "sourceHash": "194d2b7550ad4027767333cefbbb9b2fa0bc4efef6fa07590738f3979c9814a6"
+  },
+  "sync.conflict.placesDiffer": {
+    "message": {
+      "one": "{count} punto diverso",
+      "many": "{count} punti diversi",
+      "other": "{count} punti diversi"
+    },
+    "sourceHash": "b8d8b22999bd67a74ebf8a8ea33e9edc07b2f90986f0ba3a63c0aedf96f67c6c"
+  },
+  "sync.conflict.remoteSummaryFrom": {
+    "message": "{summary} · da {author}",
+    "sourceHash": "4897e28958ff74ca56d41a6b7d8bd96826ca96f75d6f774a91f1e1b2ae79661b"
+  },
+  "sync.conflict.resolvedPull": {
+    "message": "Risolto. Non è stato caricato nulla.",
+    "sourceHash": "a8823fc81269fd2362b96f673d90de26058ae64aa9ee79795714b16ec0088aec"
+  },
+  "sync.conflict.resolvedSynced": {
+    "message": "Risolto e sincronizzato",
+    "sourceHash": "c6ffd44a64000b7d6bae897b43d1da959d76b2aee211e91f0e8f1b9f0cb3f4b6"
+  },
+  "sync.conflict.resolving": {
+    "message": "Risoluzione delle modifiche in corso…",
+    "sourceHash": "6adfeefbba7fad6ecd602c81d4957b643601538e5d81d664c96e789f93edf65d"
+  },
+  "sync.conflict.reviewEach": {
+    "message": "Esamina una per volta",
+    "sourceHash": "85b2b690371c317419177e9b62fef1f2b7d522003ad29ca5cca2ffbe2852c154"
+  },
+  "sync.conflict.side.added": {
+    "message": {
+      "one": "Aggiunta {count} riga",
+      "many": "Aggiunte {count} righe",
+      "other": "Aggiunte {count} righe"
+    },
+    "sourceHash": "502a0fce8ec8d7b2c1c43f6a48178cc66603d6f3c25af799c4a024a05e00fec2"
+  },
+  "sync.conflict.side.addedRemoved": {
+    "message": {
+      "one": "Aggiunta {count} riga, rimossa {removed}",
+      "many": "Aggiunte {count} righe, rimosse {removed}",
+      "other": "Aggiunte {count} righe, rimosse {removed}"
+    },
+    "sourceHash": "f08dd02d69d85420af4b0efe4ffb61cdb343e7f4cdf0e858f95320ba1a676948"
+  },
+  "sync.conflict.side.binary": {
+    "message": "Questo file non può essere mostrato come testo.",
+    "sourceHash": "65cc67c6c33e0b4c11f04cfd31bc2de2b7d3b234dfb115cce4b7c4067c939f36"
+  },
+  "sync.conflict.side.changedFile": {
+    "message": "Ha modificato questo file",
+    "sourceHash": "b5510aa48d0f62ca2ec35b0d923436e9f5da8d0a01f2f6ed1bea893ea9a0e214"
+  },
+  "sync.conflict.side.changedNote": {
+    "message": "Ha modificato questa nota",
+    "sourceHash": "8d68da5e502fac695bf5a826c5f5a85d5c7d3c41a6d2e89adca4189923130b34"
+  },
+  "sync.conflict.side.deleted": {
+    "message": "Ha eliminato questa nota",
+    "sourceHash": "dc3ed660574b19f2c7f6223fa49c0e156e6a1c3a426e46a5821605ec35048b0a"
+  },
+  "sync.conflict.side.formatting": {
+    "message": "Formattazione modificata",
+    "sourceHash": "b25d9b16189d2e00de68d6ab08238e259147e5bcdb2889e18ad0fc1b866dff3c"
+  },
+  "sync.conflict.side.noTextChanges": {
+    "message": "Nessuna modifica al testo",
+    "sourceHash": "b96d577333c3f605449538d2814fa95b14abb2dc1e8c8cd50e0218c5f9f61c54"
+  },
+  "sync.conflict.side.noteDeleted": {
+    "message": "Nota eliminata",
+    "sourceHash": "5e121fbc58d70ab355377f12c31189a364ec218a4a5ed5efee6e29b00e3d4797"
+  },
+  "sync.conflict.side.removed": {
+    "message": {
+      "one": "Rimossa {count} riga",
+      "many": "Rimosse {count} righe",
+      "other": "Rimosse {count} righe"
+    },
+    "sourceHash": "bdbe269ee13ed0448a5638c948b91ec767e195e3f5c76e63dfe5eb6e190dfb9c"
+  },
+  "sync.conflict.side.tooLarge": {
+    "message": "Questa nota è troppo grande per essere confrontata qui.",
+    "sourceHash": "0b7e77101dc730ee2068bfb520ea2c4a8be5cd5fc763572e8b087230126ae9d8"
+  },
+  "sync.conflict.title": {
+    "message": "Modificato in due punti",
+    "sourceHash": "371bc9b1f3158b0429e75004cdad924efa0d4b9f3f5ee09dd738ff2386df71bf"
+  },
+  "sync.dropbox.alsoGit": {
+    "message": "Questo spazio di lavoro si sincronizza anche con Git. Usare entrambi può ripristinare note eliminate con uno dei due.",
+    "sourceHash": "21acfe28c0df9fa60c52438522586faf04e719422707feb56bec417d700689cb"
+  },
+  "sync.dropbox.autoSync": {
+    "message": "Sincronizzazione automatica",
+    "sourceHash": "47e71e965bfc75796049daca1633ba43e317821deb935a064f0154fe1e6ab277"
+  },
+  "sync.dropbox.automatic": {
+    "message": "Automatica",
+    "sourceHash": "0378ed054b2d61729d061e86c8ea85291756335a0581f782b79bfebc1d35c0d5"
+  },
+  "sync.dropbox.automaticFooter": {
+    "message": "Si sincronizza anche quando apri Octarine e quando lo chiudi.",
+    "sourceHash": "1301497885d2797e7564245f1f64c05ca5eee8c575b8d0564eda8123f4039452"
+  },
+  "sync.dropbox.browser.description": {
+    "message": "Trova la cartella in cui si trovano le tue note. Le cartelle già usate da Octarine compaiono per prime.",
+    "sourceHash": "f151a9e791cb58114d6ea1e425927ffb4275d862baa46e740b70c8f4e7e29193"
+  },
+  "sync.dropbox.browser.empty": {
+    "message": "Nessuna cartella qui.",
+    "sourceHash": "2eed486a4bd809b6212131a6ce9a4a521792bc23b9a1b69b0bb5e1fb3656119a"
+  },
+  "sync.dropbox.browser.noteCount": {
+    "message": {
+      "one": "{count} nota",
+      "many": "{count} note",
+      "other": "{count} note"
+    },
+    "sourceHash": "03b86f9c87892c10e3742ee9b8ed2d7dd325334e8e6e91ddf42683032760cbe8"
+  },
+  "sync.dropbox.browser.noteCountCapped": {
+    "message": {
+      "one": "{count}+ nota",
+      "many": "{count}+ note",
+      "other": "{count}+ note"
+    },
+    "sourceHash": "2bfad2d3bf056845be7df58e0a23c1336837a7bbd44c3cd9cd7d43424464e1fa"
+  },
+  "sync.dropbox.browser.noteCountCappedEdited": {
+    "message": {
+      "one": "{count}+ nota · modificata {time}",
+      "many": "{count}+ note · modificata {time}",
+      "other": "{count}+ note · modificata {time}"
+    },
+    "sourceHash": "a6e7a2995bc0b902483a0dd2fb84f500f38f2b081dae76f9eebd1e94b20440d4"
+  },
+  "sync.dropbox.browser.noteCountEdited": {
+    "message": {
+      "one": "{count} nota · modificata {time}",
+      "many": "{count} note · modificata {time}",
+      "other": "{count} note · modificata {time}"
+    },
+    "sourceHash": "75729d0117db5c412abe066d00117bb547602f6674b3af2ae01710b06f6045f5"
+  },
+  "sync.dropbox.browser.open": {
+    "message": "Apri",
+    "sourceHash": "527666a2b5d1f16ee25c44fecfe1ecd0e149f0f5ff802eb51e6ff2589b54d819"
+  },
+  "sync.dropbox.browser.otherFolders": {
+    "message": "Altre cartelle",
+    "sourceHash": "19815a09fa8bf6bde895634f9f7cfcc3169d160ef172ea235fff9c08a1b7b5fe"
+  },
+  "sync.dropbox.browser.title": {
+    "message": "Scegli una cartella",
+    "sourceHash": "6d37fd3dcbbd0e74c5ee1de1fed96ff729b7c1b4acdc4943cf1d10624ed844ce"
+  },
+  "sync.dropbox.browser.useFolder": {
+    "message": "Usa «{folder}» come spazio di lavoro",
+    "sourceHash": "26287121257a462a6f92a3653beebea18d3920439a6618d6aad1722b179f2222"
+  },
+  "sync.dropbox.browser.workspaceFallback": {
+    "message": "Spazio di lavoro di Octarine",
+    "sourceHash": "184e6f6d7834aa13d94df6b46d99e4cdd2d447ef67d81b231acb26d1c236d762"
+  },
+  "sync.dropbox.browser.workspaces": {
+    "message": "Spazi di lavoro di Octarine",
+    "sourceHash": "456528f6890b70e96875750d6bfedfdd10a2f901e393feba4656731ceae19b2f"
+  },
+  "sync.dropbox.complete": {
+    "message": "Sincronizzazione completata",
+    "sourceHash": "6c88b43e48bcabf1c1c54511f2785dd453b3a6ce34091766416998f2925daf50"
+  },
+  "sync.dropbox.conflicts": {
+    "message": {
+      "one": "{count} nota è stata modificata in due posti. La versione del tuo {device} è salvata accanto come «copia in conflitto».",
+      "many": "{count} note sono state modificate in due posti. La versione del tuo {device} è salvata accanto come «copia in conflitto».",
+      "other": "{count} note sono state modificate in due posti. La versione del tuo {device} è salvata accanto come «copia in conflitto»."
+    },
+    "sourceHash": "17ec6263afd1ffe91bee9ab9a69a01c3c356a017ab68629afe98afffd57bdeab"
+  },
+  "sync.dropbox.connect": {
+    "message": "Connetti Dropbox",
+    "sourceHash": "0d016ac4c7500600b694511e4c7672c41f37a110b921e60f8e376a537c0fc1a6"
+  },
+  "sync.dropbox.connecting": {
+    "message": "Apertura di Dropbox…",
+    "sourceHash": "e0b3fbbd0efec22eb2e37800ea300ace69e93f9941fef1fb7870104178048802"
+  },
+  "sync.dropbox.disconnect": {
+    "message": "Disconnetti Dropbox",
+    "sourceHash": "ddfa44a6b5e39f50e8cbeee7174ac2b4b3f200bf186a23ebf63ed6a33f76fbe9"
+  },
+  "sync.dropbox.disconnectConfirm.confirm": {
+    "message": "Disconnetti",
+    "sourceHash": "32be7c563733bb37998763e69d38f94d0bf5aa070ec8cffe78a30cce31a18ef7"
+  },
+  "sync.dropbox.disconnectConfirm.description": {
+    "message": "{workspace} smette di sincronizzarsi. Le tue note restano su questo {device} e in Dropbox.",
+    "sourceHash": "a357d62db7a3f032b572ef2ff0218c413219eed675af6ad76f4ecb541c92386a"
+  },
+  "sync.dropbox.disconnectConfirm.title": {
+    "message": "Disconnettere Dropbox?",
+    "sourceHash": "daa498ad2241569567843d24c30ee193f86ed9cee69159d727a3190367c99409"
+  },
+  "sync.dropbox.every": {
+    "message": "Ogni",
+    "sourceHash": "523a486e20a2cda7ab7e491730202472a23dfc64d18914de8da5edc5eb8cb9aa"
+  },
+  "sync.dropbox.failed": {
+    "message": "Sincronizzazione non riuscita",
+    "sourceHash": "bdbc9edb3a8ff92701bbcdc4589b625a70cd44bce771f9849dfd7e51ffe240f9"
+  },
+  "sync.dropbox.folder": {
+    "message": "Cartella Dropbox",
+    "sourceHash": "4ecbbf7142647c706b6ffdae4909f74842bf5ce3bb907eaf51826d1a5b1ef3f6"
+  },
+  "sync.dropbox.folderSection": {
+    "message": "Cartella",
+    "sourceHash": "0f02b7025759f9a76e228dbf0c5419feaafc5046a29a12f77d6c445ef4c42966"
+  },
+  "sync.dropbox.icloud.body": {
+    "message": "La sincronizzazione con Dropbox funziona con gli spazi di lavoro memorizzati su questo {device}. Crea un nuovo spazio di lavoro su questo {device} e collegalo a Dropbox.",
+    "sourceHash": "966101a29dd45a8389f9d38929b43a60f14beb82e6bbc1867755cadaa9027720"
+  },
+  "sync.dropbox.icloud.title": {
+    "message": "{workspace} si sincronizza con iCloud",
+    "sourceHash": "866ed0b00240ef6cf1ab03a9e4ca2118de13bc16e3ffc523245665414d2d2c36"
+  },
+  "sync.dropbox.minutes": {
+    "message": {
+      "one": "{count} minuto",
+      "many": "{count} minuti",
+      "other": "{count} minuti"
+    },
+    "sourceHash": "85ad279938352434d1b89d92b21cd4d8133417af341b91c25290f8395bada8ad"
+  },
+  "sync.dropbox.notConnected.body": {
+    "message": "Tieni {workspace} in una cartella Dropbox, con modelli, registrazioni e impostazioni. Apri la stessa cartella in Octarine sul computer per usarla anche lì.",
+    "sourceHash": "9de682b13ed763dac8ec729acc0bce6ed429595496a2ddffc16f0e1925ddde16"
+  },
+  "sync.dropbox.notConnected.title": {
+    "message": "Non connesso",
+    "sourceHash": "acb7df7edda22b14b755f412966766f543f430999295bbdc6ba37925e075c2a0"
+  },
+  "sync.dropbox.notSynced": {
+    "message": "Non ancora sincronizzato",
+    "sourceHash": "7e98255d8242079593b8b0e99c6e96ca99acd43deec9dff821cc4a7390105d64"
+  },
+  "sync.dropbox.picker.back": {
+    "message": "Indietro",
+    "sourceHash": "9c9666ccb4192b85f2ac3f9ab3b809944aed995f56d8b7ee08ed6219356437ef"
+  },
+  "sync.dropbox.picker.cancel": {
+    "message": "Annulla",
+    "sourceHash": "9a383c48991444722c7f78dafce6211ba85b5236a547140df09d36bcf71ee1f6"
+  },
+  "sync.dropbox.picker.create": {
+    "message": "Crea",
+    "sourceHash": "619a3b033df0e5433d7292dde968fb8e1d856388b5aab115f44e5f1e0ed4eead"
+  },
+  "sync.dropbox.picker.description": {
+    "message": "Scegli la cartella in cui si trovano le tue note sul computer, oppure creane una nuova. I file presenti in entrambi i posti vengono uniti. Se una nota è diversa, vengono conservate entrambe le versioni.",
+    "sourceHash": "0af1cbef4d7a11bcaf050b6e20c843b3ef3a47a90e319518a136a69b6575482a"
+  },
+  "sync.dropbox.picker.empty": {
+    "message": "Nessuna cartella qui",
+    "sourceHash": "8c96fd702cc22b890ab913b16bfd72f2dbd9b7574e76d71238513b949ca49686"
+  },
+  "sync.dropbox.picker.folderName": {
+    "message": "Nome cartella",
+    "sourceHash": "7d77b3eed0d57f420abf30204ec2bc7234d83a00e47e4dc60824e294bc7b2b7e"
+  },
+  "sync.dropbox.picker.loading": {
+    "message": "Caricamento…",
+    "sourceHash": "1f9f8f6d8871818de818d479c5426ed2500c186153de1e9ab4ed1f258fb2c8bf"
+  },
+  "sync.dropbox.picker.newFolder": {
+    "message": "Nuova cartella",
+    "sourceHash": "828ae9f8aaae78deecbcd1c333a89c7f45510c7ae39726373d477c671a2b0188"
+  },
+  "sync.dropbox.picker.title": {
+    "message": "Scegli una cartella Dropbox",
+    "sourceHash": "4c1132846e8b262c70a22ac53e339b8518a599ff470d8fb0f5bad96c5559ea7c"
+  },
+  "sync.dropbox.picker.useFolder": {
+    "message": "Usa questa cartella",
+    "sourceHash": "9b07289404fd23bef320bd06d5f3cc2682707cfb9276c9d619c1fdf0c5372129"
+  },
+  "sync.dropbox.skipped": {
+    "message": {
+      "one": "{count} file non sincronizzato: {file}",
+      "many": "{count} file non sincronizzati: {file}",
+      "other": "{count} file non sincronizzati: {file}"
+    },
+    "sourceHash": "29289867bbbf70fdc203e4ae4a68e1551c62c396de61e48a1d0fd486722325b7"
+  },
+  "sync.dropbox.switchFolder.confirm": {
+    "message": "Cambia",
+    "sourceHash": "867b3c87801c8d0b51bb4965938b08102035f7a668c26feb046c2ad57e0084dc"
+  },
+  "sync.dropbox.switchFolder.description": {
+    "message": "{workspace} si sincronizzerà invece con {folder}. Non viene eliminato nulla da nessuna delle due cartelle. Le note già presenti nella nuova cartella vengono unite a quelle del tuo {device}.",
+    "sourceHash": "b00c8d0e7f350ca89c295b059349b53ff52be987ef71068dab6af00890f6f022"
+  },
+  "sync.dropbox.switchFolder.title": {
+    "message": "Cambiare cartella Dropbox?",
+    "sourceHash": "3b233d4b521aa23386c79d5ede301cbbfb6359c3706e53f4426fa96730196418"
+  },
+  "sync.dropbox.syncEvery": {
+    "message": "Sincronizza ogni",
+    "sourceHash": "cb07cab3ff3495933613814d2119156a6c40ddea382bc5d3178ae229a0074529"
+  },
+  "sync.dropbox.syncNow": {
+    "message": "Sincronizza ora",
+    "sourceHash": "4a52906563cc0b6ff591dccdf0014c9c79a1f4b922a5f4e24778e96d53395b73"
+  },
+  "sync.dropbox.synced": {
+    "message": "Sincronizzato {time}",
+    "sourceHash": "26ad366a55bb06dcf0548df8f8a9ae218529b4f85312d6840b171e8cb05747c5"
+  },
+  "sync.dropbox.syncing": {
+    "message": "Sincronizzazione…",
+    "sourceHash": "c06d745498929931364a384a464aae1121b84ea4b466a62eb03a9ceba4216080"
+  },
+  "sync.dropbox.upToDate": {
+    "message": "Già aggiornato",
+    "sourceHash": "04a973bebb1c117d21766c4c02753cef0dd5b28b9d12bf2c04a4dbe861a835ab"
+  },
+  "sync.git.access": {
+    "message": "Accesso",
+    "sourceHash": "7e5ed46bede120b98438e301c32ec940d87725332d733f7d80c4ab8c1ccd3621"
+  },
+  "sync.git.accessFooter": {
+    "message": "Serve solo per i repository privati.",
+    "sourceHash": "0c74336da2bf1d71f649d7f4fec0a6bbf3128421c46726e36153c5b45ce50ed1"
+  },
+  "sync.git.autoSync": {
+    "message": "Sync automatica",
+    "sourceHash": "1b91db956713fb8b05d6aeacac6508941f4899fe457edba06e46e964f0dc467a"
+  },
+  "sync.git.automatic": {
+    "message": "Automatica",
+    "sourceHash": "b7472a59a24c2dc892bf6a4c1f3ce7a8e0c195352131f6f3b97d9d8e3d8f7f54"
+  },
+  "sync.git.automaticFooter.both": {
+    "message": "Prima il remoto, poi le tue modifiche su {device} sotto. Vedrai quali note sono cambiate.",
+    "sourceHash": "1bf88a79024067b979cf38e5f30c8d6a22faf1c62f1597dacd4e16242bd155d2"
+  },
+  "sync.git.automaticFooter.mobile": {
+    "message": "Le modifiche remote vengono sostituite. Vedrai quali note sono cambiate.",
+    "sourceHash": "796f7becf2760eaa9dddaf3509ac91401593385778863df8d1e51da89a7c2be4"
+  },
+  "sync.git.automaticFooter.remote": {
+    "message": "Le tue modifiche su {device} vengono sostituite. Vedrai quali note sono cambiate.",
+    "sourceHash": "1bb6c187c27460f79a49cd9cbf7f26372e3d4a0cbcfc90a3debcf57e0ddcc075"
+  },
+  "sync.git.clone": {
+    "message": "Clona in un nuovo spazio di lavoro",
+    "sourceHash": "9315dedd5019877306f7a5230153bd04f8560642c535bb8d75a0426a990bdb31"
+  },
+  "sync.git.complete": {
+    "message": "Sync completata",
+    "sourceHash": "2538223bb470179377bfa99af47704e0d727e35fdb53d8f28ca3a597d50a24a8"
+  },
+  "sync.git.conflictPreference.ask": {
+    "message": "Chiedimi",
+    "sourceHash": "ec410a0473ca4608ddb2aa18f6c323835b9a5df0b32813ace3dd8fac502f9356"
+  },
+  "sync.git.conflictPreference.both": {
+    "message": "Mantieni entrambe",
+    "sourceHash": "23bb282a9f8cc39e306fb27f59085d04aef75df62e0244f964fd3ec403f67a3b"
+  },
+  "sync.git.conflictPreference.label": {
+    "message": "In caso di conflitto",
+    "sourceHash": "d7767557451ebe1cd0f56eee0472a1f0df07149b037c57110e44bba67e875378"
+  },
+  "sync.git.conflictPreference.mobile": {
+    "message": "Mantieni quella di {device}",
+    "sourceHash": "83321abd5b90c2aca11c44944583ca670c200f66750ded82691043b70900763b"
+  },
+  "sync.git.conflictPreference.remote": {
+    "message": "Mantieni quella remota",
+    "sourceHash": "344db369068cebeb816df40781cd6987bb70b5e8a4800eeed7d56a3964eaa2e8"
+  },
+  "sync.git.diverged": {
+    "message": "Entrambi i lati hanno nuove modifiche",
+    "sourceHash": "1d5b3823c4d5e58fd8a3e925769ab7171288629ca5acd22b0cfb7aeefae9adee"
+  },
+  "sync.git.divergedDetail": {
+    "message": "Usa Sync ora per combinarle.",
+    "sourceHash": "45deb52ba618b31d3757abbb8f1ce990e9aa04098bd502fe79f3859dd394dfd9"
+  },
+  "sync.git.divergedToast": {
+    "message": "Questo dispositivo e il remoto hanno entrambi nuove modifiche. Usa Sync ora per combinarle.",
+    "sourceHash": "d90ca29929a15a8cd8a2f49500693b0d247c5bab84797adde6bfc26b1479685f"
+  },
+  "sync.git.every": {
+    "message": "Ogni",
+    "sourceHash": "264cfdef169a21ce4932ad9f9932f8aaf0c48b01fa700c7273b910b95356a17f"
+  },
+  "sync.git.failed": {
+    "message": "Sync non riuscita",
+    "sourceHash": "b00aa5803a873ddaea98e8530a06c1480a19d789aa371d828098a4e8a353295a"
+  },
+  "sync.git.folder.attachments": {
+    "message": "Allegati",
+    "sourceHash": "f593d85626844de209c21dc1c024b8f584aed39e4801ea218e23968a2ea44a6a"
+  },
+  "sync.git.folder.files": {
+    "message": "File",
+    "sourceHash": "ba70d67b938f4a3d0aacd1fb5019eb88f4e441426fecda246ec16a484dc63015"
+  },
+  "sync.git.folder.filesDescription": {
+    "message": "PDF, immagini e altri file che non sono note",
+    "sourceHash": "d7be7ece040b842e7dc4d370f188501d33456d3b5e04b17003eb2348ac9e71de"
+  },
+  "sync.git.folder.templates": {
+    "message": "Modelli",
+    "sourceHash": "00eb9d820c8d936795233cc14f003065b6238d05deee024f5d8c4bcca71040b8"
+  },
+  "sync.git.minutes": {
+    "message": {
+      "one": "{count} minuto",
+      "many": "{count} minuti",
+      "other": "{count} minuti"
+    },
+    "sourceHash": "20c2bb16dea21e931bdbdec445606f49adb3a48aede1caa3d5b4d22ea3352748"
+  },
+  "sync.git.notConnected.body": {
+    "message": "{workspace} non è collegato a un remoto Git. Per sincronizzare con Git, clona un repository in un nuovo spazio di lavoro. Funziona con qualsiasi host Git HTTPS.",
+    "sourceHash": "274f7693acf943ad5b5c8bfc650e684ed089785f4bd3d7afb5face55402afb44"
+  },
+  "sync.git.notConnected.stepLink": {
+    "message": "Il link HTTPS del repository, come https://github.com/you/notes.git",
+    "sourceHash": "03a9e6a89659b2e35299a1d0b16465b9a3d3a4166f3c3a8a4fa7d3ea10696ccb"
+  },
+  "sync.git.notConnected.stepToken": {
+    "message": "Un token di accesso, se il repository è privato",
+    "sourceHash": "df20892633034d610e42423ae4f202ee9d455eb8e9d717cb005ecbbe3a4e49ea"
+  },
+  "sync.git.notConnected.title": {
+    "message": "Non collegato",
+    "sourceHash": "093770c29561f6cd00f50c3d8846b2aeb32758d9422846f12bc7f55349a69eee"
+  },
+  "sync.git.notSynced": {
+    "message": "Non ancora sincronizzato",
+    "sourceHash": "86fcf2757c2bf3623032a921ac33f7f8258a4fa30f9ab31c3b87bb57083d296f"
+  },
+  "sync.git.otherStorage.body": {
+    "message": "La sync Git funziona solo con spazi di lavoro salvati su questo {device}. Per usare Git, avvia un nuovo spazio di lavoro da un repository. {workspace} resta invariato.",
+    "sourceHash": "c133334ac0008de8420224f24f5251e8cb79a901786a3a2a6ad3b02cf4739120"
+  },
+  "sync.git.otherStorage.title": {
+    "message": "{workspace} si sincronizza con {provider}",
+    "sourceHash": "fd6d41c24cc8a24bf19b806dd7340fe0d04251497015afccca83d7d7ea622a43"
+  },
+  "sync.git.paused": {
+    "message": "Sync in pausa",
+    "sourceHash": "83eebdeef435564c091280ac07db65a221590116df6d11eda3755a96558b857d"
+  },
+  "sync.git.pausedDetail": {
+    "message": {
+      "one": "{count} nota modificata in due posti",
+      "many": "{count} note modificate in due posti",
+      "other": "{count} note modificate in due posti"
+    },
+    "sourceHash": "b3f8869823e42f4aebe85668f45c73c3126638bb0a14e7c559f81044fdc6a6e2"
+  },
+  "sync.git.pull": {
+    "message": "Pull",
+    "sourceHash": "4ef18d5313d03a6c25a1f0bfab188d5578730413a7a7e6c2fa576ad956a43f02"
+  },
+  "sync.git.pulled": {
+    "message": "Recuperate le ultime modifiche remote",
+    "sourceHash": "b38b57e9d2e9fe4f15052e4c73a68afc39741821065a71a5dd8ff381b6722915"
+  },
+  "sync.git.pulling": {
+    "message": "Pull in corso…",
+    "sourceHash": "51093a292c20e1a3d4ac6b54f6ffb7096f39f435c13c470b4db5095268759b8f"
+  },
+  "sync.git.pullingToast": {
+    "message": "Recupero delle modifiche…",
+    "sourceHash": "efad6a4a1691c1a826df9449f88923ce208d1515ad7783d10b38f04acdde5f2a"
+  },
+  "sync.git.remoteLine.branch": {
+    "message": "{branch} · Remoto",
+    "sourceHash": "db3f0536d6d333a7178895c3686b516bb4788634677d0f30bd78ad71d8ed72bd"
+  },
+  "sync.git.remoteLine.branchHost": {
+    "message": "{branch} · Remoto · {host}",
+    "sourceHash": "ab6551949ef5af506dd64118acf966cd6b9787dd1c83b443adb44507f46c14b4"
+  },
+  "sync.git.remoteLine.host": {
+    "message": "Remoto · {host}",
+    "sourceHash": "a74851574fbaa4ab0be13888cc18cce4096d8d3cbd05a958f444d10049924d2e"
+  },
+  "sync.git.remoteLine.plain": {
+    "message": "Remoto",
+    "sourceHash": "8ad14a8540ecd8a038021ddcf40c82d4b93424fc58e7072abed07f56fe5b5b7d"
+  },
+  "sync.git.repositoryFallback": {
+    "message": "Repository",
+    "sourceHash": "da879385d9cef36c952d6f6d11270f7fc1fa76fb95e97ff96745c0ffe2412013"
+  },
+  "sync.git.reset": {
+    "message": "Ripristina impostazioni Git Sync",
+    "sourceHash": "83945506714954874fc5939c5dfbcd271d50d20de75e6663cdb5a56862d1d210"
+  },
+  "sync.git.resetConfirm.confirm": {
+    "message": "Ripristina",
+    "sourceHash": "890e94cf6186e96e8a249b04e074923bf0f6e52ff6e46aa7408766b465058da4"
+  },
+  "sync.git.resetConfirm.description": {
+    "message": "Disattiva la sync automatica e riporta queste impostazioni ai valori predefiniti. Le tue note e il remoto restano invariati.",
+    "sourceHash": "5ed76f9337e1344d0ceed4168c7ae6c03177062b1ab08c173f75ec9cbdd13519"
+  },
+  "sync.git.resetConfirm.title": {
+    "message": "Ripristinare le impostazioni Git Sync?",
+    "sourceHash": "4dac3d8b84da4669ad0503f40dce1ecfcfb93c4ad3c90211a01d67aba2cd5e8d"
+  },
+  "sync.git.review": {
+    "message": "Rivedi",
+    "sourceHash": "07433f6907e57280ec0af4e94faf20f9ca942807c93ebf5e0e115d0204497f66"
+  },
+  "sync.git.syncEvery": {
+    "message": "Sincronizza ogni",
+    "sourceHash": "fda3b4bd75208330e9fe94df6f1375d77747ab4ffe89787bc6628ba1cc09d886"
+  },
+  "sync.git.syncNow": {
+    "message": "Sincronizza ora",
+    "sourceHash": "d7f943d4f17b4b2363d899e5b73d8b48fbd303f99d41a668d213c735725c8e14"
+  },
+  "sync.git.synced": {
+    "message": "Sincronizzato {time}",
+    "sourceHash": "355e9b5b5d55f1cff25bcff5e42a376a66a70bd5342acdf5538d2cc4a44588fa"
+  },
+  "sync.git.syncing": {
+    "message": "Sincronizzazione…",
+    "sourceHash": "873ade234624c93c9f6294e087836f831109169fe68202a6eb006dd04ace95ef"
+  },
+  "sync.git.syncingToast": {
+    "message": "Sincronizzazione in corso...",
+    "sourceHash": "0d8ec1ff1ba0669a608c30504f7838b31d06096d22d8eb8a49a1d333d43dbfdf"
+  },
+  "sync.git.token.label": {
+    "message": "Token di accesso",
+    "sourceHash": "c72f9b97a60262a19d75362847bf8b26e0be39da6ab2e3e0090f73852ea17174"
+  },
+  "sync.git.token.newPlaceholder": {
+    "message": "Il tuo nuovo token di accesso",
+    "sourceHash": "0801ba5582b41ce6d9a73487c1029046fb1d14d1a292eb7c664389ef2bdd1e9a"
+  },
+  "sync.git.token.notAdded": {
+    "message": "Non aggiunto",
+    "sourceHash": "37037502ca20b68d496c015dcbe6a575932ace32a6a4f388dae9e4000b21a766"
+  },
+  "sync.git.token.optional": {
+    "message": "(facoltativo)",
+    "sourceHash": "3e3f2e82b0778c6c7ff7cd25adb5f23a3ce66dfd87e56d9769e2792752465354"
+  },
+  "sync.git.token.placeholder": {
+    "message": "Il tuo token di accesso",
+    "sourceHash": "1461249b3f160120759e46919b0449c8a942b6b737e02e8f8da7001525d3d66d"
+  },
+  "sync.git.token.remove": {
+    "message": "Rimuovi",
+    "sourceHash": "fd43ff1f7d4a1e0dcf8756e7568242cb59e3b3e3dbfe332e1fdb661620bd1066"
+  },
+  "sync.git.token.removedToast": {
+    "message": "Token di accesso rimosso",
+    "sourceHash": "36d30430b62c5ee48fea2f68d7c8208e7a9a70e99848e54f048c5d3475f06504"
+  },
+  "sync.git.token.replace": {
+    "message": "Sostituisci token",
+    "sourceHash": "58c10f96125db8fe71e0afd27f7c469ef400bf56e8bea94e97b91ae9e5e18088"
+  },
+  "sync.git.token.save": {
+    "message": "Salva token",
+    "sourceHash": "f833946685fe72f0182e7a4a9bf4e575d83cbd6f5fad79517b5061b8118ba998"
+  },
+  "sync.git.token.saved": {
+    "message": "Salvato",
+    "sourceHash": "62a9d076afb65133cd2d56d6d622ab5b6454fc05781573232684b7a0a289c11b"
+  },
+  "sync.git.token.savedFor": {
+    "message": "Salvato per {username}",
+    "sourceHash": "6ec324aed0432f6ea44fe1dfeb70d35ba938c102814b000dd6295ca621a67b7b"
+  },
+  "sync.git.token.savedToast": {
+    "message": "Token di accesso salvato",
+    "sourceHash": "5f7fcf774acdb30543afd329b57b443ae459c082d2a753e2dfb16e74af368c13"
+  },
+  "sync.git.token.tokenLabel": {
+    "message": "Token di accesso personale",
+    "sourceHash": "804af50c437c8c29519a786d7c7d7dcbb628e5388f91505edab1e3c5e21eb4a3"
+  },
+  "sync.git.token.username": {
+    "message": "Nome utente {optional}",
+    "sourceHash": "0dea5500a25ff176ab5e8af6165fb3bb7fd9f22870ed080edfff64b20dad012f"
+  },
+  "sync.git.token.usernamePlaceholder": {
+    "message": "Il tuo nome utente Git",
+    "sourceHash": "76c2e9ac986334ac9299bba4b2901ff8e9d17d4998a5bffce2b2ce073f25256a"
+  },
+  "sync.git.upToDate": {
+    "message": "Già aggiornato",
+    "sourceHash": "8ec73e7ff12a9bffc672910d5b8a743c015265364645f8bc812fe9d51480aa0a"
+  },
+  "sync.git.whatSyncs": {
+    "message": "Cosa viene sincronizzato",
+    "sourceHash": "92b93c2158d36baa885b6d937b6c7b699421976ebf264f306060ab8e37afd824"
+  },
+  "sync.git.youllNeed": {
+    "message": "Ti servono",
+    "sourceHash": "03d8b12f532df03a4f7cffebe5027e9afbc29907796cb078a8d9809d400c400a"
+  }
+}

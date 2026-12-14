@@ -1,0 +1,278 @@
+{
+  "search.commandBar.date": {
+    "message": "日期",
+    "sourceHash": "db1312c00d60e29afa75718a139f52cc96c045fda0ce45753cf5e1e2cc3faca3"
+  },
+  "search.commandBar.empty": {
+    "message": "搜尋筆記、任務、日期或動作。",
+    "sourceHash": "666dfcd70f253375fe900457ecd9ed36d515e48dba120d6c3d3e776045aee6a5"
+  },
+  "search.commandBar.files": {
+    "message": "檔案",
+    "sourceHash": "40b380447fe3dca82cdd94454a66f4514b489dbee2ff5beaa8fced69e61b5f8d"
+  },
+  "search.commandBar.filterPlaceholder": {
+    "message": "篩選選項...",
+    "sourceHash": "e8974f7b8394a5001a4db9c32680049388c29db2d520fdc813ac0fd6b019e33d"
+  },
+  "search.commandBar.inNotes": {
+    "message": "筆記中",
+    "sourceHash": "a5ff6668855235c6a9fd992dbf307d64ed18e63a52566c6cdf1273ff4151e638"
+  },
+  "search.commandBar.noOptions": {
+    "message": "找不到選項",
+    "sourceHash": "ef0cf0f0de47ea184825b17518230bc98f3d8f8bf8384ce006e7d23efed21944"
+  },
+  "search.commandBar.noResults": {
+    "message": "找不到結果",
+    "sourceHash": "ca854464f618fd7b2bccf07bc27a4cdd431b7dadf7505d7534ea92ec209f3887"
+  },
+  "search.commandBar.placeholder": {
+    "message": "搜尋筆記、任務、動作...",
+    "sourceHash": "6f0a98c7fc5f47aeb97ccd99e543be8855f73e9024b7256d54ea1aca86615caf"
+  },
+  "search.commandBar.projects": {
+    "message": "專案",
+    "sourceHash": "c578ad853625d2102cc61c721ff6fd4fcba193fff656b3b2654d5c58c3809c62"
+  },
+  "search.commandBar.recent": {
+    "message": "最近",
+    "sourceHash": "f6ed335b9f77ddb0b59836aec05742931d410b6ea22e661345c5a5b744d0b869"
+  },
+  "search.commandBar.seeAll": {
+    "message": "在搜尋中查看所有結果",
+    "sourceHash": "ff77a1832d26f52a748ba727b71f2589722d8d1ab2e066108fbdf9026faf7ff3"
+  },
+  "search.commandBar.seeAllCount": {
+    "message": {
+      "other": "在搜尋中查看全部 {count} 筆結果"
+    },
+    "sourceHash": "9f139e7a0df929a5e52ac371ca2c1938256ebb26c3157e4d0bc2c4e991235945"
+  },
+  "search.commandBar.settings": {
+    "message": "設定",
+    "sourceHash": "d2ed026ea5acf744992ed73fba29e1d12a2646919418c1c969e5f383ad90a91d"
+  },
+  "search.commandBar.spaces": {
+    "message": "空間",
+    "sourceHash": "b68aa46c0ef6be1cbb0c1a7aebcf6aa24597e1b4f3c55e2dc4e7ebec9f7032a2"
+  },
+  "search.commandBar.tasks": {
+    "message": "任務",
+    "sourceHash": "1acafd3533120c2ae5ced7a96233c1cb75e6e47414ba69e020ac798bcf698c12"
+  },
+  "search.result.moreInNote": {
+    "message": {
+      "other": "此筆記中另有 {count} 處"
+    },
+    "sourceHash": "647e6edcb2402a73c926aa6e265fd7046fa95da393b046a3a209aed751d20486"
+  },
+  "search.result.templates": {
+    "message": "範本",
+    "sourceHash": "e5c74aefba1fbc50a32079e312df65d1fd9055a6be7b412ba8bc92e927762b78"
+  },
+  "search.summary.noResults": {
+    "message": "找不到結果",
+    "sourceHash": "4b83aeb8d3389b6adc83217fc3ccd87779209b71346869ff2b295c1516bf972f"
+  },
+  "search.summary.resultFiles": {
+    "message": {
+      "other": "{count} 個檔案"
+    },
+    "sourceHash": "4d4b0cd1230a0b0483894ca8b0f3e3761e39ac5dbdf73d877b4ea3a367f38062"
+  },
+  "search.summary.results": {
+    "message": {
+      "other": "在 {files} 中找到 {number} 項結果。"
+    },
+    "sourceHash": "72d98c7006a9c1bbc3fe25d4ccb17d3b872e59cecc2078dd8553bd7f681b0325"
+  },
+  "search.summary.titleMatches": {
+    "message": {
+      "other": "在檔案名稱中找到 {number} 個相符項目。"
+    },
+    "sourceHash": "6c5112d00145324580624087a23e550a35ee214ff16414ae916763702111799d"
+  },
+  "search.summary.titleMatchesAlso": {
+    "message": {
+      "other": "檔案名稱中有 {number} 個相符項目。"
+    },
+    "sourceHash": "05391ddf7ee9c871d64217e10c4ccb3e2a3531177f27f4107a82733b91348514"
+  },
+  "search.workspace.clearRecent": {
+    "message": "清除",
+    "sourceHash": "6f28954157b3a447e23ddf4c34e26cb76cdd5b436dd3219695ca0ced7f8e6513"
+  },
+  "search.workspace.close": {
+    "message": "關閉搜尋",
+    "sourceHash": "4349a870abaefffc6cc454dc02c4b149afdf6d135805053c70763e3a94e18d53"
+  },
+  "search.workspace.editQuery": {
+    "message": "編輯「{query}」",
+    "sourceHash": "e17887d24e4039ffe75ef3d60670e141569c48af6cb4a354554865f2cd6dd786"
+  },
+  "search.workspace.excludeScope": {
+    "message": "排除所選範圍",
+    "sourceHash": "cb8b8787ed97c9c15efdc4ea99f79887cd776c2a15c492dd360d4100e14ff92d"
+  },
+  "search.workspace.excludeScopeDescription": {
+    "message": "搜尋所選分類以外的所有內容",
+    "sourceHash": "7f5ac87afde5523db571e369ba5394694e4a0c6f41410f109490c25d5e82fe8d"
+  },
+  "search.workspace.excludedScope": {
+    "message": "非 {scope}",
+    "sourceHash": "64f78b902ba1837e599eccaac07f3a9248967e92a2868bd76abdc0998ec566ec"
+  },
+  "search.workspace.matchCase": {
+    "message": "區分大小寫",
+    "sourceHash": "218c858b83cf61415e8e203a8613e7eff89c031c22fcfaa01a783eabae9b2327"
+  },
+  "search.workspace.matchCaseDescription": {
+    "message": "區分大寫與小寫",
+    "sourceHash": "21adbb59a2ec5460b64ed87fb19af4fce38d3cf449b114505c70a95efe768639"
+  },
+  "search.workspace.matchCount": {
+    "message": {
+      "other": "{count} 個符合項目"
+    },
+    "sourceHash": "9c44a0363e1413e76d0c837f83ccebe881ab6fd4caf1343c0af42b3bd3cb4049"
+  },
+  "search.workspace.matching": {
+    "message": "比對方式",
+    "sourceHash": "5b6e77a32ea27fc05761d59060db085d4be899bd19701f9e82ea0ec902eb73f4"
+  },
+  "search.workspace.noResults": {
+    "message": "沒有結果",
+    "sourceHash": "d788b7a1997d46b88ac966c6a373f7bb55dd468636ec265d3c9fa24707e58ec0"
+  },
+  "search.workspace.noteCount": {
+    "message": {
+      "other": "{count} 則筆記"
+    },
+    "sourceHash": "67ce62076bf48e09c611657a9d2cd2328c79a8b7ba5fbf126e1ed2890eec4d7c"
+  },
+  "search.workspace.options": {
+    "message": "搜尋選項",
+    "sourceHash": "0b388a92ed31e5ebd6dd5be5951d6de870d6ba92824e523fb73be646197f48a2"
+  },
+  "search.workspace.placeholder": {
+    "message": "搜尋筆記",
+    "sourceHash": "46f33a63489f15e0317ba491ddcd2ef567fb79000a2edeaec671edbbd9d22ef8"
+  },
+  "search.workspace.recentSearches": {
+    "message": "最近搜尋",
+    "sourceHash": "11e75550297231e7f7c68b236cb186ae6b8e4a1e1d0bc2e79ba421fbfc0f9710"
+  },
+  "search.workspace.recentlyViewed": {
+    "message": "最近檢視",
+    "sourceHash": "449f0ad8f82e6217f041586e4ee255692a2ea2698359bc4391d0267a01b3b227"
+  },
+  "search.workspace.regex": {
+    "message": "正規表示式",
+    "sourceHash": "c220da86b454409ef0c47f9e6340a65630a9ed0221c43a41534698eb764bb33e"
+  },
+  "search.workspace.regexDescription": {
+    "message": "將查詢內容視為模式",
+    "sourceHash": "f0c1328dc0771b57f22db21199072ccbf8280a514072592ed23b2e7ff7ead28d"
+  },
+  "search.workspace.reset": {
+    "message": "重設選項",
+    "sourceHash": "ce7d41abcb9c031b8ddf1b58595800b9219b859736ae4a576c3e7634bd5b033f"
+  },
+  "search.workspace.scope": {
+    "message": "範圍",
+    "sourceHash": "2ff66b09f5223814630e34a3d11534c95539e6a4bb93ac97f9227215fc6a8eb0"
+  },
+  "search.workspace.scope.all": {
+    "message": "全部",
+    "sourceHash": "6284f0a15bf52e592854b477bef20597c28fb5a6181f859f975c63281de9268f"
+  },
+  "search.workspace.scope.daily": {
+    "message": "每日",
+    "sourceHash": "29c485d214a914e24eaf38fcc98a4851df59f5ef1234d46940694f674b6777b9"
+  },
+  "search.workspace.scope.inbox": {
+    "message": "收件匣",
+    "sourceHash": "ac585f6b2426a1387c65ccfcad7d7bd846aa8475fe068de57c2ab5fe591b14f5"
+  },
+  "search.workspace.scope.notes": {
+    "message": "筆記",
+    "sourceHash": "0417c9caaa30dbe1d64e529dfe9a488a174e91be2dc21f77e5615cc94740fdfb"
+  },
+  "search.workspace.scope.templates": {
+    "message": "範本",
+    "sourceHash": "4c90adabe75229cf732638bddfc5d118b8af12438ca6edddbc29ae6c04921bec"
+  },
+  "search.workspace.searching": {
+    "message": "搜尋中…",
+    "sourceHash": "efbdf839a9c3ed687e865de8d55d81f3a320fa8428d715a62c3f7b529be08c9b"
+  },
+  "search.workspace.sort.aToZ": {
+    "message": "A 到 Z",
+    "sourceHash": "236d238258988934228fe88fdfef69995ac083b5efe170009ffd724b09ebd652"
+  },
+  "search.workspace.sort.created": {
+    "message": "建立時間",
+    "sourceHash": "86a53e3d9c1053b3716421db46a82173b512e25c68cfbc2eae2c229517f3747c"
+  },
+  "search.workspace.sort.lastEdited": {
+    "message": "最近編輯",
+    "sourceHash": "3a5d368a92fa539c7b541667ac48acd0d917a503115bb5b6f204157de35ccb3e"
+  },
+  "search.workspace.sort.newestFirst": {
+    "message": "最新在前",
+    "sourceHash": "ec889507993d12da9cae64e8b09e0cf9f2f25c050d0089cc360723d2e07a3fa5"
+  },
+  "search.workspace.sort.oldestFirst": {
+    "message": "最舊在前",
+    "sourceHash": "b67b40a4930a5da081be993d0d103409e8c4dfc80fffe9f1746267e8ade35777"
+  },
+  "search.workspace.sort.title": {
+    "message": "標題",
+    "sourceHash": "ff614ed7547deebb6993cf6c5ede6a533f8ab7898ec3c15727e8e77806afee45"
+  },
+  "search.workspace.sort.zToA": {
+    "message": "Z 到 A",
+    "sourceHash": "0bec83f9462b401ef69b16f848ab92cd161f9a96bfd495eb7d004b548d6acf1a"
+  },
+  "search.workspace.sortBy": {
+    "message": "排序方式",
+    "sourceHash": "675808eb6b195053a79c593a624bcfade693cd08f789cf2cea4798ab8a7f9c9f"
+  },
+  "search.workspace.sortSummary.createdAsc": {
+    "message": "最早建立",
+    "sourceHash": "3001400fc09123a520758b385423091478048a0a444cb2248db6b98a5dff885c"
+  },
+  "search.workspace.sortSummary.createdDesc": {
+    "message": "最近建立",
+    "sourceHash": "2e0ad0c86bdb89e06f304b3286e8c9128cbe49cc6c471f7a7ccb0672e4026e39"
+  },
+  "search.workspace.sortSummary.modifiedAsc": {
+    "message": "最久未編輯",
+    "sourceHash": "cd92d905db21caddd9d12a02c56d6263241d03a12243b0a78279b0ad233b00d2"
+  },
+  "search.workspace.sortSummary.modifiedDesc": {
+    "message": "最近編輯",
+    "sourceHash": "96cc0b99efd03b297919d69653e1dead12e2eaef102cb6b66c6ab75b89d72408"
+  },
+  "search.workspace.sortSummary.titleAsc": {
+    "message": "標題 A–Z",
+    "sourceHash": "98a6313700606faa4175ae93e05fac1e48ef59960c3310f3268e0b6a82ca8465"
+  },
+  "search.workspace.sortSummary.titleDesc": {
+    "message": "標題 Z–A",
+    "sourceHash": "3c43f294cbced1320d98e8888e81fbf18d66b06b1169c482470b9cba98601145"
+  },
+  "search.workspace.titleOnly": {
+    "message": "僅標題",
+    "sourceHash": "fd25614b4d153118d44990bbac8ad9a50521fa70e971daaaf7e4286edb2f7ac7"
+  },
+  "search.workspace.wholeWords": {
+    "message": "完整字詞",
+    "sourceHash": "f974c8929dca05b35cbaeea03642ee90a5eb903f117f107d355b3d585e84b6e9"
+  },
+  "search.workspace.wholeWordsDescription": {
+    "message": "略過部分字詞相符",
+    "sourceHash": "8619078ec855a244730b28c851b6145c2679ff16d02000df1e1096ca18ddc282"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "native.permission.camera": {
+    "message": "Octarine verwendet die Kamera, um Fotos aufzunehmen und an deine Notizen anzuhängen.",
+    "sourceHash": "0c7ba2de25ecfe0fb5c4a0d6a111b0c2c747c7cef2a697481b50311baa4b1a98"
+  },
+  "native.permission.localNetwork": {
+    "message": "Octarine verwendet den Zugriff auf das lokale Netzwerk, um sich mit eigenen AI-Anbietern zu verbinden.",
+    "sourceHash": "9d0c4e6b5c51fab0ed50e6fec5453194f9752969df03118def3cf36b90eece6f"
+  },
+  "native.permission.microphone": {
+    "message": "Octarine verwendet das Mikrofon, um Sprachnotizen und Diktate aufzunehmen, die auf deinem Gerät transkribiert werden.",
+    "sourceHash": "787393c4b4f2cc08263fc45cfbb8d3158b73cf0c284e31492762e1b82335a058"
+  }
+}
