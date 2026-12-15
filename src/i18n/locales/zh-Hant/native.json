@@ -2739,10 +2739,6 @@
     "message": "通知區域鎖：{error}",
     "sourceHash": "1426bdfb3fc3ce7ac5c12ef202c03050e3672c18b6ab0b6d063325ae37216505"
   },
-  "native.workspace.folder_config.globPatternError": {
-    "message": "Glob 模式錯誤：{error}",
-    "sourceHash": "15da5f29a7b61e392f9a0ba255345ea643a8d026883ba2823cdd0f5352b625ad"
-  },
   "native.workspace.mod.failedToConvertPathToString": {
     "message": "無法將路徑轉為字串",
     "sourceHash": "7cbeada361fcb8bb64e2d794a08ef356a5331d2110fd555b7dd901eae00d436c"

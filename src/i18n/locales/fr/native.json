@@ -2739,10 +2739,6 @@
     "message": "Verrou de la zone de notification : {error}",
     "sourceHash": "1426bdfb3fc3ce7ac5c12ef202c03050e3672c18b6ab0b6d063325ae37216505"
   },
-  "native.workspace.folder_config.globPatternError": {
-    "message": "Erreur de motif glob : {error}",
-    "sourceHash": "15da5f29a7b61e392f9a0ba255345ea643a8d026883ba2823cdd0f5352b625ad"
-  },
   "native.workspace.mod.failedToConvertPathToString": {
     "message": "Échec de la conversion du chemin en texte",
     "sourceHash": "7cbeada361fcb8bb64e2d794a08ef356a5331d2110fd555b7dd901eae00d436c"

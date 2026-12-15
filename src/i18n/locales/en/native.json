@@ -2739,10 +2739,6 @@
     "message": "tray lock: {error}",
     "description": "Native windows/tray.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
-  "native.workspace.folder_config.globPatternError": {
-    "message": "Glob pattern error: {error}",
-    "description": "Native folder configuration command error. error is the opaque glob library error; do not translate its value."
-  },
   "native.workspace.mod.failedToConvertPathToString": {
     "message": "Failed to convert path to string",
     "description": "Native workspace/mod.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
