@@ -639,6 +639,118 @@
     "message": "Generating Title...",
     "description": "askOctarine / editableChatTitle: application-owned label or notification."
   },
+  "app.askOctarine.emptyState.allChats": {
+    "message": "All chats",
+    "description": "Link that opens the full Ask Octarine chat history."
+  },
+  "app.askOctarine.emptyState.extractActions": {
+    "message": "Pull out the action items",
+    "description": "Editable Ask starter prompt about the open note."
+  },
+  "app.askOctarine.emptyState.extractActionsDescription": {
+    "message": "Find next steps in this note",
+    "description": "Description of the action items starter in Ask."
+  },
+  "app.askOctarine.emptyState.extractActionsPrompt": {
+    "message": "Read the attached note and pull out the unfinished action items. Separate explicit commitments from possible follow-ups. For each explicit action, give me the task, owner, and due date if stated. Mark missing details as unspecified, leave out completed items, and don't create any tasks.",
+    "description": "Editable prompt inserted by the action items starter. The current note is explicitly attached."
+  },
+  "app.askOctarine.emptyState.findConnections": {
+    "message": "Find connections in my notes",
+    "description": "Editable Ask starter prompt about connections across notes."
+  },
+  "app.askOctarine.emptyState.findConnectionsDescription": {
+    "message": "Explore links and related ideas",
+    "description": "Description of the find connections starter in Ask."
+  },
+  "app.askOctarine.emptyState.findConnectionsPrompt": {
+    "message": "Start with up to 10 Markdown notes I edited in the last 14 days. Use their links and key ideas to find related notes in this workspace. Show me up to three meaningful connections between specific notes, link to both notes for each, and explain what the connection adds. Say which are already linked and which are suggestions. Skip weak matches and don't edit any notes.",
+    "description": "Editable prompt inserted by the find connections starter."
+  },
+  "app.askOctarine.emptyState.noteIntro": {
+    "message": "Ask about the open note, or search your workspace.",
+    "description": "Description below the randomized headline in Ask when a note is open."
+  },
+  "app.askOctarine.emptyState.organizeInbox": {
+    "message": "Help me turn my inbox captures into notes",
+    "description": "Editable Ask starter prompt about reviewing Octarine Inbox captures."
+  },
+  "app.askOctarine.emptyState.organizeInboxDescription": {
+    "message": "Review what you’ve captured",
+    "description": "Description of the Inbox starter in Ask."
+  },
+  "app.askOctarine.emptyState.organizeInboxPrompt": {
+    "message": "Review up to 15 of my most recent unprocessed captures in the Octarine Inbox. Group related items and suggest what to turn into a new note, what to add to an existing note, and what needs a decision. Reference the original captures, suggest a title for each new note, and only suggest an existing destination if you can verify it. Show me the plan without writing, moving, or archiving anything.",
+    "description": "Editable prompt inserted by the Inbox starter."
+  },
+  "app.askOctarine.emptyState.planToday": {
+    "message": "Plan today from my open tasks",
+    "description": "Editable Ask starter prompt about planning a day around open tasks."
+  },
+  "app.askOctarine.emptyState.planTodayDescription": {
+    "message": "Decide what to tackle next",
+    "description": "Description of the task planning starter in Ask."
+  },
+  "app.askOctarine.emptyState.planTodayPrompt": {
+    "message": "Look at my open, non-archived Octarine tasks in this workspace. Start with overdue tasks and tasks due today, then weigh priority, work already in progress, and known blockers. Recommend at most three tasks for today, with a link, a short reason, and the first concrete step for each. List anything urgent but blocked separately. If there's no clear priority, tell me what information is missing rather than guessing. Don't change any tasks.",
+    "description": "Editable prompt inserted by the task planning starter."
+  },
+  "app.askOctarine.emptyState.recapWeek": {
+    "message": "Recap this week",
+    "description": "Editable Ask starter prompt about the user's recent notes."
+  },
+  "app.askOctarine.emptyState.recapWeekDescription": {
+    "message": "Look back at your recent notes",
+    "description": "Description of the weekly recap starter in Ask."
+  },
+  "app.askOctarine.emptyState.recapWeekPrompt": {
+    "message": "Review the Markdown notes I created or edited in this workspace over the last seven days, including any daily or weekly notes in that period. Read the relevant notes and group the recap into progress, decisions, and open follow-ups. Keep it brief and link to the source notes. Don't infer that work was completed just because a note changed; if there isn't enough material, say so.",
+    "description": "Editable prompt inserted by the weekly recap starter."
+  },
+  "app.askOctarine.emptyState.recentChats": {
+    "message": "Recent chats",
+    "description": "Heading for recently created Ask conversations."
+  },
+  "app.askOctarine.emptyState.startWithAQuestion": {
+    "message": "Start with a question.",
+    "description": "One of several randomly selected Ask empty-state headlines."
+  },
+  "app.askOctarine.emptyState.summarizeNote": {
+    "message": "Summarize this note",
+    "description": "Editable Ask starter prompt about the open note."
+  },
+  "app.askOctarine.emptyState.summarizeNoteDescription": {
+    "message": "Get the key points",
+    "description": "Description of the summarize note starter in Ask."
+  },
+  "app.askOctarine.emptyState.summarizeNotePrompt": {
+    "message": "Summarize the attached note in a short overview and up to five key points. Call out decisions and open questions if the note contains any, and preserve important names and dates. Use only this note and don't fill gaps with guesses.",
+    "description": "Editable prompt inserted by the summarize note starter. The current note is explicitly attached."
+  },
+  "app.askOctarine.emptyState.tryAsking": {
+    "message": "Try asking",
+    "description": "Heading above suggested Ask prompts for the workspace."
+  },
+  "app.askOctarine.emptyState.tryAskingAboutTheOpenNote": {
+    "message": "Try asking about the open note",
+    "description": "Heading above suggested Ask prompts about the note open in the editor."
+  },
+  "app.askOctarine.emptyState.whatLinksHere": {
+    "message": "What links here?",
+    "description": "Editable Ask starter prompt asking which notes link to the open note."
+  },
+  "app.askOctarine.emptyState.whatLinksHereDescription": {
+    "message": "Explore backlinks to this note",
+    "description": "Description of the backlink starter in Ask."
+  },
+  "app.askOctarine.emptyState.whatLinksHerePrompt": {
+    "message": "Find up to 10 notes in this workspace that link directly to the attached note. Link to each source and explain why it references this note based on the surrounding text. Group similar references if useful. If there are no direct backlinks, say so; don't substitute unlinked mentions.",
+    "description": "Editable prompt inserted by the backlink starter. The current note is explicitly attached."
+  },
+  "app.askOctarine.emptyState.workspaceIntro": {
+    "message": "Find connections in your notes, plan your next steps, or pick up an earlier chat.",
+    "description": "Description below the randomized Ask empty-state headline."
+  },
   "app.askOctarine.history.actions": {
     "message": "Actions",
     "description": "askOctarine / history: application-owned label or notification."
