@@ -1633,6 +1633,68 @@
     "message": "Display the number of items in each directory next to its name.",
     "description": "Settings files: visible label or message."
   },
+  "settings.files.exclusions.andMore": {
+    "message": {
+      "one": "and {count} more",
+      "other": "and {count} more"
+    },
+    "description": "Settings files: trailing line when the excluded-items preview is truncated. count selects the plural form."
+  },
+  "settings.files.exclusions.checking": {
+    "message": "Checking exclusions…",
+    "description": "Settings files: shown while the exclusion preview is computed."
+  },
+  "settings.files.exclusions.default": {
+    "message": "Default",
+    "description": "Settings files: badge on a folder excluded automatically as a dependency or build folder."
+  },
+  "settings.files.exclusions.description": {
+    "message": "Excluded folders and files stay on disk but disappear from Octarine: the file tree, search, links, tags, properties, Views, pinning, and AI. Use one gitignore-style pattern per line. Dependency and build folders such as .venv and node_modules are excluded automatically.",
+    "description": "Settings files: explains what excluding a path does and the pattern format."
+  },
+  "settings.files.exclusions.excludedCount": {
+    "message": {
+      "one": "{count} excluded item",
+      "other": "{count} excluded items"
+    },
+    "description": "Settings files: how many folders or files the exclusion patterns remove, counting a folder once. count selects the plural form."
+  },
+  "settings.files.exclusions.include": {
+    "message": "Include",
+    "description": "Settings files: action that adds a pattern re-including an automatically excluded folder."
+  },
+  "settings.files.exclusions.patternSyntax": {
+    "message": "How patterns work",
+    "description": "Settings files: link to the gitignore pattern syntax reference (leading /, trailing /, *, ** and !)."
+  },
+  "settings.files.exclusions.patterns": {
+    "message": "Exclusion patterns",
+    "description": "Settings files: accessible name of the exclusion patterns text field."
+  },
+  "settings.files.exclusions.placeholder": {
+    "message": "archive/2019/\n*.draft.md\n!node_modules",
+    "description": "Settings files: example exclusion patterns shown in the empty text field. Keep the patterns unchanged; they are syntax, not prose."
+  },
+  "settings.files.exclusions.reset": {
+    "message": "Reset",
+    "description": "Settings files: discards unsaved exclusion pattern edits."
+  },
+  "settings.files.exclusions.save": {
+    "message": "Save",
+    "description": "Settings files: saves the exclusion patterns."
+  },
+  "settings.files.exclusions.saveFailed": {
+    "message": "Failed to save workspace exclusions",
+    "description": "Settings files: toast when saving exclusion patterns fails."
+  },
+  "settings.files.exclusions.saved": {
+    "message": "Workspace exclusions saved",
+    "description": "Settings files: toast after saving exclusion patterns."
+  },
+  "settings.files.exclusions.title": {
+    "message": "Excluded from workspace",
+    "description": "Settings files: section title for patterns that remove folders and files from the workspace."
+  },
   "settings.files.extensionAlreadyExists": {
     "message": "Extension already exists",
     "description": "Settings files: visible label or message."
