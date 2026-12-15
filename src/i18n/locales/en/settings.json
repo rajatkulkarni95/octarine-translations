@@ -127,6 +127,90 @@
     "message": "Templates",
     "description": "Settings ai.ignored: visible label or message."
   },
+  "settings.ai.memory.changed": {
+    "message": "Memory changed on disk. Discard your draft to load the latest version.",
+    "description": "Conflict warning when memory has changed externally during editing."
+  },
+  "settings.ai.memory.clear": {
+    "message": "Clear memory",
+    "description": "Button and confirmation title for deleting the workspace memory file."
+  },
+  "settings.ai.memory.clearDescription": {
+    "message": "This deletes the workspace memory documents. It does not remove existing chat messages or copies in your sync history.",
+    "description": "Destructive confirmation for clearing the Ask memory file."
+  },
+  "settings.ai.memory.description": {
+    "message": "Edit what Ask Octarine remembers across chats in this workspace. As memory grows, Octarine splits it into topic files. You can still edit all entries here. Ask uses bulleted entries under ## headings; other text is ignored.",
+    "description": "Description of the workspace memory page."
+  },
+  "settings.ai.memory.discard": {
+    "message": "Discard draft",
+    "description": "Button that discards unsaved edits to the Ask memory file."
+  },
+  "settings.ai.memory.enable": {
+    "message": "Use workspace memory",
+    "description": "Switch label for the Ask Octarine memory feature."
+  },
+  "settings.ai.memory.enableDescription": {
+    "message": "Ask includes saved entries in prompts to your selected provider. Memory is stored as Markdown under .octarine/ask/ and can travel with Git or iCloud. Only enable memory in workspaces you trust.",
+    "description": "Privacy notice for enabling Ask memory. Preserve the filesystem path verbatim."
+  },
+  "settings.ai.memory.import": {
+    "message": "Draft memory from past chats",
+    "description": "Button and confirmation title for the one-time Ask memory import."
+  },
+  "settings.ai.memory.importConfirm": {
+    "message": "Send messages and draft memory",
+    "description": "Button accepting disclosure of prior user chat text to the active AI provider."
+  },
+  "settings.ai.memory.importConsent": {
+    "message": "This sends your written messages from all saved Ask chats in this workspace to your selected AI provider. Your messages may contain private information. Replies, attachments, and tool results are not sent. You’ll review and edit the draft before anything is saved to memory.",
+    "description": "Consent prompt before exporting the user's chat text to their selected AI provider."
+  },
+  "settings.ai.memory.importEmpty": {
+    "message": "No new memories were suggested from your past chats.",
+    "description": "Status when past chats yield no additional memories."
+  },
+  "settings.ai.memory.importError": {
+    "message": "Could not draft memory from past chats. Nothing was saved.",
+    "description": "Error when consented history processing fails."
+  },
+  "settings.ai.memory.importReview": {
+    "message": "Review the draft before saving. Edit or remove anything you don’t want Ask to remember.",
+    "description": "Review notice for an unsaved memory draft from past chats."
+  },
+  "settings.ai.memory.importStop": {
+    "message": "Stop import",
+    "description": "Button that cancels memory drafting and prevents any additional chat batches from being sent."
+  },
+  "settings.ai.memory.importStopping": {
+    "message": "Stopping after the current request…",
+    "description": "Status when an in-flight provider request finishes before memory import can fully stop."
+  },
+  "settings.ai.memory.importing": {
+    "message": "Reviewing past chats…",
+    "description": "Status shown while the AI provider drafts memory from past user messages."
+  },
+  "settings.ai.memory.markdown": {
+    "message": "Memory Markdown",
+    "description": "Section title and accessible name for the memory Markdown editor."
+  },
+  "settings.ai.memory.readError": {
+    "message": "Could not read this workspace’s memory.",
+    "description": "Error when reading the memory file fails."
+  },
+  "settings.ai.memory.save": {
+    "message": "Save changes",
+    "description": "Button to save the edited memory Markdown."
+  },
+  "settings.ai.memory.saveError": {
+    "message": "Could not save this workspace’s memory.",
+    "description": "Error when saving the memory file fails."
+  },
+  "settings.ai.memory.title": {
+    "message": "Memory",
+    "description": "Ask Octarine memory settings page and navigation label."
+  },
   "settings.ai.providers.aPIProviders": {
     "message": "API Providers",
     "description": "Settings ai.providers: visible label or message."

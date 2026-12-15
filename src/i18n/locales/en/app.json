@@ -850,6 +850,50 @@
     "message": "Workspace sources",
     "description": "IntegrationSources (components/AskOctarine/IntegrationSources.tsx): accessible name."
   },
+  "app.askOctarine.memory.chatOff": {
+    "message": "Memory off · Turn on for this chat",
+    "description": "Tooltip when the current Ask conversation has opted out of workspace memory."
+  },
+  "app.askOctarine.memory.chatOn": {
+    "message": "Memory on · Turn off for this chat",
+    "description": "Tooltip when the current Ask conversation uses workspace memory."
+  },
+  "app.askOctarine.memory.chatToggle": {
+    "message": "Use memory in this chat",
+    "description": "Accessible name for the toolbar toggle that controls workspace memory for this Ask conversation."
+  },
+  "app.askOctarine.memory.edit": {
+    "message": "Edit",
+    "description": "Button on a memory write confirmation that opens memory settings."
+  },
+  "app.askOctarine.memory.recallAction": {
+    "message": "Recall memory",
+    "description": "Tool trace action when Ask looks up a memory topic."
+  },
+  "app.askOctarine.memory.removeAction": {
+    "message": "Remove from memory",
+    "description": "Tool trace action when Ask attempts to forget an entry."
+  },
+  "app.askOctarine.memory.removed": {
+    "message": "Removed from memory",
+    "description": "Inline confirmation after Ask forgets a memory entry."
+  },
+  "app.askOctarine.memory.saveAction": {
+    "message": "Save to memory",
+    "description": "Tool trace action when Ask attempts to add or update an entry."
+  },
+  "app.askOctarine.memory.saved": {
+    "message": "Saved to memory",
+    "description": "Inline confirmation after Ask writes a memory entry."
+  },
+  "app.askOctarine.memory.undoConflict": {
+    "message": "Can’t undo this memory change because memory has changed since.",
+    "description": "Conflict when undo would overwrite a newer edit to the workspace memory file."
+  },
+  "app.askOctarine.memory.undoError": {
+    "message": "Could not undo the memory change.",
+    "description": "Error when restoring the previous memory file fails."
+  },
   "app.askOctarine.mentionChip.openSkillSettings": {
     "message": "Open {label} skill settings",
     "description": "askOctarine / mentionChip: application-owned label or notification."
