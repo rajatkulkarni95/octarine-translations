@@ -1783,6 +1783,11 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.formattingToolbar": {
+    "message": "formatting toolbar, bubble menu, selection toolbar",
+    "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.frontmatter": {
     "message": "frontmatter",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",

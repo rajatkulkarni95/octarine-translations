@@ -2685,8 +2685,8 @@
     "description": "Tasks TaskDetails: aria-label. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.taskdetails.openPage": {
-    "message": "Open page",
-    "description": "TaskDetails (components/Tasks/TaskDetails.tsx): label."
+    "message": "Open in Tab",
+    "description": "TaskDetails (components/Tasks/TaskDetails.tsx): button in the task sheet header that opens the task in a workspace tab."
   },
   "tasks.taskdetails.parent": {
     "message": "Parent: {taskTitle}",

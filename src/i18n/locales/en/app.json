@@ -8819,6 +8819,10 @@
     "message": "Settings",
     "description": "shortcuts: application-owned label or notification."
   },
+  "app.shortcuts.splitCodeBlock": {
+    "message": "Split Code Block",
+    "description": "shortcuts: keyboard shortcut list label; splits the current code block into two at the cursor."
+  },
   "app.shortcuts.splitPaneHorizontally": {
     "message": "Split Pane Horizontally",
     "description": "shortcuts: application-owned label or notification."

@@ -218,6 +218,194 @@
     },
     "description": "Editor interface: codeblock lineCount"
   },
+  "editor.contextmenu.addLink": {
+    "message": "Add link",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item that turns the selected text into a link"
+  },
+  "editor.contextmenu.clearFormatting": {
+    "message": "Clear formatting",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Format submenu item that removes bold, italic, links and other inline marks from the selection"
+  },
+  "editor.contextmenu.copy": {
+    "message": "Copy",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): clipboard item that copies the selection"
+  },
+  "editor.contextmenu.copyAs": {
+    "message": "Copy as",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): submenu listing the formats the selection can be copied in"
+  },
+  "editor.contextmenu.copyAsMarkdown": {
+    "message": "Markdown",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy as submenu item; copies the selection as Markdown"
+  },
+  "editor.contextmenu.copyAsPlainText": {
+    "message": "Plain text",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy as submenu item; copies only the selection's text, without Markdown syntax"
+  },
+  "editor.contextmenu.copyAsRichText": {
+    "message": "Rich text (HTML)",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy as submenu item; copies the selection as formatted HTML for pasting into other apps"
+  },
+  "editor.contextmenu.copyLinkToThisNote": {
+    "message": "Copy link to this note",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item shown above the first heading; copies a [[wikilink]] to the note"
+  },
+  "editor.contextmenu.copyLinkToThisSection": {
+    "message": "Copy link to this section",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item that copies a [[wikilink]] to the heading the caret sits under"
+  },
+  "editor.contextmenu.copyTablePart": {
+    "message": "Copy",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): table submenu for copying the row, the column or the whole table"
+  },
+  "editor.contextmenu.cut": {
+    "message": "Cut",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): clipboard item that cuts the selection"
+  },
+  "editor.contextmenu.delete": {
+    "message": "Delete",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): table submenu listing what can be deleted: the row, the column or the whole table"
+  },
+  "editor.contextmenu.deleteColumn": {
+    "message": "Column",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Delete submenu item in a table; deletes the column"
+  },
+  "editor.contextmenu.deleteRow": {
+    "message": "Row",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Delete submenu item in a table; deletes the row"
+  },
+  "editor.contextmenu.deleteTable": {
+    "message": "Table",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Delete submenu item in a table; deletes the whole table"
+  },
+  "editor.contextmenu.divider": {
+    "message": "Divider",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Insert submenu item; inserts a horizontal divider line"
+  },
+  "editor.contextmenu.editLink": {
+    "message": "Edit link",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item on a link that opens the link editor"
+  },
+  "editor.contextmenu.findInNote": {
+    "message": "Find in note",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item that opens find in the current note, prefilled with the selection"
+  },
+  "editor.contextmenu.format": {
+    "message": "Format",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): submenu of inline text formatting (bold, italic, and so on)"
+  },
+  "editor.contextmenu.inlineCode": {
+    "message": "Inline code",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Format submenu item that toggles inline code"
+  },
+  "editor.contextmenu.insert": {
+    "message": "Insert",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): submenu of blocks that can be inserted at the caret"
+  },
+  "editor.contextmenu.insertColumnLeft": {
+    "message": "Insert column left",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): table item that adds a column to the left"
+  },
+  "editor.contextmenu.insertColumnRight": {
+    "message": "Insert column right",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): table item that adds a column to the right"
+  },
+  "editor.contextmenu.insertRowAbove": {
+    "message": "Insert row above",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): table item that adds a row above"
+  },
+  "editor.contextmenu.insertRowBelow": {
+    "message": "Insert row below",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): table item that adds a row below"
+  },
+  "editor.contextmenu.linkCopied": {
+    "message": "Link copied",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): toast after a section or note wikilink is copied"
+  },
+  "editor.contextmenu.linkToNote": {
+    "message": "Link to note",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Insert submenu item; starts a [[wikilink]] to another note"
+  },
+  "editor.contextmenu.linkToThisNote": {
+    "message": "Link to this note",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy as submenu item, shown above the first heading; copies a [[wikilink]] to the note"
+  },
+  "editor.contextmenu.linkToThisSection": {
+    "message": "Link to this section",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy as submenu item; copies a [[wikilink]] to the heading the selection sits under"
+  },
+  "editor.contextmenu.markDone": {
+    "message": "Mark as done",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item on an unchecked checkbox task that checks it"
+  },
+  "editor.contextmenu.markNotDone": {
+    "message": "Mark as not done",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item on a checked checkbox task that unchecks it"
+  },
+  "editor.contextmenu.move": {
+    "message": "Move",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): table submenu for moving the row or column the caret is in"
+  },
+  "editor.contextmenu.moveColumnLeft": {
+    "message": "Column left",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Move submenu item in a table; moves the column left"
+  },
+  "editor.contextmenu.moveColumnRight": {
+    "message": "Column right",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Move submenu item in a table; moves the column right"
+  },
+  "editor.contextmenu.moveRowDown": {
+    "message": "Row down",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Move submenu item in a table; moves the row down"
+  },
+  "editor.contextmenu.moveRowUp": {
+    "message": "Row up",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Move submenu item in a table; moves the row up"
+  },
+  "editor.contextmenu.paste": {
+    "message": "Paste",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): clipboard item that pastes"
+  },
+  "editor.contextmenu.pasteAsPlainText": {
+    "message": "Paste as plain text",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): clipboard item that pastes the clipboard text without its formatting"
+  },
+  "editor.contextmenu.rewriteWithAi": {
+    "message": "Rewrite with AI",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item that opens the writing assistant on the selection"
+  },
+  "editor.contextmenu.searchWorkspace": {
+    "message": "Search workspace",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item that searches every note for the selected text"
+  },
+  "editor.contextmenu.selectAll": {
+    "message": "Select all",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item that selects the whole note"
+  },
+  "editor.contextmenu.splitCodeBlock": {
+    "message": "Split code block",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): item shown inside a code block; splits it into two code blocks at the cursor with an empty paragraph between them"
+  },
+  "editor.contextmenu.strikethrough": {
+    "message": "Strikethrough",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Format submenu item that toggles strikethrough"
+  },
+  "editor.contextmenu.table": {
+    "message": "Table",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Insert submenu item; inserts a table"
+  },
+  "editor.contextmenu.tableColumn": {
+    "message": "Column",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy submenu item in a table; copies the column"
+  },
+  "editor.contextmenu.tableRow": {
+    "message": "Row",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy submenu item in a table; copies the row"
+  },
+  "editor.contextmenu.wholeTable": {
+    "message": "Table",
+    "description": "Editor right-click menu (components/Editor/EditorContextMenu.tsx): Copy submenu item in a table; copies the whole table"
+  },
   "editor.doclink.cannotCreate": {
     "message": "Cannot create note: {reason}",
     "description": "Editor doclink/index.tsx: cannotCreate"
@@ -489,14 +677,6 @@
   "editor.extensions.doclink.emptyPathSegmentDoubleSlashesOrLeadingTrailingSlashes": {
     "message": "Empty path segment (double slashes or leading/trailing slashes)",
     "description": "Editor components/Editor/extensions/doclink/index.tsx: Empty path segment (double slashes or leading/trailing slashes)"
-  },
-  "editor.extensions.doclink.heading": {
-    "message": "Heading",
-    "description": "Editor components/Editor/extensions/doclink/index.tsx: Heading"
-  },
-  "editor.extensions.doclink.linkDestination": {
-    "message": "Link destination",
-    "description": "Editor components/Editor/extensions/doclink/index.tsx: Link destination"
   },
   "editor.extensions.doclink.linkedNoteDoesNotExistClickToCreateIt": {
     "message": "Linked Note does not exist. Click to create it.",

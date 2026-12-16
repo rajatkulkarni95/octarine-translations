@@ -1303,6 +1303,14 @@
     "message": "Show Editor Stats Bar",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.showFormattingToolbar": {
+    "message": "Show Formatting Toolbar",
+    "description": "Settings editor: switch label; turns the formatting toolbar (the bubble menu on selection, or the pinned toolbar) on or off."
+  },
+  "settings.editor.showFormattingToolbarDescription": {
+    "message": "Show formatting controls when you select text. Turn this off to format with keyboard shortcuts and the right-click menu instead.",
+    "description": "Settings editor: description under the Show Formatting Toolbar switch."
+  },
   "settings.editor.showHeadingGuides": {
     "message": "Show heading guides",
     "description": "Settings editor: visible label or message."

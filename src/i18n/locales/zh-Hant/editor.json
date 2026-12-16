@@ -489,14 +489,6 @@
     "message": "路徑區段為空（連續斜線或開頭／結尾斜線）",
     "sourceHash": "9fa7d2b7b00eaadcbc487fa42d7cf2e951155abbba4f5d5920143012958fa264"
   },
-  "editor.extensions.doclink.heading": {
-    "message": "標題",
-    "sourceHash": "c170049c2b90c2018486f94df8fc72f8b68623d7f6953bd8b17809e61da84239"
-  },
-  "editor.extensions.doclink.linkDestination": {
-    "message": "連結目的地",
-    "sourceHash": "bf36205989ba483741ce48e0e5c1d3cdcf09f065b77d433ee1fc0372b9c858a5"
-  },
   "editor.extensions.doclink.linkedNoteDoesNotExistClickToCreateIt": {
     "message": "連結的筆記不存在，點擊即可建立。",
     "sourceHash": "eac8532a52b26a592e48b358c05197b04e89b76d08b6d42e62bd8d622cc07cec"

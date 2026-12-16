@@ -491,14 +491,6 @@
     "message": "Segment de chemin vide (barres obliques doubles ou en début ou fin)",
     "sourceHash": "9fa7d2b7b00eaadcbc487fa42d7cf2e951155abbba4f5d5920143012958fa264"
   },
-  "editor.extensions.doclink.heading": {
-    "message": "Titre",
-    "sourceHash": "c170049c2b90c2018486f94df8fc72f8b68623d7f6953bd8b17809e61da84239"
-  },
-  "editor.extensions.doclink.linkDestination": {
-    "message": "Destination du lien",
-    "sourceHash": "bf36205989ba483741ce48e0e5c1d3cdcf09f065b77d433ee1fc0372b9c858a5"
-  },
   "editor.extensions.doclink.linkedNoteDoesNotExistClickToCreateIt": {
     "message": "La note liée n’existe pas. Cliquez pour la créer.",
     "sourceHash": "eac8532a52b26a592e48b358c05197b04e89b76d08b6d42e62bd8d622cc07cec"
