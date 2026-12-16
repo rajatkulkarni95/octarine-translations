@@ -520,6 +520,31 @@
     "message": "Yesterday",
     "description": "Complete Tasks/Views presentation message. Named parameters are literal display values; leave stored identifiers and user content unchanged."
   },
+  "tasks.duplicate.error": {
+    "message": {
+      "one": "Couldn't duplicate the task",
+      "other": "Couldn't duplicate {count} tasks"
+    },
+    "description": "Error toast when copying tasks failed."
+  },
+  "tasks.duplicate.loading": {
+    "message": {
+      "one": "Duplicating task…",
+      "other": "Duplicating {count} tasks…"
+    },
+    "description": "Loading toast while tasks and their subtasks are copied."
+  },
+  "tasks.duplicate.success": {
+    "message": {
+      "one": "Task duplicated",
+      "other": "{count} tasks duplicated"
+    },
+    "description": "Toast after tasks were copied."
+  },
+  "tasks.duplicate.title": {
+    "message": "{title} (copy)",
+    "description": "Title given to a duplicated task. {title} is the original task's title."
+  },
   "tasks.filter.matches": {
     "message": {
       "one": "Matches {matches} task",
@@ -864,6 +889,26 @@
   "tasks.projectActions.Unpinproject": {
     "message": "Unpin project",
     "description": "Task project/space action-menu label."
+  },
+  "tasks.projectActions.duplicateName": {
+    "message": "{name} (copy)",
+    "description": "Name given to a duplicated project. {name} is the original project's name."
+  },
+  "tasks.projectActions.duplicateProject": {
+    "message": "Duplicate project",
+    "description": "Tasks project menu item that copies the project with its tasks, subtasks and filters into a new project."
+  },
+  "tasks.projectActions.duplicateProjectFailed": {
+    "message": "Couldn't duplicate {name}",
+    "description": "Error toast when copying a project failed. {name} is the original project's name."
+  },
+  "tasks.projectActions.duplicatedProject": {
+    "message": "Created {name}",
+    "description": "Toast after a project was duplicated. {name} is the new project's name."
+  },
+  "tasks.projectActions.duplicatingProject": {
+    "message": "Duplicating {name}…",
+    "description": "Loading toast while a project and its tasks are being copied. {name} is the original project's name."
   },
   "tasks.projectDescription.rich.whatYouTypedIsStillHere": {
     "message": "{error} What you typed is still here.",
@@ -2072,9 +2117,17 @@
     "message": "Change status of {tasktitleTask}",
     "description": "Tasks TaskCard: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.taskcard.collapseSubtasks": {
+    "message": "Collapse subtasks",
+    "description": "Tasks TaskCard: tooltip on a parent row's subtask count that hides its subtasks in the list."
+  },
   "tasks.taskcard.createdNewdatetaskfieldscreatedtolocalestring": {
     "message": "Created {newDateTaskFieldsCreatedTolocalestring}",
     "description": "Tasks TaskCard: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskcard.expandSubtasks": {
+    "message": "Expand subtasks",
+    "description": "Tasks TaskCard: tooltip on a parent row's subtask count that shows its hidden subtasks in the list."
   },
   "tasks.taskcard.hasDescription": {
     "message": "Has description",
@@ -2087,6 +2140,10 @@
   "tasks.taskcard.selectTasktitletask": {
     "message": "Select {tasktitleTask}",
     "description": "Tasks TaskCard: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskcard.toggleSubtasksOfTasktitle": {
+    "message": "Show or hide subtasks of {taskTitle}",
+    "description": "Tasks TaskCard: aria-label for the button that folds a parent task's subtasks in the list. {taskTitle} is the parent task's title."
   },
   "tasks.taskchip.dueDue": {
     "message": "Due {due}",
@@ -2249,6 +2306,17 @@
   "tasks.taskcontextmenu.dueDate": {
     "message": "Due date",
     "description": "Tasks TaskContextMenu: label. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskcontextmenu.duplicateTask": {
+    "message": "Duplicate",
+    "description": "Tasks right-click menu item that copies the task, with its subtasks, in the same place."
+  },
+  "tasks.taskcontextmenu.duplicateTasks": {
+    "message": {
+      "one": "Duplicate {count} task",
+      "other": "Duplicate {count} tasks"
+    },
+    "description": "Tasks right-click menu item that copies the selected tasks, with their subtasks."
   },
   "tasks.taskcontextmenu.labels": {
     "message": "Labels",
@@ -2639,6 +2707,10 @@
   "tasks.taskdetails.discardMine": {
     "message": "Discard mine",
     "description": "Tasks TaskDetails: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.taskdetails.duplicateTask": {
+    "message": "Duplicate task",
+    "description": "Task details actions menu item that copies the task, with its subtasks, in the same place."
   },
   "tasks.taskdetails.editComment": {
     "message": "Edit comment",
@@ -4692,6 +4764,10 @@
     "message": "Copy Task Reference",
     "description": "Tasks useTaskCommandBar: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
+  "tasks.usetaskcommandbar.duplicateTask": {
+    "message": "Duplicate task",
+    "description": "Command bar action that copies the task, with its subtasks, in the same place."
+  },
   "tasks.usetaskcommandbar.editLabels": {
     "message": "Edit Labels",
     "description": "Tasks useTaskCommandBar: presentation text. Placeholders are literal display values, not persisted identifiers."
@@ -4826,6 +4902,11 @@
   "tasks.usetaskcommandbar.taskDueName": {
     "message": "task due {name}",
     "description": "Tasks useTaskCommandBar: presentation text. Placeholders are literal display values, not persisted identifiers.",
+    "kind": "keywords"
+  },
+  "tasks.usetaskcommandbar.taskDuplicateKeywords": {
+    "message": "task duplicate copy clone",
+    "description": "Search terms for the Duplicate task command bar action.",
     "kind": "keywords"
   },
   "tasks.usetaskcommandbar.taskIdCopied": {
