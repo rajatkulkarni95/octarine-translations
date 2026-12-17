@@ -1387,10 +1387,6 @@
     "message": "生のフロントマター",
     "sourceHash": "1ea4ac09dace218c2ddcac958ed549a7d348af3a6fa5b51a6fb9086eea0a061e"
   },
-  "editor.rawfrontmattereditor.yamlErrorLocation": {
-    "message": "{reason}（{line} 行目、{column} 列目）",
-    "sourceHash": "072d6ecf441dd5693a82ec7ef7115417cca2b47ee56ae528e9e335761dca29c5"
-  },
   "editor.referencesrow.backlinks": {
     "message": {
       "other": "{count} 件のバックリンク"

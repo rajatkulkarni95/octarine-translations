@@ -1391,10 +1391,6 @@
     "message": "Rohes Frontmatter",
     "sourceHash": "1ea4ac09dace218c2ddcac958ed549a7d348af3a6fa5b51a6fb9086eea0a061e"
   },
-  "editor.rawfrontmattereditor.yamlErrorLocation": {
-    "message": "{reason} (Zeile {line}, Spalte {column})",
-    "sourceHash": "072d6ecf441dd5693a82ec7ef7115417cca2b47ee56ae528e9e335761dca29c5"
-  },
   "editor.referencesrow.backlinks": {
     "message": {
       "one": "{count} Rückverweis",

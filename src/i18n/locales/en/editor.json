@@ -1559,9 +1559,29 @@
     "message": "SVG Image",
     "description": "Mermaid download native save-dialog format filter. Keep SVG unchanged."
   },
+  "editor.rawfrontmattereditor.addValue": {
+    "message": "Add “{value}” as a new value",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: autocomplete option that keeps a typed list or tag value that no other note uses yet. value is the typed text."
+  },
+  "editor.rawfrontmattereditor.badIndentation": {
+    "message": "The indentation doesn’t line up with the lines above",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error description: a line is indented inconsistently."
+  },
+  "editor.rawfrontmattereditor.changeTypeTo": {
+    "message": "Change {property} to {type}",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: button that changes the property’s type for the whole workspace so the current value fits. property is the property name, type is a type label such as Text."
+  },
   "editor.rawfrontmattereditor.couldNotSaveFrontmatter": {
     "message": "Could not save frontmatter.",
     "description": "Editor components/Editor/RawFrontmatterEditor.tsx: Could not save frontmatter."
+  },
+  "editor.rawfrontmattereditor.duplicateKey": {
+    "message": "This property appears more than once",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error description: the same property name is written twice."
+  },
+  "editor.rawfrontmattereditor.escToDismiss": {
+    "message": "Esc to dismiss",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: hint in the autocomplete list footer; pressing the Escape key closes the list."
   },
   "editor.rawfrontmattereditor.frontmatterMustBeAYamlObject": {
     "message": "Frontmatter must be a YAML object.",
@@ -1571,17 +1591,89 @@
     "message": "Invalid YAML.",
     "description": "Editor components/Editor/RawFrontmatterEditor.tsx: Invalid YAML."
   },
+  "editor.rawfrontmattereditor.nextMonday": {
+    "message": "Next Monday",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: autocomplete option that inserts the date of next Monday into a date property."
+  },
+  "editor.rawfrontmattereditor.notACheckbox": {
+    "message": "“{value}” isn’t true or false, so the checkbox shows unchecked.",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: explains why a value is flagged on a Checkbox property. value is the typed value."
+  },
+  "editor.rawfrontmattereditor.notADate": {
+    "message": "“{value}” isn’t a YYYY-MM-DD date, so views show no date.",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: explains why a value is flagged on a Date property. value is the typed value; keep YYYY-MM-DD unchanged."
+  },
+  "editor.rawfrontmattereditor.notADateTime": {
+    "message": "“{value}” isn’t a date and time, so views show no date.",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: explains why a value is flagged on a Date & time property. value is the typed value."
+  },
+  "editor.rawfrontmattereditor.notANumber": {
+    "message": "“{value}” isn’t a number, so views treat it as empty.",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: explains why a value is flagged on a Number property. value is the typed value."
+  },
+  "editor.rawfrontmattereditor.now": {
+    "message": "Now",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: autocomplete option that inserts the current date and time into a date-and-time property."
+  },
+  "editor.rawfrontmattereditor.pickADate": {
+    "message": "Pick a date…",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: autocomplete option that opens a calendar to choose a date for a date property."
+  },
   "editor.rawfrontmattereditor.properties": {
     "message": "Properties",
     "description": "Editor: collapsible section header above the raw YAML properties (frontmatter) editor at the top of a note"
+  },
+  "editor.rawfrontmattereditor.propertyIsType": {
+    "message": "{property} is a {type} property",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: card title when a value doesn’t fit its property type. property is the property name, type is its type label such as Number or Checkbox."
   },
   "editor.rawfrontmattereditor.rawFrontmatter": {
     "message": "Raw frontmatter",
     "description": "Editor components/Editor/RawFrontmatterEditor.tsx: Raw frontmatter"
   },
-  "editor.rawfrontmattereditor.yamlErrorLocation": {
-    "message": "{reason} (line {line}, column {column})",
-    "description": "YAML parse error with one-based line and column. reason is the parser's error text."
+  "editor.rawfrontmattereditor.replaceWith": {
+    "message": "Replace with {value}",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: button that replaces a mismatched value with a converted one. value is the replacement, such as true or 5."
+  },
+  "editor.rawfrontmattereditor.suggestions": {
+    "message": "Property suggestions",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: accessible name of the autocomplete list of property names and values."
+  },
+  "editor.rawfrontmattereditor.tabToInsert": {
+    "message": "Tab to insert",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: hint in the autocomplete list footer; pressing the Tab key inserts the highlighted suggestion."
+  },
+  "editor.rawfrontmattereditor.today": {
+    "message": "Today",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: autocomplete option that inserts today’s date into a date property."
+  },
+  "editor.rawfrontmattereditor.tomorrow": {
+    "message": "Tomorrow",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: autocomplete option that inserts tomorrow’s date into a date property."
+  },
+  "editor.rawfrontmattereditor.typeMismatch": {
+    "message": "Value doesn’t match the property type",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: accessible name of the card explaining that a value doesn’t fit its property’s type."
+  },
+  "editor.rawfrontmattereditor.unclosedList": {
+    "message": "The list that opens on line {line} is missing its closing ]",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error description: a [ list is never closed. line is one-based. Keep ] unchanged."
+  },
+  "editor.rawfrontmattereditor.unclosedMap": {
+    "message": "The map that opens on line {line} is never closed",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error description: a curly-brace map is missing its closing brace. line is one-based."
+  },
+  "editor.rawfrontmattereditor.unclosedQuote": {
+    "message": "The quote that opens on line {line} is never closed",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error description: a quoted value is missing its closing quote. line is one-based."
+  },
+  "editor.rawfrontmattereditor.usingLastSavedProperties": {
+    "message": "Using last saved properties",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: shown beside a YAML error: the note keeps its previously saved properties until the error is fixed."
+  },
+  "editor.rawfrontmattereditor.yamlProblem": {
+    "message": "Line {line}, column {column} · {problem}",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error with the one-based position the parser reported, followed by a description of the problem."
   },
   "editor.referencesrow.backlinks": {
     "message": {
