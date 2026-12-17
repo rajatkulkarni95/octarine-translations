@@ -1527,6 +1527,10 @@
     "message": "未設定 Bearer 權杖",
     "sourceHash": "08d145242ccc4b1abe3f6e9de3d7fbccce64a6475278b3f163ec126d9f25b7c9"
   },
+  "native.integrations.mod.connectionCancelled": {
+    "message": "已取消連線",
+    "sourceHash": "20d151d460a3d506360f105b6ec86d03ad75f1c3a61c747ccf62ec61f4b677f4"
+  },
   "native.integrations.mod.credentialStorageIsUnavailable": {
     "message": "憑證儲存空間無法使用",
     "sourceHash": "e7aeb8a1046591c753c986150b3305ce24b8ca4c3e3c99d78abffa708dbd9c56"
@@ -1722,6 +1726,22 @@
   "native.integrations.mod.useTheTokenFieldForAuthorization": {
     "message": "請使用權杖欄位設定 Authorization",
     "sourceHash": "122d876bd4a2265b9476da507f1c5649a92f086cc63fb442096f9b7bba6be7a2"
+  },
+  "native.integrations.oauth.callbackConnectedSubtitle": {
+    "message": "你可以關閉此分頁並返回 Octarine。",
+    "sourceHash": "cc4e9858bfb8dee071591d48ade700f1d42a0350815790413c16fe0f9b58904e"
+  },
+  "native.integrations.oauth.callbackConnectedTitle": {
+    "message": "已連線至 {name}",
+    "sourceHash": "60be613a5d390e20b2906badb6090f997ee9747df64ca7fb72542dedccb00510"
+  },
+  "native.integrations.oauth.callbackFailedTitle": {
+    "message": "無法連線至 {name}",
+    "sourceHash": "7349ac299015b6ae122b5892a274212cb9facad4d5e1f5990ef07f281fb65f5a"
+  },
+  "native.integrations.oauth.callbackOpenOctarine": {
+    "message": "開啟 Octarine",
+    "sourceHash": "8665c821cbec8484964165194476624c408cb43547830b9d9c8ada3160a30faf"
   },
   "native.integrations.oauth.incompleteCallback": {
     "message": "回呼不完整",

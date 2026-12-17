@@ -1427,6 +1427,10 @@
     "message": "tipografías, tipos de letra, fuentes, letras",
     "sourceHash": "b1014071276c0afd90c211d2591e4eb3ab15a6fe4ba8e1b846ce10ba2eb0b7cf"
   },
+  "search.components.Settings.settingsSearch.formattingToolbar": {
+    "message": "barra de formato, menú flotante, barra de selección, barra de herramientas de texto, negrita, cursiva, formato de texto",
+    "sourceHash": "cd31d8b510f555c067586a3b21d6dad93bcc84be1ed4e394b7fa443da7a8cf51"
+  },
   "search.components.Settings.settingsSearch.frontmatter": {
     "message": "metadatos, cabecera YAML, bloque YAML, propiedades YAML",
     "sourceHash": "51215d7c3b4b0e54bc81cdac891821ec2a17f58ae41212f3be555e9f3293ba28"
