@@ -1,3 +1,5 @@
 node_modules/
 src/i18n/generated/
 .DS_Store
+
+.env
