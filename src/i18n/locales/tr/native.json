@@ -1723,10 +1723,6 @@
     "message": "Authorization için belirteç alanını kullanın",
     "sourceHash": "122d876bd4a2265b9476da507f1c5649a92f086cc63fb442096f9b7bba6be7a2"
   },
-  "native.integrations.oauth.connectedToOctarineYouCanCloseThisTab": {
-    "message": "Octarine'a bağlandı. Bu sekmeyi kapatabilirsiniz.",
-    "sourceHash": "20074cff094e532c7958a8be7a3be4aea2ffaf59bbbccd87e0fbe70d0ea5c345"
-  },
   "native.integrations.oauth.incompleteCallback": {
     "message": "Eksik geri çağırma",
     "sourceHash": "b0ae03c4367fe59e54d978c8ebb8f85fe14e1c76a1b3c4ee4bb71c2e358161e2"

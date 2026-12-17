@@ -1527,6 +1527,10 @@
     "message": "Bearer token is not configured",
     "description": "Native integrations/mod.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
+  "native.integrations.mod.connectionCancelled": {
+    "message": "Connection cancelled",
+    "description": "Native integrations/mod.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
   "native.integrations.mod.credentialStorageIsUnavailable": {
     "message": "Credential storage is unavailable",
     "description": "Native integrations/mod.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
@@ -1723,8 +1727,20 @@
     "message": "Use the token field for Authorization",
     "description": "Native integrations/mod.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
-  "native.integrations.oauth.connectedToOctarineYouCanCloseThisTab": {
-    "message": "Connected to Octarine. You can close this tab.",
+  "native.integrations.oauth.callbackConnectedSubtitle": {
+    "message": "You can close this tab and return to Octarine.",
+    "description": "Native integrations/oauth.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
+  "native.integrations.oauth.callbackConnectedTitle": {
+    "message": "{name} connected",
+    "description": "Native integrations/oauth.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
+  "native.integrations.oauth.callbackFailedTitle": {
+    "message": "Couldn't connect {name}",
+    "description": "Native integrations/oauth.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
+  "native.integrations.oauth.callbackOpenOctarine": {
+    "message": "Open Octarine",
     "description": "Native integrations/oauth.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
   "native.integrations.oauth.incompleteCallback": {
