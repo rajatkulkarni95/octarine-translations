@@ -639,6 +639,118 @@
     "message": "Generando título…",
     "sourceHash": "148d19bd4d225ad3709f2800c90ae83ba15d202a82281896830a2ef0e09d703b"
   },
+  "app.askOctarine.emptyState.allChats": {
+    "message": "Todos los chats",
+    "sourceHash": "f25e9d621d18ee6d23937a7830c05e88c8b990b09c76b905659deb891157b2a8"
+  },
+  "app.askOctarine.emptyState.extractActions": {
+    "message": "Extraer las acciones pendientes",
+    "sourceHash": "2146f991c0028f15a1c2e1dee28451dc7963024fcd7179f168eb09ac1dec892d"
+  },
+  "app.askOctarine.emptyState.extractActionsDescription": {
+    "message": "Encontrar los siguientes pasos en esta nota",
+    "sourceHash": "3ec0487b6388e1ffd20af388950828a8a7d13b1ee4c4e618464b76b6d6d27d73"
+  },
+  "app.askOctarine.emptyState.extractActionsPrompt": {
+    "message": "Lee la nota adjunta y extrae las acciones pendientes sin terminar. Separa los compromisos explícitos de los posibles seguimientos. Para cada acción explícita, dame la tarea, la persona responsable y la fecha de vencimiento si se indica. Marca los datos que falten como no especificados, omite los elementos completados y no crees ninguna tarea.",
+    "sourceHash": "de721a9fc7f9f4d854e21650556d6efd3937746f497b936bfeefd46341af69d0"
+  },
+  "app.askOctarine.emptyState.findConnections": {
+    "message": "Encuentra conexiones en mis notas",
+    "sourceHash": "c3caf6bb7f9c464e9d7a72fe80c7ab30eca586267e2d2dad3d2010ff80fd737a"
+  },
+  "app.askOctarine.emptyState.findConnectionsDescription": {
+    "message": "Explora enlaces e ideas relacionadas",
+    "sourceHash": "63e32b3db98d41cfb97af85f458d19c3dbc1aaabfb3e7ea7d3f89b41d54a3341"
+  },
+  "app.askOctarine.emptyState.findConnectionsPrompt": {
+    "message": "Empieza con hasta 10 notas Markdown que haya editado en los últimos 14 días. Usa sus enlaces e ideas clave para encontrar notas relacionadas en este espacio de trabajo. Muéstrame hasta tres conexiones significativas entre notas concretas, enlaza ambas notas en cada caso y explica qué aporta la conexión. Indica cuáles ya están enlazadas y cuáles son sugerencias. Omite las coincidencias débiles y no edites ninguna nota.",
+    "sourceHash": "a6957793c8da7b403d0f48c742b6db70e389c9c7a3ca677ecbaa4200b7dedf27"
+  },
+  "app.askOctarine.emptyState.noteIntro": {
+    "message": "Pregunta sobre la nota abierta o busca en tu espacio de trabajo.",
+    "sourceHash": "93acdc75e57a921438e4bcc0443efef1523f0552131f435df711439498691735"
+  },
+  "app.askOctarine.emptyState.organizeInbox": {
+    "message": "Ayúdame a convertir las entradas de mi Bandeja de entrada en notas",
+    "sourceHash": "bc1b276bf35493d231ac18915e471f787644358ff46946d0dabc10f83bd73893"
+  },
+  "app.askOctarine.emptyState.organizeInboxDescription": {
+    "message": "Revisa lo que has capturado",
+    "sourceHash": "b24bb1f4ec3998424d7012a9c87e3220cd8a05036176e26af3d3fe93eafe8edf"
+  },
+  "app.askOctarine.emptyState.organizeInboxPrompt": {
+    "message": "Revisa hasta 15 de mis entradas más recientes sin procesar en la Bandeja de entrada de Octarine. Agrupa los elementos relacionados y sugiere qué convertir en una nota nueva, qué añadir a una nota existente y qué requiere una decisión. Haz referencia a las entradas originales, sugiere un título para cada nota nueva y propón un destino existente solo si puedes verificarlo. Muéstrame el plan sin escribir, mover ni archivar nada.",
+    "sourceHash": "f0acb9de856a85f6f57762e65b248e5f9f5a4d50c521b4ccb369d2cf7886e7dc"
+  },
+  "app.askOctarine.emptyState.planToday": {
+    "message": "Planifica hoy a partir de mis tareas abiertas",
+    "sourceHash": "dab282097573e927b7557c453b549684b5108f63166999ba9ba6ec6dcb3f2088"
+  },
+  "app.askOctarine.emptyState.planTodayDescription": {
+    "message": "Decide con qué empezar",
+    "sourceHash": "0dd717dc988197ac53e276c9127cbd3a192d635c58b46a3b7e9001cef78f74d1"
+  },
+  "app.askOctarine.emptyState.planTodayPrompt": {
+    "message": "Revisa mis tareas abiertas y no archivadas de Octarine en este espacio de trabajo. Empieza por las tareas vencidas y las que vencen hoy, y luego valora la prioridad, el trabajo ya en curso y los bloqueos conocidos. Recomienda como máximo tres tareas para hoy, con un enlace, un motivo breve y el primer paso concreto de cada una. Enumera por separado cualquier tarea urgente pero bloqueada. Si no hay una prioridad clara, dime qué información falta en lugar de adivinar. No cambies ninguna tarea.",
+    "sourceHash": "5d30271812c32fc400da808fb4d487643ff6c01fd7285e4f2a6d06ec41234ff0"
+  },
+  "app.askOctarine.emptyState.recapWeek": {
+    "message": "Resume esta semana",
+    "sourceHash": "ee53d70c4cf813cbcd18cd1830fcab696b22062f1f0e66eed21f6ca34f5015e9"
+  },
+  "app.askOctarine.emptyState.recapWeekDescription": {
+    "message": "Repasa tus notas recientes",
+    "sourceHash": "93c7ab7580aba7bf4b4ae257ae7e63c64d268ea1b951287c1abf31c5eed1c385"
+  },
+  "app.askOctarine.emptyState.recapWeekPrompt": {
+    "message": "Revisa las notas Markdown que he creado o editado en este espacio de trabajo durante los últimos siete días, incluidas las notas diarias o semanales de ese periodo. Lee las notas relevantes y agrupa el resumen en progreso, decisiones y seguimientos pendientes. Mantenlo breve y enlaza las notas de origen. No des por hecho que un trabajo se completó solo porque una nota cambió; si no hay suficiente material, dilo.",
+    "sourceHash": "899763342ccce238ab8fdcbd5660b95b32b1ff7e5302ed7ac542b0db41af6819"
+  },
+  "app.askOctarine.emptyState.recentChats": {
+    "message": "Chats recientes",
+    "sourceHash": "1f5631fa43d907db51e5462998f392959b6df649ab5ce0cf294ad9eda155ff8d"
+  },
+  "app.askOctarine.emptyState.startWithAQuestion": {
+    "message": "Empieza con una pregunta.",
+    "sourceHash": "998649b14bed09351f059b9797fd84adaab493e54847b26e4ca4b14c2ebeb9ad"
+  },
+  "app.askOctarine.emptyState.summarizeNote": {
+    "message": "Resume esta nota",
+    "sourceHash": "925e60b033e0e9c3c3c5ade4371014bab2566c5bd3df33f36d1a8a1da1c3cc54"
+  },
+  "app.askOctarine.emptyState.summarizeNoteDescription": {
+    "message": "Obtén los puntos clave",
+    "sourceHash": "a0b2dae10f457b511158ad6222b6c875072ad2e4b9d1709869a322584b762c60"
+  },
+  "app.askOctarine.emptyState.summarizeNotePrompt": {
+    "message": "Resume la nota adjunta en una breve visión general y hasta cinco puntos clave. Destaca las decisiones y preguntas abiertas si las hay, y conserva los nombres y fechas importantes. Usa solo esta nota y no rellenes huecos con suposiciones.",
+    "sourceHash": "90000bd57cd0c61bdf35860359db2ee6f7a96ad94a53f38fc88d11eb1e81ccae"
+  },
+  "app.askOctarine.emptyState.tryAsking": {
+    "message": "Prueba a preguntar",
+    "sourceHash": "4ebc676afe63a58bb6776aac4d1ab2789b650918821a0382a9e004c878626866"
+  },
+  "app.askOctarine.emptyState.tryAskingAboutTheOpenNote": {
+    "message": "Prueba a preguntar sobre la nota abierta",
+    "sourceHash": "ca6030c7fa413b10b4f2249481655cc6ac80256e9c006d23ccfb5ef05b31f7ed"
+  },
+  "app.askOctarine.emptyState.whatLinksHere": {
+    "message": "¿Qué enlaza aquí?",
+    "sourceHash": "3f24a25c3f9160953f56549c707298a10468340a81dc1515aa4eb24c9f81d3df"
+  },
+  "app.askOctarine.emptyState.whatLinksHereDescription": {
+    "message": "Explora los enlaces entrantes a esta nota",
+    "sourceHash": "7ca5908a6ef3a34073a9938ff5120166276a038b6a04484ee35efeada1f02489"
+  },
+  "app.askOctarine.emptyState.whatLinksHerePrompt": {
+    "message": "Busca hasta 10 notas de este espacio de trabajo que enlacen directamente con la nota adjunta. Enlaza cada origen y explica por qué hace referencia a esta nota según el texto que la rodea. Agrupa las referencias similares si resulta útil. Si no hay enlaces entrantes directos, dilo; no sustituyas las menciones sin enlace.",
+    "sourceHash": "f7d2f0f4d0916b912f5d3aa8395a9d6dfeefcfc1546c1135ee452505cc2e6e9f"
+  },
+  "app.askOctarine.emptyState.workspaceIntro": {
+    "message": "Encuentra conexiones en tus notas, planifica tus próximos pasos o retoma un chat anterior.",
+    "sourceHash": "958fb10242d8a540c19dc1c389ce4a6219b97915a9f1648da62608d9bfe4b673"
+  },
   "app.askOctarine.history.actions": {
     "message": "Acciones",
     "sourceHash": "7d960bf8fee5d2d466f2075429ae282949db27af367e307314b8654ea7968a0c"
@@ -850,6 +962,54 @@
   "app.askOctarine.integrationSources.workspaceSources": {
     "message": "Fuentes del espacio de trabajo",
     "sourceHash": "73c1bf17af5a2c8434932fe2fa2ea40a8c5e39252602f6b1d2ea19a03744ed91"
+  },
+  "app.askOctarine.memory.chatOff": {
+    "message": "Memoria desactivada · Activar para este chat",
+    "sourceHash": "61292959c946f9c776591f3fab5885e79e64591cd13761dc036d51179b784cbf"
+  },
+  "app.askOctarine.memory.chatOn": {
+    "message": "Memoria activada · Desactivar para este chat",
+    "sourceHash": "58ac91191b424dd297e4299eefb07b2916d723cdb758a1c52d28a644bbbd78d8"
+  },
+  "app.askOctarine.memory.chatToggle": {
+    "message": "Usar la memoria en este chat",
+    "sourceHash": "8a4589364b2bb0e3ca2a4021cd6d86f9a901bc001bddd6ed5e178a7f26e5eec5"
+  },
+  "app.askOctarine.memory.edit": {
+    "message": "Editar",
+    "sourceHash": "d4afd704d966f987c32a2c5dbc641f65ba0b7b37a31d3c51b266619ce7f0d4b6"
+  },
+  "app.askOctarine.memory.recallAction": {
+    "message": "Recuperar memoria",
+    "sourceHash": "7d48c7c46ac3881192529c75bffd1922423dad89a6abbee777fb5268201d51b9"
+  },
+  "app.askOctarine.memory.removeAction": {
+    "message": "Quitar de la memoria",
+    "sourceHash": "5d1c54b44af403056bb9e21a6798186200138e1f805cd7705c9933c3533d14e6"
+  },
+  "app.askOctarine.memory.removed": {
+    "message": "Quitado de la memoria",
+    "sourceHash": "b92a59346842279a3767d8acd54e8d2284a1c2266cb090fcb2aade726eb0d08a"
+  },
+  "app.askOctarine.memory.saveAction": {
+    "message": "Guardar en la memoria",
+    "sourceHash": "641859f1fbe8dc110543da539b576b6726a68fc5c592865d51a40c5e49c0a4d6"
+  },
+  "app.askOctarine.memory.saved": {
+    "message": "Guardado en la memoria",
+    "sourceHash": "d33d545257fc07662894e17df0f98d6de8895942e769ec58fce479fe4a7c5834"
+  },
+  "app.askOctarine.memory.undoConflict": {
+    "message": "No se puede deshacer este cambio de memoria porque la memoria se ha modificado después.",
+    "sourceHash": "0635f86578ebd24cb6fc6d09856f26a8b5a02ed836e9aad919c0ca30176dc921"
+  },
+  "app.askOctarine.memory.undoError": {
+    "message": "No se pudo deshacer el cambio de memoria.",
+    "sourceHash": "166124a66bba1ffc81154dbe320af1b494a6e854dd862241b8b6cc715d55573f"
+  },
+  "app.askOctarine.memory.updateAction": {
+    "message": "Actualizar memoria",
+    "sourceHash": "e5128ce51ec7f72758a8ccf5d45e8bdce5be27f9382ee3d764b37b2995bc2140"
   },
   "app.askOctarine.mentionChip.openSkillSettings": {
     "message": "Abrir ajustes de la habilidad {label}",
@@ -1330,6 +1490,10 @@
   "app.askOctarine.tokenUsage.unknownCost": {
     "message": "—",
     "sourceHash": "00cdba0e2c9d337270b4fad10d1bdd7cbd1678c3c723e3fbf51b302f0990dfd2"
+  },
+  "app.askOctarine.writeApprovalDecision.actionDetail": {
+    "message": "{description}: {detail}",
+    "sourceHash": "53029f6f3dec5a9ec714f142411a82baea88ebb27a4de21ce1591e4ee2b35336"
   },
   "app.askOctarine.writeApprovalDecision.allow": {
     "message": "Permitir",
@@ -8682,6 +8846,10 @@
   "app.shortcuts.settings": {
     "message": "Ajustes",
     "sourceHash": "13d0deb1e8b29a59b0f9436417aa1d0a1d01f10257e5cb50a15978c60ddb0b3d"
+  },
+  "app.shortcuts.splitCodeBlock": {
+    "message": "Dividir bloque de código",
+    "sourceHash": "ce01ec312c10c2dc0ba00495249913824c79e04e0c78f080963b546270e629cb"
   },
   "app.shortcuts.splitPaneHorizontally": {
     "message": "Dividir panel horizontalmente",

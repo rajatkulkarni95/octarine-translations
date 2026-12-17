@@ -639,6 +639,118 @@
     "message": "Başlık oluşturuluyor...",
     "sourceHash": "148d19bd4d225ad3709f2800c90ae83ba15d202a82281896830a2ef0e09d703b"
   },
+  "app.askOctarine.emptyState.allChats": {
+    "message": "Tüm sohbetler",
+    "sourceHash": "f25e9d621d18ee6d23937a7830c05e88c8b990b09c76b905659deb891157b2a8"
+  },
+  "app.askOctarine.emptyState.extractActions": {
+    "message": "Eylem maddelerini çıkar",
+    "sourceHash": "2146f991c0028f15a1c2e1dee28451dc7963024fcd7179f168eb09ac1dec892d"
+  },
+  "app.askOctarine.emptyState.extractActionsDescription": {
+    "message": "Bu nottaki sonraki adımları bulun",
+    "sourceHash": "3ec0487b6388e1ffd20af388950828a8a7d13b1ee4c4e618464b76b6d6d27d73"
+  },
+  "app.askOctarine.emptyState.extractActionsPrompt": {
+    "message": "Ekteki notu okuyun ve tamamlanmamış eylem maddelerini çıkarın. Açık taahhütleri olası takip işlerinden ayırın. Her açık eylem için görevi, sorumluyu ve belirtilmişse bitiş tarihini verin. Eksik ayrıntıları belirsiz olarak işaretleyin, tamamlanmış maddeleri dışarıda bırakın ve hiçbir görev oluşturmayın.",
+    "sourceHash": "de721a9fc7f9f4d854e21650556d6efd3937746f497b936bfeefd46341af69d0"
+  },
+  "app.askOctarine.emptyState.findConnections": {
+    "message": "Notlarımdaki bağlantıları bul",
+    "sourceHash": "c3caf6bb7f9c464e9d7a72fe80c7ab30eca586267e2d2dad3d2010ff80fd737a"
+  },
+  "app.askOctarine.emptyState.findConnectionsDescription": {
+    "message": "Bağlantıları ve ilgili fikirleri keşfedin",
+    "sourceHash": "63e32b3db98d41cfb97af85f458d19c3dbc1aaabfb3e7ea7d3f89b41d54a3341"
+  },
+  "app.askOctarine.emptyState.findConnectionsPrompt": {
+    "message": "Son 14 günde düzenlediğim en fazla 10 Markdown notuyla başlayın. Bu çalışma alanındaki ilgili notları bulmak için bu notların bağlantılarını ve temel fikirlerini kullanın. Belirli notlar arasındaki en fazla üç anlamlı bağlantıyı gösterin, her bağlantı için her iki nota da bağlantı verin ve bağlantının neye değer kattığını açıklayın. Hangilerinin zaten bağlantılı olduğunu, hangilerinin öneri olduğunu belirtin. Zayıf eşleşmeleri atlayın ve hiçbir notu düzenlemeyin.",
+    "sourceHash": "a6957793c8da7b403d0f48c742b6db70e389c9c7a3ca677ecbaa4200b7dedf27"
+  },
+  "app.askOctarine.emptyState.noteIntro": {
+    "message": "Açık not hakkında soru sorun veya çalışma alanınızda arama yapın.",
+    "sourceHash": "93acdc75e57a921438e4bcc0443efef1523f0552131f435df711439498691735"
+  },
+  "app.askOctarine.emptyState.organizeInbox": {
+    "message": "Gelen kutumdaki kayıtları nota dönüştürmeme yardım et",
+    "sourceHash": "bc1b276bf35493d231ac18915e471f787644358ff46946d0dabc10f83bd73893"
+  },
+  "app.askOctarine.emptyState.organizeInboxDescription": {
+    "message": "Kaydettiklerinizi gözden geçirin",
+    "sourceHash": "b24bb1f4ec3998424d7012a9c87e3220cd8a05036176e26af3d3fe93eafe8edf"
+  },
+  "app.askOctarine.emptyState.organizeInboxPrompt": {
+    "message": "Octarine Gelen Kutusu'ndaki işlenmemiş en son 15 kaydımı gözden geçirin. İlgili öğeleri gruplayın ve neyin yeni bir nota dönüştürülmesi, neyin mevcut bir nota eklenmesi ve neyin bir karar gerektirdiğini önerin. Özgün kayıtlara başvurun, her yeni not için bir başlık önerin ve mevcut bir hedefi yalnızca doğrulayabiliyorsanız önerin. Hiçbir şeyi yazmadan, taşımadan veya arşivlemeden planı gösterin.",
+    "sourceHash": "f0acb9de856a85f6f57762e65b248e5f9f5a4d50c521b4ccb369d2cf7886e7dc"
+  },
+  "app.askOctarine.emptyState.planToday": {
+    "message": "Bugünü açık görevlerime göre planla",
+    "sourceHash": "dab282097573e927b7557c453b549684b5108f63166999ba9ba6ec6dcb3f2088"
+  },
+  "app.askOctarine.emptyState.planTodayDescription": {
+    "message": "Sonra neyle uğraşacağınıza karar verin",
+    "sourceHash": "0dd717dc988197ac53e276c9127cbd3a192d635c58b46a3b7e9001cef78f74d1"
+  },
+  "app.askOctarine.emptyState.planTodayPrompt": {
+    "message": "Bu çalışma alanındaki açık, arşivlenmemiş Octarine görevlerime bakın. Önce süresi geçmiş görevlerle bugün bitmesi gereken görevlerle başlayın, ardından önceliği, devam eden işi ve bilinen engelleri değerlendirin. Bugün için en fazla üç görev önerin; her biri için bağlantı, kısa bir gerekçe ve ilk somut adım verin. Acil ama engellenmiş olan görevleri ayrıca listeleyin. Net bir öncelik yoksa tahmin yürütmek yerine eksik bilgiyi belirtin. Hiçbir görevi değiştirmeyin.",
+    "sourceHash": "5d30271812c32fc400da808fb4d487643ff6c01fd7285e4f2a6d06ec41234ff0"
+  },
+  "app.askOctarine.emptyState.recapWeek": {
+    "message": "Bu haftayı özetle",
+    "sourceHash": "ee53d70c4cf813cbcd18cd1830fcab696b22062f1f0e66eed21f6ca34f5015e9"
+  },
+  "app.askOctarine.emptyState.recapWeekDescription": {
+    "message": "Son notlarınıza geri bakın",
+    "sourceHash": "93c7ab7580aba7bf4b4ae257ae7e63c64d268ea1b951287c1abf31c5eed1c385"
+  },
+  "app.askOctarine.emptyState.recapWeekPrompt": {
+    "message": "Son yedi gün içinde bu çalışma alanında oluşturduğum veya düzenlediğim Markdown notlarını, bu dönemdeki günlük veya haftalık notlar dahil, gözden geçirin. İlgili notları okuyun ve özeti ilerleme, kararlar ve açık takipler olarak gruplayın. Kısa tutun ve kaynak notlara bağlantı verin. Bir not değiştiği için işin tamamlandığını varsaymayın; yeterli içerik yoksa bunu belirtin.",
+    "sourceHash": "899763342ccce238ab8fdcbd5660b95b32b1ff7e5302ed7ac542b0db41af6819"
+  },
+  "app.askOctarine.emptyState.recentChats": {
+    "message": "Son sohbetler",
+    "sourceHash": "1f5631fa43d907db51e5462998f392959b6df649ab5ce0cf294ad9eda155ff8d"
+  },
+  "app.askOctarine.emptyState.startWithAQuestion": {
+    "message": "Bir soruyla başlayın.",
+    "sourceHash": "998649b14bed09351f059b9797fd84adaab493e54847b26e4ca4b14c2ebeb9ad"
+  },
+  "app.askOctarine.emptyState.summarizeNote": {
+    "message": "Bu notu özetle",
+    "sourceHash": "925e60b033e0e9c3c3c5ade4371014bab2566c5bd3df33f36d1a8a1da1c3cc54"
+  },
+  "app.askOctarine.emptyState.summarizeNoteDescription": {
+    "message": "Temel noktaları alın",
+    "sourceHash": "a0b2dae10f457b511158ad6222b6c875072ad2e4b9d1709869a322584b762c60"
+  },
+  "app.askOctarine.emptyState.summarizeNotePrompt": {
+    "message": "Ekteki notu kısa bir genel bakış ve en fazla beş temel noktayla özetleyin. Nota kararlar ve açık sorular dahilse bunları vurgulayın, önemli adları ve tarihleri koruyun. Yalnızca bu notu kullanın ve boşlukları tahminlerle doldurmayın.",
+    "sourceHash": "90000bd57cd0c61bdf35860359db2ee6f7a96ad94a53f38fc88d11eb1e81ccae"
+  },
+  "app.askOctarine.emptyState.tryAsking": {
+    "message": "Şunları sormayı deneyin",
+    "sourceHash": "4ebc676afe63a58bb6776aac4d1ab2789b650918821a0382a9e004c878626866"
+  },
+  "app.askOctarine.emptyState.tryAskingAboutTheOpenNote": {
+    "message": "Açık not hakkında sormayı deneyin",
+    "sourceHash": "ca6030c7fa413b10b4f2249481655cc6ac80256e9c006d23ccfb5ef05b31f7ed"
+  },
+  "app.askOctarine.emptyState.whatLinksHere": {
+    "message": "Buraya ne bağlanıyor?",
+    "sourceHash": "3f24a25c3f9160953f56549c707298a10468340a81dc1515aa4eb24c9f81d3df"
+  },
+  "app.askOctarine.emptyState.whatLinksHereDescription": {
+    "message": "Bu nota yapılan geri bağlantılara bakın",
+    "sourceHash": "7ca5908a6ef3a34073a9938ff5120166276a038b6a04484ee35efeada1f02489"
+  },
+  "app.askOctarine.emptyState.whatLinksHerePrompt": {
+    "message": "Bu çalışma alanında ekteki nota doğrudan bağlantı veren en fazla 10 notu bulun. Her kaynağa bağlantı verin ve çevresindeki metne göre neden bu nota atıfta bulunduğunu açıklayın. Yararlıysa benzer atıfları gruplayın. Doğrudan geri bağlantı yoksa bunu belirtin; bağlantısız geçen anmaları yerine koymayın.",
+    "sourceHash": "f7d2f0f4d0916b912f5d3aa8395a9d6dfeefcfc1546c1135ee452505cc2e6e9f"
+  },
+  "app.askOctarine.emptyState.workspaceIntro": {
+    "message": "Notlarınızdaki bağlantıları bulun, sonraki adımlarınızı planlayın veya önceki bir sohbete devam edin.",
+    "sourceHash": "958fb10242d8a540c19dc1c389ce4a6219b97915a9f1648da62608d9bfe4b673"
+  },
   "app.askOctarine.history.actions": {
     "message": "İşlemler",
     "sourceHash": "7d960bf8fee5d2d466f2075429ae282949db27af367e307314b8654ea7968a0c"
@@ -849,6 +961,54 @@
   "app.askOctarine.integrationSources.workspaceSources": {
     "message": "Çalışma alanı kaynakları",
     "sourceHash": "73c1bf17af5a2c8434932fe2fa2ea40a8c5e39252602f6b1d2ea19a03744ed91"
+  },
+  "app.askOctarine.memory.chatOff": {
+    "message": "Bellek kapalı · Bu sohbet için aç",
+    "sourceHash": "61292959c946f9c776591f3fab5885e79e64591cd13761dc036d51179b784cbf"
+  },
+  "app.askOctarine.memory.chatOn": {
+    "message": "Bellek açık · Bu sohbet için kapat",
+    "sourceHash": "58ac91191b424dd297e4299eefb07b2916d723cdb758a1c52d28a644bbbd78d8"
+  },
+  "app.askOctarine.memory.chatToggle": {
+    "message": "Bu sohbette belleği kullan",
+    "sourceHash": "8a4589364b2bb0e3ca2a4021cd6d86f9a901bc001bddd6ed5e178a7f26e5eec5"
+  },
+  "app.askOctarine.memory.edit": {
+    "message": "Düzenle",
+    "sourceHash": "d4afd704d966f987c32a2c5dbc641f65ba0b7b37a31d3c51b266619ce7f0d4b6"
+  },
+  "app.askOctarine.memory.recallAction": {
+    "message": "Belleği çağır",
+    "sourceHash": "7d48c7c46ac3881192529c75bffd1922423dad89a6abbee777fb5268201d51b9"
+  },
+  "app.askOctarine.memory.removeAction": {
+    "message": "Bellekten kaldır",
+    "sourceHash": "5d1c54b44af403056bb9e21a6798186200138e1f805cd7705c9933c3533d14e6"
+  },
+  "app.askOctarine.memory.removed": {
+    "message": "Bellekten kaldırıldı",
+    "sourceHash": "b92a59346842279a3767d8acd54e8d2284a1c2266cb090fcb2aade726eb0d08a"
+  },
+  "app.askOctarine.memory.saveAction": {
+    "message": "Belleğe kaydet",
+    "sourceHash": "641859f1fbe8dc110543da539b576b6726a68fc5c592865d51a40c5e49c0a4d6"
+  },
+  "app.askOctarine.memory.saved": {
+    "message": "Belleğe kaydedildi",
+    "sourceHash": "d33d545257fc07662894e17df0f98d6de8895942e769ec58fce479fe4a7c5834"
+  },
+  "app.askOctarine.memory.undoConflict": {
+    "message": "Bellek o zamandan beri değiştiği için bu bellek değişikliği geri alınamıyor.",
+    "sourceHash": "0635f86578ebd24cb6fc6d09856f26a8b5a02ed836e9aad919c0ca30176dc921"
+  },
+  "app.askOctarine.memory.undoError": {
+    "message": "Bellek değişikliği geri alınamadı.",
+    "sourceHash": "166124a66bba1ffc81154dbe320af1b494a6e854dd862241b8b6cc715d55573f"
+  },
+  "app.askOctarine.memory.updateAction": {
+    "message": "Belleği güncelle",
+    "sourceHash": "e5128ce51ec7f72758a8ccf5d45e8bdce5be27f9382ee3d764b37b2995bc2140"
   },
   "app.askOctarine.mentionChip.openSkillSettings": {
     "message": "{label} beceri ayarlarını aç",
@@ -1328,6 +1488,10 @@
   "app.askOctarine.tokenUsage.unknownCost": {
     "message": "—",
     "sourceHash": "00cdba0e2c9d337270b4fad10d1bdd7cbd1678c3c723e3fbf51b302f0990dfd2"
+  },
+  "app.askOctarine.writeApprovalDecision.actionDetail": {
+    "message": "{description}: {detail}",
+    "sourceHash": "53029f6f3dec5a9ec714f142411a82baea88ebb27a4de21ce1591e4ee2b35336"
   },
   "app.askOctarine.writeApprovalDecision.allow": {
     "message": "İzin ver",
@@ -8664,6 +8828,10 @@
   "app.shortcuts.settings": {
     "message": "Ayarlar",
     "sourceHash": "13d0deb1e8b29a59b0f9436417aa1d0a1d01f10257e5cb50a15978c60ddb0b3d"
+  },
+  "app.shortcuts.splitCodeBlock": {
+    "message": "Kod Bloğunu Böl",
+    "sourceHash": "ce01ec312c10c2dc0ba00495249913824c79e04e0c78f080963b546270e629cb"
   },
   "app.shortcuts.splitPaneHorizontally": {
     "message": "Bölmeyi Yatay Böl",

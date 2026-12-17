@@ -543,6 +543,34 @@
     "message": "Ayer",
     "sourceHash": "2f839f37c15b7e8e03e7ea1825dce860e1b19627683b668942fd7718e0542a4d"
   },
+  "tasks.duplicate.error": {
+    "message": {
+      "one": "No se pudo duplicar la tarea",
+      "many": "No se pudieron duplicar {count} tareas",
+      "other": "No se pudieron duplicar {count} tareas"
+    },
+    "sourceHash": "592d83817acfb3dd6250f3d17496fee63760fc047b0d6ecb65a2d003ca6d5619"
+  },
+  "tasks.duplicate.loading": {
+    "message": {
+      "one": "Duplicando tarea…",
+      "many": "Duplicando {count} tareas…",
+      "other": "Duplicando {count} tareas…"
+    },
+    "sourceHash": "5c2e8efb3f705bd0709481ceb3bfa71118ec51e613c7cddb55b010154ecd33fe"
+  },
+  "tasks.duplicate.success": {
+    "message": {
+      "one": "Tarea duplicada",
+      "many": "{count} tareas duplicadas",
+      "other": "{count} tareas duplicadas"
+    },
+    "sourceHash": "eddf3c661303c5098235b5f72efa7eda3f67b37fa04f6ab6ad5f1a627e9478f4"
+  },
+  "tasks.duplicate.title": {
+    "message": "{title} (copia)",
+    "sourceHash": "e96dddcc05e42621ecfeed7669cc0902311dbeec70d820ba8d4c3a97808f5d00"
+  },
   "tasks.filter.matches": {
     "message": {
       "many": "Coincide con {matches} tareas",
@@ -898,6 +926,26 @@
   "tasks.projectActions.Unpinproject": {
     "message": "Desfijar proyecto",
     "sourceHash": "c6ac877229acd8b9c4b19b52e4dd19ce0a076c7be5c1c74a3d30bb3dac043364"
+  },
+  "tasks.projectActions.duplicateName": {
+    "message": "{name} (copia)",
+    "sourceHash": "b9cfe63e73fc8a58f00ff6f32e8990334f80e9582243ed5893281c177c7ba125"
+  },
+  "tasks.projectActions.duplicateProject": {
+    "message": "Duplicar proyecto",
+    "sourceHash": "50d866fa02cd500ae433c315669208fe714c6a092e50ee4af01d72f4205cc296"
+  },
+  "tasks.projectActions.duplicateProjectFailed": {
+    "message": "No se pudo duplicar {name}",
+    "sourceHash": "b3e6b6ff59c7ddb2aa56a3bb7b7c8e61447bfc99d774d038166bdb87eaed4953"
+  },
+  "tasks.projectActions.duplicatedProject": {
+    "message": "Creado {name}",
+    "sourceHash": "68e13523ec4495f3058cb6f65c85f4bb51744fb4c29c16d4ffe116dea3813025"
+  },
+  "tasks.projectActions.duplicatingProject": {
+    "message": "Duplicando {name}…",
+    "sourceHash": "16e923e1cf50a6a756e874bfe6a89104338c006b7af07c7902c89092ee86af57"
   },
   "tasks.projectDescription.rich.whatYouTypedIsStillHere": {
     "message": "{error} Lo que escribiste sigue aquí.",
@@ -2127,9 +2175,17 @@
     "message": "Cambiar estado de {tasktitleTask}",
     "sourceHash": "0612f944edfd15e838cdb4fdce2ab9946f8005c74e6ffebc964f8f37acffb275"
   },
+  "tasks.taskcard.collapseSubtasks": {
+    "message": "Contraer subtareas",
+    "sourceHash": "170bfe41e6b63bf84ed25a98e99b24ff7093c46e7d4ad901b7840155f96409e2"
+  },
   "tasks.taskcard.createdNewdatetaskfieldscreatedtolocalestring": {
     "message": "Creada {newDateTaskFieldsCreatedTolocalestring}",
     "sourceHash": "8e81280ef1cd3d4a2918c62b8cd4944122837191662d2d7afc1fbd64c1c059dc"
+  },
+  "tasks.taskcard.expandSubtasks": {
+    "message": "Expandir subtareas",
+    "sourceHash": "e901478ea178ff61c45a0812e93d20ee72621355953aaeaaf594b1c1769ddb02"
   },
   "tasks.taskcard.hasDescription": {
     "message": "Tiene descripción",
@@ -2142,6 +2198,10 @@
   "tasks.taskcard.selectTasktitletask": {
     "message": "Seleccionar {tasktitleTask}",
     "sourceHash": "7a51a0a953e7c44c5d5cd02cda14244fb4532cae6aea21032812b73065314013"
+  },
+  "tasks.taskcard.toggleSubtasksOfTasktitle": {
+    "message": "Mostrar u ocultar las subtareas de {taskTitle}",
+    "sourceHash": "19552ac66cdfea5e45c22c49eaf229ba1c0877203ffbca5b6c31dd10efc15283"
   },
   "tasks.taskchip.dueDue": {
     "message": "Vence {due}",
@@ -2306,6 +2366,18 @@
   "tasks.taskcontextmenu.dueDate": {
     "message": "Fecha de vencimiento",
     "sourceHash": "ac67bea506d2828ac747722d8ddad47e83ba5cf7b929ce32f03fbd2b32f03bec"
+  },
+  "tasks.taskcontextmenu.duplicateTask": {
+    "message": "Duplicar",
+    "sourceHash": "e95c338f395d3e100785c93bd6d934d8583efdf197905c5f9a639baf9e340c84"
+  },
+  "tasks.taskcontextmenu.duplicateTasks": {
+    "message": {
+      "one": "Duplicar {count} tarea",
+      "many": "Duplicar {count} tareas",
+      "other": "Duplicar {count} tareas"
+    },
+    "sourceHash": "d2e699162852fdc3fa65f605905fffcf52c3ab86d907cc8c9788901c8b34da0d"
   },
   "tasks.taskcontextmenu.labels": {
     "message": "Categorías",
@@ -2699,6 +2771,10 @@
     "message": "Descartar los míos",
     "sourceHash": "6e714feab8bfc2dd8ec3ba86201bb262bfc3ef730b1b514adf578aaab39dc540"
   },
+  "tasks.taskdetails.duplicateTask": {
+    "message": "Duplicar tarea",
+    "sourceHash": "294e0ae7c673b78ae0e59afe08834348af30a8a4643c609bcccedde5f7685c29"
+  },
   "tasks.taskdetails.editComment": {
     "message": "Editar comentario",
     "sourceHash": "4bf54db0193075d5f42d9579a632eea0738bf9572c02b01e43e0b46c13fe9459"
@@ -2744,8 +2820,8 @@
     "sourceHash": "335e207d01b97640fd7e8afbe90414b76f5ef95139cad46b8a0b0b72c52df639"
   },
   "tasks.taskdetails.openPage": {
-    "message": "Abrir página",
-    "sourceHash": "78174f69ff27c0b42f399d80d2de47fbbdac987b37e9d268b4d66f696158b1ff"
+    "message": "Abrir en pestaña",
+    "sourceHash": "fa109367e84199c681d10685223b20a8a3fedbbc668352ca4d8db09eccfc7af7"
   },
   "tasks.taskdetails.parent": {
     "message": "Tarea superior: {taskTitle}",
@@ -4763,6 +4839,10 @@
     "message": "Copiar referencia de tarea",
     "sourceHash": "459f882ea555d99d571957a76809e84ef3071905ac172a37830d889fa00a6a06"
   },
+  "tasks.usetaskcommandbar.duplicateTask": {
+    "message": "Duplicar tarea",
+    "sourceHash": "8a72b74e9270c3ef61bf4a4d9a45d83c991ec782c5c0e048b48002a2f44f5544"
+  },
   "tasks.usetaskcommandbar.editLabels": {
     "message": "Editar categorías",
     "sourceHash": "62113e29f73d9ec00a6a372860baec723c5671325a71d3a007e9415564cb046f"
@@ -4886,6 +4966,10 @@
   "tasks.usetaskcommandbar.taskDueName": {
     "message": "tarea vencimiento {name}",
     "sourceHash": "d61c130f735da68c2e3d89904d15397726b7346af6800e724845a04417f1835f"
+  },
+  "tasks.usetaskcommandbar.taskDuplicateKeywords": {
+    "message": "tarea, duplicar, duplicado, copiar, clonar, copia, replicar",
+    "sourceHash": "34da09955089a0c94a718b5b73ab3b6aa5953fa76366c2dd5de49fc68bd9b3ba"
   },
   "tasks.usetaskcommandbar.taskIdCopied": {
     "message": "ID de tarea copiado",

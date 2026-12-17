@@ -1427,6 +1427,10 @@
     "message": "yazı tipleri, yazı karakterleri, yazı stilleri",
     "sourceHash": "b1014071276c0afd90c211d2591e4eb3ab15a6fe4ba8e1b846ce10ba2eb0b7cf"
   },
+  "search.components.Settings.settingsSearch.formattingToolbar": {
+    "message": "biçimlendirme araç çubuğu, balon menü, seçim araç çubuğu, metin biçimlendirme, bold, italik, üstü çizili",
+    "sourceHash": "cd31d8b510f555c067586a3b21d6dad93bcc84be1ed4e394b7fa443da7a8cf51"
+  },
   "search.components.Settings.settingsSearch.frontmatter": {
     "message": "ön madde, başlık bilgileri, üst bilgi, yaml, meta veri",
     "sourceHash": "51215d7c3b4b0e54bc81cdac891821ec2a17f58ae41212f3be555e9f3293ba28"

@@ -127,6 +127,90 @@
     "message": "Modelos",
     "sourceHash": "e3e8ef49dc0fbebcda26bd2ee5706388d24e63f70e4bce425d0f77b135feedd0"
   },
+  "settings.ai.memory.changed": {
+    "message": "A memória foi alterada no disco. Descarte seu rascunho para carregar a versão mais recente.",
+    "sourceHash": "bc209ca62e99f1b8ac963b898ac7aa095778e8fd4c34cd323863f4733f1da0bc"
+  },
+  "settings.ai.memory.clear": {
+    "message": "Limpar memória",
+    "sourceHash": "6c29afeed95e5f38b5e881f9a1defe5b0df1049d3b3e0f93ca20a85c77b0226a"
+  },
+  "settings.ai.memory.clearDescription": {
+    "message": "Isso exclui os documentos de memória do espaço de trabalho. Não remove as mensagens de chat existentes nem as cópias no seu histórico de sincronização.",
+    "sourceHash": "82db3ccd5dd6e88155db7b9a4033f06c19e79c1bd5f6b619fc1c99e6e3c9fdf7"
+  },
+  "settings.ai.memory.description": {
+    "message": "Edite o que o Ask Octarine lembra entre conversas neste espaço de trabalho. À medida que a memória cresce, o Octarine a divide em arquivos por tema. Você ainda pode editar todas as entradas aqui. O Ask usa entradas em lista com marcadores sob títulos ##; outros textos são ignorados.",
+    "sourceHash": "a8fe37d5afe24fa03e8439684940d5dc2ea39da1a49b8b213c480244522ce9c6"
+  },
+  "settings.ai.memory.discard": {
+    "message": "Descartar rascunho",
+    "sourceHash": "78e35ef1e1ca412c6ad51d286ffc0652e576ac0e9e072ed002d3f32963d1e28a"
+  },
+  "settings.ai.memory.enable": {
+    "message": "Usar memória do espaço de trabalho",
+    "sourceHash": "358cb3907db6ee30c63765ce49a3bad4fa7522bd4a3cfa28a756174b08cc7433"
+  },
+  "settings.ai.memory.enableDescription": {
+    "message": "O Ask inclui as entradas salvas nos prompts enviados ao provedor selecionado. A memória é armazenada como Markdown em .octarine/ask/ e pode ir junto com Git ou iCloud. Ative a memória apenas em espaços de trabalho em que você confia.",
+    "sourceHash": "764fd16a0ab3c7d8e35858e79e672a440beafaf5d069c99ebb88ea3fdd1561d6"
+  },
+  "settings.ai.memory.import": {
+    "message": "Gerar rascunho de memória a partir de chats anteriores",
+    "sourceHash": "1b7c4cebcbb19c64756e2fbc90f8500aad72539934e2498b5f243552562dbdaf"
+  },
+  "settings.ai.memory.importConfirm": {
+    "message": "Enviar mensagens e gerar rascunho de memória",
+    "sourceHash": "ad178d83f0392e2c48a8730d006998537c1220d2dda50754946cbca1b2b6805b"
+  },
+  "settings.ai.memory.importConsent": {
+    "message": "Isso envia as suas mensagens escritas de todos os chats salvos do Ask neste espaço de trabalho ao provedor de IA selecionado. Suas mensagens podem conter informações privadas. Respostas, anexos e resultados de ferramentas não são enviados. Você revisará e editará o rascunho antes de qualquer coisa ser salva na memória.",
+    "sourceHash": "b2b8e49775e92008da25fe9bcd9a5530a33321a0bb98be834e1783296d510128"
+  },
+  "settings.ai.memory.importEmpty": {
+    "message": "Nenhuma nova memória foi sugerida a partir dos seus chats anteriores.",
+    "sourceHash": "7099a84a5081f67ac9ca7ed6bfeb4ad009fb95f36f4b6a996761fe2ae1713088"
+  },
+  "settings.ai.memory.importError": {
+    "message": "Não foi possível gerar um rascunho de memória a partir dos chats anteriores. Nada foi salvo.",
+    "sourceHash": "ca932c36c62ba108e2963e39ddd1f6fd3b375b83ce078544a6e355e02230630c"
+  },
+  "settings.ai.memory.importReview": {
+    "message": "Revise o rascunho antes de salvar. Edite ou remova o que você não quer que o Ask lembre.",
+    "sourceHash": "3ebd48eefd1fd2eb3a1162b4dbf85bc7551d4b870ae11e6c69083a37680ceefd"
+  },
+  "settings.ai.memory.importStop": {
+    "message": "Parar importação",
+    "sourceHash": "aacfc7eb9bf099a338c3569cf1aab22ea8001e1ea7de2e291c959924d8835a3c"
+  },
+  "settings.ai.memory.importStopping": {
+    "message": "Parando após a solicitação atual…",
+    "sourceHash": "4c6e901ca614bb46eb4df9ef2bb7b40f80f7d1d8871f3146eeea6bfe2a8b04ae"
+  },
+  "settings.ai.memory.importing": {
+    "message": "Analisando chats anteriores…",
+    "sourceHash": "d150fc371d14bbc1647f7e60c52d56e2458b1951522be3a11277a9705607f8dc"
+  },
+  "settings.ai.memory.markdown": {
+    "message": "Markdown da memória",
+    "sourceHash": "8a4704fb0ca65f550154b4e656d471a1d64ba972883652e3ec08cead8eed2192"
+  },
+  "settings.ai.memory.readError": {
+    "message": "Não foi possível ler a memória deste espaço de trabalho.",
+    "sourceHash": "8be06e1eccd0aecbcd3fb13d7e4a2c5af6a42becc84544d91036e21c42e09037"
+  },
+  "settings.ai.memory.save": {
+    "message": "Salvar alterações",
+    "sourceHash": "1c743f39d9808da49cf7dd2af8ff1d9ea508e8a440d9dbf83eb70f228121a8e5"
+  },
+  "settings.ai.memory.saveError": {
+    "message": "Não foi possível salvar a memória deste espaço de trabalho.",
+    "sourceHash": "7dd257219b85a7c30f1998c4201a2f9bcc1bf55ae9bfdd5165649264e02506da"
+  },
+  "settings.ai.memory.title": {
+    "message": "Memória",
+    "sourceHash": "c3434da6d787b022e3a71bd2361ef3c372f7cf15eab05412e4504e2ae7c56671"
+  },
   "settings.ai.providers.aPIProviders": {
     "message": "Provedores de API",
     "sourceHash": "6fdd992d9c556d7d74fa9279e8ab3951a389d96544e1e13a35d359e4da75835f"
@@ -1219,6 +1303,14 @@
     "message": "Mostrar barra de estatísticas do editor",
     "sourceHash": "c73f9089368095c99ab1e81f63b21f8ca5cd42543d80f9865f3219f82a5d6d8b"
   },
+  "settings.editor.showFormattingToolbar": {
+    "message": "Mostrar barra de formatação",
+    "sourceHash": "ca25a2606b3edffee1ba3cbb6115d7cc27245e53276812901d089a5b9901233a"
+  },
+  "settings.editor.showFormattingToolbarDescription": {
+    "message": "Mostrar controles de formatação quando você selecionar texto. Desative para formatar com atalhos de teclado e o menu do botão direito.",
+    "sourceHash": "45e5b5b89dfa9e4b2bf951b33c28092dfdb6368997b570aa72a46d7adba41f6a"
+  },
   "settings.editor.showHeadingGuides": {
     "message": "Mostrar guias de títulos",
     "sourceHash": "ae31e0ef8517c06f41efd01d13e811961d8ad4266a37a14127ceca4b567fed27"
@@ -1550,6 +1642,70 @@
   "settings.files.displayTheNumberOfItemsInEachDirectoryNext": {
     "message": "Exibir a quantidade de itens de cada diretório ao lado do nome.",
     "sourceHash": "7fd30b56f5b1689f0b09f1eada1efc1a276ee0071f1b7882f43f99f3b84e0a93"
+  },
+  "settings.files.exclusions.andMore": {
+    "message": {
+      "one": "e mais {count}",
+      "many": "e mais {count}",
+      "other": "e mais {count}"
+    },
+    "sourceHash": "64bc10e2d9cedbc1c0146308362322a00c431cfeb6e8ed6ea0493ff2c00a0070"
+  },
+  "settings.files.exclusions.checking": {
+    "message": "Verificando exclusões…",
+    "sourceHash": "d3aae0a60d27eb769a504d90a10c6fa4cebc3898021a86376a5b04db77850574"
+  },
+  "settings.files.exclusions.default": {
+    "message": "Padrão",
+    "sourceHash": "50ed6acefb9a63a227c2905f72f0bc86e512cb2b1d0ada9a425a6d13fb4b9c09"
+  },
+  "settings.files.exclusions.description": {
+    "message": "Pastas e arquivos excluídos continuam no disco, mas somem do Octarine: a árvore de arquivos, a busca, os links, as tags, as propriedades, as visualizações, a fixação e a IA. Use um padrão no estilo gitignore por linha. Pastas de dependências e de build, como .venv e node_modules, são excluídas automaticamente.",
+    "sourceHash": "1fe09cb539f420e83ade9d1c9e955e2c07ffd208d76ad00a55c339ae1675e175"
+  },
+  "settings.files.exclusions.excludedCount": {
+    "message": {
+      "one": "{count} item excluído",
+      "many": "{count} itens excluídos",
+      "other": "{count} itens excluídos"
+    },
+    "sourceHash": "40e4e5e1df8514a6d6223c4570277e31e8da5642a83d851bb25733c0a6c9afc3"
+  },
+  "settings.files.exclusions.include": {
+    "message": "Incluir",
+    "sourceHash": "3d2067a326a3549c32ef51fa052067b0488f423bcd148c5e2c8957b24941efb3"
+  },
+  "settings.files.exclusions.patternSyntax": {
+    "message": "Como funcionam os padrões",
+    "sourceHash": "e37b0b10c1ed8e6009795704475f0c8ab0be4be9c0be5b24a7c126c612f91e08"
+  },
+  "settings.files.exclusions.patterns": {
+    "message": "Padrões de exclusão",
+    "sourceHash": "2edbce8f77343312f53c8bffa4d2b5ac094eb53fbd38245db1cf83647eddc0c0"
+  },
+  "settings.files.exclusions.placeholder": {
+    "message": "archive/2019/\n*.draft.md\n!node_modules",
+    "sourceHash": "ba7e57440d4863ceeab6234b791d9b75b181663fe7b3820a2b273ce1b292dde4"
+  },
+  "settings.files.exclusions.reset": {
+    "message": "Redefinir",
+    "sourceHash": "7c2f021a5700fb8562b7f3b0aa25f6f5140ae3cdd23b47ed343d2ffa42f70e00"
+  },
+  "settings.files.exclusions.save": {
+    "message": "Salvar",
+    "sourceHash": "59944fd9a74a21e5004c9c3ba84997f08e1413a48f25f8d26c05e2ec79469fb2"
+  },
+  "settings.files.exclusions.saveFailed": {
+    "message": "Não foi possível salvar as exclusões do espaço de trabalho",
+    "sourceHash": "99b6b69d6ec5a82de3c4bb3a98aeb325dccedd5a62028fdade1b022a8df914e9"
+  },
+  "settings.files.exclusions.saved": {
+    "message": "Exclusões do espaço de trabalho salvas",
+    "sourceHash": "99681c58df1cc838d8003618b18436d33d33996bba25ab078af39f128dcce4eb"
+  },
+  "settings.files.exclusions.title": {
+    "message": "Excluído do espaço de trabalho",
+    "sourceHash": "cb07bb488e35241d45bfab22d78327b2fcaa9def37d245e2f2cf21f834f8286e"
   },
   "settings.files.extensionAlreadyExists": {
     "message": "A extensão já existe",

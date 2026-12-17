@@ -127,6 +127,90 @@
     "message": "模板",
     "sourceHash": "e3e8ef49dc0fbebcda26bd2ee5706388d24e63f70e4bce425d0f77b135feedd0"
   },
+  "settings.ai.memory.changed": {
+    "message": "记忆已在磁盘上更改。请放弃草稿以加载最新版本。",
+    "sourceHash": "bc209ca62e99f1b8ac963b898ac7aa095778e8fd4c34cd323863f4733f1da0bc"
+  },
+  "settings.ai.memory.clear": {
+    "message": "清除记忆",
+    "sourceHash": "6c29afeed95e5f38b5e881f9a1defe5b0df1049d3b3e0f93ca20a85c77b0226a"
+  },
+  "settings.ai.memory.clearDescription": {
+    "message": "这将删除工作区的记忆文档。它不会删除现有的聊天消息，也不会删除同步历史中的副本。",
+    "sourceHash": "82db3ccd5dd6e88155db7b9a4033f06c19e79c1bd5f6b619fc1c99e6e3c9fdf7"
+  },
+  "settings.ai.memory.description": {
+    "message": "编辑 Ask Octarine 在本工作区中跨聊天记住的内容。随着记忆增多，Octarine 会将其拆分为主题文件。你仍可在此编辑所有条目。Ask 使用 ## 标题下的项目符号条目；其他文本会被忽略。",
+    "sourceHash": "a8fe37d5afe24fa03e8439684940d5dc2ea39da1a49b8b213c480244522ce9c6"
+  },
+  "settings.ai.memory.discard": {
+    "message": "放弃草稿",
+    "sourceHash": "78e35ef1e1ca412c6ad51d286ffc0652e576ac0e9e072ed002d3f32963d1e28a"
+  },
+  "settings.ai.memory.enable": {
+    "message": "使用工作区记忆",
+    "sourceHash": "358cb3907db6ee30c63765ce49a3bad4fa7522bd4a3cfa28a756174b08cc7433"
+  },
+  "settings.ai.memory.enableDescription": {
+    "message": "Ask 会将已保存的条目包含在发送给所选提供商的提示中。记忆以 Markdown 格式存储在 .octarine/ask/ 下，可随 Git 或 iCloud 一起迁移。请仅在你信任的工作区中启用记忆。",
+    "sourceHash": "764fd16a0ab3c7d8e35858e79e672a440beafaf5d069c99ebb88ea3fdd1561d6"
+  },
+  "settings.ai.memory.import": {
+    "message": "从过去的聊天中起草记忆",
+    "sourceHash": "1b7c4cebcbb19c64756e2fbc90f8500aad72539934e2498b5f243552562dbdaf"
+  },
+  "settings.ai.memory.importConfirm": {
+    "message": "发送消息并起草记忆",
+    "sourceHash": "ad178d83f0392e2c48a8730d006998537c1220d2dda50754946cbca1b2b6805b"
+  },
+  "settings.ai.memory.importConsent": {
+    "message": "这将把你在本工作区所有已保存 Ask 聊天中撰写的消息发送给所选 AI 提供商。这些消息可能包含私人信息。回复、附件和工具结果不会被发送。在任何内容保存到记忆之前，你都可以查看并编辑草稿。",
+    "sourceHash": "b2b8e49775e92008da25fe9bcd9a5530a33321a0bb98be834e1783296d510128"
+  },
+  "settings.ai.memory.importEmpty": {
+    "message": "过去的聊天中没有建议新的记忆。",
+    "sourceHash": "7099a84a5081f67ac9ca7ed6bfeb4ad009fb95f36f4b6a996761fe2ae1713088"
+  },
+  "settings.ai.memory.importError": {
+    "message": "无法从过去的聊天中起草记忆。未保存任何内容。",
+    "sourceHash": "ca932c36c62ba108e2963e39ddd1f6fd3b375b83ce078544a6e355e02230630c"
+  },
+  "settings.ai.memory.importReview": {
+    "message": "保存前请查看草稿。编辑或删除你不希望 Ask 记住的任何内容。",
+    "sourceHash": "3ebd48eefd1fd2eb3a1162b4dbf85bc7551d4b870ae11e6c69083a37680ceefd"
+  },
+  "settings.ai.memory.importStop": {
+    "message": "停止导入",
+    "sourceHash": "aacfc7eb9bf099a338c3569cf1aab22ea8001e1ea7de2e291c959924d8835a3c"
+  },
+  "settings.ai.memory.importStopping": {
+    "message": "将在当前请求完成后停止…",
+    "sourceHash": "4c6e901ca614bb46eb4df9ef2bb7b40f80f7d1d8871f3146eeea6bfe2a8b04ae"
+  },
+  "settings.ai.memory.importing": {
+    "message": "正在查看过去的聊天…",
+    "sourceHash": "d150fc371d14bbc1647f7e60c52d56e2458b1951522be3a11277a9705607f8dc"
+  },
+  "settings.ai.memory.markdown": {
+    "message": "记忆 Markdown",
+    "sourceHash": "8a4704fb0ca65f550154b4e656d471a1d64ba972883652e3ec08cead8eed2192"
+  },
+  "settings.ai.memory.readError": {
+    "message": "无法读取此工作区的记忆。",
+    "sourceHash": "8be06e1eccd0aecbcd3fb13d7e4a2c5af6a42becc84544d91036e21c42e09037"
+  },
+  "settings.ai.memory.save": {
+    "message": "保存更改",
+    "sourceHash": "1c743f39d9808da49cf7dd2af8ff1d9ea508e8a440d9dbf83eb70f228121a8e5"
+  },
+  "settings.ai.memory.saveError": {
+    "message": "无法保存此工作区的记忆。",
+    "sourceHash": "7dd257219b85a7c30f1998c4201a2f9bcc1bf55ae9bfdd5165649264e02506da"
+  },
+  "settings.ai.memory.title": {
+    "message": "记忆",
+    "sourceHash": "c3434da6d787b022e3a71bd2361ef3c372f7cf15eab05412e4504e2ae7c56671"
+  },
   "settings.ai.providers.aPIProviders": {
     "message": "API 提供方",
     "sourceHash": "6fdd992d9c556d7d74fa9279e8ab3951a389d96544e1e13a35d359e4da75835f"
@@ -1219,6 +1303,14 @@
     "message": "显示编辑器统计栏",
     "sourceHash": "c73f9089368095c99ab1e81f63b21f8ca5cd42543d80f9865f3219f82a5d6d8b"
   },
+  "settings.editor.showFormattingToolbar": {
+    "message": "显示格式工具栏",
+    "sourceHash": "ca25a2606b3edffee1ba3cbb6115d7cc27245e53276812901d089a5b9901233a"
+  },
+  "settings.editor.showFormattingToolbarDescription": {
+    "message": "选中文本时显示格式控件。关闭此选项后，可改用键盘快捷键和右键菜单设置格式。",
+    "sourceHash": "45e5b5b89dfa9e4b2bf951b33c28092dfdb6368997b570aa72a46d7adba41f6a"
+  },
   "settings.editor.showHeadingGuides": {
     "message": "显示标题参考线",
     "sourceHash": "ae31e0ef8517c06f41efd01d13e811961d8ad4266a37a14127ceca4b567fed27"
@@ -1546,6 +1638,66 @@
   "settings.files.displayTheNumberOfItemsInEachDirectoryNext": {
     "message": "在每个目录名称旁显示其中的项目数量。",
     "sourceHash": "7fd30b56f5b1689f0b09f1eada1efc1a276ee0071f1b7882f43f99f3b84e0a93"
+  },
+  "settings.files.exclusions.andMore": {
+    "message": {
+      "other": "还有 {count} 项"
+    },
+    "sourceHash": "64bc10e2d9cedbc1c0146308362322a00c431cfeb6e8ed6ea0493ff2c00a0070"
+  },
+  "settings.files.exclusions.checking": {
+    "message": "正在检查排除项…",
+    "sourceHash": "d3aae0a60d27eb769a504d90a10c6fa4cebc3898021a86376a5b04db77850574"
+  },
+  "settings.files.exclusions.default": {
+    "message": "默认",
+    "sourceHash": "50ed6acefb9a63a227c2905f72f0bc86e512cb2b1d0ada9a425a6d13fb4b9c09"
+  },
+  "settings.files.exclusions.description": {
+    "message": "被排除的文件夹和文件仍保留在磁盘上，但会从 Octarine 中消失：文件树、搜索、链接、标签、属性、视图、固定和 AI 都不再显示。每行写一个类似 gitignore 的模式。依赖和构建文件夹（如 .venv 和 node_modules）会被自动排除。",
+    "sourceHash": "1fe09cb539f420e83ade9d1c9e955e2c07ffd208d76ad00a55c339ae1675e175"
+  },
+  "settings.files.exclusions.excludedCount": {
+    "message": {
+      "other": "{count} 个已排除项"
+    },
+    "sourceHash": "40e4e5e1df8514a6d6223c4570277e31e8da5642a83d851bb25733c0a6c9afc3"
+  },
+  "settings.files.exclusions.include": {
+    "message": "包含",
+    "sourceHash": "3d2067a326a3549c32ef51fa052067b0488f423bcd148c5e2c8957b24941efb3"
+  },
+  "settings.files.exclusions.patternSyntax": {
+    "message": "模式语法说明",
+    "sourceHash": "e37b0b10c1ed8e6009795704475f0c8ab0be4be9c0be5b24a7c126c612f91e08"
+  },
+  "settings.files.exclusions.patterns": {
+    "message": "排除模式",
+    "sourceHash": "2edbce8f77343312f53c8bffa4d2b5ac094eb53fbd38245db1cf83647eddc0c0"
+  },
+  "settings.files.exclusions.placeholder": {
+    "message": "archive/2019/\n*.draft.md\n!node_modules",
+    "sourceHash": "ba7e57440d4863ceeab6234b791d9b75b181663fe7b3820a2b273ce1b292dde4"
+  },
+  "settings.files.exclusions.reset": {
+    "message": "重置",
+    "sourceHash": "7c2f021a5700fb8562b7f3b0aa25f6f5140ae3cdd23b47ed343d2ffa42f70e00"
+  },
+  "settings.files.exclusions.save": {
+    "message": "保存",
+    "sourceHash": "59944fd9a74a21e5004c9c3ba84997f08e1413a48f25f8d26c05e2ec79469fb2"
+  },
+  "settings.files.exclusions.saveFailed": {
+    "message": "保存工作区排除项失败",
+    "sourceHash": "99b6b69d6ec5a82de3c4bb3a98aeb325dccedd5a62028fdade1b022a8df914e9"
+  },
+  "settings.files.exclusions.saved": {
+    "message": "工作区排除项已保存",
+    "sourceHash": "99681c58df1cc838d8003618b18436d33d33996bba25ab078af39f128dcce4eb"
+  },
+  "settings.files.exclusions.title": {
+    "message": "已从工作区排除",
+    "sourceHash": "cb07bb488e35241d45bfab22d78327b2fcaa9def37d245e2f2cf21f834f8286e"
   },
   "settings.files.extensionAlreadyExists": {
     "message": "扩展名已存在",

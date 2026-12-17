@@ -219,6 +219,194 @@
     },
     "sourceHash": "d3a2a8b76f894047e98a360456f50789c3f02c306e6b076ce5aa11b215ce28f3"
   },
+  "editor.contextmenu.addLink": {
+    "message": "Aggiungi link",
+    "sourceHash": "f3ae8129cc35b57fd53f90815e95a0f3011a633e213420856af6e89947f80012"
+  },
+  "editor.contextmenu.clearFormatting": {
+    "message": "Rimuovi formattazione",
+    "sourceHash": "29139d6bbc20fe7aefb81e9cb87c2c2b6e9152c9f14df693b794788cef9dd56e"
+  },
+  "editor.contextmenu.copy": {
+    "message": "Copia",
+    "sourceHash": "9ab396fa5a216cef50d2094e2eec10aea80f60c062346add264d632ec4beae58"
+  },
+  "editor.contextmenu.copyAs": {
+    "message": "Copia come",
+    "sourceHash": "4c58dd5268c546a909d7e9eb955969bb95707ccf200949f510225c39cbb2d037"
+  },
+  "editor.contextmenu.copyAsMarkdown": {
+    "message": "Markdown",
+    "sourceHash": "e9b0c98889ff386e6adef5c1b46b6601fe04b701db59aa627a48273466c07c29"
+  },
+  "editor.contextmenu.copyAsPlainText": {
+    "message": "Testo semplice",
+    "sourceHash": "3ceee6e95bf7c6eddbe234e1ac9545675e03f9c4583fe6050b6476c5daace76c"
+  },
+  "editor.contextmenu.copyAsRichText": {
+    "message": "Testo formattato (HTML)",
+    "sourceHash": "4707771c12136b48d0a06d491a30c35cfcfcde90a727f84b0633b14fddccf4d4"
+  },
+  "editor.contextmenu.copyLinkToThisNote": {
+    "message": "Copia link a questa nota",
+    "sourceHash": "40e7b331b9800b07cfad8c351fc3da1fa138225f779c50b7362e76384d7dc1c0"
+  },
+  "editor.contextmenu.copyLinkToThisSection": {
+    "message": "Copia link a questa sezione",
+    "sourceHash": "64525dfb938525ea944ae7a851d4f7a6bef7ec7cb6945185cd97a892776fd512"
+  },
+  "editor.contextmenu.copyTablePart": {
+    "message": "Copia",
+    "sourceHash": "831da79e7f69f1aa95652d945d7940d0e8037bd9db1c6a99520ed6d741892ea0"
+  },
+  "editor.contextmenu.cut": {
+    "message": "Taglia",
+    "sourceHash": "2534779edaf3241cf4df74e6c5f65ba26eed64f566054d727e6e7caf75cb30c0"
+  },
+  "editor.contextmenu.delete": {
+    "message": "Elimina",
+    "sourceHash": "155aea1cddb083d01c97920f24a83c1cc8e40ffd4c2abaa73eca440062cf32fa"
+  },
+  "editor.contextmenu.deleteColumn": {
+    "message": "Colonna",
+    "sourceHash": "20bd7feaa4b126c9099d5e69001dd1f756b3a5bcf036d5b227ce92d2d8149205"
+  },
+  "editor.contextmenu.deleteRow": {
+    "message": "Riga",
+    "sourceHash": "6867c565ad2899557718b850867a5edb0796e77c579c6f50e35027435c358e7f"
+  },
+  "editor.contextmenu.deleteTable": {
+    "message": "Tabella",
+    "sourceHash": "998e12023356f428d1e77c1cf6196a8be04143a9c22fe0699c44ff683788bf61"
+  },
+  "editor.contextmenu.divider": {
+    "message": "Divisore",
+    "sourceHash": "085aa5dc1646e44e5d9ed18d8596146c7602e7e510efe2c71a1eb3b232036281"
+  },
+  "editor.contextmenu.editLink": {
+    "message": "Modifica link",
+    "sourceHash": "33f18710c7bf548789fd775e70655affb1f900f42e97ac86dd0309182eac8485"
+  },
+  "editor.contextmenu.findInNote": {
+    "message": "Trova nella nota",
+    "sourceHash": "96e94e873611c1b1a811f9599b0a6e35410950cb22cbd2e6f9f66a9261a9d4fa"
+  },
+  "editor.contextmenu.format": {
+    "message": "Formato",
+    "sourceHash": "c585c2b23eebce23ed4bd7288277b451b648e8e5952595098ca3ec1f5d546efd"
+  },
+  "editor.contextmenu.inlineCode": {
+    "message": "Codice inline",
+    "sourceHash": "aa99bce5c9e0f5e1fab21774ba20c2b01529c1966de8cd5885eef568659f2e9d"
+  },
+  "editor.contextmenu.insert": {
+    "message": "Inserisci",
+    "sourceHash": "b4f8e7d9e55b5a64136502da54d05f3e870007196a7dcae06eb6c7fd3d4ea87b"
+  },
+  "editor.contextmenu.insertColumnLeft": {
+    "message": "Inserisci colonna a sinistra",
+    "sourceHash": "4756095819841bca871c618c18538251db340c59c5a51284ebd668156e159b1d"
+  },
+  "editor.contextmenu.insertColumnRight": {
+    "message": "Inserisci colonna a destra",
+    "sourceHash": "ca8fb63e2e8988e5871160e4804574f44f8b054bca97b5a8b276f56a24537ec4"
+  },
+  "editor.contextmenu.insertRowAbove": {
+    "message": "Inserisci riga sopra",
+    "sourceHash": "e9b5d9548a2261ffa7bcfeddf186c8ce211104c0d3034e43fc92c82bf590b6cf"
+  },
+  "editor.contextmenu.insertRowBelow": {
+    "message": "Inserisci riga sotto",
+    "sourceHash": "575819860487f1208c7aedec6825e390a7291e51472b81eca5cce124fe1717bd"
+  },
+  "editor.contextmenu.linkCopied": {
+    "message": "Link copiato",
+    "sourceHash": "678cd18a039acb952b1a64f2d2e7783f47cd979f852a3375a7f05283acdcce94"
+  },
+  "editor.contextmenu.linkToNote": {
+    "message": "Collega a nota",
+    "sourceHash": "7466fff8a188cd104bc3560a803d97a47c23dfcb974036ffe70a48933ed63bf6"
+  },
+  "editor.contextmenu.linkToThisNote": {
+    "message": "Collega a questa nota",
+    "sourceHash": "a791f7ed29e20409c60a179cce55aa101676d4c31afc292b8e5cff8a75a388cb"
+  },
+  "editor.contextmenu.linkToThisSection": {
+    "message": "Collega a questa sezione",
+    "sourceHash": "b4afbef3129ee00488fd2605831d3c85707c0bfe95e09be7cacb434a0dae4c37"
+  },
+  "editor.contextmenu.markDone": {
+    "message": "Segna come completata",
+    "sourceHash": "20f9e4dc9fe18226c118e02eade07ccf0fd76499a8ce4d5fa44b75f11259b3a3"
+  },
+  "editor.contextmenu.markNotDone": {
+    "message": "Segna come non completata",
+    "sourceHash": "4efafafba180c5a18d802b658c2b06c06962bead1230cad0768451cd1b0c7446"
+  },
+  "editor.contextmenu.move": {
+    "message": "Sposta",
+    "sourceHash": "7edbf89cee13e95d435f6c4b7bdf2211f98a46bf09eed38cfd0cce5b9d21841b"
+  },
+  "editor.contextmenu.moveColumnLeft": {
+    "message": "Colonna a sinistra",
+    "sourceHash": "9fa9fd159a3477c6442bb17b408df028a9efd3a2384ce40b715a89a53f5e4a7f"
+  },
+  "editor.contextmenu.moveColumnRight": {
+    "message": "Colonna a destra",
+    "sourceHash": "3e4531fef8777430713a001bc6f418154649c7a38a7ce1daba8c168f63ff9e72"
+  },
+  "editor.contextmenu.moveRowDown": {
+    "message": "Riga giù",
+    "sourceHash": "9c99db4b9cd86259a8bd5083f651d9cd691c404a5f0e4bb1b877562e0d0ce215"
+  },
+  "editor.contextmenu.moveRowUp": {
+    "message": "Riga su",
+    "sourceHash": "135b7c3b419bbc88a441721d4ab36f54e4ec2e69e8770098e01e4f1c0edf1712"
+  },
+  "editor.contextmenu.paste": {
+    "message": "Incolla",
+    "sourceHash": "2bffa6514234a59ed2aa63936542668f6fa3b62875b96c625bf32cddfa391154"
+  },
+  "editor.contextmenu.pasteAsPlainText": {
+    "message": "Incolla come testo semplice",
+    "sourceHash": "4f5a785da25553cc3e6897cd29329f7d1633eb3474189b6069f4e82cd06627e1"
+  },
+  "editor.contextmenu.rewriteWithAi": {
+    "message": "Riscrivi con AI",
+    "sourceHash": "43523c9951e03b7b31a5fe95486ca88515c6cbe69f5ae29ae27c60c2b78bbcaa"
+  },
+  "editor.contextmenu.searchWorkspace": {
+    "message": "Cerca nello spazio di lavoro",
+    "sourceHash": "1e5992a3a35e76448b5d1e9dd2d99fa77c9941254458909229acb174d0364ab1"
+  },
+  "editor.contextmenu.selectAll": {
+    "message": "Seleziona tutto",
+    "sourceHash": "20457dddb8ca4c052ca7e7532f18e19f885944d0d13541e8e0fca78acdecfa4a"
+  },
+  "editor.contextmenu.splitCodeBlock": {
+    "message": "Dividi blocco di codice",
+    "sourceHash": "7e8d9e5034c46bcb09f7bb859e1736508bcb8892a539893416f7cc7c3d3832b1"
+  },
+  "editor.contextmenu.strikethrough": {
+    "message": "Barrato",
+    "sourceHash": "5b6e0da5d2b453910ffae5fcba3c1a659eb566cd351d302aedbf95558d2a768a"
+  },
+  "editor.contextmenu.table": {
+    "message": "Tabella",
+    "sourceHash": "ef55f4f58b3e5e16067695eb60c69443ed54111ffda38352d2c9dc7fda0963bc"
+  },
+  "editor.contextmenu.tableColumn": {
+    "message": "Colonna",
+    "sourceHash": "540d0ff8bff974e24933d823634fa3ca2b3a5b4623d4250c3b0d6b35dc32303d"
+  },
+  "editor.contextmenu.tableRow": {
+    "message": "Riga",
+    "sourceHash": "3faee6c6eed7bf9fc7b83005374d7f308cdc09944dc7e8cb951b698c6ca94577"
+  },
+  "editor.contextmenu.wholeTable": {
+    "message": "Tabella",
+    "sourceHash": "a1afac133179c0bb53489a02dad576981b6200e21bcf30802cbe93757df7f2c7"
+  },
   "editor.doclink.cannotCreate": {
     "message": "Impossibile creare la nota: {reason}",
     "sourceHash": "620e68b6440d0aca18732ecf81d2901f1b8c552d1e039c5c1383ca23c70d4ef9"
@@ -1375,9 +1563,29 @@
     "message": "Immagine SVG",
     "sourceHash": "d75992d5faf744ff89bef5a66a9e0c51fea47bb006505503daaa968bab1411eb"
   },
+  "editor.rawfrontmattereditor.addValue": {
+    "message": "Aggiungi “{value}” come nuovo valore",
+    "sourceHash": "ecbfe528618aa0220d099c4a6d0785a2ec3899192fee90777778e63f2a67646a"
+  },
+  "editor.rawfrontmattereditor.badIndentation": {
+    "message": "L’indentazione non è allineata alle righe sopra",
+    "sourceHash": "47e39892e3fa0404f84dcf2c6d3b622c93b141a30c7ba8f24a6284b1446d2688"
+  },
+  "editor.rawfrontmattereditor.changeTypeTo": {
+    "message": "Cambia {property} in {type}",
+    "sourceHash": "df06cfed0b983dce60a34c918fd81d766db547693b9250ca643466b6cde7399f"
+  },
   "editor.rawfrontmattereditor.couldNotSaveFrontmatter": {
     "message": "Impossibile salvare il frontmatter.",
     "sourceHash": "53f59d284f8b816e565e0e2692ec082172fa51430464af1b797fae58c8e505ba"
+  },
+  "editor.rawfrontmattereditor.duplicateKey": {
+    "message": "Questa proprietà compare più di una volta",
+    "sourceHash": "23a5b3e48c894e50686703735bfbc21e2b7dc2d61e188cc97912ec738f7b6b66"
+  },
+  "editor.rawfrontmattereditor.escToDismiss": {
+    "message": "Esc per chiudere",
+    "sourceHash": "ec37326d69d7b5d7975ae97af8376a58533b7855c6f1becbd96d84efba356aa4"
   },
   "editor.rawfrontmattereditor.frontmatterMustBeAYamlObject": {
     "message": "Il frontmatter deve essere un oggetto YAML.",
@@ -1387,13 +1595,89 @@
     "message": "YAML non valido.",
     "sourceHash": "9ac14b5e8984431d176397a5aa0966b979f9f5fafda45cb072ea47e024fe3c4d"
   },
+  "editor.rawfrontmattereditor.nextMonday": {
+    "message": "Lunedì prossimo",
+    "sourceHash": "4453680e0cbfc66c54f5689a48726cab81c657e7a777ef404410a67b45cd235e"
+  },
+  "editor.rawfrontmattereditor.notACheckbox": {
+    "message": "“{value}” non è vero o falso, quindi la casella appare deselezionata.",
+    "sourceHash": "632f388e135d02d2d7f11267fddf8d8909ef40a9afeaad81d01e7ba1f4d98ff9"
+  },
+  "editor.rawfrontmattereditor.notADate": {
+    "message": "“{value}” non è una data YYYY-MM-DD, quindi le viste non mostrano alcuna data.",
+    "sourceHash": "e2f2ccb1facf081542472a7d79c7fe06d0c869c871860cd86f31dcc9d588bebe"
+  },
+  "editor.rawfrontmattereditor.notADateTime": {
+    "message": "“{value}” non è una data e ora, quindi le viste non mostrano alcuna data.",
+    "sourceHash": "335bee0110964d2eada31e5d31af7d6d7aa197d586b6df2abc33ed3cbe848bc0"
+  },
+  "editor.rawfrontmattereditor.notANumber": {
+    "message": "“{value}” non è un numero, quindi le viste lo considerano vuoto.",
+    "sourceHash": "c18dac9884038b316d688011daf6ac87cc02346709744856f6fc4f5a83e69807"
+  },
+  "editor.rawfrontmattereditor.now": {
+    "message": "Ora",
+    "sourceHash": "d6ef3d4e66ee490ad8b05f3b5022a9102ec59ccbc8fe421fa4f0fc62e3d6bb92"
+  },
+  "editor.rawfrontmattereditor.pickADate": {
+    "message": "Scegli una data…",
+    "sourceHash": "dab92eefe2d64d604c314312bc13f4dddb1bb9b8a4b2528578888257adeb0222"
+  },
   "editor.rawfrontmattereditor.properties": {
     "message": "Proprietà",
     "sourceHash": "a4cf811fddcd88fd86f4ab0c6749b8d5ca6e2d30eaf74c25f151a1405f8e164a"
   },
+  "editor.rawfrontmattereditor.propertyIsType": {
+    "message": "{property} è una proprietà di tipo {type}",
+    "sourceHash": "12ad1205d8b50216ba46a109561ade71c3533ef4142e29da694f1742f6bc6d62"
+  },
   "editor.rawfrontmattereditor.rawFrontmatter": {
     "message": "Frontmatter grezzo",
     "sourceHash": "1ea4ac09dace218c2ddcac958ed549a7d348af3a6fa5b51a6fb9086eea0a061e"
+  },
+  "editor.rawfrontmattereditor.replaceWith": {
+    "message": "Sostituisci con {value}",
+    "sourceHash": "72337db6ff4ba9061a6437006902e93263f2590d994f125255fe91ce71dd5908"
+  },
+  "editor.rawfrontmattereditor.suggestions": {
+    "message": "Suggerimenti proprietà",
+    "sourceHash": "79d0c68fd176f8e182662061c393c85765528393708e85b70366dbc5dec3b2d3"
+  },
+  "editor.rawfrontmattereditor.tabToInsert": {
+    "message": "Tab per inserire",
+    "sourceHash": "58460a33a5773e1aa32e2e5cc080c15382785f78cedf39afa286e55d03d65d15"
+  },
+  "editor.rawfrontmattereditor.today": {
+    "message": "Oggi",
+    "sourceHash": "999c9f8ecc52435745f0671a59b494410ac394922953dd383e88f95fe821ee04"
+  },
+  "editor.rawfrontmattereditor.tomorrow": {
+    "message": "Domani",
+    "sourceHash": "c77335d4e057a0f89a341a161770c1c8b50309315a5460ace1bbcd5a6186e0c9"
+  },
+  "editor.rawfrontmattereditor.typeMismatch": {
+    "message": "Il valore non corrisponde al tipo della proprietà",
+    "sourceHash": "c379c7f472041186d5bb6f5e5e0318dbf5adbea92b6b751c58f26f6c8ab00832"
+  },
+  "editor.rawfrontmattereditor.unclosedList": {
+    "message": "La lista che si apre alla riga {line} non ha la ] di chiusura",
+    "sourceHash": "37b01943db7b6b0e1a576237b9617cfa6bb7cf01507545cee220d5f9ebf5976c"
+  },
+  "editor.rawfrontmattereditor.unclosedMap": {
+    "message": "La mappa che si apre alla riga {line} non viene mai chiusa",
+    "sourceHash": "61ffec674746a98ff30ed38ec3ac39d232879608e64ff785eaf491815ba3e8dd"
+  },
+  "editor.rawfrontmattereditor.unclosedQuote": {
+    "message": "La stringa che si apre alla riga {line} non viene mai chiusa",
+    "sourceHash": "bd8ec8b31f80f4545fe122c44193d1b457146b1edd43c6f335366201da8a9432"
+  },
+  "editor.rawfrontmattereditor.usingLastSavedProperties": {
+    "message": "Uso le proprietà salvate l’ultima volta",
+    "sourceHash": "86be8bf5ac582ff060a9b41c4bfecd3a9b8ed39bd9c47903c301fb9f84e73801"
+  },
+  "editor.rawfrontmattereditor.yamlProblem": {
+    "message": "Riga {line}, colonna {column} · {problem}",
+    "sourceHash": "6e7603a536b213cebad0c2765535bf5c48a3131173152541bfe0cfe931ccb187"
   },
   "editor.referencesrow.backlinks": {
     "message": {
