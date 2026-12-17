@@ -1006,6 +1006,10 @@
     "message": "Could not undo the memory change.",
     "description": "Error when restoring the previous memory file fails."
   },
+  "app.askOctarine.memory.updateAction": {
+    "message": "Update memory",
+    "description": "Write approval action when Ask proposes replacing an existing memory entry."
+  },
   "app.askOctarine.mentionChip.openSkillSettings": {
     "message": "Open {label} skill settings",
     "description": "askOctarine / mentionChip: application-owned label or notification."
@@ -1484,6 +1488,10 @@
   "app.askOctarine.tokenUsage.unknownCost": {
     "message": "—",
     "description": "askOctarine / tokenUsage: placeholder shown when the cost cannot be estimated because prices are unknown."
+  },
+  "app.askOctarine.writeApprovalDecision.actionDetail": {
+    "message": "{description}: {detail}",
+    "description": "Write approval tooltip line: an already-localized action (e.g. Save to memory) followed by its user-owned detail text."
   },
   "app.askOctarine.writeApprovalDecision.allow": {
     "message": "Allow",
