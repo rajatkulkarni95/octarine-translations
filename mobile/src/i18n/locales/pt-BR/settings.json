@@ -1563,6 +1563,14 @@
     "message": "Oculta",
     "sourceHash": "2c44c6d25003bddd48e7b5909398bf9c2aab2375ed6f5e7f0f191408ad4f812b"
   },
+  "settings.whatsNew.clearSearch": {
+    "message": "Limpar busca",
+    "sourceHash": "b203da758583f0560ebd36e6d8a0f1410d5af62f3966695cbc50ab3a4c1d5632"
+  },
+  "settings.whatsNew.tryAgain": {
+    "message": "Tentar novamente",
+    "sourceHash": "0fb2fc4509d33fee2c50fd8462680d9d319f0ee3e68b51bc83ae5662f8752a7c"
+  },
   "settings.widgetTheme.ayu": {
     "message": "Ayu",
     "sourceHash": "b1f85dc7b39d957ed14daa65a64c171791a7eb74abc07d02c20981bac887290f"
