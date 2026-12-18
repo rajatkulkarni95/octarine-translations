@@ -47,6 +47,10 @@
     "message": "Copiar enlace",
     "sourceHash": "9674c313acbe236c593fb23fbe7cd4f324c63cc69b0f56b7f0bb3c3075e982d0"
   },
+  "sharing.panel.copyPassword": {
+    "message": "Copiar contraseña",
+    "sourceHash": "c7aad6a835f9056205515dbe48393370d53e69545e30d7d094d47b52988521be"
+  },
   "sharing.panel.create": {
     "message": "Crear enlace",
     "sourceHash": "8eae8b1f8b340d5cc234f873a169d4c972bc026703df74c09f86173cf0427efb"
@@ -66,6 +70,10 @@
   "sharing.panel.expires": {
     "message": "Caduca",
     "sourceHash": "663cc1b7ad8719080e57c4f63fad147cac67d99ea219fb65876ba5c2b8c96459"
+  },
+  "sharing.panel.linkCopied": {
+    "message": "Enlace copiado",
+    "sourceHash": "e159d3b3ad8385026874a0759ccf0822efb74c9f5e8d573daf804e85722ef4c4"
   },
   "sharing.panel.loadFailed": {
     "message": "No se pudieron cargar los detalles de este enlace.",
@@ -87,9 +95,29 @@
     "message": "Compartida desde otra cuenta",
     "sourceHash": "963dcd8523d003a7a6a01d921ee2d6666efb062e55e3565350f5f2c36b5edba6"
   },
+  "sharing.panel.passwordCopied": {
+    "message": "Contraseña copiada",
+    "sourceHash": "73536318b31e09e2f40bd832b29e1cb41f83b0d7dacd927aea0a2a482597dd82"
+  },
+  "sharing.panel.passwordOff": {
+    "message": "Desactivado",
+    "sourceHash": "eb57d7f518ff7d6957e4157ca83837e54c3d4b2ab82305274317677f680c60bd"
+  },
+  "sharing.panel.properties": {
+    "message": "Propiedades",
+    "sourceHash": "3ee7474aebac6089c279a1191c1e88a62f6b5af6bcf4e36e068c2b4e4322a46d"
+  },
+  "sharing.panel.propertiesHidden": {
+    "message": "Oculta",
+    "sourceHash": "3a9816586afe5f22055bb7b8a71ef23911f4030c0be6c55b6248e622392bda53"
+  },
   "sharing.panel.retry": {
     "message": "Reintentar",
     "sourceHash": "bd14aed6f142b8e150b2bcbf2759dfdce1e0e7d6031581c8fede5b5d7463e0eb"
+  },
+  "sharing.panel.share": {
+    "message": "Compartir",
+    "sourceHash": "2c5a2f2cd4e380666e8c48e6936ce57c1398d00e45e5295d17ab1e0a221452ff"
   },
   "sharing.panel.shareSheetFailed": {
     "message": "No se pudo abrir la hoja de compartir",
@@ -126,6 +154,10 @@
   "sharing.panel.titlePlaceholder": {
     "message": "Título de la nota",
     "sourceHash": "0c586b4f74514cbc8659bfceaeb264f00d38b6b1d3cac825cf74c226eb63ece0"
+  },
+  "sharing.panel.updating": {
+    "message": "Actualizando...",
+    "sourceHash": "733241769d69dbd63e6fbe7f5be7f03624bef4d2e1130b465929bfa5cea6c2f4"
   },
   "sharing.settings.allSaved": {
     "message": "Cambios guardados",
