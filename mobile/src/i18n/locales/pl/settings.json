@@ -701,6 +701,10 @@
     "message": "Następny",
     "sourceHash": "af83703aba37d5b3accca1fd3018333ac0b0bd76dd4d6663270d60791eb882fc"
   },
+  "settings.page.whatsNew": {
+    "message": "Co nowego",
+    "sourceHash": "d4772a458a1373fbd83fffe9f469d3a2ef0af2597e3cce312cadfc491ccf47c1"
+  },
   "settings.page.workspace": {
     "message": "Przestrzeń robocza",
     "sourceHash": "d6e6ce6f94857442de4fdaf1eb90fa875c87f0ae8b7d7b06431588e1a47fe915"
@@ -1568,9 +1572,45 @@
     "message": "Ukryte",
     "sourceHash": "2c44c6d25003bddd48e7b5909398bf9c2aab2375ed6f5e7f0f191408ad4f812b"
   },
+  "settings.whatsNew.allUpdates": {
+    "message": "Wszystkie aktualizacje",
+    "sourceHash": "1692283ca61169abd0c7afae9ef26454f745148f8896a8488acfdac405d4ba3a"
+  },
+  "settings.whatsNew.buildAndDate": {
+    "message": "{build} · {date}",
+    "sourceHash": "911a209b304fa699888ccd38ce84d557755a2d6fe4a14ca448e6b0f1078d8016"
+  },
   "settings.whatsNew.clearSearch": {
     "message": "Wyczyść wyszukiwanie",
     "sourceHash": "b203da758583f0560ebd36e6d8a0f1410d5af62f3966695cbc50ab3a4c1d5632"
+  },
+  "settings.whatsNew.couldNotLoad": {
+    "message": "Nie udało się wczytać informacji o wydaniu.",
+    "sourceHash": "f7285392b69686a87d48860fcfb750c7c07d83c74307a979a95bb233d2eee671"
+  },
+  "settings.whatsNew.empty": {
+    "message": "Brak informacji o wydaniach.",
+    "sourceHash": "572615d2f421146227046453d500473e3ca9bfd04116b2bba93ea4640160c2f5"
+  },
+  "settings.whatsNew.latest": {
+    "message": "Najnowsza",
+    "sourceHash": "fcf81fe6ae69d7b49753e0b14a5e17007249dcaa34317bd900c2506b500f0dd4"
+  },
+  "settings.whatsNew.loading": {
+    "message": "Wczytywanie informacji o wydaniach…",
+    "sourceHash": "0c60824162c904ee67944cd44644f4049410d1fd524eba701d0fbe08af288131"
+  },
+  "settings.whatsNew.noResults": {
+    "message": "Brak informacji o wydaniach pasujących do „{query}”",
+    "sourceHash": "63ed1027c27514417f73f1cbec6475e9b936d74a62765296667028fec2bc2913"
+  },
+  "settings.whatsNew.searchPlaceholder": {
+    "message": "Szukaj w informacjach o wydaniach",
+    "sourceHash": "952d33b1cb23c37ec7ffff1bd9164b91ed574f42d67d9cb7c36f1990a984eaa7"
+  },
+  "settings.whatsNew.title": {
+    "message": "Co nowego",
+    "sourceHash": "5bedcc3684c401a7bad319dfd840f759f4e73f2b6662caaf06fbc71fce82817b"
   },
   "settings.whatsNew.tryAgain": {
     "message": "Spróbuj ponownie",
