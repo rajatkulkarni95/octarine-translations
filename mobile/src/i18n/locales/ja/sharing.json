@@ -64,8 +64,12 @@
     "sourceHash": "29c079dde9fb6e7259f61285926510b5dece6703c74d7010060b01305645562a"
   },
   "sharing.panel.expires": {
-    "message": "期限",
-    "sourceHash": "663cc1b7ad8719080e57c4f63fad147cac67d99ea219fb65876ba5c2b8c96459"
+    "message": "有効期限",
+    "sourceHash": "f9e17f8ab67d05d28a8724dbf9c0350c5c7a857b1742fd0b7dd155e86695b79c"
+  },
+  "sharing.panel.hidePassword": {
+    "message": "パスワードを隠す",
+    "sourceHash": "79ee524e927493cb541d8cbb6c983171a096574b4e8f302f56cb71bc0b8ae2c0"
   },
   "sharing.panel.linkCopied": {
     "message": "リンクをコピーしました",
@@ -79,6 +83,10 @@
     "message": "読み込み中...",
     "sourceHash": "d7a13714118371e4e8d21504bf137d75f7534a4ded755bb9cbbdf7debed271bb"
   },
+  "sharing.panel.openLink": {
+    "message": "共有ページを開く",
+    "sourceHash": "42b73c492267108513b2e2ac17168352de4b8aaf79dc2175587cfddedabe74f5"
+  },
   "sharing.panel.otherAccount.description": {
     "message": "このノートにはリンクがありますが、このデバイスの共有アカウントのものではありません。チームシートなど別のライセンスで作成されたか、停止されています。",
     "sourceHash": "9e5976bca8335d1533e9e2f54af51d38c9c6a7c7db30c0031573c1efe8db176e"
@@ -91,13 +99,33 @@
     "message": "別のアカウントで共有済み",
     "sourceHash": "963dcd8523d003a7a6a01d921ee2d6666efb062e55e3565350f5f2c36b5edba6"
   },
+  "sharing.panel.password": {
+    "message": "パスワード",
+    "sourceHash": "1718fec57fad51ce4304c409cfa180f4b85b1751932289d8abeabfe06b6a12ce"
+  },
   "sharing.panel.passwordCopied": {
     "message": "パスワードをコピーしました",
     "sourceHash": "73536318b31e09e2f40bd832b29e1cb41f83b0d7dacd927aea0a2a482597dd82"
   },
+  "sharing.panel.passwordCopyFailed": {
+    "message": "パスワードをコピーできませんでした",
+    "sourceHash": "1383c827aac80406a08788c29b39214b4675a1ca75b0970dd8fc56f83d5eebc5"
+  },
+  "sharing.panel.passwordFooter": {
+    "message": "パスワードはリンクとは別の方法で送ってください。解除するには、共有を停止して新しいリンクを作成してください。",
+    "sourceHash": "570449cbbb63ed67b0ced0844132e2f4a3317519d86a25d61daca02c9197e1a9"
+  },
+  "sharing.panel.passwordLoadFailed": {
+    "message": "パスワードを読み込めませんでした",
+    "sourceHash": "f773c776715a1bc8c98ee3bca3e33b3abf2d57940298f1d4a7d3bd5753f7b691"
+  },
   "sharing.panel.passwordOff": {
     "message": "オフ",
     "sourceHash": "eb57d7f518ff7d6957e4157ca83837e54c3d4b2ab82305274317677f680c60bd"
+  },
+  "sharing.panel.passwordOn": {
+    "message": "オン",
+    "sourceHash": "956cec0546f84b3eb7b6783edf89c1bbb60db323e25301e5411329c573a683ec"
   },
   "sharing.panel.properties": {
     "message": "プロパティ",
@@ -106,6 +134,10 @@
   "sharing.panel.propertiesHidden": {
     "message": "非表示",
     "sourceHash": "3a9816586afe5f22055bb7b8a71ef23911f4030c0be6c55b6248e622392bda53"
+  },
+  "sharing.panel.propertiesShown": {
+    "message": "表示",
+    "sourceHash": "b30d15674e6230ecc092048ec0e492ecfd135815680f72faa6a23b2a3c4f3eee"
   },
   "sharing.panel.retry": {
     "message": "再試行",
@@ -119,9 +151,17 @@
     "message": "共有シートを開けませんでした",
     "sourceHash": "af263c02f27ab84a03a9a25e3461b5f195803f39cf7d00c84efec357a53b279f"
   },
+  "sharing.panel.shareWithPassword": {
+    "message": "パスワード付きリンクを共有",
+    "sourceHash": "6bd6c938ac8e0444b4b21c08f347a7ddd67e39d3d6b855fd3d8a0e341409e5ab"
+  },
   "sharing.panel.sharedTitle": {
     "message": "共有済み",
     "sourceHash": "9080981dab559d7faa1eef9d18a8e6432e9c7dd7c3c7d03a72631cb08c014478"
+  },
+  "sharing.panel.showPassword": {
+    "message": "パスワードを表示",
+    "sourceHash": "07e0f9a40ac1595f4e8276a89ba02edff3532ddfa693ca4b91468f8fbe9e49ed"
   },
   "sharing.panel.stop": {
     "message": "共有を停止",
@@ -150,6 +190,10 @@
   "sharing.panel.titlePlaceholder": {
     "message": "ノートのタイトル",
     "sourceHash": "0c586b4f74514cbc8659bfceaeb264f00d38b6b1d3cac825cf74c226eb63ece0"
+  },
+  "sharing.panel.update": {
+    "message": "共有コピーを更新",
+    "sourceHash": "8e27b9e1d0773e896219de5b29bf13b3d58e1946c95f7068668f34001dfdfd6a"
   },
   "sharing.panel.updating": {
     "message": "更新中...",

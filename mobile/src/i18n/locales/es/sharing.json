@@ -69,7 +69,11 @@
   },
   "sharing.panel.expires": {
     "message": "Caduca",
-    "sourceHash": "663cc1b7ad8719080e57c4f63fad147cac67d99ea219fb65876ba5c2b8c96459"
+    "sourceHash": "f9e17f8ab67d05d28a8724dbf9c0350c5c7a857b1742fd0b7dd155e86695b79c"
+  },
+  "sharing.panel.hidePassword": {
+    "message": "Ocultar contraseña",
+    "sourceHash": "79ee524e927493cb541d8cbb6c983171a096574b4e8f302f56cb71bc0b8ae2c0"
   },
   "sharing.panel.linkCopied": {
     "message": "Enlace copiado",
@@ -83,6 +87,10 @@
     "message": "Cargando...",
     "sourceHash": "d7a13714118371e4e8d21504bf137d75f7534a4ded755bb9cbbdf7debed271bb"
   },
+  "sharing.panel.openLink": {
+    "message": "Abrir página compartida",
+    "sourceHash": "42b73c492267108513b2e2ac17168352de4b8aaf79dc2175587cfddedabe74f5"
+  },
   "sharing.panel.otherAccount.description": {
     "message": "Esta nota tiene un enlace, pero no está en la cuenta con la que este dispositivo comparte. Se creó con un puesto de equipo o con otra licencia, o se detuvo.",
     "sourceHash": "9e5976bca8335d1533e9e2f54af51d38c9c6a7c7db30c0031573c1efe8db176e"
@@ -95,13 +103,33 @@
     "message": "Compartida desde otra cuenta",
     "sourceHash": "963dcd8523d003a7a6a01d921ee2d6666efb062e55e3565350f5f2c36b5edba6"
   },
+  "sharing.panel.password": {
+    "message": "Contraseña",
+    "sourceHash": "1718fec57fad51ce4304c409cfa180f4b85b1751932289d8abeabfe06b6a12ce"
+  },
   "sharing.panel.passwordCopied": {
     "message": "Contraseña copiada",
     "sourceHash": "73536318b31e09e2f40bd832b29e1cb41f83b0d7dacd927aea0a2a482597dd82"
   },
+  "sharing.panel.passwordCopyFailed": {
+    "message": "No se pudo copiar la contraseña",
+    "sourceHash": "1383c827aac80406a08788c29b39214b4675a1ca75b0970dd8fc56f83d5eebc5"
+  },
+  "sharing.panel.passwordFooter": {
+    "message": "Envíala por separado del enlace. Para quitarla, deja de compartir y crea un enlace nuevo.",
+    "sourceHash": "570449cbbb63ed67b0ced0844132e2f4a3317519d86a25d61daca02c9197e1a9"
+  },
+  "sharing.panel.passwordLoadFailed": {
+    "message": "No se pudo cargar la contraseña",
+    "sourceHash": "f773c776715a1bc8c98ee3bca3e33b3abf2d57940298f1d4a7d3bd5753f7b691"
+  },
   "sharing.panel.passwordOff": {
     "message": "Desactivado",
     "sourceHash": "eb57d7f518ff7d6957e4157ca83837e54c3d4b2ab82305274317677f680c60bd"
+  },
+  "sharing.panel.passwordOn": {
+    "message": "Activada",
+    "sourceHash": "956cec0546f84b3eb7b6783edf89c1bbb60db323e25301e5411329c573a683ec"
   },
   "sharing.panel.properties": {
     "message": "Propiedades",
@@ -110,6 +138,10 @@
   "sharing.panel.propertiesHidden": {
     "message": "Oculta",
     "sourceHash": "3a9816586afe5f22055bb7b8a71ef23911f4030c0be6c55b6248e622392bda53"
+  },
+  "sharing.panel.propertiesShown": {
+    "message": "Visibles",
+    "sourceHash": "b30d15674e6230ecc092048ec0e492ecfd135815680f72faa6a23b2a3c4f3eee"
   },
   "sharing.panel.retry": {
     "message": "Reintentar",
@@ -123,9 +155,17 @@
     "message": "No se pudo abrir la hoja de compartir",
     "sourceHash": "af263c02f27ab84a03a9a25e3461b5f195803f39cf7d00c84efec357a53b279f"
   },
+  "sharing.panel.shareWithPassword": {
+    "message": "Compartir enlace con contraseña",
+    "sourceHash": "6bd6c938ac8e0444b4b21c08f347a7ddd67e39d3d6b855fd3d8a0e341409e5ab"
+  },
   "sharing.panel.sharedTitle": {
     "message": "Compartida",
     "sourceHash": "9080981dab559d7faa1eef9d18a8e6432e9c7dd7c3c7d03a72631cb08c014478"
+  },
+  "sharing.panel.showPassword": {
+    "message": "Mostrar contraseña",
+    "sourceHash": "07e0f9a40ac1595f4e8276a89ba02edff3532ddfa693ca4b91468f8fbe9e49ed"
   },
   "sharing.panel.stop": {
     "message": "Dejar de compartir",
@@ -154,6 +194,10 @@
   "sharing.panel.titlePlaceholder": {
     "message": "Título de la nota",
     "sourceHash": "0c586b4f74514cbc8659bfceaeb264f00d38b6b1d3cac825cf74c226eb63ece0"
+  },
+  "sharing.panel.update": {
+    "message": "Actualizar copia compartida",
+    "sourceHash": "8e27b9e1d0773e896219de5b29bf13b3d58e1946c95f7068668f34001dfdfd6a"
   },
   "sharing.panel.updating": {
     "message": "Actualizando...",
