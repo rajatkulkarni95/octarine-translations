@@ -45,6 +45,10 @@
     "description": "Share note sheet: accessibility label of the button copying the shared link.",
     "message": "Copy link"
   },
+  "sharing.panel.copyPassword": {
+    "description": "Share note sheet: password page: button copying the link's password.",
+    "message": "Copy password"
+  },
   "sharing.panel.create": {
     "description": "Share note sheet: main button that publishes the note.",
     "message": "Create link"
@@ -61,21 +65,17 @@
     "description": "Share note sheet: title passed to the system share sheet when the share has no title; recipients may see it.",
     "message": "Shared note"
   },
-  "sharing.panel.description": {
-    "description": "Share note sheet: subtitle before the note is shared.",
-    "message": "Anyone with the link can read it in a browser."
-  },
   "sharing.panel.expires": {
-    "description": "Share note sheet: label of the expiry picker for an already shared note.",
+    "description": "Share note sheet: row label of the link expiry picker; the value is the expiry date or length.",
     "message": "Expires"
   },
-  "sharing.panel.footer": {
-    "description": "Share note sheet: footnote under the Create link button.",
-    "message": "Uploads this note and its images. You can stop sharing anytime."
+  "sharing.panel.hidePassword": {
+    "description": "Share note sheet: password page: accessibility label of the button hiding the password.",
+    "message": "Hide password"
   },
-  "sharing.panel.linkExpires": {
-    "description": "Share note sheet: label of the expiry picker before sharing.",
-    "message": "Link expires"
+  "sharing.panel.linkCopied": {
+    "description": "Share note sheet: toast when the link was copied because the system share sheet isn't available.",
+    "message": "Link copied"
   },
   "sharing.panel.loadFailed": {
     "description": "Share note sheet: error when the shared link's details couldn't be fetched.",
@@ -85,9 +85,9 @@
     "description": "Share note sheet: main button label while the share's details load.",
     "message": "Loading..."
   },
-  "sharing.panel.openHint": {
-    "description": "Share note sheet: hint under the shared link's URL.",
-    "message": "Tap to open in your browser"
+  "sharing.panel.openLink": {
+    "description": "Share note sheet: accessibility label of the shared link field; tapping opens the shared page in the browser.",
+    "message": "Open shared page"
   },
   "sharing.panel.otherAccount.description": {
     "description": "Share note sheet: notice body when the note's link isn't on this device's sharing account.",
@@ -101,41 +101,69 @@
     "description": "Share note sheet: notice heading when the note's link isn't on this device's sharing account.",
     "message": "Shared from another account"
   },
+  "sharing.panel.password": {
+    "description": "Share note sheet: row label for password protection (a switch before the link exists, then a row opening the password page), and the title of that page.",
+    "message": "Password"
+  },
+  "sharing.panel.passwordCopied": {
+    "description": "Share note sheet: password page: toast after copying the password.",
+    "message": "Password copied"
+  },
+  "sharing.panel.passwordCopyFailed": {
+    "description": "Share note sheet: password page: error toast when the password couldn't be copied.",
+    "message": "Couldn't copy the password"
+  },
+  "sharing.panel.passwordFooter": {
+    "description": "Share note sheet: password page: note under the actions. Protection can't be removed from an existing link.",
+    "message": "Send it separately from the link. To remove it, stop sharing and create a new link."
+  },
+  "sharing.panel.passwordLoadFailed": {
+    "description": "Share note sheet: password page: shown in the password field when the password couldn't be fetched.",
+    "message": "Couldn't load the password"
+  },
+  "sharing.panel.passwordOff": {
+    "description": "Share note sheet: value of the Password row when the link has no password.",
+    "message": "Off"
+  },
+  "sharing.panel.passwordOn": {
+    "description": "Share note sheet: value of the Password row when the link is password protected.",
+    "message": "On"
+  },
+  "sharing.panel.properties": {
+    "description": "Share note sheet: row label of the picker that shows or hides the note's properties (tags, dates, other fields) on the shared page.",
+    "message": "Properties"
+  },
+  "sharing.panel.propertiesHidden": {
+    "description": "Share note sheet: Properties picker option and value: the note's properties are left off the shared page.",
+    "message": "Hidden"
+  },
+  "sharing.panel.propertiesShown": {
+    "description": "Share note sheet: Properties picker option and value: the note's properties appear on the shared page.",
+    "message": "Shown"
+  },
   "sharing.panel.retry": {
     "description": "Share note sheet: button that reloads the share's details.",
     "message": "Retry"
   },
-  "sharing.panel.save": {
-    "description": "Share note sheet: main button that updates the shared copy.",
-    "message": "Save changes"
-  },
-  "sharing.panel.saving": {
-    "description": "Share note sheet: main button label while changes to the shared note are saved.",
-    "message": "Saving..."
-  },
-  "sharing.panel.shareLink": {
-    "description": "Share note sheet: accessibility label of the button opening the system share sheet for the link.",
-    "message": "Share link"
+  "sharing.panel.share": {
+    "description": "Share note sheet: button opening the system share sheet with the link.",
+    "message": "Share"
   },
   "sharing.panel.shareSheetFailed": {
     "description": "Share note sheet: error toast when the iOS share sheet fails to open.",
     "message": "Couldn't open the share sheet"
   },
-  "sharing.panel.sharedDescription": {
-    "description": "Share note sheet: subtitle when the note is shared.",
-    "message": "Anyone with the link can read it."
+  "sharing.panel.shareWithPassword": {
+    "description": "Share note sheet: password page: row opening the system share sheet with a link that already includes the password, so recipients aren't asked for it.",
+    "message": "Share link with password"
   },
   "sharing.panel.sharedTitle": {
     "description": "Share note sheet: title when the note already has a public link.",
     "message": "Shared"
   },
-  "sharing.panel.showProperties": {
-    "description": "Share note sheet: switch that includes the note's properties on the shared page.",
-    "message": "Show properties"
-  },
-  "sharing.panel.showPropertiesDescription": {
-    "description": "Share note sheet: explains the Show properties switch.",
-    "message": "Tags, dates and other fields"
+  "sharing.panel.showPassword": {
+    "description": "Share note sheet: password page: accessibility label of the button revealing the password.",
+    "message": "Show password"
   },
   "sharing.panel.stop": {
     "description": "Share note sheet: destructive button that removes the public link.",
@@ -164,6 +192,14 @@
   "sharing.panel.titlePlaceholder": {
     "description": "Share note sheet: placeholder of the title field.",
     "message": "Note title"
+  },
+  "sharing.panel.update": {
+    "description": "Share note sheet: row that uploads the note's latest content to its shared page.",
+    "message": "Update shared copy"
+  },
+  "sharing.panel.updating": {
+    "description": "Share note sheet: label of the update row while the shared page is being updated.",
+    "message": "Updating..."
   },
   "sharing.settings.allSaved": {
     "description": "Sharing settings screen: disabled save button label when nothing has changed.",

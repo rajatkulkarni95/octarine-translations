@@ -697,6 +697,10 @@
     "description": "Title of the Settings page listing upcoming reminders and snoozed captures.",
     "message": "Upcoming"
   },
+  "settings.page.whatsNew": {
+    "description": "Settings menu row and the title of the page it opens: release notes for every iOS build.",
+    "message": "What's new"
+  },
   "settings.page.workspace": {
     "description": "Settings search: name of the workspace details page, shown under results that live on it (e.g. Rename workspace).",
     "message": "Workspace"
@@ -1600,6 +1604,50 @@
   "settings.value.toolbarHidden": {
     "description": "Settings menu, Toolbar row: the keyboard toolbar is hidden.",
     "message": "Hidden"
+  },
+  "settings.whatsNew.allUpdates": {
+    "description": "Row at the bottom of the What's new sheet that opens the list of every build's release notes.",
+    "message": "All updates"
+  },
+  "settings.whatsNew.buildAndDate": {
+    "description": "Line under the What's new sheet title. {build} is the build name from the changelog, e.g. \"Build 88\"; {date} is its release day, e.g. \"December 17\".",
+    "message": "{build} · {date}"
+  },
+  "settings.whatsNew.clearSearch": {
+    "description": "What’s new page: accessibility label of the button that clears the search field.",
+    "message": "Clear search"
+  },
+  "settings.whatsNew.couldNotLoad": {
+    "description": "What's new page: shown when the release notes could not be downloaded, e.g. offline.",
+    "message": "Couldn't load the release notes."
+  },
+  "settings.whatsNew.empty": {
+    "description": "What's new page: shown when there are no release notes to list.",
+    "message": "No release notes yet."
+  },
+  "settings.whatsNew.latest": {
+    "description": "What's new page: label beside the newest build's date.",
+    "message": "Latest"
+  },
+  "settings.whatsNew.loading": {
+    "description": "What's new page: shown while the release notes download.",
+    "message": "Loading release notes…"
+  },
+  "settings.whatsNew.noResults": {
+    "description": "What’s new page: shown when no release notes match the search. {query} is what the person typed.",
+    "message": "No release notes match “{query}”"
+  },
+  "settings.whatsNew.searchPlaceholder": {
+    "description": "Placeholder of the search field at the top of the What’s new page, which searches every build’s release notes.",
+    "message": "Search release notes"
+  },
+  "settings.whatsNew.title": {
+    "description": "Title of the sheet that opens by itself after the app updates, listing what changed in the new build.",
+    "message": "What's new"
+  },
+  "settings.whatsNew.tryAgain": {
+    "description": "What's new page: button that downloads the release notes again after a failure.",
+    "message": "Try again"
   },
   "settings.widgetTheme.ayu": {
     "description": "Settings > Appearance > Widget color: name of a home screen widget colour, after the theme it comes from. Usually kept as the theme's proper name.",

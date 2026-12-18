@@ -63,21 +63,9 @@
     "message": "Note partagée",
     "sourceHash": "29c079dde9fb6e7259f61285926510b5dece6703c74d7010060b01305645562a"
   },
-  "sharing.panel.description": {
-    "message": "Toute personne disposant du lien peut le lire dans un navigateur.",
-    "sourceHash": "d714d8db99e3ca324e6a981e513b7746d9118364b5bcc8cddac625d5eae75ad3"
-  },
   "sharing.panel.expires": {
     "message": "Expiration",
     "sourceHash": "663cc1b7ad8719080e57c4f63fad147cac67d99ea219fb65876ba5c2b8c96459"
-  },
-  "sharing.panel.footer": {
-    "message": "Envoie cette note et ses images. Vous pouvez arrêter le partage à tout moment.",
-    "sourceHash": "95c4de8c0a54ed11ec768426f00d7b3b50847f693f583402e84bfcae06e4adec"
-  },
-  "sharing.panel.linkExpires": {
-    "message": "Expiration du lien",
-    "sourceHash": "c38e17fa3dc4e096147f13f838d14bec13f43d0921023830e7331b38f2bcbb25"
   },
   "sharing.panel.loadFailed": {
     "message": "Impossible de charger les détails de ce partage.",
@@ -86,10 +74,6 @@
   "sharing.panel.loading": {
     "message": "Chargement...",
     "sourceHash": "d7a13714118371e4e8d21504bf137d75f7534a4ded755bb9cbbdf7debed271bb"
-  },
-  "sharing.panel.openHint": {
-    "message": "Touchez pour ouvrir dans votre navigateur",
-    "sourceHash": "7f7242c513261dbe74762612008777a4ff5d8107e67addb9ef50bcf1e15adb47"
   },
   "sharing.panel.otherAccount.description": {
     "message": "Cette note a un lien, mais il n’est pas sur le compte avec lequel cet appareil partage. Il a été créé avec un siège d’équipe ou une autre licence, ou il a été arrêté.",
@@ -107,37 +91,13 @@
     "message": "Réessayer",
     "sourceHash": "bd14aed6f142b8e150b2bcbf2759dfdce1e0e7d6031581c8fede5b5d7463e0eb"
   },
-  "sharing.panel.save": {
-    "message": "Enregistrer les modifications",
-    "sourceHash": "8bab8efd7bb2134462de9eb6976d453d9c9a46ceb9f0f4ed94af658c22b41691"
-  },
-  "sharing.panel.saving": {
-    "message": "Enregistrement…",
-    "sourceHash": "bb83f1046093330363eb3c2eb5741e2c0b2e8aa5b997c16b62b2ddbb69088193"
-  },
-  "sharing.panel.shareLink": {
-    "message": "Partager le lien",
-    "sourceHash": "ddfa80f670894235594842823b882a9047e4bc4b475ca86599d62fff5ba8e6a0"
-  },
   "sharing.panel.shareSheetFailed": {
     "message": "Impossible d’ouvrir la feuille de partage",
     "sourceHash": "af263c02f27ab84a03a9a25e3461b5f195803f39cf7d00c84efec357a53b279f"
   },
-  "sharing.panel.sharedDescription": {
-    "message": "Toute personne disposant du lien peut la lire.",
-    "sourceHash": "81a99e76b21fc56334cae30259a42815b943ce1aef7737f455e382bdb77398fb"
-  },
   "sharing.panel.sharedTitle": {
     "message": "Partagée",
     "sourceHash": "9080981dab559d7faa1eef9d18a8e6432e9c7dd7c3c7d03a72631cb08c014478"
-  },
-  "sharing.panel.showProperties": {
-    "message": "Afficher les propriétés",
-    "sourceHash": "94c90fd349d931090b193ba3bcdb403c3ae7d06fff2c53307b5d0c3fe5187b0c"
-  },
-  "sharing.panel.showPropertiesDescription": {
-    "message": "Tags, dates et autres champs",
-    "sourceHash": "2e7891473939e814d10facb86f5a3e2b292df6e676d2949ebcf82fbc47dba8ae"
   },
   "sharing.panel.stop": {
     "message": "Arrêter le partage",
