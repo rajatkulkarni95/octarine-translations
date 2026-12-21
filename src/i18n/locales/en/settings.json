@@ -2748,6 +2748,10 @@
     "message": "Open Views",
     "description": "Settings preferences: visible label or message."
   },
+  "settings.preferences.openWeeklyNote": {
+    "message": "Open Weekly Note",
+    "description": "Settings preferences: On Startup option that opens the current week's weekly note."
+  },
   "settings.preferences.positionTheCalendarAboveOrBelowTheSidebar": {
     "message": "Position the calendar above or below the sidebar",
     "description": "Settings preferences: visible label or message."
