@@ -127,6 +127,74 @@
     "message": "{duration} · transcrito",
     "sourceHash": "55f5942e7d0f23ac3c437a507e7e71356aefea1c130b281adc63f4896f24827e"
   },
+  "onboarding.team.activateCode": {
+    "message": "Ativar",
+    "sourceHash": "6ea3eacc0172035faadc718219657640b3788d46c19ecca727793453fa1e650f"
+  },
+  "onboarding.team.activated": {
+    "message": "Vaga de equipe ativada",
+    "sourceHash": "f6e7b05c44587345d477d302caeffe9d3afebcd1c213184ce3926696b691e323"
+  },
+  "onboarding.team.codeHint": {
+    "message": "Não voltou para o Octarine depois de entrar? Copie o código em Meus dispositivos e cole aqui.",
+    "sourceHash": "b60b02e660b98fe19a7caf14c76e59c990d3e1ab1e8a63e1e32cc875263830cd"
+  },
+  "onboarding.team.codeLabel": {
+    "message": "Código do painel da equipe",
+    "sourceHash": "e24fbf83cf740bd6062ea2af46bf2a22ad0b31a02df96ebfdcafd1264025c87c"
+  },
+  "onboarding.team.description": {
+    "message": "Entre com o e-mail convidado pela sua equipe. O Octarine abre e ativa quando você terminar.",
+    "sourceHash": "69eb12d66ba74a9cd85e7a84775390b111f180c41f81f1f40724e990c74622bd"
+  },
+  "onboarding.team.entryDescription": {
+    "message": "Entre com o e-mail convidado pela sua equipe, em vez de digitar uma chave.",
+    "sourceHash": "a5da25878c10b4509ddebbb064456f7a7625aab4b5e52e848171ea764e2432ef"
+  },
+  "onboarding.team.entryTitle": {
+    "message": "Tem uma vaga de equipe?",
+    "sourceHash": "fe5f935aea1ba9891f806a492fba771dfb383035b5d13d25ba7187be6695e8a5"
+  },
+  "onboarding.team.error.deviceLimit": {
+    "message": "Sua vaga de equipe já está em 3 dispositivos. Remova um em Meus dispositivos no painel da equipe e tente de novo.",
+    "sourceHash": "03f9ff1b2a9dcb2fbaf7a24a37e6a1d8df129e28f17cbe394932861bfa0f897a"
+  },
+  "onboarding.team.error.failed": {
+    "message": "Não foi possível ativar sua vaga de equipe. Tente de novo.",
+    "sourceHash": "f955341a46487c4022071c0b71b65ca6e65d0fad6661f68041275d637c1114f0"
+  },
+  "onboarding.team.error.hasPersonalLicense": {
+    "message": "Este dispositivo já usa uma licença pessoal. Desative-a em Ajustes › Licença para usar uma vaga de equipe.",
+    "sourceHash": "a8a0867467822bb3efef1a2cca6b01f9465ae345672e5ea36aa091950001d02c"
+  },
+  "onboarding.team.error.invalidClaim": {
+    "message": "Este código expirou ou já foi usado. Gere um novo no painel da equipe.",
+    "sourceHash": "0126d44e59ff3c71f5af36f0f9c297239605fcc7a86ca24e69abb402aa0a20e7"
+  },
+  "onboarding.team.error.noSeat": {
+    "message": "Você não tem uma vaga ativa nesta equipe. Peça uma ao administrador da equipe.",
+    "sourceHash": "e5733fe127318503d1c318a70793e5a6536fa053ff16db7ca0754294cae9f983"
+  },
+  "onboarding.team.error.offlineTooLong": {
+    "message": "Conecte-se à internet para continuar usando sua vaga de equipe.",
+    "sourceHash": "827d85e1ab7cb439753c5c477b27bdc87be658a033148d42ede468b2047e4951"
+  },
+  "onboarding.team.error.seatRemoved": {
+    "message": "A vaga de equipe deste dispositivo não está mais ativa.",
+    "sourceHash": "8ef9608fe58472acb9fba7eaf8c696b005d87e518f33e8726ff1a1a84e13e0fc"
+  },
+  "onboarding.team.pasteSuggestion": {
+    "message": "Colar código da área de transferência",
+    "sourceHash": "aa0716f350debab12c7e60ad2d47ecc5924168a16287628a95370d449875ce0e"
+  },
+  "onboarding.team.signIn": {
+    "message": "Entrar para ativar",
+    "sourceHash": "9d4021413e151bec04d6993d62b5d9c203fc816773bf869d4de3ec39732b347c"
+  },
+  "onboarding.team.title": {
+    "message": "Ative sua vaga de equipe",
+    "sourceHash": "19477ac185139560f694e53d82900fb2871bce4e35a6cafad3ec4dd1ee50f9a5"
+  },
   "onboarding.welcome.description": {
     "message": "Um espaço de trabalho Markdown rápido para notas, escrita e projetos. Arquivos locais que são seus e você controla.",
     "sourceHash": "0aa8aaf2f64198f8f5b9ac57d744a3b0413c03836d9afad0e60169debf2179d0"

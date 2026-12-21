@@ -501,6 +501,22 @@
     "message": "Neaktivní",
     "sourceHash": "5074bdb0109785c0a8dcb650f8133c35ef8b3a5f3d3f34960094ecdc66c890f5"
   },
+  "settings.license.manageDevices": {
+    "message": "Spravovat zařízení",
+    "sourceHash": "9e82dc107bcc921d43e50dee3a096c8c481c094779a72ef9eb58709520ce8037"
+  },
+  "settings.license.team": {
+    "message": "Tým",
+    "sourceHash": "7adcd1e00172913d0cda06463bd8a15986572fe17effd54ad42b2fa25f5db8a0"
+  },
+  "settings.license.teamConfirmDescription": {
+    "message": "Octarine se na tomto {device} zamkne, dokud znovu neaktivujete své místo v týmu.",
+    "sourceHash": "4dafdd179b24f004d4486ab8dee2a8bcd8603642112b109295f57e0c8146c0a3"
+  },
+  "settings.license.teamFooter": {
+    "message": "Vaše poznámky zůstanou na disku. Deaktivací uvolníte jedno ze 3 zařízení vašeho místa.",
+    "sourceHash": "d890a5121abf1a9312d6e5a1ede592a72ebd7356f0298ccd766899aced4eb66c"
+  },
   "settings.notifications.dailyNote": {
     "message": "Denní poznámka",
     "sourceHash": "bee1b7e618135c6eef560b4733c236e8d3872c41136dfbc68e3f7e572ab31df0"
