@@ -10239,11 +10239,11 @@
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.documentLink": {
-    "message": "Document Link",
+    "message": "Accent tint",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.editorBodyText": {
-    "message": "Editor Body Text",
+    "message": "Editor body",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.editorCanvasMainContentArea": {
@@ -10251,7 +10251,7 @@
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.editorHeadings": {
-    "message": "Editor Headings",
+    "message": "Editor headings",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.error": {
@@ -10267,7 +10267,7 @@
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.focusOutline": {
-    "message": "Focus Outline",
+    "message": "Focus ring",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.focusStateActiveElements": {
@@ -10295,7 +10295,7 @@
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.iconColor": {
-    "message": "Icon Color",
+    "message": "Icons",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.inputPlaceholdersListMarkersCursor": {
@@ -10315,7 +10315,7 @@
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.keyboardKey": {
-    "message": "Keyboard Key",
+    "message": "Keyboard key",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.keyboardShortcutIndicators": {
@@ -10335,7 +10335,7 @@
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.markHighlight": {
-    "message": "Mark/Highlight",
+    "message": "Highlight",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.placeholder": {
@@ -10383,7 +10383,7 @@
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.wikilinksTextSelectionAISelection": {
-    "message": "Wikilinks, text selection, AI selection",
+    "message": "Tinted accent behind wikilinks, selected items and text selection",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themes.useCustomThemes.noWorkspaceIsOpen": {

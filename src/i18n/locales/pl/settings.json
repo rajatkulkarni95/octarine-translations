@@ -4279,10 +4279,6 @@
     "message": "Zapytaj AI",
     "sourceHash": "49688f18b77f07e1a7d8c1b7eb66cb0fa1c2db8039a3c372b0f5449d016f7c53"
   },
-  "settings.themeCreator.themeEditor.baseTheme": {
-    "message": "Motyw bazowy",
-    "sourceHash": "cb2eb1babec1ccab8c8edc4d629b4196aee68ae26bcddc1b401a9c00c9197458"
-  },
   "settings.themeCreator.themeEditor.baseThemeIsLockedAfterCreation": {
     "message": "Motyw bazowy jest zablokowany po utworzeniu.",
     "sourceHash": "4913a6351a5e3e9353cc40b5e67f1ef38e31a8104506b0eb39005f3825e5c530"
@@ -4368,14 +4364,6 @@
     "message": "W schowku nie znaleziono prawidłowych zmiennych CSS",
     "sourceHash": "9b59d782a7ddfdfabde0f2f4edb6348244e6f73a2617bfb32e725019037dd19c"
   },
-  "settings.themeCreator.themeEditor.palette": {
-    "message": "Paleta",
-    "sourceHash": "da49ee29d6c53cd0332af62334118cde658e0c4d970c7b1c535b485fd0309d71"
-  },
-  "settings.themeCreator.themeEditor.paletteInfo": {
-    "message": "Informacje o palecie",
-    "sourceHash": "5a9fdf6f7ce0b437549ca3c69ad1896d2d2fb0dd8f13f7f36e944b4bd400db1a"
-  },
   "settings.themeCreator.themeEditor.pasteFromClipboard": {
     "message": "Wklej ze schowka",
     "sourceHash": "a68de29fc9f49b0681549e65669ca6a36ab7a7727fd63d79546460404a296c26"
@@ -4387,14 +4375,6 @@
   "settings.themeCreator.themeEditor.pleaseDescribeTheThemeYouWant": {
     "message": "Opisz motyw, jaki chcesz uzyskać",
     "sourceHash": "64ed32af715df1c6cd21872b3e1e26975daca6068e6e5be70666540f95fcd966"
-  },
-  "settings.themeCreator.themeEditor.preferDark": {
-    "message": "Przełącz na Ciemny jako preferencję",
-    "sourceHash": "e8c58a57e25df1ce6a35055633565348493cfa3933544d74688d8770c0c7de79"
-  },
-  "settings.themeCreator.themeEditor.preferLight": {
-    "message": "Przełącz na Jasny jako preferencję",
-    "sourceHash": "c215141cc89c0fb5e187ac6cd6d664b626791766168d66357286e6a2c2fd599f"
   },
   "settings.themeCreator.themeEditor.selectABaseThemeAboveToStartCustomizingColors": {
     "message": "Wybierz motyw bazowy powyżej, aby zacząć dostosowywać kolory.",

@@ -4256,17 +4256,21 @@
     "message": "Ask AI",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
-  "settings.themeCreator.themeEditor.baseTheme": {
-    "message": "Base Theme",
-    "description": "Settings themeCreator.themeEditor: visible label or message."
-  },
   "settings.themeCreator.themeEditor.baseThemeIsLockedAfterCreation": {
     "message": "Base theme is locked after creation.",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
+  "settings.themeCreator.themeEditor.basedOn": {
+    "message": "Based on {theme}",
+    "description": "Theme Creator header: names the built-in theme a custom theme starts from; {theme} is the theme name and opens a menu to change it."
+  },
   "settings.themeCreator.themeEditor.cancel": {
     "message": "Cancel",
     "description": "Settings themeCreator.themeEditor: visible label or message."
+  },
+  "settings.themeCreator.themeEditor.changedFrom": {
+    "message": "Changed from {theme}",
+    "description": "Theme Creator: tooltip on the dot marking a color that differs from the base theme {theme}."
   },
   "settings.themeCreator.themeEditor.chooseWhetherThisThemeIsADarkOrLight": {
     "message": "Choose whether this theme is a dark or light palette. Affects folder icon colors, callouts, syntax highlighting, info banners, and toasts.",
@@ -4275,6 +4279,34 @@
   "settings.themeCreator.themeEditor.closeAIPrompt": {
     "message": "Close AI prompt",
     "description": "Settings themeCreator.themeEditor: visible label or message."
+  },
+  "settings.themeCreator.themeEditor.closeColor": {
+    "message": "Close color editor",
+    "description": "Theme Creator: accessible name for the button closing a color's editing popover."
+  },
+  "settings.themeCreator.themeEditor.colorValue": {
+    "message": "Color value",
+    "description": "Theme Creator: accessible name for the hex color text field."
+  },
+  "settings.themeCreator.themeEditor.contrast": {
+    "message": "Contrast",
+    "description": "Theme Creator color popover: heading above text contrast ratios."
+  },
+  "settings.themeCreator.themeEditor.contrastInSidebar": {
+    "message": "In the sidebar",
+    "description": "Theme Creator color popover: contrast of this text color on the sidebar background."
+  },
+  "settings.themeCreator.themeEditor.contrastOnMainBackground": {
+    "message": "On the main background",
+    "description": "Theme Creator color popover: contrast of this text color on the main background."
+  },
+  "settings.themeCreator.themeEditor.contrastPrimaryText": {
+    "message": "Primary text",
+    "description": "Theme Creator color popover: contrast of primary text on the surface being edited."
+  },
+  "settings.themeCreator.themeEditor.contrastTertiaryText": {
+    "message": "Tertiary text",
+    "description": "Theme Creator color popover: contrast of tertiary text on the surface being edited."
   },
   "settings.themeCreator.themeEditor.copiedCSSToClipboard": {
     "message": "Copied CSS to clipboard",
@@ -4296,9 +4328,20 @@
     "message": "Dark",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
+  "settings.themeCreator.themeEditor.darkTheme": {
+    "message": "Dark theme",
+    "description": "Theme Creator header: the theme's palette type; clicking switches it to light."
+  },
   "settings.themeCreator.themeEditor.describeYourThemeEGCozyAutumnForestNeon": {
     "message": "Describe your theme... (e.g., 'cozy autumn forest', 'neon cyberpunk')",
     "description": "Settings themeCreator.themeEditor: visible label or message."
+  },
+  "settings.themeCreator.themeEditor.editCount": {
+    "message": {
+      "one": "{count} edit",
+      "other": "{count} edits"
+    },
+    "description": "Theme Creator header: number of colors changed from the base theme."
   },
   "settings.themeCreator.themeEditor.failedToCopyToClipboard": {
     "message": "Failed to copy to clipboard",
@@ -4312,6 +4355,14 @@
     "message": "Failed to read from clipboard",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
+  "settings.themeCreator.themeEditor.galleryBase": {
+    "message": "Base",
+    "description": "Theme Creator Themes tab: marks the built-in theme the edited draft started from."
+  },
+  "settings.themeCreator.themeEditor.galleryCurrent": {
+    "message": "Current",
+    "description": "Theme Creator Themes tab: marks the built-in theme currently shown unedited."
+  },
   "settings.themeCreator.themeEditor.generate": {
     "message": "Generate",
     "description": "Settings themeCreator.themeEditor: visible label or message."
@@ -4319,6 +4370,38 @@
   "settings.themeCreator.themeEditor.generatedTheme": {
     "message": "Generated theme \"{generatedNameCustom}\"",
     "description": "Settings themeCreator.themeEditor: visible UI message; named slots retain their inline content."
+  },
+  "settings.themeCreator.themeEditor.gradeAA": {
+    "message": "AA",
+    "description": "WCAG contrast grade badge AA; normally left untranslated."
+  },
+  "settings.themeCreator.themeEditor.gradeAAA": {
+    "message": "AAA",
+    "description": "WCAG contrast grade badge AAA; normally left untranslated."
+  },
+  "settings.themeCreator.themeEditor.gradeLarge": {
+    "message": "Large",
+    "description": "Contrast grade badge: only sufficient for large text."
+  },
+  "settings.themeCreator.themeEditor.gradeLow": {
+    "message": "Low",
+    "description": "Contrast grade badge: contrast is below the WCAG minimum."
+  },
+  "settings.themeCreator.themeEditor.groupBorder": {
+    "message": "Border",
+    "description": "Theme Creator: group heading for border color variables."
+  },
+  "settings.themeCreator.themeEditor.groupOther": {
+    "message": "Other",
+    "description": "Theme Creator: group heading for icon and outline color variables."
+  },
+  "settings.themeCreator.themeEditor.groupSurface": {
+    "message": "Surface",
+    "description": "Theme Creator: group heading for background color variables."
+  },
+  "settings.themeCreator.themeEditor.groupText": {
+    "message": "Text",
+    "description": "Theme Creator: group heading for text color variables."
   },
   "settings.themeCreator.themeEditor.importedVariables": {
     "message": {
@@ -4331,6 +4414,10 @@
     "message": "Light",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
+  "settings.themeCreator.themeEditor.lightTheme": {
+    "message": "Light theme",
+    "description": "Theme Creator header: the theme's palette type; clicking switches it to dark."
+  },
   "settings.themeCreator.themeEditor.myCustomTheme": {
     "message": "My Custom Theme",
     "description": "Settings themeCreator.themeEditor: visible label or message."
@@ -4339,17 +4426,33 @@
     "message": "Name",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
+  "settings.themeCreator.themeEditor.noThemesMatch": {
+    "message": "No themes match “{query}”",
+    "description": "Theme Creator Themes tab: empty search result; {query} is the search text."
+  },
   "settings.themeCreator.themeEditor.noValidCSSVariablesFoundInClipboard": {
     "message": "No valid CSS variables found in clipboard",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
-  "settings.themeCreator.themeEditor.palette": {
-    "message": "Palette",
-    "description": "Settings themeCreator.themeEditor: visible label or message."
+  "settings.themeCreator.themeEditor.noVariablesMatch": {
+    "message": "No variables match “{query}”",
+    "description": "Theme Creator Colors tab: empty search result; {query} is the search text."
   },
-  "settings.themeCreator.themeEditor.paletteInfo": {
-    "message": "Palette info",
-    "description": "Settings themeCreator.themeEditor: visible label or message."
+  "settings.themeCreator.themeEditor.opacity": {
+    "message": "Opacity",
+    "description": "Theme Creator: accessible name for the color opacity percentage field."
+  },
+  "settings.themeCreator.themeEditor.paletteAccents": {
+    "message": "Accents",
+    "description": "Theme Creator: caption under the right part of the palette strip."
+  },
+  "settings.themeCreator.themeEditor.paletteSurfaces": {
+    "message": "Surfaces",
+    "description": "Theme Creator: caption under the left part of the palette strip."
+  },
+  "settings.themeCreator.themeEditor.paletteText": {
+    "message": "Text",
+    "description": "Theme Creator: caption under the middle part of the palette strip."
   },
   "settings.themeCreator.themeEditor.pasteFromClipboard": {
     "message": "Paste from Clipboard",
@@ -4359,21 +4462,47 @@
     "message": "Pick {key}",
     "description": "Settings themeCreator.themeEditor: visible UI message; named slots retain their inline content."
   },
+  "settings.themeCreator.themeEditor.pickingReplacesEdits": {
+    "message": "Picking one replaces edits",
+    "description": "Theme Creator Themes tab: warns that choosing a built-in theme replaces the current color edits."
+  },
   "settings.themeCreator.themeEditor.pleaseDescribeTheThemeYouWant": {
     "message": "Please describe the theme you want",
     "description": "Settings themeCreator.themeEditor: visible label or message."
   },
-  "settings.themeCreator.themeEditor.preferDark": {
-    "message": "Switch to Dark as preference",
-    "description": "Settings UI: complete message, with named slots for user content where present."
+  "settings.themeCreator.themeEditor.reset": {
+    "message": "Reset",
+    "description": "Theme Creator color popover: restores the base theme's value for this color."
   },
-  "settings.themeCreator.themeEditor.preferLight": {
-    "message": "Switch to Light as preference",
-    "description": "Settings UI: complete message, with named slots for user content where present."
+  "settings.themeCreator.themeEditor.searchThemes": {
+    "message": {
+      "one": "Search {count} theme",
+      "other": "Search {count} themes"
+    },
+    "description": "Theme Creator Themes tab: search field placeholder."
+  },
+  "settings.themeCreator.themeEditor.searchVariables": {
+    "message": {
+      "one": "Search {count} variable",
+      "other": "Search {count} variables"
+    },
+    "description": "Theme Creator Colors tab: search field placeholder."
   },
   "settings.themeCreator.themeEditor.selectABaseThemeAboveToStartCustomizingColors": {
     "message": "Select a base theme above to start customizing colors.",
     "description": "Settings themeCreator.themeEditor: visible label or message."
+  },
+  "settings.themeCreator.themeEditor.tabColors": {
+    "message": "Colors",
+    "description": "Theme Creator: tab listing the theme's color variables."
+  },
+  "settings.themeCreator.themeEditor.tabThemes": {
+    "message": "Themes",
+    "description": "Theme Creator: tab listing built-in themes to start from."
+  },
+  "settings.themeCreator.themeEditor.textSample": {
+    "message": "Aa",
+    "description": "Theme Creator: tiny sample glyphs previewing a text color on a background; use a short sample in the target script."
   },
   "settings.themeCreator.themeEditor.themeNameAlreadyExistsPleaseChooseAUniqueName": {
     "message": "Theme name already exists. Please choose a unique name.",
