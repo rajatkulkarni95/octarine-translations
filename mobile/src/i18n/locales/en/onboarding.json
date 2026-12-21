@@ -127,6 +127,74 @@
     "description": "Decorative sample card on the first-launch welcome screen (illustration of the app, hidden from screen readers): detail of the sample voice recording. {duration} is its length, e.g. 2:14.",
     "message": "{duration} · transcribed"
   },
+  "onboarding.team.activateCode": {
+    "description": "Team seat activation (first launch): main button that activates the pasted team code.",
+    "message": "Activate"
+  },
+  "onboarding.team.activated": {
+    "description": "Toast shown after the team dashboard link activated a team seat on this device.",
+    "message": "Team seat activated"
+  },
+  "onboarding.team.codeHint": {
+    "description": "Team seat activation (first launch): hint under the code field. \"My devices\" is the name of a page on the team dashboard.",
+    "message": "Didn’t come back to Octarine after signing in? Copy the code from My devices and paste it here."
+  },
+  "onboarding.team.codeLabel": {
+    "description": "Team seat activation (first launch): label of the field for the one-time code shown on the team dashboard.",
+    "message": "Code from the team dashboard"
+  },
+  "onboarding.team.description": {
+    "description": "Team seat activation (first launch): subtitle explaining the web sign-in.",
+    "message": "Sign in with the email your team invited. Octarine opens and activates when you’re done."
+  },
+  "onboarding.team.entryDescription": {
+    "description": "License activation screen (first launch): subtitle of the team seat row.",
+    "message": "Sign in with the email your team invited instead of entering a key."
+  },
+  "onboarding.team.entryTitle": {
+    "description": "License activation screen (first launch): title of the row that switches to activating with a team seat instead of a license key.",
+    "message": "Have a team seat?"
+  },
+  "onboarding.team.error.deviceLimit": {
+    "description": "Team seat activation (first launch): error when the seat is already on its maximum of three devices. \"My devices\" is a page on the team dashboard.",
+    "message": "Your team seat is already on 3 devices. Remove one in My devices on the team dashboard, then try again."
+  },
+  "onboarding.team.error.failed": {
+    "description": "Team seat activation (first launch): error when activation failed without a more specific reason.",
+    "message": "Couldn’t activate your team seat. Try again."
+  },
+  "onboarding.team.error.hasPersonalLicense": {
+    "description": "Toast when a team seat link is opened on a device that already uses a personal license. \"Settings › License\" is the path to the License screen.",
+    "message": "This device already uses a personal license. Deactivate it in Settings › License to use a team seat."
+  },
+  "onboarding.team.error.invalidClaim": {
+    "description": "Team seat activation (first launch): error when the one-time code is wrong, expired, or already used.",
+    "message": "This code has expired or was already used. Get a new one from the team dashboard."
+  },
+  "onboarding.team.error.noSeat": {
+    "description": "Team seat activation (first launch): error when the signed-in person has no active seat on the team.",
+    "message": "You don’t have an active seat on this team. Ask your team admin for one."
+  },
+  "onboarding.team.error.offlineTooLong": {
+    "description": "Toast when the team seat couldn't be checked for too long while offline, so Octarine locks until it can check again.",
+    "message": "Connect to the internet to keep using your team seat."
+  },
+  "onboarding.team.error.seatRemoved": {
+    "description": "Toast when the team removed this device or the person's seat, so Octarine locks.",
+    "message": "This device’s team seat is no longer active."
+  },
+  "onboarding.team.pasteSuggestion": {
+    "description": "Team seat activation (first launch): suggestion row that pastes the team code from the clipboard.",
+    "message": "Paste code from clipboard"
+  },
+  "onboarding.team.signIn": {
+    "description": "Team seat activation (first launch): main button that opens the team sign-in page in the browser.",
+    "message": "Sign in to activate"
+  },
+  "onboarding.team.title": {
+    "description": "Team seat activation (first launch): title.",
+    "message": "Activate your team seat"
+  },
   "onboarding.welcome.description": {
     "description": "First-launch welcome screen: tagline under the headline.",
     "message": "A fast Markdown workspace for notes, writing, and projects. Local files you own and control."

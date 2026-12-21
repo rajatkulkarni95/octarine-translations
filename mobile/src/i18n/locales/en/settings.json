@@ -497,6 +497,22 @@
     "description": "License page: status beside Octarine Pro when the license is not active.",
     "message": "Inactive"
   },
+  "settings.license.manageDevices": {
+    "description": "License page: row that opens the team dashboard page listing this person's devices.",
+    "message": "Manage devices"
+  },
+  "settings.license.team": {
+    "description": "License page: label of the row showing the name of the team whose seat this device uses.",
+    "message": "Team"
+  },
+  "settings.license.teamConfirmDescription": {
+    "description": "License page: body of the dialog confirming deactivation of a team seat. {device} is \"iPhone\" or \"iPad\".",
+    "message": "Octarine will lock on this {device} until you activate your team seat again."
+  },
+  "settings.license.teamFooter": {
+    "description": "License page: note under the Deactivate button when Pro comes from a team seat.",
+    "message": "Your notes stay on disk. Deactivating frees one of your seat’s 3 devices."
+  },
   "settings.notifications.dailyNote": {
     "description": "Notifications page: heading above the daily note reminder settings.",
     "message": "Daily note"
