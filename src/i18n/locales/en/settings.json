@@ -4391,6 +4391,14 @@
     "message": "Border",
     "description": "Theme Creator: group heading for border color variables."
   },
+  "settings.themeCreator.themeEditor.groupEditor": {
+    "message": "Editor",
+    "description": "Theme Creator: group heading for optional color variables that style note content in the editor."
+  },
+  "settings.themeCreator.themeEditor.groupInterface": {
+    "message": "Interface",
+    "description": "Theme Creator: group heading for optional color variables that style the file tree, tabs and scrollbars."
+  },
   "settings.themeCreator.themeEditor.groupOther": {
     "message": "Other",
     "description": "Theme Creator: group heading for icon and outline color variables."
@@ -4409,6 +4417,10 @@
       "other": "Imported {count} variables"
     },
     "description": "Number of imported CSS variables; preserve original English variables for singular."
+  },
+  "settings.themeCreator.themeEditor.inheritsFrom": {
+    "message": "Inherits {variable} until changed",
+    "description": "Theme Creator: tooltip on an optional color variable the theme has not set. {variable} is what it falls back to: another editor variable's label (e.g. Heading 4–6) or a CSS variable name (e.g. text-primary)."
   },
   "settings.themeCreator.themeEditor.light": {
     "message": "Light",

@@ -10290,10 +10290,6 @@
     "message": "Płótno edytora, główny obszar treści",
     "sourceHash": "6f25c502808d3b3c99645f2d5c4911333fcefd266b2da4dd01663c0f100e8466"
   },
-  "app.themeVariables.editorHeadings": {
-    "message": "Nagłówki edytora",
-    "sourceHash": "cd6868cd89e1441d5f645d1d2b04f6e990487de7765482a67f5d0a865d9c9d00"
-  },
   "app.themeVariables.error": {
     "message": "Błąd",
     "sourceHash": "4e95ec4f3fea5ad5b0a03a70e957a91d99062e9ee71a944953a7a198ddb3deb3"
@@ -10317,10 +10313,6 @@
   "app.themeVariables.headersToolbarsFloatingPanels": {
     "message": "Nagłówki, paski narzędzi, panele pływające",
     "sourceHash": "ea8aed2d8ab7f66f1e1f752259074d3e2abe12e4689f3be7274b096647c773fe"
-  },
-  "app.themeVariables.headingTextH1H6InTheEditor": {
-    "message": "Tekst nagłówków (h1-h6) w edytorze",
-    "sourceHash": "a83a0e50abcb00add0e872391ba77cd09757395a90564d7a4682561916006445"
   },
   "app.themeVariables.helperTextDisabledTextCaptions": {
     "message": "Tekst pomocniczy, tekst wyłączony, podpisy",

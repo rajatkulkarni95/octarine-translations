@@ -10322,8 +10322,44 @@
     "message": "Active states, AI features, wikilinks",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.activeTab": {
+    "message": "Active tab",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.allUIIconsSidebarActions": {
     "message": "All UI icons (sidebar, actions)",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.backgroundBehindNoteText": {
+    "message": "Background behind note text",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.backgroundOfTheOpenTab": {
+    "message": "Background of the open tab",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.blockquote": {
+    "message": "Blockquote",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.blockquoteBar": {
+    "message": "Blockquote bar",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.blockquoteBarDescription": {
+    "message": "Bar beside blockquotes",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.blockquoteText": {
+    "message": "Text inside blockquotes",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.bold": {
+    "message": "Bold",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.boldText": {
+    "message": "Bold text in notes",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.buttonMenuHoverStates": {
@@ -10332,6 +10368,14 @@
   },
   "app.themeVariables.cardsDropdownsMenusPopovers": {
     "message": "Cards, dropdowns, menus, popovers",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.codeBlockBackground": {
+    "message": "Code block background",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.codeBlockBackgroundDescription": {
+    "message": "Background of fenced code blocks",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.deleteButtonsDangerZones": {
@@ -10354,12 +10398,12 @@
     "message": "Editor body",
     "description": "themeVariables: application-owned label or notification."
   },
-  "app.themeVariables.editorCanvasMainContentArea": {
-    "message": "Editor canvas, main content area",
+  "app.themeVariables.editorCanvas": {
+    "message": "Editor canvas",
     "description": "themeVariables: application-owned label or notification."
   },
-  "app.themeVariables.editorHeadings": {
-    "message": "Editor headings",
+  "app.themeVariables.editorCanvasMainContentArea": {
+    "message": "Editor canvas, main content area",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.error": {
@@ -10370,8 +10414,20 @@
     "message": "Error messages, validation feedback",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.fileNames": {
+    "message": "File names",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.fileNamesInTheFileTree": {
+    "message": "Note and file names in the file tree",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.fileTreeNavigationPanel": {
     "message": "File tree navigation panel",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.firstLevelHeadings": {
+    "message": "First-level headings in the editor",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.focusOutline": {
@@ -10382,16 +10438,48 @@
     "message": "Focus state, active elements",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.folderNames": {
+    "message": "Folder names",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.folderNamesInTheFileTree": {
+    "message": "Folder names in the file tree",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.headersToolbarsFloatingPanels": {
     "message": "Headers, toolbars, floating panels",
     "description": "themeVariables: application-owned label or notification."
   },
-  "app.themeVariables.headingTextH1H6InTheEditor": {
-    "message": "Heading text (h1-h6) in the editor",
+  "app.themeVariables.heading1": {
+    "message": "Heading 1",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.heading2": {
+    "message": "Heading 2",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.heading3": {
+    "message": "Heading 3",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.headings4To6": {
+    "message": "Heading 4–6",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.headings4To6Description": {
+    "message": "Fourth- to sixth-level headings in the editor; also the default for Heading 1–3",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.helperTextDisabledTextCaptions": {
     "message": "Helper text, disabled text, captions",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.horizontalRule": {
+    "message": "Horizontal rule",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.horizontalRuleDescription": {
+    "message": "Divider lines between sections",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.hover": {
@@ -10406,6 +10494,26 @@
     "message": "Icons",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.inlineCode": {
+    "message": "Inline code",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.inlineCodeBackground": {
+    "message": "Inline code background",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.inlineCodeBackgroundDescription": {
+    "message": "Background of inline code spans",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.inlineCodeText": {
+    "message": "Text of inline code spans",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.inlineTags": {
+    "message": "Inline #tags in notes",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.inputPlaceholdersListMarkersCursor": {
     "message": "Input placeholders, list markers, cursor",
     "description": "themeVariables: application-owned label or notification."
@@ -10416,6 +10524,14 @@
   },
   "app.themeVariables.invalidInputsErrorAlerts": {
     "message": "Invalid inputs, error alerts",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.italic": {
+    "message": "Italic",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.italicTextInheritsSurroundingText": {
+    "message": "Italic text in notes; follows the surrounding text when unset",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.keyboardFocusRingsAccessibility": {
@@ -10432,6 +10548,14 @@
   },
   "app.themeVariables.link": {
     "message": "Link",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.listMarkers": {
+    "message": "List markers",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.listMarkersDescription": {
+    "message": "Bullets and numbers of lists",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.mainBodyTextHeadingsLabels": {
@@ -10458,12 +10582,32 @@
     "message": "Primary buttons, active selections",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.scrollbar": {
+    "message": "Scrollbar",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.scrollbarThumbs": {
+    "message": "Scrollbar thumbs",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.scrollbarThumbsNestedElements": {
     "message": "Scrollbar thumbs, nested elements",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.secondLevelHeadings": {
+    "message": "Second-level headings in the editor",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.secondary": {
     "message": "Secondary",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.selectedRow": {
+    "message": "Selected row",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.selectedRowInTheFileTree": {
+    "message": "Background of the open note in the file tree",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.sidebar": {
@@ -10474,6 +10618,14 @@
     "message": "Subtle dividers, graph links",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.tabBar": {
+    "message": "Tab bar",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.tags": {
+    "message": "Tags",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.tertiary": {
     "message": "Tertiary",
     "description": "themeVariables: application-owned label or notification."
@@ -10482,12 +10634,36 @@
     "message": "Text highlight, search matches",
     "description": "themeVariables: application-owned label or notification."
   },
+  "app.themeVariables.textSelection": {
+    "message": "Text selection",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.textSelectionDescription": {
+    "message": "Highlight behind selected text",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.thirdLevelHeadings": {
+    "message": "Third-level headings in the editor",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.titleBarAndPaneTabStrips": {
+    "message": "Title bar and pane tab strips",
+    "description": "themeVariables: application-owned label or notification."
+  },
   "app.themeVariables.tooltip": {
     "message": "Tooltip",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.tooltipAndInfoPopups": {
     "message": "Tooltip and info popups",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.wikilinks": {
+    "message": "Wikilinks",
+    "description": "themeVariables: application-owned label or notification."
+  },
+  "app.themeVariables.wikilinksDescription": {
+    "message": "Links to other notes and their underline",
     "description": "themeVariables: application-owned label or notification."
   },
   "app.themeVariables.wikilinksTextSelectionAISelection": {
