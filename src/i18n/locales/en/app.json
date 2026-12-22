@@ -10682,6 +10682,10 @@
     "message": "Missing id parameter for 'task' action",
     "description": "useDeepLink: application-owned label or notification."
   },
+  "app.useDeepLink.missingNameParameterForWorkspaceAction": {
+    "message": "Missing name parameter for 'workspace' action",
+    "description": "useDeepLink: shown when an octarine://workspace link does not name the workspace to open."
+  },
   "app.useDeepLink.missingPathParameterForOpenAction": {
     "message": "Missing path parameter for 'open' action",
     "description": "useDeepLink: application-owned label or notification."
