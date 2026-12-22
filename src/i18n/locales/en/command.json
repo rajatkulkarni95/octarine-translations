@@ -15,8 +15,16 @@
     "message": "Ask Octarine",
     "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
   },
+  "command.section.bestMatches": {
+    "message": "Best matches",
+    "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
+  },
   "command.section.create": {
     "message": "Create",
+    "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
+  },
+  "command.section.moreResults": {
+    "message": "More results",
     "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
   },
   "command.section.navigation": {
@@ -31,6 +39,10 @@
     "message": "Notes",
     "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
   },
+  "command.section.openIn": {
+    "message": "Open in",
+    "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier. Heads Split right, Split below and New window."
+  },
   "command.section.projectActions": {
     "message": "Project Actions",
     "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
@@ -43,8 +55,16 @@
     "message": "Properties",
     "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
   },
+  "command.section.quickOpen": {
+    "message": "Quick Open",
+    "description": "Name of the command palette scope opened with Cmd/Ctrl+P, shown as a chip in its search field. It finds notes, projects and spaces."
+  },
   "command.section.recentlyViewed": {
     "message": "Recently Viewed",
+    "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
+  },
+  "command.section.search": {
+    "message": "Search",
     "description": "Command palette display heading/category. The original English string remains a canonical internal category identifier."
   },
   "command.section.settings": {

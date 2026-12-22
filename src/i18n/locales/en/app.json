@@ -2289,6 +2289,10 @@
     "message": "Command categories",
     "description": "command / bar: application-owned label or notification."
   },
+  "app.command.bar.quickOpenPlaceholder": {
+    "message": "Search notes, projects and spaces…",
+    "description": "Command palette search placeholder in Quick Open."
+  },
   "app.command.bar.refresh": {
     "message": "Refresh",
     "description": "command / bar: application-owned label or notification."
@@ -2305,6 +2309,10 @@
     "message": "Refresh workspace",
     "description": "command / bar: application-owned label or notification."
   },
+  "app.command.bar.searchActions": {
+    "message": "Search actions…",
+    "description": "Command palette search placeholder while choosing an action for one search result."
+  },
   "app.command.bar.thisClearsTheIndexedBodyAndFrontmatterTags": {
     "message": "This clears the indexed body and frontmatter tags and property definitions, then recreates them from the Markdown files currently in your workspace. Definitions that are not used by a note will be removed. Your files will not be modified.",
     "description": "command / bar: application-owned explanatory message."
@@ -2313,6 +2321,46 @@
     "message": "This deletes the workspace database and rebuilds it from your files. Chats, Ask Octarine history, recently viewed notes, open tabs, and other workspace UI state stored in the database will be lost. Your workspace files will not be modified.",
     "description": "command / bar: application-owned explanatory message."
   },
+  "app.command.footer.actions": {
+    "message": "Actions",
+    "description": "Command palette footer, beside the key that does it: shows the actions on the highlighted note, task or project."
+  },
+  "app.command.footer.back": {
+    "message": "Back",
+    "description": "Command palette footer, beside the key that does it: returns to the previous list."
+  },
+  "app.command.footer.choose": {
+    "message": "Choose",
+    "description": "Command palette footer, beside the key that does it: opens the highlighted command's options."
+  },
+  "app.command.footer.create": {
+    "message": "Create",
+    "description": "Command palette footer, beside the key that does it: creates the note."
+  },
+  "app.command.footer.filter": {
+    "message": "Filter",
+    "description": "Command palette footer, beside the key that does it: Tab moves to the next category of results."
+  },
+  "app.command.footer.navigate": {
+    "message": "Navigate",
+    "description": "Command palette footer, beside the key that does it: the arrow keys move through results."
+  },
+  "app.command.footer.open": {
+    "message": "Open",
+    "description": "Command palette footer, beside the key that does it: opens the highlighted result."
+  },
+  "app.command.footer.run": {
+    "message": "Run",
+    "description": "Command palette footer, beside the key that does it: runs the highlighted command."
+  },
+  "app.command.footer.search": {
+    "message": "Search",
+    "description": "Command palette footer, beside the key that does it: searches inside notes."
+  },
+  "app.command.kBarSearchInput.backToResults": {
+    "message": "Back to results",
+    "description": "Accessible name of the command palette button that leaves a result's actions."
+  },
   "app.command.kBarSearchInput.search": {
     "message": "Search {name}",
     "description": "command / kBarSearchInput: application-owned label or notification."
@@ -2320,6 +2368,58 @@
   "app.command.kBarSearchInput.typeACommandOrSearch": {
     "message": "Type a command or search…",
     "description": "command / kBarSearchInput: application-owned label or notification."
+  },
+  "app.command.resultActions.copyLink": {
+    "message": "Copy link",
+    "description": "Command palette, actions on a highlighted search result: copies the note's octarine:// link."
+  },
+  "app.command.resultActions.copyMarkdownLink": {
+    "message": "Copy Markdown link",
+    "description": "Command palette, actions on a highlighted search result: copies the note's link in Markdown syntax."
+  },
+  "app.command.resultActions.moveTo": {
+    "message": "Move to…",
+    "description": "Command palette, actions on a highlighted search result: chooses a folder to move the note to."
+  },
+  "app.command.resultActions.moved": {
+    "message": "Moved “{title}” to {folder}",
+    "description": "Notification after moving a note from the command palette. folder is a folder name."
+  },
+  "app.command.resultActions.newWindow": {
+    "message": "New window",
+    "description": "Command palette, actions on a highlighted search result: under the heading Open in."
+  },
+  "app.command.resultActions.pinNote": {
+    "message": "Pin note",
+    "description": "Command palette, actions on a highlighted search result: pins the note to the sidebar."
+  },
+  "app.command.resultActions.pinned": {
+    "message": "Pinned “{title}”",
+    "description": "Notification after pinning a note from the command palette."
+  },
+  "app.command.resultActions.splitBelow": {
+    "message": "Split below",
+    "description": "Command palette, actions on a highlighted search result: under the heading Open in; opens the note in a pane below."
+  },
+  "app.command.resultActions.splitRight": {
+    "message": "Split right",
+    "description": "Command palette, actions on a highlighted search result: under the heading Open in; opens the note in a pane to the right."
+  },
+  "app.command.resultActions.taskUpdated": {
+    "message": "Updated {task}",
+    "description": "Notification after changing a task from the command palette. task is its ID, like TAM-24."
+  },
+  "app.command.resultActions.typeADate": {
+    "message": "Type a date: friday, dec 3…",
+    "description": "Command palette search placeholder while choosing a task's due date."
+  },
+  "app.command.resultActions.unpinNote": {
+    "message": "Unpin note",
+    "description": "Command palette, actions on a highlighted search result: unpins the note from the sidebar."
+  },
+  "app.command.resultActions.unpinned": {
+    "message": "Unpinned “{title}”",
+    "description": "Notification after unpinning a note from the command palette."
   },
   "app.command.results.egDec24Yesterday3WeeksFromNow": {
     "message": "eg: dec 24, yesterday, 3 weeks from now, 10 days ago",
@@ -2337,13 +2437,9 @@
     "message": "Show Ask Octarine Onboarding",
     "description": "commands / useAskOctarineActions: application-owned label or notification."
   },
-  "app.commands.useFileSearchActions.createNoteAtWorkspaceRoot": {
-    "message": "Create \"{value}\" note at Workspace root",
-    "description": "commands / useFileSearchActions: application-owned label or notification."
-  },
-  "app.commands.useFileSearchActions.createNoteIn": {
-    "message": "Create \"{value}\" note in {displayPath}",
-    "description": "commands / useFileSearchActions: application-owned label or notification."
+  "app.commands.useFileSearchActions.createNote": {
+    "message": "Create “{value}”",
+    "description": "Command palette result that creates a note titled value. The folder is shown beside it."
   },
   "app.commands.useFileSearchActions.inbox": {
     "message": "Inbox",
@@ -2357,9 +2453,17 @@
     "message": "Open Note",
     "description": "commands / useFileSearchActions: application-owned label or notification."
   },
+  "app.commands.useFileSearchActions.searchContents": {
+    "message": "Search note contents for “{value}”",
+    "description": "Command palette result that searches inside notes for what was typed."
+  },
   "app.commands.useFileSearchActions.templates": {
     "message": "Templates",
     "description": "commands / useFileSearchActions: application-owned label or notification."
+  },
+  "app.commands.useFileSearchActions.workspaceRoot": {
+    "message": "Workspace root",
+    "description": "Command palette: where a new note goes when it is in no folder."
   },
   "app.commands.useGotoDateActions.goToDate": {
     "message": "Go to Date",
@@ -2368,6 +2472,10 @@
   "app.commands.useGotoDateActions.nextMonday": {
     "message": "Next Monday",
     "description": "commands / useGotoDateActions: application-owned label or notification."
+  },
+  "app.commands.useGotoDateActions.openDailyNote": {
+    "message": "Open daily note",
+    "description": "Command palette result for a typed date, which is shown beside it."
   },
   "app.commands.useGotoDateActions.thisWeek": {
     "message": "This Week",

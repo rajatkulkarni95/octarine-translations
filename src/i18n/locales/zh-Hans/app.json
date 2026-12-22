@@ -2335,14 +2335,6 @@
     "message": "显示 Ask Octarine 入门引导",
     "sourceHash": "83dc5f195f14d88f230ae32f5a9feb0cea295b82f8ce7da51ecf9a8fddf4156d"
   },
-  "app.commands.useFileSearchActions.createNoteAtWorkspaceRoot": {
-    "message": "在工作区根目录创建笔记“{value}”",
-    "sourceHash": "cf1cdd6664dd88c66bf55f66ffa6935a9b33ab428ac170622a4532b80daa71d4"
-  },
-  "app.commands.useFileSearchActions.createNoteIn": {
-    "message": "在 {displayPath} 中创建笔记“{value}”",
-    "sourceHash": "85ef877ef9ea1c04abca0755e7a1f086e18efd70f5f36d9e160f320a543e481e"
-  },
   "app.commands.useFileSearchActions.inbox": {
     "message": "收件箱",
     "sourceHash": "43bc3554a53c79d3532ff0f64e39a6fb52583d5120ce364ab6b00e8163c8f808"
