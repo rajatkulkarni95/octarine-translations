@@ -2015,6 +2015,234 @@
     "message": "Nie udało się otworzyć klienta poczty: {error}",
     "sourceHash": "4d1906fb53ca83f879172d90ee21086987a21ec7415242578dacafea0339579b"
   },
+  "native.s3Sync.alreadyInitialized": {
+    "message": "Ten folder zawiera już przestrzeń roboczą synchronizacji Octarine",
+    "sourceHash": "5c8fe6d65ad030b3b93799b67163eb5e1fb02046452a22fd5251ba5c48a419ae"
+  },
+  "native.s3Sync.alreadySyncing": {
+    "message": "Synchronizacja tej przestrzeni roboczej już trwa",
+    "sourceHash": "15de86f61a95ecc2ad2fa3ec35c72d3d5519b32c93214f20eda76662842abb4f"
+  },
+  "native.s3Sync.applyFailed": {
+    "message": "Nie można zastosować {path}: {error}",
+    "sourceHash": "d997fc9608d628bbbcfedcd2e4b0e6e3731836a2c65d64d92c63904a2c7fa1dc"
+  },
+  "native.s3Sync.cancelled": {
+    "message": "Anulowano synchronizację",
+    "sourceHash": "853a263e9337c4ad192b2d2d236ef32822fca0e994c12271d1c769a85d40fb88"
+  },
+  "native.s3Sync.client.anEndpointIsRequiredForR2AndCustomProviders": {
+    "message": "Punkt końcowy jest wymagany dla R2 i dostawców niestandardowych",
+    "sourceHash": "a3e819c71e797437f29be375c64017e239bbd28cb4d0d69a401f8eae96ec0332"
+  },
+  "native.s3Sync.client.bucketAndRegionAreRequired": {
+    "message": "Wymagane są zasobnik i region",
+    "sourceHash": "c1f84b68ceed16f8cceec412ad63ee251daa80bfce182b5d0535d4a10cf66361"
+  },
+  "native.s3Sync.client.couldNotConnectToTheProvider": {
+    "message": "Nie można połączyć się z dostawcą synchronizacji",
+    "sourceHash": "990ab892994b650302c972e874e118c6c63838f9eabc685879b11c4352ec4a34"
+  },
+  "native.s3Sync.client.couldNotCreateTheDownloadFile": {
+    "message": "Nie można utworzyć pliku pobierania",
+    "sourceHash": "e7b845abcd674cd092bda540917f72af91b1800c11ce13b993337ffb9612ba3e"
+  },
+  "native.s3Sync.client.couldNotFinishTheDownloadedFile": {
+    "message": "Nie można sfinalizować pobranego pliku",
+    "sourceHash": "e6d536fc5594550b47dbe800a93291f7bd397297a66e1573cd6d87d7ebdafd32"
+  },
+  "native.s3Sync.client.couldNotInspectTheFile": {
+    "message": "Nie można sprawdzić pliku",
+    "sourceHash": "216200613d57ee3bb62f1af94d3a165aefdbebacb088396fe84281a58c1de354"
+  },
+  "native.s3Sync.client.couldNotReadTheFile": {
+    "message": "Nie można odczytać pliku",
+    "sourceHash": "f0a5055e19f54651784167bb37fa9e4ed4026113977d93ba851423691eb8ca71"
+  },
+  "native.s3Sync.client.couldNotSaveTheDownloadedFile": {
+    "message": "Nie można zapisać pobranego pliku",
+    "sourceHash": "6a5c429f67f7db7fabdd6e0870e6bfc7c01b77e8727201f01941cfcac00f1efd"
+  },
+  "native.s3Sync.client.couldNotWriteTheProbeObject": {
+    "message": "Nie można zapisać obiektu testowego zapisu warunkowego",
+    "sourceHash": "f712aa051b09298a3a2b0f8fdc7fb5cb9e444ab49bdc8f51ef9f52bb43804e8f"
+  },
+  "native.s3Sync.client.endpointHasNoHost": {
+    "message": "Punkt końcowy synchronizacji nie ma hosta",
+    "sourceHash": "8cac478a74235b2daa836b06e7446ed98e5f32e2e42bd8f7675a4fc716bf02c9"
+  },
+  "native.s3Sync.client.endpointIsInvalid": {
+    "message": "Punkt końcowy synchronizacji jest nieprawidłowy",
+    "sourceHash": "1fd24d76a5b15b9fd284276d412a3ddc2e1d0b2c99891d37982c5477d1a0cda7"
+  },
+  "native.s3Sync.client.endpointIsMissing": {
+    "message": "Brak punktu końcowego synchronizacji",
+    "sourceHash": "ba14ae6604766b38f84b90edf6286f6a03e768abee916260d369cefcddcca9dc"
+  },
+  "native.s3Sync.client.invalidMultipartResponse": {
+    "message": "Dostawca zwrócił nieprawidłową odpowiedź wieloczęściową",
+    "sourceHash": "be3489bba8ac7c2fd9f3b0e2d34a02bf38e42c3f309a4e40cadac6b6465de5ae"
+  },
+  "native.s3Sync.client.providerDoesNotSupportConditionalWrites": {
+    "message": "Ten dostawca nie obsługuje zapisów warunkowych, które są wymagane do bezpiecznej synchronizacji",
+    "sourceHash": "e8af1c3a05bb8046cef08bf30f82a8689ec23cd91f1b35b07d829b613b0f76ae"
+  },
+  "native.s3Sync.client.providerReturnedAnInvalidListing": {
+    "message": "Dostawca zwrócił nieprawidłową listę obiektów",
+    "sourceHash": "fbbd6fd9b784ca8050e4f936ff5cb0eebaf44d1a93896c8ce8594b03aaf1137e"
+  },
+  "native.s3Sync.client.providerReturnedStatus": {
+    "message": "Dostawca synchronizacji zwrócił status {status}",
+    "sourceHash": "ca0056b825ffe89baf0f88eb43a2c818d2d48caf8a547a82c0b230fb8aa5bc75"
+  },
+  "native.s3Sync.concurrentSync": {
+    "message": "Synchronizację wykonuje też inne urządzenie; ta próba zostanie ponowiona później",
+    "sourceHash": "8311d32b40c038c2ad2eeb1e47aac1761d1ac0d295e87b67df7fb6bb8739e8a4"
+  },
+  "native.s3Sync.couldNotInspectFile": {
+    "message": "Nie można sprawdzić pliku przestrzeni roboczej",
+    "sourceHash": "6b10b0793450bc2ee1dd2e3461fc18714a1b0b2f04be02cc903e0b3f6f1086da"
+  },
+  "native.s3Sync.couldNotReadFile": {
+    "message": "Nie można odczytać pliku przestrzeni roboczej",
+    "sourceHash": "8e511e005f7ad4a6e20705fb57803db384f0cd6586a45cd20567b38f2e1f237b"
+  },
+  "native.s3Sync.couldNotReadSyncFile": {
+    "message": "Nie można odczytać pliku .octarine/sync.json",
+    "sourceHash": "ee34afc2fb74071c470d96a957c88303bf4a1d2d448c79509aed285e5089d65a"
+  },
+  "native.s3Sync.couldNotScanWorkspace": {
+    "message": "Nie można przeskanować przestrzeni roboczej",
+    "sourceHash": "9c0d39608d88c9f60cd5082cabead8974a80df5f0dc599c9021e14da4098af12"
+  },
+  "native.s3Sync.credentials.credentialFileIsInvalid": {
+    "message": "Zapisany plik poświadczeń synchronizacji jest nieprawidłowy",
+    "sourceHash": "3da8cc742ee2d99c92978514b34c1ed75659780c1b2f9b3c4cfe201c6b394ff7"
+  },
+  "native.s3Sync.credentials.credentialsBelongToAnotherWorkspace": {
+    "message": "Te poświadczenia należą do innej przestrzeni roboczej",
+    "sourceHash": "574f1e29c2b0301ef0d2218ee5c9fac4dc56f2b0978acec1c5111adc8bb43190"
+  },
+  "native.s3Sync.credentials.credentialsNotFound": {
+    "message": "Na tym urządzeniu nie znaleziono poświadczeń synchronizacji",
+    "sourceHash": "5b2f091d5e8a6a69e0ee198f404a97b0d0e55842635e08d9d234c5e7fe1a8f0d"
+  },
+  "native.s3Sync.credentials.deviceIdFileIsInvalid": {
+    "message": "Plik identyfikatora urządzenia synchronizacji jest nieprawidłowy",
+    "sourceHash": "dd1133b776da134ecb2964d15c09d162cbb0dfb20210dd8b8f01d548ffc40bec"
+  },
+  "native.s3Sync.credentials.invalidCredentialId": {
+    "message": "Identyfikator poświadczeń synchronizacji jest nieprawidłowy",
+    "sourceHash": "935799434c0ed8ae0d07cfecff6cfd6faf2a8fbf9c90fa47348853cba16f7e2b"
+  },
+  "native.s3Sync.credentials.unableToDeleteCredentials": {
+    "message": "Nie można usunąć zapisanych poświadczeń synchronizacji",
+    "sourceHash": "de57e48e310bbca82f438e494b1775f6a7efbf437a2a9d25b7ab70f672ecb95f"
+  },
+  "native.s3Sync.credentials.unableToReadCredentials": {
+    "message": "Nie można odczytać zapisanych poświadczeń synchronizacji",
+    "sourceHash": "e9322f9ec8c1d700c77ac5a738bb878973085d7035e667cb6be19d1ffabd514d"
+  },
+  "native.s3Sync.credentials.unableToReadDeviceId": {
+    "message": "Nie można odczytać ani utworzyć identyfikatora urządzenia synchronizacji",
+    "sourceHash": "795f5a9d3ad118d2d7ebfc61855a9d248693c4176151db18af71dd4f24e96f5d"
+  },
+  "native.s3Sync.credentials.unableToStoreCredentials": {
+    "message": "Nie można zapisać poświadczeń synchronizacji",
+    "sourceHash": "658aa172d203efa5ec8e2abefdc887d99f435514472c097efc73e0a6ff10d596"
+  },
+  "native.s3Sync.credentials.unknownDevice": {
+    "message": "Nieznane urządzenie",
+    "sourceHash": "120de4ee844a82ae5e4daab4e5d54a3f1ecaad94bed918d8d971258d7a11eb6c"
+  },
+  "native.s3Sync.credentialsRequired": {
+    "message": "Klucz dostępu i klucz tajny są wymagane",
+    "sourceHash": "e020ed070f2fc98c6db12c69288c460f517a6a3a9814aba4957cf9c00cbf2bfa"
+  },
+  "native.s3Sync.folderNotEmpty": {
+    "message": "Ten folder zawiera obiekty, które nie są przestrzenią roboczą synchronizacji Octarine",
+    "sourceHash": "8d31817094056df57423b6720602d8b295a0ddbecf385b6f29df4da8dd131fb4"
+  },
+  "native.s3Sync.hashMismatch": {
+    "message": "Pobrana zawartość {path} nie przeszła weryfikacji SHA-256",
+    "sourceHash": "74902836d4b7be1f876d77fe370b8fb7fa6c3f6445151ef93c2e120e98b1b9c1"
+  },
+  "native.s3Sync.invalidNotSyncedPath": {
+    "message": "Ścieżka spoza synchronizacji jest nieprawidłowa",
+    "sourceHash": "3506820347b3686cc2c9068ae3bfb0543a52a8e3a23304784dd796eeac3e8d9d"
+  },
+  "native.s3Sync.invalidSyncFolder": {
+    "message": "Folder synchronizacji musi być bezpieczną ścieżką względną, bez pustych segmentów oraz segmentów „.” i „..”",
+    "sourceHash": "2f1491c0092802a8545a3ae25d68d0d73ccfb84196a0e05f2be8ef7c72b602e7"
+  },
+  "native.s3Sync.invalidWorkspaceId": {
+    "message": "Identyfikator przestrzeni roboczej jest nieprawidłowy",
+    "sourceHash": "2c1db51ebfac320fd5063edf3de786437af76823b05d5218f7a9a7e543f742b0"
+  },
+  "native.s3Sync.malformedSyncFile": {
+    "message": "Plik .octarine/sync.json jest uszkodzony",
+    "sourceHash": "e5034f0614f97fa12971ee5e90dd20eb5ff625735ff5c423a7bc5758b5ea68f1"
+  },
+  "native.s3Sync.manifestDecodeFailed": {
+    "message": "Nie udało się odczytać zdalnego manifestu synchronizacji",
+    "sourceHash": "e44dc86df7445fbbf25f3f0e41e98935d31875db1d3740c1f255282613d99312"
+  },
+  "native.s3Sync.manifestEncodeFailed": {
+    "message": "Nie udało się zakodować manifestu synchronizacji",
+    "sourceHash": "f7d3d200dffa4da72ceae3a323815a7eea7527e03aed005f624f00e6ad774af9"
+  },
+  "native.s3Sync.manifestMissing": {
+    "message": "Brak zdalnego manifestu synchronizacji. Przywróć go przed ponowną synchronizacją.",
+    "sourceHash": "e8e7cecaab00425df1cdbca92354e5422c362a46a86c758e0d8b0000cb62d2e8"
+  },
+  "native.s3Sync.manifestUnsafePath": {
+    "message": "Zdalny manifest synchronizacji zawiera niebezpieczną ścieżkę",
+    "sourceHash": "2ef84f6399957ef90230c85a0c50ba221754ec02d91865444d03572eabc17779"
+  },
+  "native.s3Sync.manifestUnsupportedVersion": {
+    "message": "Wersja zdalnego manifestu synchronizacji nie jest obsługiwana",
+    "sourceHash": "3d4e67ee09df93de6d028e86473ff8377dceace2b861cab0ff4a038ebfb80695"
+  },
+  "native.s3Sync.nonUtf8Path": {
+    "message": "Ścieżka w przestrzeni roboczej nie jest prawidłowym UTF-8 i nie może być bezpiecznie zsynchronizowana",
+    "sourceHash": "038c5aa2f2220d38828cac711672082f043aacd7c7a46dff23cc2c82eda8b18c"
+  },
+  "native.s3Sync.operationStateUnavailable": {
+    "message": "Stan operacji synchronizacji jest niedostępny",
+    "sourceHash": "8e89c96e99c3f84eedcead216e2cbdfb2d629c9a4176b0c6b5e805418fcbfb2b"
+  },
+  "native.s3Sync.remoteIdentityMismatch": {
+    "message": "Zdalny manifest i tożsamość synchronizacji należą do różnych przestrzeni roboczych",
+    "sourceHash": "a325b6f5f8af78040536c1ddb7421e07c2c38ef12e7dd291647d80f24623ad75"
+  },
+  "native.s3Sync.syncInfoDecodeFailed": {
+    "message": "Nie udało się odczytać zdalnego pliku sync.json",
+    "sourceHash": "9f5b0070600ec036462465a4b7f8af545c81271d2f399d1fa60d55740718b7df"
+  },
+  "native.s3Sync.syncInfoEncodeFailed": {
+    "message": "Nie udało się zakodować pliku sync.json",
+    "sourceHash": "12ebd88aa89b4c0b287034153f30aaa298d5216c9fb0e796bb878f6bf032549f"
+  },
+  "native.s3Sync.syncInfoUnsupportedVersion": {
+    "message": "Wersja zdalnego pliku sync.json nie jest obsługiwana",
+    "sourceHash": "c79afa549b0564d076c5a90cf13d42206b9bd2666cc8080459e03612047604c7"
+  },
+  "native.s3Sync.trashFailed": {
+    "message": "Nie można przenieść {path} do Kosza: {error}",
+    "sourceHash": "4378cfef2bfcfb42ae010f7e47229f51560e9c876f4e0312972942dd4374edb2"
+  },
+  "native.s3Sync.unexpectedNotModified": {
+    "message": "Dostawca zwrócił nieoczekiwaną odpowiedź „nie zmodyfikowano”",
+    "sourceHash": "1812196661ba9507620d4829df682eb225a2563b413f680368eae22ed2b0ed7c"
+  },
+  "native.s3Sync.unsafePath": {
+    "message": "Zdalna ścieżka {path} jest niebezpieczna",
+    "sourceHash": "e95e334b3f2e89681a5b07d2a046aeb34ae3e41ce2ab9dd7c0f28cf7e5668cba"
+  },
+  "native.s3Sync.workspaceNotFound": {
+    "message": "Katalog przestrzeni roboczej nie istnieje",
+    "sourceHash": "9e08508906af1f5ebe6b0d1310e3bef5dd72bd8332761221d43979b2f22eb9bf"
+  },
   "native.sqlite.chat_history.chatHistoryOperationFailed": {
     "message": "Operacja historii czatu nie powiodła się",
     "sourceHash": "d84f5dde9f2dfe6f36bcba1f2b6916d0e5efda529c11f928f05059758c129b39"
@@ -2822,5 +3050,9 @@
   "native.workspace.watcher.taskJoinError": {
     "message": "Błąd łączenia zadania: {error}",
     "sourceHash": "e93ecff6c63a14b18f17cb9673c9e9d20d3fdba29f4949be0c456d79ea2b47f0"
+  },
+  "native.workspaceSetup.notAFolder": {
+    "message": "Wskazana ścieżka to plik, a nie folder",
+    "sourceHash": "d7615614b97688aae7fb6e5eed2de463de03b124d86c2dce2c0d429053328d28"
   }
 }

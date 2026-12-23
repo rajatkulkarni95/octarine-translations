@@ -979,6 +979,224 @@
     "message": "显示 API 密钥",
     "sourceHash": "77ac188624aea7ccf324e5de2307833c3f083d757e1ce1b6b3c40b44c10720e8"
   },
+  "settings.backup.alwaysShowSyncStatus": {
+    "message": "在标题栏中显示状态",
+    "sourceHash": "8be75341e0717f311dc450e95018e17d07b5dec4b3faa5443a2136d5c805c92d"
+  },
+  "settings.backup.alwaysShowSyncStatusDescription": {
+    "message": "在两次同步之间保持显示同步图标。",
+    "sourceHash": "73772f543d198b373cdc396839f52ed73f6ede7eaf1ce9edf64f0ba1bd5824ad"
+  },
+  "settings.backup.backUpWith": {
+    "message": "同步方式",
+    "sourceHash": "75318ff26166dd9e73cd5440b16cde1756a45b95d62dd5266ebb6121944fa9e1"
+  },
+  "settings.backup.chooseMethod": {
+    "message": "选择此工作区在各设备间的同步方式。",
+    "sourceHash": "aac98dc1b7c7b756422678a440d4a65f18a5ea68958b67b8f5f3a02a0592b54f"
+  },
+  "settings.backup.cloud.description": {
+    "message": "此文件夹位于 {provider} 中，由它负责同步。",
+    "sourceHash": "777070637028c5ae6b22637c62c88f6cdfc166c5c5657e4cf14bf7dc5b0a6d21"
+  },
+  "settings.backup.cloud.paused": {
+    "message": "文件夹位于 {provider} 中时已暂停。连接已保存。",
+    "sourceHash": "8860c692eee86fcf0499ce98d7c978e26ffcc92d3767db6f0a3c4a352c7c937d"
+  },
+  "settings.backup.cloud.unavailable": {
+    "message": "文件夹位于 {provider} 中时不可用。",
+    "sourceHash": "3a663f836883e6ca2104a7f7d10a0cb9794ce9e292299307897fb5609fafe6d6"
+  },
+  "settings.backup.cloudFolderWarning": {
+    "message": "两个服务同步同一个文件夹可能导致冲突。要使用 Git 同步或 S3 / R2，请先将文件夹移出 {provider}，然后在 Octarine 中重新打开。",
+    "sourceHash": "e4a8a10262ff91c2020c30947615c879317d6f832af9ba22fc33ba662c99f192"
+  },
+  "settings.backup.conflict.keepLocal": {
+    "message": "保留本地",
+    "sourceHash": "39e58d68fb0d9f26f7040df21b4746157e752f74aa24e49f941b5ef58b86577b"
+  },
+  "settings.backup.conflict.keepRemote": {
+    "message": "保留远程",
+    "sourceHash": "cc0e62bba780ef3201541c8594de2eefc5bca836a342831ad82fffd46dfee708"
+  },
+  "settings.backup.conflict.label": {
+    "message": "双方都有更改时",
+    "sourceHash": "6e078e47aea85e2016070962f72572ba7abb58bfd381c0fea5193877ff2e4a6f"
+  },
+  "settings.backup.dialog.switchConfirm": {
+    "message": "切换",
+    "sourceHash": "550f1bef89f568f009cee032f8eaaf0904ab3f59a93b0d8bd4ddd5670492f1f0"
+  },
+  "settings.backup.dialog.switchToGitDescription": {
+    "message": "S3 / R2 将停止在此设备上同步。存储桶设置会保留，方便切换回来，且不会删除任何文件。",
+    "sourceHash": "f86ddfc6178e52608d6a86c5c2054b77a4afb5a552a6bb236c2d99c682d6f50c"
+  },
+  "settings.backup.dialog.switchToGitTitle": {
+    "message": "切换到 Git 同步？",
+    "sourceHash": "19520854e9272dc971c36dc0f3e3c6cc0066a0ab93c069a99c01da29072f2f77"
+  },
+  "settings.backup.dialog.switchToS3Description": {
+    "message": "Git 同步将在此设备上停止。仓库保持不变，且不会删除任何文件。",
+    "sourceHash": "a223af6fa25472080cca79eb5708120c639f45a63232b9c4c98c0a5100571bec"
+  },
+  "settings.backup.dialog.switchToS3Title": {
+    "message": "切换到 S3 / R2？",
+    "sourceHash": "f1d4803cacb2807d4ca7e2cd926e6dd7f054a947a6e0e2883ec1225758d17ab0"
+  },
+  "settings.backup.dialog.turnOffConfirm": {
+    "message": "关闭",
+    "sourceHash": "4de5fc16d2e09517ea32b9bba6e62ababe8bbe6f6531ea3a3a0dd028e25e5c13"
+  },
+  "settings.backup.dialog.turnOffDescription": {
+    "message": "此设备将停止同步该工作区，文件和连接都会保留。",
+    "sourceHash": "87e4132725ff22d5187e64535a13695c7d677e9ae36fc2b97dbb95ccfd116061"
+  },
+  "settings.backup.dialog.turnOffTitle": {
+    "message": "关闭同步？",
+    "sourceHash": "e435b532b369f606233ee5789f7cb1ea62288e880ec1f22b5f38a0aceed78b33"
+  },
+  "settings.backup.folders.allAdded": {
+    "message": "所有文件夹都已忽略。",
+    "sourceHash": "36704111edbf37a14be3ede607326cba53f8d49fc4bfa4f6987e3e2a062f7918"
+  },
+  "settings.backup.folders.choose": {
+    "message": "选择文件夹",
+    "sourceHash": "6a14a593795c29bcb3421502637f1c35dadc5f4b8e8fc88fb95265cc6574ce6b"
+  },
+  "settings.backup.folders.ignore": {
+    "message": "忽略 {id}",
+    "sourceHash": "01e4d56cd3a360f1683d88580d67d5759636046a6cc39fd7fc50ae36d8760a54"
+  },
+  "settings.backup.folders.ignored": {
+    "message": {
+      "other": "已忽略 {count} 个"
+    },
+    "sourceHash": "d390653681640023eb00e420f0fd59967fe833f4fc6cf29e24c8bd04da483dd5"
+  },
+  "settings.backup.folders.ignoredHeader": {
+    "message": "已忽略",
+    "sourceHash": "a1bf3348865c441e84a9c6ed8cb5fdc17f32fe2f8a83f506cc6c79620d5bfe81"
+  },
+  "settings.backup.folders.label": {
+    "message": "保留在此设备上的文件夹",
+    "sourceHash": "fa25d53ad2a01246959ad4573f0e64878e51ea425b74c74e1179970fec0941a2"
+  },
+  "settings.backup.folders.noMatch": {
+    "message": "没有匹配的文件夹。",
+    "sourceHash": "412b95c7e8a1282815094a15a9790d101fb553fcf0dcc80635a75931c9e14f4a"
+  },
+  "settings.backup.folders.none": {
+    "message": "所有内容都会同步。",
+    "sourceHash": "e04e7af08d110655d64e18b60a4efb92b70fd4eb88f4a5d16317a5f59b378321"
+  },
+  "settings.backup.folders.remove": {
+    "message": "同步 {id}",
+    "sourceHash": "0d1160cf83623ccbdcbc445d13a667a1eb5bdaca1948ce3a5bc27b55553dbb83"
+  },
+  "settings.backup.folders.search": {
+    "message": "搜索文件夹…",
+    "sourceHash": "dcbef9e0be51c2eec85c1a5d990ea6ab0de565d2dd6447f1c674275b3caa41c0"
+  },
+  "settings.backup.folders.syncedHeader": {
+    "message": "已同步",
+    "sourceHash": "243cd073dd938318653ca7ba3a9ebb243e3f5c76f8c18c5ef11d4565ae5a9095"
+  },
+  "settings.backup.method.git.description": {
+    "message": "与 GitHub、GitLab 或其他 Git 托管服务上的仓库同步。",
+    "sourceHash": "14a50a7fb4ea5533e8d55c9596686e6b324c73dd0c31a69e7d4ba755ebe47092"
+  },
+  "settings.backup.method.git.label": {
+    "message": "Git 同步",
+    "sourceHash": "0081194d546e120b6701d33de7d6ecd6d513f808e367f26e1f26bb9324eb16f0"
+  },
+  "settings.backup.method.git.saved": {
+    "message": "仓库已保存。随时可以切换回来。",
+    "sourceHash": "3f421b158a5c9182dbe880b40c7a2ce6d4c82538e1db48f24fa3a6588ff7a686"
+  },
+  "settings.backup.method.git.short": {
+    "message": "Git",
+    "sourceHash": "558cfdf0b014d4b305d5021e29cb0021a3907e3cea358e8b4eacf2b36d15d8fe"
+  },
+  "settings.backup.method.off.description": {
+    "message": "Octarine 不会同步此工作区。",
+    "sourceHash": "1ef400e564530f3578f90518026afce4e072a87afd44208c34622b4c10476957"
+  },
+  "settings.backup.method.off.label": {
+    "message": "关闭",
+    "sourceHash": "9d9c9cbfb3fc6b71a35feece1a6f4a27488ace3892d87d38d367912148453e06"
+  },
+  "settings.backup.method.off.withRepository": {
+    "message": "Octarine 不会改动此文件夹中的 Git 仓库。",
+    "sourceHash": "377352fa0b11c7e3c34828088e6a9d1f4a94c117f74cf7248a68f508284b2d2b"
+  },
+  "settings.backup.method.s3.description": {
+    "message": "同步笔记和附件到自有的存储桶。",
+    "sourceHash": "9ae281f2e3529b284af22f54dbb621b0bfdfb7c70c28d3cb52c84d8afb23bd06"
+  },
+  "settings.backup.method.s3.label": {
+    "message": "S3 / R2",
+    "sourceHash": "d02342fbab9ffc5382178ebab195ebf36952ee77c8819a3672c11c87d60bfa5e"
+  },
+  "settings.backup.method.s3.saved": {
+    "message": "存储桶已保存。随时可以切换回来。",
+    "sourceHash": "99b035e786d0c7b585f9186462bba70b45058249af83f9047d9a7e4b16142b91"
+  },
+  "settings.backup.offNote": {
+    "message": "此文件夹已在使用其他同步应用？请保持关闭。",
+    "sourceHash": "e5a91a734fa546c1a83ce8c8fd8d49e6bb4afb5d7df79c39afc809f8b5931f80"
+  },
+  "settings.backup.schedule.description": {
+    "message": "启动时、重新连接时以及按此计划同步。",
+    "sourceHash": "3e69cd960871874e8604da22cb76e1c3765565ec530b982d754b52236a639229"
+  },
+  "settings.backup.schedule.everyHour": {
+    "message": "每小时",
+    "sourceHash": "575f87145a2113e98fa1e7f5ac957fbc51d8dcf0550632068e0f1c0ec095eb18"
+  },
+  "settings.backup.schedule.everyMinutes": {
+    "message": {
+      "other": "每 {count} 分钟"
+    },
+    "sourceHash": "063851ed9da5dabb12deb4166e4f6a942781d2fda09233cde98888bcd2690878"
+  },
+  "settings.backup.schedule.label": {
+    "message": "自动同步",
+    "sourceHash": "9b9a4adf387fbb40d9e2be5ee040c6b4573da6f43aa2931634b0253d2af68574"
+  },
+  "settings.backup.schedule.off": {
+    "message": "关闭",
+    "sourceHash": "5e2fc212817d90ef66ed223b7e0fe15440333338d4c7d29aa0d3ece3035e6539"
+  },
+  "settings.backup.settingsFor": {
+    "message": "{method} 设置",
+    "sourceHash": "1b590a17e129e318ba9736750fd407f60d217685a8ad3ea92fec497f3b91af4c"
+  },
+  "settings.backup.status.autoSyncOff": {
+    "message": "已于 {time} 同步到 {location}。自动同步已关闭。",
+    "sourceHash": "20337a2bae0f5a2ec282b0e142d4e09ff3bf2fe8e287d8c93c0233bd5a7cbefa"
+  },
+  "settings.backup.status.failed": {
+    "message": "上次同步失败。{error}",
+    "sourceHash": "2e47051a9d711ce5f27729a3d20da822fbb69dc9a1c33f3aa4be0535fd46af1c"
+  },
+  "settings.backup.status.reviewConflicts": {
+    "message": {
+      "other": "查看 {count} 个冲突"
+    },
+    "sourceHash": "434ff1efdb41a21de32dc6ca16b6d28ec416e68f0017a2492fb2baaba8d02338"
+  },
+  "settings.backup.status.synced": {
+    "message": "已于 {time} 同步到 {location}",
+    "sourceHash": "b5fd2aa79734cd460bce018adde27cf8c4a96b05dcee4e07b1545af866fd832d"
+  },
+  "settings.backup.status.tryAgain": {
+    "message": "重试",
+    "sourceHash": "ed4de7c4b010a76a54549586397ec19df87a5ffc3993b8fc36b59f65d1296a25"
+  },
+  "settings.backup.title": {
+    "message": "工作区同步",
+    "sourceHash": "c53256eda876717d25753709501f85947493fb38cacd78448e70bf93857bb206"
+  },
   "settings.cycles": {
     "message": "周期",
     "sourceHash": "cdfa1bd5565bc3ad2fae20a85825e33d53a57da42867ed6fd724a53b98dd48eb"
@@ -2020,8 +2238,8 @@
     "sourceHash": "2bafb807338dcf890cdabfd82fa99ab3cef28f3a63f0c6d079c54627af797e09"
   },
   "settings.gitSync.preferences.backupInterval": {
-    "message": "备份间隔",
-    "sourceHash": "44470c4f7ddf37818061ac408a47a5ed844b816b4bab3d81e1facc29264bed60"
+    "message": "同步间隔",
+    "sourceHash": "589677498beefd2ce0ac53e6134406b02f79a967d7a6d60c4cee5d1786b9f81d"
   },
   "settings.gitSync.preferences.chooseWhichVersionToKeepWhenConflictsOccur": {
     "message": "发生冲突时选择保留哪个版本",
@@ -2032,8 +2250,8 @@
     "sourceHash": "b9d6194fda45c05c1c5c05070609b3a54ce722cbafbbfa9d3017cb866e0aca83"
   },
   "settings.gitSync.preferences.howOftenToBackupYourWorkspaceInMinutes": {
-    "message": "备份工作区的频率（单位：分钟）",
-    "sourceHash": "9783c66eb8bceb16295d9584eed463950674546fbfc9d8a7b8f2058e19461606"
+    "message": "同步工作区的频率（单位：分钟）",
+    "sourceHash": "4b9644b6b6c7b6f1f0a8be8d7fa654e215c5c9cfe9ac83727510aaf1b638797b"
   },
   "settings.gitSync.preferences.immediatelySyncChangesToTheRepository": {
     "message": "立即将更改同步到仓库。",
@@ -2054,6 +2272,22 @@
   "settings.gitSync.preferences.noChangesToSync": {
     "message": "没有需要同步的更改。",
     "sourceHash": "50285dbfd4e505d82690ff40f658338b6c5598475af1ee609602cab5b1ec5a92"
+  },
+  "settings.gitSync.preferences.notSyncedYet": {
+    "message": "尚未同步",
+    "sourceHash": "ee417fc3a2143274f41c579219f4fe1d6095c7ed037c52f6d4ebc6da0a33f04b"
+  },
+  "settings.gitSync.preferences.onConflictDescription": {
+    "message": "选择保留哪个版本。",
+    "sourceHash": "32e12825a871d8bf9893401b4805adf38c53bbab527bd92ce541478a0b889479"
+  },
+  "settings.gitSync.preferences.openRemote": {
+    "message": "打开远程",
+    "sourceHash": "3156b5884e90ab02f4f3eef491924d898ff63f5c20aa0c5653e3799ffea924e7"
+  },
+  "settings.gitSync.preferences.pull": {
+    "message": "拉取",
+    "sourceHash": "a1675fbab4be03ca416ddb66c6a13c671a7d97b55d97c923e3170cea6364281a"
   },
   "settings.gitSync.preferences.pullChanges": {
     "message": "拉取更改",
@@ -2098,6 +2332,10 @@
   "settings.gitsync.backUpAndSyncThisWorkspaceThroughAGit": {
     "message": "通过 Git 仓库备份并同步此工作区。",
     "sourceHash": "fa63ed82975e1656e906c51442f256bdcaf5cb1f42b12cfeb0d02021452783b7"
+  },
+  "settings.gitsync.connectRepository": {
+    "message": "连接仓库",
+    "sourceHash": "639271621ea5dc6bb6caba50d0496f721b3554dbe4de95864582da65989929a3"
   },
   "settings.gitsync.dangerZoneRemoveIntegration": {
     "message": "危险区域 - 移除集成",
@@ -2146,6 +2384,10 @@
   "settings.gitsync.remoteSSHURL": {
     "message": "远程 SSH URL",
     "sourceHash": "241d58968df793e25537a54c4c95addf0f9a24a4af3bd985907b8c2f72df5cd7"
+  },
+  "settings.gitsync.remove": {
+    "message": "移除",
+    "sourceHash": "035f8d3de55eadf70988d152405f2d35ce62a2ce5121e0dacff6efc7aba788e9"
   },
   "settings.gitsync.removeGitSyncIntegration": {
     "message": "移除 Git 同步集成",
@@ -2661,6 +2903,10 @@
     "message": "打开视图",
     "sourceHash": "47f9a94d57206a7fee6dbfc8653c8e4faaa0dc932c2d3be55d0780be2ed76dee"
   },
+  "settings.preferences.openWeeklyNote": {
+    "message": "打开每周笔记",
+    "sourceHash": "a3d2873668e35d9769c81476eecfdbc3b46d9f15e20e4926f5915e545fa653c9"
+  },
   "settings.preferences.positionTheCalendarAboveOrBelowTheSidebar": {
     "message": "将日历置于侧边栏上方或下方",
     "sourceHash": "f144e464e21f020d6959a57e72ef968c8ee37f27f17a7dfc946e2bcd4b85dff4"
@@ -3144,6 +3390,322 @@
   "settings.quickCapture.worksFromAnyAppEvenWithEveryOctarine": {
     "message": "在任何应用中都可使用，即使关闭了所有 Octarine 窗口。",
     "sourceHash": "eaab41a621e7953ea59450b7fd5ddd3931507979b03ec64373d987e43610e895"
+  },
+  "settings.s3Sync.conflicts.empty": {
+    "message": "最近一次同步没有冲突副本。",
+    "sourceHash": "aed6d156dd51d4cd37b3a4039ce5946e1b9a97b2705d826ab041d023dd123680"
+  },
+  "settings.s3Sync.conflicts.open": {
+    "message": "打开",
+    "sourceHash": "afca6d578d75b53a63939f630e2cb1d424df7cd89b7c674d738801d88d406ce4"
+  },
+  "settings.s3Sync.conflicts.title": {
+    "message": "冲突副本",
+    "sourceHash": "d1a2501fa493b17364d3d6a18f054d2d37108422c67fc3883802be272ef6721e"
+  },
+  "settings.s3Sync.connectAndTest": {
+    "message": "连接并测试",
+    "sourceHash": "32ebbdcaec4a13fd558b73f866068fbbaf44d075dfe3123c1e27b14aad4e14ab"
+  },
+  "settings.s3Sync.connectBucket": {
+    "message": "连接存储桶",
+    "sourceHash": "dab79efb0135aec456cbb20e8c217d1da8b68e9920d667e9f7fa4883a9cc0d5e"
+  },
+  "settings.s3Sync.connection": {
+    "message": "连接",
+    "sourceHash": "4431597cc14b3ba392ac1a94596e8312dae4090f001f8c71a8bc74205906642d"
+  },
+  "settings.s3Sync.connectionDescription": {
+    "message": "{provider}。密钥保存在此设备上。",
+    "sourceHash": "e30f9e109717463202b0491bd13229e84a105eb4bee628b784fa8477640123a9"
+  },
+  "settings.s3Sync.dialog.mergeConfirm": {
+    "message": "合并",
+    "sourceHash": "4413bd62845f9bcef9f240eaab03b84a251d9ae0cacbb63cd13df2169008ceb6"
+  },
+  "settings.s3Sync.dialog.mergeDescription": {
+    "message": {
+      "other": "要将 {local} 个本地文件与 {remote} 个远程文件合并吗？内容相同的文件会直接关联；内容不同的文件会变为冲突副本。两端都不会删除任何文件。"
+    },
+    "sourceHash": "3991bc7e2eed2db813d0b51df298db45fe6125514d78de3af02fc9d7b1dc8efb"
+  },
+  "settings.s3Sync.dialog.mergeTitle": {
+    "message": "要与远程工作区合并吗？",
+    "sourceHash": "391ab650fb6a5deffc7159132a0d39e03f73bf4e771b5917a17149a104262f2f"
+  },
+  "settings.s3Sync.dialog.removeConfirm": {
+    "message": "移除",
+    "sourceHash": "424237b88758ef10da416d18bcdbb49040bd8592819cc7f1aaa40709614b85d7"
+  },
+  "settings.s3Sync.dialog.removeDescription": {
+    "message": "将停止在此设备上同步，并清除本地同步状态。存储桶和其他设备上的文件会保留。",
+    "sourceHash": "4140b43529e2ca6365db80a3633bfbc499d5f7f1d6d7c327c0425af6aeb53389"
+  },
+  "settings.s3Sync.dialog.removeTitle": {
+    "message": "要移除 S3 / R2 同步吗？",
+    "sourceHash": "d4192fb1f888a7f5f873bbd0b77e8aad54efa66e80fa8450638de05a61d7d98f"
+  },
+  "settings.s3Sync.edit": {
+    "message": "编辑",
+    "sourceHash": "3738c4d4e16c6ca7fc8708b0d3c5b90bc70eaae1e94bf83fd80eb8fd4fa5ac41"
+  },
+  "settings.s3Sync.editConnection": {
+    "message": "编辑连接",
+    "sourceHash": "b8fe351d236148dcfb6fdc570100a06e1ca0c3d954be796cc3f252fb518e128d"
+  },
+  "settings.s3Sync.errors.differentRemote": {
+    "message": "此同步文件夹包含另一个工作区。连接前请先移除当前连接。",
+    "sourceHash": "9d361958541f2e7c07badd81e6b536c5eda8c9e3582be707fee268c92260ffbd"
+  },
+  "settings.s3Sync.errors.enterBothKeys": {
+    "message": "请同时输入访问密钥和机密密钥。",
+    "sourceHash": "43758834a797650fbeefb4aea2a2b1e3647c8299f6faad358524a0c7be18a26a"
+  },
+  "settings.s3Sync.errors.enterKeys": {
+    "message": "请输入你的访问密钥和机密密钥。",
+    "sourceHash": "d31b3960dc91741f484e0faebce8885517c8f2d5964618dc51d0c12d2bf7a629"
+  },
+  "settings.s3Sync.errors.invalidRemote": {
+    "message": "此文件夹不包含兼容的 Octarine 同步工作区。",
+    "sourceHash": "0c260e111212d9b97d355daef9c0da4af124091d7355b950606f170dba54836a"
+  },
+  "settings.s3Sync.errors.networkRetry": {
+    "message": "无法连接同步服务，将自动重试。",
+    "sourceHash": "64fb2dad0db5ccf3df6214e665b9f018e1b07fafc4bbf92a565eb282329cb981"
+  },
+  "settings.s3Sync.errors.offline": {
+    "message": "你当前处于离线状态，重新连接后将恢复同步。",
+    "sourceHash": "de78586a06a94d0c4c16718e7d208002d3616649815970fae199e5ee9664461e"
+  },
+  "settings.s3Sync.errors.syncError": {
+    "message": "同步失败：{error}",
+    "sourceHash": "19f9dd718f3bb990eeabec605dfbc51442ddc52980d81f1e693c9481b1b78667"
+  },
+  "settings.s3Sync.field.accessKeyId": {
+    "message": "访问密钥 ID",
+    "sourceHash": "3594572f551854d94a0e64b14c7e92e0944d9e8683aa24167997d3b4b38aed6f"
+  },
+  "settings.s3Sync.field.bucket": {
+    "message": "存储桶",
+    "sourceHash": "983513ae183f2c89c4cc3bb9f2e10305bb3b4fb3c859b066a21290ddb2f8953b"
+  },
+  "settings.s3Sync.field.endpoint": {
+    "message": "端点",
+    "sourceHash": "8d11f6ee74988edab2f6eba57bd93689d28d6cb6bf5de8e5ee5bdaba44b329ea"
+  },
+  "settings.s3Sync.field.endpointHintCustom": {
+    "message": "S3 兼容 API 端点，需包含 https://。",
+    "sourceHash": "30a0558c950128aa96cafa9a85c5c6f38fc03a58796f3faebe42378171eb8ecc"
+  },
+  "settings.s3Sync.field.endpointHintR2": {
+    "message": "请使用你的 Cloudflare R2 存储桶中的 S3 API 端点。",
+    "sourceHash": "2fdb7d6d3cf5530e9ea11f3f5e8cece11a1bf64a729a6dc07a5a84121a85d476"
+  },
+  "settings.s3Sync.field.folder": {
+    "message": "同步文件夹",
+    "sourceHash": "f790abab5431a872b3c7d27c8dfc61d03b678ca111135bddaa92b03bec21a688"
+  },
+  "settings.s3Sync.field.folderHint": {
+    "message": "必填。请为此工作区在存储桶中使用唯一且固定的文件夹。",
+    "sourceHash": "c8433b0a216a7fed0d5e95b08b9cf575657ad9b23a0cc7d0d1f711f6db0d5c64"
+  },
+  "settings.s3Sync.field.folderPlaceholder": {
+    "message": "my-workspace",
+    "sourceHash": "6a7aaa1254866c1be15f3639734f2710fc1f66e1ea7883a71a9642ded44072b2"
+  },
+  "settings.s3Sync.field.hideSecret": {
+    "message": "隐藏机密密钥",
+    "sourceHash": "55af43a48b3845a9721b1fb3350d18dccce481cb6f2ce519dbec154942b5fc70"
+  },
+  "settings.s3Sync.field.optional": {
+    "message": "可选",
+    "sourceHash": "ba3d5fb0c16ca6149f8f2216f2d0b8a7f026c80522dba36d46231cefa45fe7f8"
+  },
+  "settings.s3Sync.field.provider": {
+    "message": "服务商",
+    "sourceHash": "91ec78da7799369c0f7412c78ab1ec1498f9c83815c7e4ec231b7f4d98038b6b"
+  },
+  "settings.s3Sync.field.providerHint": {
+    "message": "AWS S3、Cloudflare R2，或支持条件写入的 S3 兼容服务商。",
+    "sourceHash": "18345bfa559f7c4a14dad36c02e14d23fc8bdef1bc2d83032a48f568b4745694"
+  },
+  "settings.s3Sync.field.region": {
+    "message": "区域",
+    "sourceHash": "171b674eda4a75e058e035490bdbc63a5544aec0e5ff78393088f1398a6516b8"
+  },
+  "settings.s3Sync.field.regionHint": {
+    "message": "此存储桶所在的 AWS 区域。",
+    "sourceHash": "1c0d17d8202750350bed03d56bd4b419a11a8e38d3aea86ea2df478da4c72990"
+  },
+  "settings.s3Sync.field.regionHintCustom": {
+    "message": "服务商要求的签名区域。",
+    "sourceHash": "98d16635fea430a02e2b2ecc43a522048eed82fa373a360a61d230add1ca6128"
+  },
+  "settings.s3Sync.field.savedOnDevice": {
+    "message": "已保存在此设备上",
+    "sourceHash": "b0529cda0733cabe515470884f5d8ce30bf5bca191c4707f949fd3f8b9e6d5b0"
+  },
+  "settings.s3Sync.field.secretAccessKey": {
+    "message": "机密访问密钥",
+    "sourceHash": "377ecf89932e17936b2bde4ccc33547e67fd5d1def15723c6aaa8ff0161905e9"
+  },
+  "settings.s3Sync.field.showSecret": {
+    "message": "显示机密密钥",
+    "sourceHash": "2bfb44cb8ffb40c70405b6bce26cfe15190a58ff1a9555661661921099ea8fa1"
+  },
+  "settings.s3Sync.firstSync.checking": {
+    "message": "正在检查远程工作区，以选择连接方式…",
+    "sourceHash": "86c0ee0757385f905098686eecb7fed5a87ab99497626e57c7e3818490293181"
+  },
+  "settings.s3Sync.firstSync.download": {
+    "message": "下载",
+    "sourceHash": "9c5ec82996130084e6d1c17c257937efb8f1cfe364d6084a753bd272f939da8d"
+  },
+  "settings.s3Sync.firstSync.downloadDescription": {
+    "message": "下载远程工作区。不会上传或删除任何文件。",
+    "sourceHash": "feb2528295f6929ccfc7af26ebe2311ad4955b7c6176e6efc75c8fc32e6d24ac"
+  },
+  "settings.s3Sync.firstSync.emptyLocal": {
+    "message": "此工作区为空",
+    "sourceHash": "dbeb2593e4efe767d4ff83337aeace67a154d26e26a4dd1b71816be574d01e45"
+  },
+  "settings.s3Sync.firstSync.inspectFailed": {
+    "message": "无法检查远程工作区：{error}。在确认连接可用之前，同步已暂停。",
+    "sourceHash": "9deade774df17e908df197999e2bcef20e897be13b64b050d47cd3d941ed619b"
+  },
+  "settings.s3Sync.firstSync.localNotes": {
+    "message": "此工作区已有笔记",
+    "sourceHash": "0bb422a50e73204d43bc48e58b53eeee0babf41f94348f2e1bdc874f9c0103ed"
+  },
+  "settings.s3Sync.firstSync.merge": {
+    "message": "合并",
+    "sourceHash": "4413bd62845f9bcef9f240eaab03b84a251d9ae0cacbb63cd13df2169008ceb6"
+  },
+  "settings.s3Sync.firstSync.mergeDescription": {
+    "message": {
+      "other": "与 {count} 个本地文件合并。内容不同的文件会保留为冲突副本。"
+    },
+    "sourceHash": "58a3fc1bcc6708cd832aba4961aebe2e2c5eebfa346c1bd7a03e546bdf7ea443"
+  },
+  "settings.s3Sync.firstSync.remoteFound": {
+    "message": {
+      "other": "找到“{name}”，包含 {count} 个文件。"
+    },
+    "sourceHash": "175ce9f43f116d5c859276c88cfda1df77527134019238658d03808f8acdfcc8"
+  },
+  "settings.s3Sync.firstSync.retry": {
+    "message": "重新检查",
+    "sourceHash": "ddfc29f1a808b0abf675796b20f33ce50dd85717d3e04eada7ee0860c39978db"
+  },
+  "settings.s3Sync.firstSync.title": {
+    "message": "连接到现有工作区",
+    "sourceHash": "aa638e7ea1fe2fa26d9926169a6ee172746ccde1b2c8179ef06d3825c67cadfb"
+  },
+  "settings.s3Sync.firstSync.updated": {
+    "message": "最后更新于 {time}",
+    "sourceHash": "effc2bca5d8e9f46f96aa7bb3c1fa68536ad4db2ce34981bcedf3c12740056a7"
+  },
+  "settings.s3Sync.keysNote": {
+    "message": "密钥仅保存在此设备上仅限当前用户访问的文件中，不会保存在工作区内。",
+    "sourceHash": "efe4247a0128f2d12f4935e7e3c567b042421f7b1102b92ac0c52a4784ae6565"
+  },
+  "settings.s3Sync.keysNoteSaved": {
+    "message": "密钥已保存在此设备上。仅在需要替换时再输入两项密钥。",
+    "sourceHash": "4fa74f39d9bae2bddfc5e38406b07a4d2b9dfd554bab05b32f5fa6d6c342fd87"
+  },
+  "settings.s3Sync.pro.description": {
+    "message": "S3 / R2 同步为 Pro 功能。如果许可证到期，你的配置和本地文件仍会保留。",
+    "sourceHash": "b6cf8a31b934ec0245b51e3067cdbfb1b3fd7eeb169128eaf39d58d844ca19e2"
+  },
+  "settings.s3Sync.pro.title": {
+    "message": "与你自己的存储桶同步",
+    "sourceHash": "62e23eb195c6adddc79fdc35108a3075d7c5faaa7c9f6e8ce3f7909de63bbf7e"
+  },
+  "settings.s3Sync.pro.upgrade": {
+    "message": "升级到 Pro",
+    "sourceHash": "d6aa216c9884f594b3916d2d566a8e28e6f49fae1afa8ea3ef67cba2a0769906"
+  },
+  "settings.s3Sync.provider.custom": {
+    "message": "自定义",
+    "sourceHash": "2f3ee8eeaeaaa1f040e5b1e7ccd2d6d72142fceeeaa7830660e48a9afe175244"
+  },
+  "settings.s3Sync.remove": {
+    "message": "移除",
+    "sourceHash": "424237b88758ef10da416d18bcdbb49040bd8592819cc7f1aaa40709614b85d7"
+  },
+  "settings.s3Sync.removeS3": {
+    "message": "移除 S3 / R2",
+    "sourceHash": "7b06d7861961dbe487ee1cd48796fed30d6ffa5750cb61f25102c8ea807729af"
+  },
+  "settings.s3Sync.removeS3Description": {
+    "message": "在此设备上停止同步。远程和本地文件会保留。",
+    "sourceHash": "ce4afefb0ac372e68d5732eea65b6965add12facaf1f0a2875890bdcb7cb0fea"
+  },
+  "settings.s3Sync.saveAndTest": {
+    "message": "保存并测试",
+    "sourceHash": "e0ee8ed2348189ebef627e327294f2e810c6ed2517ccbeba57e8bad40595e2ac"
+  },
+  "settings.s3Sync.setupGuideR2": {
+    "message": "R2 令牌设置指南",
+    "sourceHash": "43cddabaec76a4ab33382ea8975e1d9116adf39da1055e7291e9d67b1b0982e6"
+  },
+  "settings.s3Sync.setupGuideS3": {
+    "message": "AWS S3 设置指南",
+    "sourceHash": "33789eb6ec1cc3cea9faecff87c0056dde7dcd771bb279ff0dd77b20006579a0"
+  },
+  "settings.s3Sync.status.cancel": {
+    "message": "取消",
+    "sourceHash": "ced23ef3acad9d891d0a40b548b9baf17e7271a7654a825a9d0229e6c55940e4"
+  },
+  "settings.s3Sync.status.notSyncedYet": {
+    "message": "尚未同步",
+    "sourceHash": "520e2d9cb85d3da273707887fb3d91a90264cd563c7c1557ed67a2b500ef7d75"
+  },
+  "settings.s3Sync.status.progress": {
+    "message": "正在同步 {done} / {total} 个文件",
+    "sourceHash": "94489ff61137f6e2f6e9b303aa2b154b5044af23f1147b3bcba393902f403a17"
+  },
+  "settings.s3Sync.status.pull": {
+    "message": "拉取",
+    "sourceHash": "fc424a956f04d28397685389085c5f04fc6caee7779fa584491091f6f82f8f34"
+  },
+  "settings.s3Sync.status.syncNow": {
+    "message": "立即同步",
+    "sourceHash": "aea8553a33d4e281567ff42eade00922325999ce87fb0c79870bb31439f140a0"
+  },
+  "settings.s3Sync.status.syncing": {
+    "message": "正在同步…",
+    "sourceHash": "afede455f1bf790c912b9996043aa60dd3ba31c47a1091cbb18105a03dad4550"
+  },
+  "settings.s3Sync.sync.onConflictDescription": {
+    "message": "另一个版本会保存为冲突副本。",
+    "sourceHash": "b8a0ed6ad81f07a6335d07361f4b53919784926dafbd8c110b7e3807d36a7a04"
+  },
+  "settings.s3Sync.testNote": {
+    "message": "测试访问权限和条件写入。",
+    "sourceHash": "dc7ef1a2e03a15a3d5295c2f586fbbfe2758bc161b9dbf81a948a9f20f326b4b"
+  },
+  "settings.s3Sync.toast.conflicts": {
+    "message": {
+      "other": "{count} 篇笔记存在冲突编辑"
+    },
+    "sourceHash": "9d9157c323bfdefab49c3fdebd8c28bac07889e028bd8bf92ac74e0ef81b0f7c"
+  },
+  "settings.s3Sync.toast.connectionVerified": {
+    "message": "连接已验证",
+    "sourceHash": "383d667e3609afeb32cb4f187ed1b3bd86d2ab244fd01af258b7c9698f1305af"
+  },
+  "settings.s3Sync.toast.pulled": {
+    "message": "已拉取最新更改",
+    "sourceHash": "5cd54b1d94b59c83bd9e4501bd2944b21fca33335c1246dcd8f7f93ecf10d12e"
+  },
+  "settings.s3Sync.toast.removed": {
+    "message": "已从此设备移除 S3 / R2 同步",
+    "sourceHash": "c178a56e908929cf1293422f828188fd7a032ad3553b871cea5eac1869e5bc22"
+  },
+  "settings.s3Sync.toast.synced": {
+    "message": "工作区已同步",
+    "sourceHash": "b0ff7bf47da4f35a74ac0bbf435d4b027522eab777db2782f5a9817752836189"
   },
   "settings.search": {
     "message": "搜索设置…",
@@ -4151,9 +4713,17 @@
     "message": "基础主题在创建后不可更改。",
     "sourceHash": "4913a6351a5e3e9353cc40b5e67f1ef38e31a8104506b0eb39005f3825e5c530"
   },
+  "settings.themeCreator.themeEditor.basedOn": {
+    "message": "基于 {theme}",
+    "sourceHash": "c7f6d73814f671c54f5e70d0ae3a5dc22380b3fefb811448c8a8649841fe27ee"
+  },
   "settings.themeCreator.themeEditor.cancel": {
     "message": "取消",
     "sourceHash": "c9663463c1deaed3790a326727fe574df61b2efde159eed417c3f531e0888d3a"
+  },
+  "settings.themeCreator.themeEditor.changedFrom": {
+    "message": "相对 {theme} 已更改",
+    "sourceHash": "2cec1909e966cafdd89abba2b5648b28c293015985e4fdfafe52e0c87fc74b1e"
   },
   "settings.themeCreator.themeEditor.chooseWhetherThisThemeIsADarkOrLight": {
     "message": "选择此主题为深色还是浅色配色。这会影响文件夹图标颜色、提示块、语法高亮、信息横幅和提示消息。",
@@ -4162,6 +4732,34 @@
   "settings.themeCreator.themeEditor.closeAIPrompt": {
     "message": "关闭 AI 提示",
     "sourceHash": "655092ca80ba73b90d852983fab4ef6b1a42cbf84c8551a0c28610aeddcdf9a5"
+  },
+  "settings.themeCreator.themeEditor.closeColor": {
+    "message": "关闭颜色编辑器",
+    "sourceHash": "f7e9fb2548483cfaad3717668aa7af0b938ef8d63eeab2059216bbf8b92a21bd"
+  },
+  "settings.themeCreator.themeEditor.colorValue": {
+    "message": "颜色值",
+    "sourceHash": "414392da62307ed14e4a9f581aac968c02a0134aae0c567d9dda611751298aa3"
+  },
+  "settings.themeCreator.themeEditor.contrast": {
+    "message": "对比度",
+    "sourceHash": "9a228f08157171aac87162a192f05c6a885fd78e64ed4fbbb4f4ed30d51648e5"
+  },
+  "settings.themeCreator.themeEditor.contrastInSidebar": {
+    "message": "侧边栏中",
+    "sourceHash": "795f7cf8ec2927cb70ba6c42e889a6e37b9d5ae27440e97090b99e37b63736c8"
+  },
+  "settings.themeCreator.themeEditor.contrastOnMainBackground": {
+    "message": "主背景上",
+    "sourceHash": "83012a44c89a09440e7fd803d449553ed8cd5b935e3d0151d905d26942a644ec"
+  },
+  "settings.themeCreator.themeEditor.contrastPrimaryText": {
+    "message": "主要文本",
+    "sourceHash": "a9386353f424bee83541871cc4e8a13eb2fc8e1728d15184a75638c1ec659efd"
+  },
+  "settings.themeCreator.themeEditor.contrastTertiaryText": {
+    "message": "三级文本",
+    "sourceHash": "b094d1b841eb384ad040918cd5372b908fbc6573adc8d751d7d877bc08bde7b8"
   },
   "settings.themeCreator.themeEditor.copiedCSSToClipboard": {
     "message": "已将 CSS 复制到剪贴板",
@@ -4183,9 +4781,19 @@
     "message": "深色",
     "sourceHash": "5310288d8a233804fb3b19faa5276e0fd4476acd1f543b54b2bd276ffd470ee9"
   },
+  "settings.themeCreator.themeEditor.darkTheme": {
+    "message": "深色主题",
+    "sourceHash": "2360e1da5ea6697f683d05890c2d19ff1387f9f310c166586edc54e3cf044d1b"
+  },
   "settings.themeCreator.themeEditor.describeYourThemeEGCozyAutumnForestNeon": {
     "message": "描述你的主题…（例如“温馨的秋日森林”、“霓虹赛博朋克”）",
     "sourceHash": "88e00cb788dd2d4891a0ac9eb169154c7e785227d6c4e867ad1867011583662c"
+  },
+  "settings.themeCreator.themeEditor.editCount": {
+    "message": {
+      "other": "{count} 处编辑"
+    },
+    "sourceHash": "6ce410a7ff4727f30e9ff1a20e84de22df18f87ea7259270068bd08891592359"
   },
   "settings.themeCreator.themeEditor.failedToCopyToClipboard": {
     "message": "复制到剪贴板失败",
@@ -4199,6 +4807,14 @@
     "message": "读取剪贴板失败",
     "sourceHash": "90cda31f9b283bbba92f8070c0b1e4f59d7c1902f5f0a1d1a25ffa4ae2111cd3"
   },
+  "settings.themeCreator.themeEditor.galleryBase": {
+    "message": "基础",
+    "sourceHash": "fb9ead463a9a7e537a27cbbf7afee6581c58c2ee749f1de06cdf50844a466310"
+  },
+  "settings.themeCreator.themeEditor.galleryCurrent": {
+    "message": "当前",
+    "sourceHash": "10b39a4e554d00a40ce27c48efe3f3a8646ce335dcf282f127f7b0449cfa87c2"
+  },
   "settings.themeCreator.themeEditor.generate": {
     "message": "生成",
     "sourceHash": "7d626251681d1b2afe78b334d1cc3a3fc5d6ea0e031a631fc73e458d70274d55"
@@ -4207,15 +4823,63 @@
     "message": "已生成主题“{generatedNameCustom}”",
     "sourceHash": "9ef4393c6c3a370b54b25da761a8e08b4c2d5c7a67c79a635a9ae3cddb0edbf6"
   },
+  "settings.themeCreator.themeEditor.gradeAA": {
+    "message": "AA",
+    "sourceHash": "883d803e5f1a82a7252839f05d43906accbde5bc857421002c29efd2ff8542bc"
+  },
+  "settings.themeCreator.themeEditor.gradeAAA": {
+    "message": "AAA",
+    "sourceHash": "79a1dba784fc8b61a02fa2bc7ab9a00dff53235521a73c9e6e9f4ff3ff0faac6"
+  },
+  "settings.themeCreator.themeEditor.gradeLarge": {
+    "message": "仅大号文本",
+    "sourceHash": "b6360747e7955efe6041d5d317c72d2a23dc1b8f4705269aa00fd4335ae848ae"
+  },
+  "settings.themeCreator.themeEditor.gradeLow": {
+    "message": "低",
+    "sourceHash": "7d471dbc29b778c0d62c26cb6a471f3ee701d01454eea124276e5990858ab243"
+  },
+  "settings.themeCreator.themeEditor.groupBorder": {
+    "message": "边框",
+    "sourceHash": "c955bbf3322e9cd00ed67b07251cef1360fb1e6470e25d9eff054646e2906c3e"
+  },
+  "settings.themeCreator.themeEditor.groupEditor": {
+    "message": "编辑器",
+    "sourceHash": "acd7e174fd2cadb93186e8e3006f67a25a57181f19d8d6d0a1b8ad8bbe136d86"
+  },
+  "settings.themeCreator.themeEditor.groupInterface": {
+    "message": "界面",
+    "sourceHash": "990d08ae3464b94e9dbe1b79923fafba071789e518769479980855172b5be32c"
+  },
+  "settings.themeCreator.themeEditor.groupOther": {
+    "message": "其他",
+    "sourceHash": "b4c90367be264471567e5503f73fe2473516fcae14831121a5f0ec99002690eb"
+  },
+  "settings.themeCreator.themeEditor.groupSurface": {
+    "message": "背景",
+    "sourceHash": "6aa72a4c5e32d38a78c2c67ebd3783cf0826d051525ef63aa6fc6d29fe1bf262"
+  },
+  "settings.themeCreator.themeEditor.groupText": {
+    "message": "文本",
+    "sourceHash": "e5fafcd3d433c2ddb5a2ee1ef19a8177bf7614ef143a2fe3799f85056ea892e6"
+  },
   "settings.themeCreator.themeEditor.importedVariables": {
     "message": {
       "other": "已导入 {count} 个变量"
     },
     "sourceHash": "f29e87cd3ac919d8039329c40470dd20e9ccb33a33566e471059a81b34eb9085"
   },
+  "settings.themeCreator.themeEditor.inheritsFrom": {
+    "message": "未修改前继承 {variable}",
+    "sourceHash": "62da471013b8d255187e884f6823dc2ceec2d8ffc204dc4009e2f4006b8b97b0"
+  },
   "settings.themeCreator.themeEditor.light": {
     "message": "浅色",
     "sourceHash": "20c51cb8e3cf55d8226ef3ac98e2d3e69334010a61f2ac7b4839f96399a5bb4e"
+  },
+  "settings.themeCreator.themeEditor.lightTheme": {
+    "message": "浅色主题",
+    "sourceHash": "c6d4fc856d4f80759c5ebdbe1e31488f05ae551d6155b25470fb6553e659c80f"
   },
   "settings.themeCreator.themeEditor.myCustomTheme": {
     "message": "我的自定义主题",
@@ -4225,9 +4889,33 @@
     "message": "名称",
     "sourceHash": "7be38f15dfeaf6ac4d63110451f419427c26066d3a03a429399aa9c8444bdbb1"
   },
+  "settings.themeCreator.themeEditor.noThemesMatch": {
+    "message": "没有匹配“{query}”的主题",
+    "sourceHash": "b3d4510595490600ea441dc44b29e4cb2a3930c741d239b1fc9f59015135a884"
+  },
   "settings.themeCreator.themeEditor.noValidCSSVariablesFoundInClipboard": {
     "message": "剪贴板中未找到有效的 CSS 变量",
     "sourceHash": "9b59d782a7ddfdfabde0f2f4edb6348244e6f73a2617bfb32e725019037dd19c"
+  },
+  "settings.themeCreator.themeEditor.noVariablesMatch": {
+    "message": "没有匹配“{query}”的变量",
+    "sourceHash": "dfa85b487999fc4946192d7d0d4d1d1443eb4c34047856d864f904b9b9f16858"
+  },
+  "settings.themeCreator.themeEditor.opacity": {
+    "message": "不透明度",
+    "sourceHash": "7d5143baeb2cd45946375e4f908ec101821e2c1791bd48f80ec716f292dcb87b"
+  },
+  "settings.themeCreator.themeEditor.paletteAccents": {
+    "message": "强调色",
+    "sourceHash": "b5ca6476172f67e7ca96ecdab9c150994ec5f53dc23b9fdfc42a43918bbbddf8"
+  },
+  "settings.themeCreator.themeEditor.paletteSurfaces": {
+    "message": "背景",
+    "sourceHash": "28ae8253fdaeaf657f3cc40f80c2aa7ae2f649ddb5b792ec7f906fe0eb257483"
+  },
+  "settings.themeCreator.themeEditor.paletteText": {
+    "message": "文本",
+    "sourceHash": "ca714e33d058f29a5ebee9123d950b1a5f461f562359b56b0c98a926e184055a"
   },
   "settings.themeCreator.themeEditor.pasteFromClipboard": {
     "message": "从剪贴板粘贴",
@@ -4237,13 +4925,45 @@
     "message": "选取 {key}",
     "sourceHash": "3c54c9b45eb7696188949590a159a97596ada1fa9332262b177ddb34bde5d6c2"
   },
+  "settings.themeCreator.themeEditor.pickingReplacesEdits": {
+    "message": "选择一个将替换当前编辑",
+    "sourceHash": "7f860574e129cce73ac193d09f0f71688bd5cc349890f43b499274067d27ba60"
+  },
   "settings.themeCreator.themeEditor.pleaseDescribeTheThemeYouWant": {
     "message": "请描述你想要的主题",
     "sourceHash": "64ed32af715df1c6cd21872b3e1e26975daca6068e6e5be70666540f95fcd966"
   },
+  "settings.themeCreator.themeEditor.reset": {
+    "message": "重置",
+    "sourceHash": "328c482e98f0e06e1c5357768bfefca02cb51abc7714eed753b78df5fdbfcd93"
+  },
+  "settings.themeCreator.themeEditor.searchThemes": {
+    "message": {
+      "other": "搜索 {count} 个主题"
+    },
+    "sourceHash": "a3e760b4edbc62ae24f8ffd70fdbb96b6278a99c2220b68e8658cc91b6f5eae6"
+  },
+  "settings.themeCreator.themeEditor.searchVariables": {
+    "message": {
+      "other": "搜索 {count} 个变量"
+    },
+    "sourceHash": "61304e38a565b6f3d22af45b4c8b9f542bc9535c7b5aee8ea6374eeb75267e65"
+  },
   "settings.themeCreator.themeEditor.selectABaseThemeAboveToStartCustomizingColors": {
     "message": "请在上方选择一个基础主题，开始自定义颜色。",
     "sourceHash": "cbba68ad7c4a97318c193dc546b3708d26b5de3044615d51c1a4d94c08a0f5fb"
+  },
+  "settings.themeCreator.themeEditor.tabColors": {
+    "message": "颜色",
+    "sourceHash": "176a4710cd63126136a57cc843ddf0ff28e62edfda0720c82b9cdb6489a6fdc2"
+  },
+  "settings.themeCreator.themeEditor.tabThemes": {
+    "message": "主题",
+    "sourceHash": "b00c92626624a4a39dbcaf0f963761e0f4ea547aa189211ab30d2d717edcb6e9"
+  },
+  "settings.themeCreator.themeEditor.textSample": {
+    "message": "文",
+    "sourceHash": "407eb3e1ce412d1b5e04ff54fc186a34996a13fe3da045b716bec329477fef6e"
   },
   "settings.themeCreator.themeEditor.themeNameAlreadyExistsPleaseChooseAUniqueName": {
     "message": "主题名称已存在，请选择一个唯一的名称。",

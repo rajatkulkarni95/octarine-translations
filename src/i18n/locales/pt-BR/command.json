@@ -15,9 +15,17 @@
     "message": "Ask Octarine",
     "sourceHash": "b4d9956d29086476f7d2b6bff24342388c77f19b391ccda7ee46003484db29ea"
   },
+  "command.section.bestMatches": {
+    "message": "Melhores resultados",
+    "sourceHash": "8626ed2cbe96e446df2206a892e1006836fe5ee03cd6011e4d83d144276dab53"
+  },
   "command.section.create": {
     "message": "Criar",
     "sourceHash": "53886064fbf6d607eae0527726ef710a4c6af7713f78339173d0805e7ab13633"
+  },
+  "command.section.moreResults": {
+    "message": "Mais resultados",
+    "sourceHash": "eec17dbcea8a43592a60c0cfa2d8c7d9a73d1c5a18497f8f302ad05813ebcb73"
   },
   "command.section.navigation": {
     "message": "Navegação",
@@ -31,6 +39,10 @@
     "message": "Notas",
     "sourceHash": "0bef03c7fdf09ffe4399cc9117b2514e137bab4d7576d7845ccab75eb5a4ae75"
   },
+  "command.section.openIn": {
+    "message": "Abrir em",
+    "sourceHash": "2c0a7dc1272252d53a7a8dd0651ba559cf32201fd8ce0b53a532e0d868caa0f9"
+  },
   "command.section.projectActions": {
     "message": "Ações do projeto",
     "sourceHash": "711916d9e78cc393c77e1235707efd6f085ab2394ec102c37fbed01d982f038f"
@@ -43,9 +55,17 @@
     "message": "Propriedades",
     "sourceHash": "ac10ea826f7143e2b9f314e19757a9e943ef1caa2560a9365aed7f5a047ead9b"
   },
+  "command.section.quickOpen": {
+    "message": "Abertura rápida",
+    "sourceHash": "c420a0f429df7979f85d037a2e9a8aea9d591cebf8679a86b0defc2d780b4214"
+  },
   "command.section.recentlyViewed": {
     "message": "Visualizados recentemente",
     "sourceHash": "3b1435e2a16a97bb9e326c2f901b7c306f1334843c1134e92e665cf5be945eaf"
+  },
+  "command.section.search": {
+    "message": "Pesquisa",
+    "sourceHash": "09098b63309bbe5369592cb17368ead642202d32d29b1c4e60a235ed0f86193b"
   },
   "command.section.settings": {
     "message": "Ajustes",

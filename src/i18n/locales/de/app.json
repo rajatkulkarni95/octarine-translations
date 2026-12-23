@@ -2289,6 +2289,10 @@
     "message": "Befehlskategorien",
     "sourceHash": "b18212dad4f8ed337b3b6bc538da7140685eb88cc34784339d154f44883203ec"
   },
+  "app.command.bar.quickOpenPlaceholder": {
+    "message": "Notizen, Projekte und Bereiche durchsuchen…",
+    "sourceHash": "db04cc5a9a6cf1b1019a7221f13ed93dde311872ab90bdb46550e5a9d03ec798"
+  },
   "app.command.bar.refresh": {
     "message": "Aktualisieren",
     "sourceHash": "b2d944cc0e56a84a5821aee46baf54d8a12618ad329a4067b5afe871e9993e4e"
@@ -2305,6 +2309,10 @@
     "message": "Arbeitsbereich aktualisieren",
     "sourceHash": "ec8c33984dce9ef5b15ec4fac693c8300c54311ccd6d562089122a47add64167"
   },
+  "app.command.bar.searchActions": {
+    "message": "Aktionen durchsuchen…",
+    "sourceHash": "1f47e9b2c6244dafd51b5cae72b509c23054e64c74fbd93e4e984544521a277f"
+  },
   "app.command.bar.thisClearsTheIndexedBodyAndFrontmatterTags": {
     "message": "Dies leert die indizierten Text- und Frontmatter-Tags sowie die Eigenschaftsdefinitionen und erstellt sie dann aus den aktuell im Arbeitsbereich liegenden Markdown-Dateien neu. Definitionen, die keine Notiz verwendet, werden entfernt. Deine Dateien bleiben unverändert.",
     "sourceHash": "4c0e95f01b433c4494b314aa8223c856f6988ce3040d381e74ce26ac9d858957"
@@ -2313,6 +2321,46 @@
     "message": "Dies löscht die Datenbank des Arbeitsbereichs und baut sie aus deinen Dateien neu auf. Chats, der Ask-Octarine-Verlauf, zuletzt angesehene Notizen, geöffnete Tabs und anderer im Arbeitsbereich in der Datenbank gespeicherter Zustand gehen verloren. Deine Arbeitsbereich-Dateien bleiben unverändert.",
     "sourceHash": "94471deb06aa1a3b2ae29dfb6c359da9eccb49277948f745b8749f40e7ce4cc7"
   },
+  "app.command.footer.actions": {
+    "message": "Aktionen",
+    "sourceHash": "c26bb0abf2e44d76a4155efeb5375f2046aee1466c6a87bafaa333d5b886ca96"
+  },
+  "app.command.footer.back": {
+    "message": "Zurück",
+    "sourceHash": "4483b4d42a51ba233677122a5f8398253bc9c09a1c100485d6fa0b8abda12b04"
+  },
+  "app.command.footer.choose": {
+    "message": "Auswählen",
+    "sourceHash": "66e4bbb1ef2239c651ca62e5ef5ca1f1f68d38eaa46a4402754b5ab8041ef57c"
+  },
+  "app.command.footer.create": {
+    "message": "Erstellen",
+    "sourceHash": "ebcdefe439efdf8b509a03f166ee8d3b1f4c2b2b26907419002cbc44ef71ae84"
+  },
+  "app.command.footer.filter": {
+    "message": "Filtern",
+    "sourceHash": "54955f594fc4ec57f68c6015e34a782c5cb4bb3da606835d3bc06091e992a6d4"
+  },
+  "app.command.footer.navigate": {
+    "message": "Navigieren",
+    "sourceHash": "69897ee9d0bf98e5553a2db33c7a5d1b08bf3a4dfe948776988d8ff75876aea4"
+  },
+  "app.command.footer.open": {
+    "message": "Öffnen",
+    "sourceHash": "0c1420b5d10591beec04c28e9987957c72dcd03916bc9abe16cf88c9c4b5e9de"
+  },
+  "app.command.footer.run": {
+    "message": "Ausführen",
+    "sourceHash": "30ddb7aea323fde58984be2b0c3c6d3ebcf1be4c3cb2f57e095a39688de15739"
+  },
+  "app.command.footer.search": {
+    "message": "Suchen",
+    "sourceHash": "163c1a2f4d8eb542ee13a7b9e9e2a40c44e68feb2de49c33380cadf93524e1ad"
+  },
+  "app.command.kBarSearchInput.backToResults": {
+    "message": "Zurück zu den Ergebnissen",
+    "sourceHash": "1613090c3b927256ccba3899856f13f61085a97499d6d40ed03c838e2d97f519"
+  },
   "app.command.kBarSearchInput.search": {
     "message": "{name} durchsuchen",
     "sourceHash": "ed4eed519fe9f3ee4694c76dd5122b649a12490b7d246b50b78a0603ef8d847f"
@@ -2320,6 +2368,58 @@
   "app.command.kBarSearchInput.typeACommandOrSearch": {
     "message": "Befehl eingeben oder suchen…",
     "sourceHash": "be9f098f241c6efe194a8758d20aadfcffe23d6713bc6035703017cc2bcc2cf0"
+  },
+  "app.command.resultActions.copyLink": {
+    "message": "Link kopieren",
+    "sourceHash": "ee07ceb52812eae56197c86b6e1381d6488b4a3872bd0c3a401442df92d43d09"
+  },
+  "app.command.resultActions.copyMarkdownLink": {
+    "message": "Markdown-Link kopieren",
+    "sourceHash": "5c2bb1ead653a64fa593a93db1feab441c74cbc8edb6d1f7d1bc442ae2b701d0"
+  },
+  "app.command.resultActions.moveTo": {
+    "message": "Verschieben nach…",
+    "sourceHash": "7a74a7337c151f244f5770052d05cbeaf88380f677423f216ac7074f882807ed"
+  },
+  "app.command.resultActions.moved": {
+    "message": "„{title}“ nach {folder} verschoben",
+    "sourceHash": "79dc343f9113d7858c14af873723e3995f83cfc132aca8c34797a61de58bb34d"
+  },
+  "app.command.resultActions.newWindow": {
+    "message": "Neues Fenster",
+    "sourceHash": "f3e4183f277bfe483b8766f14dfa1dd5a5f2acf22b17f78eae23c7f5fae37c6a"
+  },
+  "app.command.resultActions.pinNote": {
+    "message": "Notiz anheften",
+    "sourceHash": "130dd0daf3abe3bc7ca1f40fa05858f219938a18abbb92cee23c0bc7f6e98fb0"
+  },
+  "app.command.resultActions.pinned": {
+    "message": "„{title}“ angeheftet",
+    "sourceHash": "bbc371da10ad4457215f5b8072ad5d1f7d7d55f4e3801cca595fa4b48abe2480"
+  },
+  "app.command.resultActions.splitBelow": {
+    "message": "Unten teilen",
+    "sourceHash": "d71b0b62833bdbaabfb9a96c531fd9f3b85f3340f202297c99d2b8c5a4269f50"
+  },
+  "app.command.resultActions.splitRight": {
+    "message": "Rechts teilen",
+    "sourceHash": "98d11a9f1b71a4a36642ecf7434e591fb4f0a0ca426964084be611c420748cef"
+  },
+  "app.command.resultActions.taskUpdated": {
+    "message": "{task} aktualisiert",
+    "sourceHash": "dd3131bbd2182dd6d6a037789a3247e3c924431305621d3ac578abc6624b38d1"
+  },
+  "app.command.resultActions.typeADate": {
+    "message": "Datum eingeben: Freitag, 3. Dez…",
+    "sourceHash": "97ebb937102e21bfc0ba9502ae689aded069121f5a22ffe8cffd069e5c30083e"
+  },
+  "app.command.resultActions.unpinNote": {
+    "message": "Anheftung lösen",
+    "sourceHash": "7a0051c536c69e7443432214ee53d3439ff20d4dcef7cece8b0219c0200fd6ac"
+  },
+  "app.command.resultActions.unpinned": {
+    "message": "Anheftung von „{title}“ gelöst",
+    "sourceHash": "a1081b76147a96de838eceec5d345f28b36f9eabf342df462037025f9a1a30ec"
   },
   "app.command.results.egDec24Yesterday3WeeksFromNow": {
     "message": "z. B.: 24. Dez, gestern, in 3 Wochen, vor 10 Tagen",
@@ -2337,6 +2437,10 @@
     "message": "Einführung für Ask Octarine anzeigen",
     "sourceHash": "83dc5f195f14d88f230ae32f5a9feb0cea295b82f8ce7da51ecf9a8fddf4156d"
   },
+  "app.commands.useFileSearchActions.createNote": {
+    "message": "„{value}“ erstellen",
+    "sourceHash": "9f1b80e477c5de2af734f6decc92d17ea484316f3f2ba9fbae47cb18c3898dd4"
+  },
   "app.commands.useFileSearchActions.inbox": {
     "message": "Eingang",
     "sourceHash": "43bc3554a53c79d3532ff0f64e39a6fb52583d5120ce364ab6b00e8163c8f808"
@@ -2349,9 +2453,17 @@
     "message": "Notiz öffnen",
     "sourceHash": "138fdc6267d9543b50443bd12ab0668585d247c538ef41bf6741ccc606053efe"
   },
+  "app.commands.useFileSearchActions.searchContents": {
+    "message": "Notizinhalte nach „{value}“ durchsuchen",
+    "sourceHash": "04c33b65f9745d5ab468b420d100975fd833ee915c791a434aed07ea01fdb8e8"
+  },
   "app.commands.useFileSearchActions.templates": {
     "message": "Vorlagen",
     "sourceHash": "510cbe656ea18f7a928521d675b69725e64d39f2f95c62f39399ddc5e33dbcca"
+  },
+  "app.commands.useFileSearchActions.workspaceRoot": {
+    "message": "Arbeitsbereich-Stamm",
+    "sourceHash": "e0a19c485cc742345cf2a5fd8313a9372074d811822272eba109d734807e7421"
   },
   "app.commands.useGotoDateActions.goToDate": {
     "message": "Zu Datum springen",
@@ -2360,6 +2472,10 @@
   "app.commands.useGotoDateActions.nextMonday": {
     "message": "Nächster Montag",
     "sourceHash": "4eff20381f10a46ce98ff2dec04d3b47358fc0d81c3e2728289625437173eb83"
+  },
+  "app.commands.useGotoDateActions.openDailyNote": {
+    "message": "Tagesnotiz öffnen",
+    "sourceHash": "a98fcc8842520df2901ba5ebe084103dae74b0d93855ddd732cc6f4507e3c925"
   },
   "app.commands.useGotoDateActions.thisWeek": {
     "message": "Diese Woche",
@@ -2868,6 +2984,10 @@
   "app.commands.useWorkspaceActions.goToAboutSettings": {
     "message": "Info-Einstellungen öffnen",
     "sourceHash": "753fbbced0627d5bd97ced7831cdee50ade17c771a2116b41d779b95efab5de6"
+  },
+  "app.commands.useWorkspaceActions.goToBackupSettings": {
+    "message": "Zu den Einstellungen für Arbeitsbereich-Sync wechseln",
+    "sourceHash": "ac3a2aef982738cc2fd08a9fd751b65bfca656dc73a575a58e1ce45e28c055f0"
   },
   "app.commands.useWorkspaceActions.goToDailyDesk": {
     "message": "Tagesübersicht öffnen",
@@ -4637,6 +4757,10 @@
     "message": "Arbeitsbereich wird indexiert",
     "sourceHash": "d1d1e81d71d829b5642e693c1f4f1c2726d2322822d39b451920f18c86b7f401"
   },
+  "app.globalBreadcrumb.lastSynced": {
+    "message": "Zuletzt synchronisiert am {date} um {time}",
+    "sourceHash": "3cc715d39e576134af7249fde63939d9e1e0bb1c0f2ef89a400c98c8720dc130"
+  },
   "app.globalBreadcrumb.leftUpgrade": {
     "message": "{minsLeft} {value} übrig — Upgrade",
     "sourceHash": "ad28d0eb874d1d1835ef6d0a01c3a10e7ff175d8a80ca40689bffdc840b06852"
@@ -4660,6 +4784,10 @@
     "message": "Kein Vorwärts-Verlauf in fokussierter geteilter Ansicht",
     "sourceHash": "37940d68aba6aee9f661875a35fd076a91eb8c3d06b0d3da0ddecf0e45687173"
   },
+  "app.globalBreadcrumb.notSynced": {
+    "message": "Noch nicht synchronisiert",
+    "sourceHash": "78d51d20312754dd5ac21ec2bfe2c53294daf6a67fed9d9e17af4d0edfb7e214"
+  },
   "app.globalBreadcrumb.resetZoom": {
     "message": "Zoom zurücksetzen",
     "sourceHash": "cb27de3d5d82cb5862335cfc1527a664d2f8e9b89d00f691b73aa84a52fc3108"
@@ -4671,6 +4799,10 @@
   "app.globalBreadcrumb.startProTrial": {
     "message": "Pro-Testphase starten",
     "sourceHash": "6f08094386f746d7d8ef4f1f21e9694dc33c9958a2f74da1a3e23ec0116490b5"
+  },
+  "app.globalBreadcrumb.syncFailed": {
+    "message": "Synchronisierung fehlgeschlagen. Zum Prüfen Arbeitsbereich-Sync öffnen.",
+    "sourceHash": "2189dcc410b691d126d7c77094b34acbc6671dc53ee7d3daa82961f6e1858c81"
   },
   "app.globalBreadcrumb.syncing": {
     "message": "Synchronisierung läuft",
@@ -5645,9 +5777,17 @@
     "message": "Schreiben ohne Reibung.",
     "sourceHash": "2842eb19042a3163c6c090e153c4d3f8bc3757bc338198b1ba505f3d400d428a"
   },
+  "app.language.couldNotSwitch": {
+    "message": "Deine letzten Änderungen konnten nicht gespeichert werden, daher bleibt dieses Fenster in der bisherigen Sprache. Die Umstellung erfolgt beim nächsten Öffnen.",
+    "sourceHash": "abbf0ca62705957674c18513ca6917d49cc79e7b2f791e9b7a1109aa773d6ef3"
+  },
   "app.language.plainText": {
     "message": "Nur-Text",
     "sourceHash": "5cdc9d8e1039cf0116a8d4156319795c9864a011ce1affedfc64f7c2a68fceaf"
+  },
+  "app.language.waitingToSwitch": {
+    "message": "Dieses Fenster wechselt zu {language}, sobald laufende Vorgänge abgeschlossen und ungespeicherter Text gespeichert oder verworfen ist.",
+    "sourceHash": "949745baea546156aef012b5917b8b820f7b36edd23b567e20a40836d92aa6d4"
   },
   "app.licenses.activateDialog.browseThemes": {
     "message": "Themes durchsuchen",
@@ -8150,6 +8290,10 @@
     "message": "AI-Assistent",
     "sourceHash": "e641f646a44c4c67320f503c7f716e624f45e2fd494b39b57aa326fa8c909486"
   },
+  "app.settings.settingsSearch.parentBackup": {
+    "message": "Arbeitsbereich-Sync",
+    "sourceHash": "eaefa69e9945239fac7f3de74508c0b392cca21b7b29f469cd32fc2019612303"
+  },
   "app.settings.settingsSearch.parentGitSync": {
     "message": "Git-Synchronisation",
     "sourceHash": "ac37ba497de3e40885c2a5c5a11cb5235fc7d92fb0dcf9296ea7f4a6dd5e208b"
@@ -10121,9 +10265,45 @@
     "message": "Aktive Zustände, AI-Funktionen, Wikilinks",
     "sourceHash": "bbb89edce99bade73c5171316faad5eae717efa849d1c7a3076a50c8e813c016"
   },
+  "app.themeVariables.activeTab": {
+    "message": "Aktiver Tab",
+    "sourceHash": "c01b5e05a04a09851a6f2e3fbf05e835e941b6f53e28c799605beafc71d8009d"
+  },
   "app.themeVariables.allUIIconsSidebarActions": {
     "message": "Alle UI-Symbole (Seitenleiste, Aktionen)",
     "sourceHash": "4391f74cc3e0ba9951e81bc19d18e1765b9713a834e04763e1f89e8ffbd82a0f"
+  },
+  "app.themeVariables.backgroundBehindNoteText": {
+    "message": "Hintergrund hinter Notiztext",
+    "sourceHash": "1b4d65093a7ea1d70cca57357cad8176fd16eb62fd8c8c52f5795c7a0b7cfa07"
+  },
+  "app.themeVariables.backgroundOfTheOpenTab": {
+    "message": "Hintergrund des geöffneten Tabs",
+    "sourceHash": "aa7f450b38ae6bcd6bd1bc24c40540de798e1eb038cfd6e30cf105f58a54e70d"
+  },
+  "app.themeVariables.blockquote": {
+    "message": "Blockzitat",
+    "sourceHash": "ec577384ed70d76772fd23cbdf52eb86e1b554d77852a38fa807c2d85c94fa2b"
+  },
+  "app.themeVariables.blockquoteBar": {
+    "message": "Blockzitat-Balken",
+    "sourceHash": "1e525d2d061570b306c7a2735914e5d1705aec51a64c7a5ce4c5aad287e42404"
+  },
+  "app.themeVariables.blockquoteBarDescription": {
+    "message": "Balken neben Blockzitaten",
+    "sourceHash": "27a1a1e10807c122a14215645cbfdb1126dc72d818472f0611a70c065e3c81e5"
+  },
+  "app.themeVariables.blockquoteText": {
+    "message": "Text in Blockzitaten",
+    "sourceHash": "ab5d57a48230f2e7607488033dd3695c2573657d11b87b02f85d4a9d475089c2"
+  },
+  "app.themeVariables.bold": {
+    "message": "Fett",
+    "sourceHash": "159cc07a23941fc8646943e93a2c9f496eb067652d7a4be73a052d1ca9c09303"
+  },
+  "app.themeVariables.boldText": {
+    "message": "Fetter Text in Notizen",
+    "sourceHash": "a16f7e9f94f1d493b415162f34828b3c498f5ce3788356893eeabe5e84f28972"
   },
   "app.themeVariables.buttonMenuHoverStates": {
     "message": "Hover-Zustände von Buttons und Menüs",
@@ -10132,6 +10312,14 @@
   "app.themeVariables.cardsDropdownsMenusPopovers": {
     "message": "Karten, Dropdowns, Menüs, Popovers",
     "sourceHash": "7045c6bfa4282b06328e5bffe3dd88f781b1e9bfa6de57841c2fb2efe1510bfd"
+  },
+  "app.themeVariables.codeBlockBackground": {
+    "message": "Hintergrund von Codeblöcken",
+    "sourceHash": "73c03f4a6bea0550954f288f63e79e2d492a0dc28bcafcb87c588a94ce75f6ab"
+  },
+  "app.themeVariables.codeBlockBackgroundDescription": {
+    "message": "Hintergrund umrandeter Codeblöcke",
+    "sourceHash": "ea743452a5ce6f131b7b87091ecd499529b7c5ffb1a4515359f3b9ea8afc2ba6"
   },
   "app.themeVariables.deleteButtonsDangerZones": {
     "message": "Löschen-Buttons, Gefahrenbereiche",
@@ -10146,12 +10334,16 @@
     "sourceHash": "3f60926366ca0e471199c35f6d75646613afe53510791ea93fa570fda667f28a"
   },
   "app.themeVariables.documentLink": {
-    "message": "Dokumentlink",
-    "sourceHash": "1e722c6c776296b18f4fde08f091f420170e754d4e7d464875083ea6c8d3449d"
+    "message": "Akzentton",
+    "sourceHash": "0b1622997c5bf48a0aaab7fc1aeaa7dee82169c05f88ed5a0e00901fc2037726"
   },
   "app.themeVariables.editorBodyText": {
     "message": "Editor-Fließtext",
-    "sourceHash": "7cd36d68ef400d5b2e84f20cfce227fdbe427c32a11a5fa6f22e9b5dd10cc01d"
+    "sourceHash": "81b37d909d4bfa8ebabfcf4a4768ef2e5b8c549f671b2d1af57af9c9ec6f3ca6"
+  },
+  "app.themeVariables.editorCanvas": {
+    "message": "Editor-Fläche",
+    "sourceHash": "f915097885b6d58653e96bdda7a643104082562a2f1c1887b63e5ace543b0b98"
   },
   "app.themeVariables.editorCanvasMainContentArea": {
     "message": "Editor-Fläche, Hauptinhaltsbereich",
@@ -10165,25 +10357,73 @@
     "message": "Fehlermeldungen, Validierungshinweise",
     "sourceHash": "75af68740f1c26d8d120cb5d731bf8898681e50919b2b07f5d1cd1eba3271f24"
   },
+  "app.themeVariables.fileNames": {
+    "message": "Dateinamen",
+    "sourceHash": "63807129503c280e8512ce9a9be30624176bc4be20ef4f23191d993107f12cd5"
+  },
+  "app.themeVariables.fileNamesInTheFileTree": {
+    "message": "Notiz- und Dateinamen im Dateibaum",
+    "sourceHash": "15c412e6c91f6f53e6d84bb8de4d0b1dc94991e3bd106f851e5a7b05084c92be"
+  },
   "app.themeVariables.fileTreeNavigationPanel": {
     "message": "Dateibaum-Navigationsbereich",
     "sourceHash": "9131b0358c3db28ad652cbcae1694b316d508f6d798205fa1cad94295ff9a7fe"
   },
+  "app.themeVariables.firstLevelHeadings": {
+    "message": "Überschriften der ersten Ebene im Editor",
+    "sourceHash": "3e7fd0624b2a35c11723d492f0acef4abfc272113308a82e4dcb7965ff594e76"
+  },
   "app.themeVariables.focusOutline": {
     "message": "Fokusrahmen",
-    "sourceHash": "88cec0ae60ba65d1d0ac21ee89115684ddfc495321b489eade1dc507b7b7ef59"
+    "sourceHash": "7e9dfceb46e9f150f1804140491b595bd33944b56c8640e23a47c88ee1b90402"
   },
   "app.themeVariables.focusStateActiveElements": {
     "message": "Fokuszustand, aktive Elemente",
     "sourceHash": "ae53204d8618b35d8623f3e372992b4a861ce251dbc11e204b217d6b335b2adb"
   },
+  "app.themeVariables.folderNames": {
+    "message": "Ordnernamen",
+    "sourceHash": "8269d717c1858a3dfd82f7f8b608f53327a6f393e0579169baec7d2b311275bb"
+  },
+  "app.themeVariables.folderNamesInTheFileTree": {
+    "message": "Ordnernamen im Dateibaum",
+    "sourceHash": "b05048b479b6195d8c75594abe1ba772438975511c85847a944b0b341ca471fe"
+  },
   "app.themeVariables.headersToolbarsFloatingPanels": {
     "message": "Kopfzeilen, Werkzeugleisten, schwebende Panels",
     "sourceHash": "ea8aed2d8ab7f66f1e1f752259074d3e2abe12e4689f3be7274b096647c773fe"
   },
+  "app.themeVariables.heading1": {
+    "message": "Überschrift 1",
+    "sourceHash": "be9475d05c05703ffb70146fb1e00f1c7f03d9fac7b71cdd12697bd0bcac67a2"
+  },
+  "app.themeVariables.heading2": {
+    "message": "Überschrift 2",
+    "sourceHash": "e370c161c2d6c8f0a1837f5bfc2434aa92dd21935f9486fa18e0de4449a1b8db"
+  },
+  "app.themeVariables.heading3": {
+    "message": "Überschrift 3",
+    "sourceHash": "335e6fa5cf253621ffa4c0c1e37431452d369237c2b52d7929fa2a605d85c09f"
+  },
+  "app.themeVariables.headings4To6": {
+    "message": "Überschrift 4–6",
+    "sourceHash": "cdd11a36cc18d0cbbb1810cfb7ecfeb61bbe3aab3b36eb016731dc63057c89c6"
+  },
+  "app.themeVariables.headings4To6Description": {
+    "message": "Überschriften der Ebenen 4 bis 6 im Editor; auch Standard für Überschrift 1–3",
+    "sourceHash": "dc77e3b46af387a40651bebf2735632bbf1267dfe112266f6e3f77a4e69e0f9e"
+  },
   "app.themeVariables.helperTextDisabledTextCaptions": {
     "message": "Hilfetext, deaktivierter Text, Bildunterschriften",
     "sourceHash": "719416b6d2428b7384d1866a849382fb1fba362d2e2d6d4232502048d377e2eb"
+  },
+  "app.themeVariables.horizontalRule": {
+    "message": "Trennlinie",
+    "sourceHash": "a77ba4d77b12dbb7ae6ed37cfe85264114ce67779b59118de21826caae6b75fd"
+  },
+  "app.themeVariables.horizontalRuleDescription": {
+    "message": "Trennlinien zwischen Abschnitten",
+    "sourceHash": "18a04f807d2f09c45f6201b9e9ce885ea35e91e6b79c953d55cf1bcb78b107d4"
   },
   "app.themeVariables.hover": {
     "message": "Hover",
@@ -10195,7 +10435,27 @@
   },
   "app.themeVariables.iconColor": {
     "message": "Symbolfarbe",
-    "sourceHash": "3b41b80462fff4e167870653871ceb684e88c850bea9b2321abea51837f3d7ba"
+    "sourceHash": "2704b448b0980a3e439be3386d5287fde5e5995136ce0fdaf32029c1f825b031"
+  },
+  "app.themeVariables.inlineCode": {
+    "message": "Inline-Code",
+    "sourceHash": "d697e37e429ed5187cf7480f10fbe93c203686aa96cf59c5524848f1d56cbb6a"
+  },
+  "app.themeVariables.inlineCodeBackground": {
+    "message": "Hintergrund von Inline-Code",
+    "sourceHash": "d30c2f77bdad0b7e206f8e9a0c1ad43f976440ebf3029d26358f7256c869e2e8"
+  },
+  "app.themeVariables.inlineCodeBackgroundDescription": {
+    "message": "Hintergrund von Inline-Code-Abschnitten",
+    "sourceHash": "ea5d43de5c4ea9cc3f0de071e087c2895a417f4450038e3ad4c17003fea3a80d"
+  },
+  "app.themeVariables.inlineCodeText": {
+    "message": "Text von Inline-Code-Abschnitten",
+    "sourceHash": "1b1db0ecf79f83b7cb2ebf60745c0f92ffdc4848d28c4b6e7899c624099574ec"
+  },
+  "app.themeVariables.inlineTags": {
+    "message": "Inline-#Tags in Notizen",
+    "sourceHash": "967015010ca446fd2f7e1db2ec4cae17cfcfa280b8a07cf1a5740fa95a9cd878"
   },
   "app.themeVariables.inputPlaceholdersListMarkersCursor": {
     "message": "Platzhalter in Eingabefeldern, Listenmarker, Cursor",
@@ -10209,13 +10469,21 @@
     "message": "Ungültige Eingaben, Fehlerhinweise",
     "sourceHash": "20ab9f6779494c98940452d4454d824cd4772036e1398b335687582a0ff3d18e"
   },
+  "app.themeVariables.italic": {
+    "message": "Kursiv",
+    "sourceHash": "40bbd4e14e65217c0b78b12af84ddfcdb8ff9af6dcc0f6f5846f2a46a7a5debf"
+  },
+  "app.themeVariables.italicTextInheritsSurroundingText": {
+    "message": "Kursiver Text in Notizen; folgt dem umgebenden Text, wenn nicht gesetzt",
+    "sourceHash": "62d04e58940b02332444122e32e000f22834f3c2e97b4cbcba590331ce253855"
+  },
   "app.themeVariables.keyboardFocusRingsAccessibility": {
     "message": "Tastatur-Fokusringe (Barrierefreiheit)",
     "sourceHash": "870eb46a9ee00a238439fcbc18c27c783a7adfd7e47f2113a183949f3cb65a9a"
   },
   "app.themeVariables.keyboardKey": {
     "message": "Taste",
-    "sourceHash": "24609f78de64934980df5626d8e20a8f55288967f921a8a0c84957a72555db23"
+    "sourceHash": "2720b3d64ad1f0db8a5a71f83441c0927610c96fbf65d1c12c34084d4353cbac"
   },
   "app.themeVariables.keyboardShortcutIndicators": {
     "message": "Anzeigen für Tastenkürzel",
@@ -10224,6 +10492,14 @@
   "app.themeVariables.link": {
     "message": "Link",
     "sourceHash": "f015b7a7dbc9c177ed5a12e5ac171fca12194357b461e46f36dccb4eb74c629b"
+  },
+  "app.themeVariables.listMarkers": {
+    "message": "Listenmarkierungen",
+    "sourceHash": "3f7c2cf1239ef9ef2f8d7f67e1152a4c845da443547334a6c72daf94076d028f"
+  },
+  "app.themeVariables.listMarkersDescription": {
+    "message": "Aufzählungszeichen und Nummern von Listen",
+    "sourceHash": "8ed5ae92fcd5c8df26f450452275c4afa403af707d94661d84f8f55e11372137"
   },
   "app.themeVariables.mainBodyTextHeadingsLabels": {
     "message": "Haupttext, Überschriften, Labels",
@@ -10235,7 +10511,7 @@
   },
   "app.themeVariables.markHighlight": {
     "message": "Markierung/Hervorhebung",
-    "sourceHash": "5826b5dbc026550e2aba17bc21410b3c318167261a14a32f8edf9abbf76c22a9"
+    "sourceHash": "56e07ee21da9356740d2bbed27ca1f8ed6f72a5c077c0790ad648cc3fcc390a2"
   },
   "app.themeVariables.placeholder": {
     "message": "Platzhalter",
@@ -10249,13 +10525,33 @@
     "message": "Primäre Buttons, aktive Auswahl",
     "sourceHash": "28dee467a3987b4a787fea71d4177398cd7eb44ab4d2fb37f5561639210eb646"
   },
+  "app.themeVariables.scrollbar": {
+    "message": "Scrollleiste",
+    "sourceHash": "d3c0b320e74aa20b0258c075d834ab505ad609743eb6cf67949d16d596b33341"
+  },
+  "app.themeVariables.scrollbarThumbs": {
+    "message": "Scroll-Griffe",
+    "sourceHash": "ff7185a4fc7f102d670437f5c515d1f7242fb68c5ffc77663d196885d41165c5"
+  },
   "app.themeVariables.scrollbarThumbsNestedElements": {
     "message": "Scrollbalken, verschachtelte Elemente",
     "sourceHash": "482074bf7184990bbb9198b2037e60d353797fcbe349f79a3634dfc0d767e2d7"
   },
+  "app.themeVariables.secondLevelHeadings": {
+    "message": "Überschriften der zweiten Ebene im Editor",
+    "sourceHash": "af143f12e331a960d28f7441ea6a8b34b30201f575ef1b8555182f381544f2f9"
+  },
   "app.themeVariables.secondary": {
     "message": "Sekundär",
     "sourceHash": "09d444fb777c556c010884dc62c1e79a2ddcbe7805798d67a4f8aaf1829bb9dd"
+  },
+  "app.themeVariables.selectedRow": {
+    "message": "Ausgewählte Zeile",
+    "sourceHash": "fd2cc2f0c96d8c2f6bf2b189394548e85512091918806f32fc2ba7f4717c33ed"
+  },
+  "app.themeVariables.selectedRowInTheFileTree": {
+    "message": "Hintergrund der geöffneten Notiz im Dateibaum",
+    "sourceHash": "3bdc722307f9c502f381767dc24353de9b09f0c1529bf59eae6dfa1fca65a411"
   },
   "app.themeVariables.sidebar": {
     "message": "Seitenleiste",
@@ -10265,6 +10561,14 @@
     "message": "Dezente Trennlinien, Graph-Links",
     "sourceHash": "98fe15e9af43f981f950e5222cd262cc735e4738a950294e4f39c27d33a91acc"
   },
+  "app.themeVariables.tabBar": {
+    "message": "Tab-Leiste",
+    "sourceHash": "7aaf7f7aae8a2cd6eebdaa4bd88d98b0cbeaded25a501cefb81bf6f7f3d30c7b"
+  },
+  "app.themeVariables.tags": {
+    "message": "Tags",
+    "sourceHash": "eb380cd9e51c038c1f72d527e593576c62fec6232822fa1e7d6ce974d3d58878"
+  },
   "app.themeVariables.tertiary": {
     "message": "Tertiär",
     "sourceHash": "6b66df8c393118c8654c1fc0c91a26e110ae17ea10fe316d165a14f8c59cb118"
@@ -10272,6 +10576,22 @@
   "app.themeVariables.textHighlightSearchMatches": {
     "message": "Texthervorhebung, Suchtreffer",
     "sourceHash": "9a11bdfe316b673fc52c9374fee07473403eee2816238c8a3efbcc875a275281"
+  },
+  "app.themeVariables.textSelection": {
+    "message": "Textauswahl",
+    "sourceHash": "5c0ed40a1f08078871c813bd5aa20aae4061f391898f143b65d82e7a9f3024d3"
+  },
+  "app.themeVariables.textSelectionDescription": {
+    "message": "Hervorhebung hinter markiertem Text",
+    "sourceHash": "4f9eb9296ede5b6f5cb15b3085f3be77f179aabe8375dcfab2f68b973871b9ea"
+  },
+  "app.themeVariables.thirdLevelHeadings": {
+    "message": "Überschriften der dritten Ebene im Editor",
+    "sourceHash": "1a82de2c6b52136bb72303149a9cfdb167e5b4195cddb7c3efb700b814194752"
+  },
+  "app.themeVariables.titleBarAndPaneTabStrips": {
+    "message": "Titelleiste und Tab-Leisten der Ansichten",
+    "sourceHash": "04706dd8fac15b8c58cd61e85bdee95a9e7fc9ba487043db2d67aa1f64c57825"
   },
   "app.themeVariables.tooltip": {
     "message": "Tooltip",
@@ -10281,9 +10601,17 @@
     "message": "Tooltips und Info-Popups",
     "sourceHash": "41a0d2386e6631c5cc64a41af06ad0c180e5c1ef5c48f3a018353e6ae4473be5"
   },
+  "app.themeVariables.wikilinks": {
+    "message": "Wikilinks",
+    "sourceHash": "8da82eac5280c7963d01f41c000fccb5f2186b8b1a53fa819c51b4746a40cee1"
+  },
+  "app.themeVariables.wikilinksDescription": {
+    "message": "Links zu anderen Notizen und ihre Unterstreichung",
+    "sourceHash": "50a8b425f6f5614f8c763543f0e1e35e37057a131e71a379859808595e6b847a"
+  },
   "app.themeVariables.wikilinksTextSelectionAISelection": {
-    "message": "Wikilinks, Textauswahl, AI-Auswahl",
-    "sourceHash": "80cfc9dd343b664b982b1e89a325aed6e7f6f07740d1a79773a945b860cc9efe"
+    "message": "Getönter Akzent hinter Wikilinks, ausgewählten Elementen und Textauswahl",
+    "sourceHash": "590f9f15441634a6f41adac21a5b4b424fceb4ab5a688a3564307fd6928fd939"
   },
   "app.themes.useCustomThemes.noWorkspaceIsOpen": {
     "message": "Kein Arbeitsbereich geöffnet",
@@ -10580,6 +10908,10 @@
   "app.useDeepLink.missingIdParameterForTaskAction": {
     "message": "ID-Parameter fehlt für die Aktion „task“",
     "sourceHash": "1f46ca01f7c3b5a208bfb9082fd6b1f609fc1aa6e1f19a21b853ac3732f5ec25"
+  },
+  "app.useDeepLink.missingNameParameterForWorkspaceAction": {
+    "message": "Parameter „name“ fehlt bei der Aktion „workspace“",
+    "sourceHash": "befe455629fb2097b5de2994b79462ae801a7e665b42f0239a5f38a644cf0907"
   },
   "app.useDeepLink.missingPathParameterForOpenAction": {
     "message": "Pfadparameter fehlt für die Aktion „open“",

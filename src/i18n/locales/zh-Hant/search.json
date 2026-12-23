@@ -743,6 +743,10 @@
     "message": "關於,版本,資訊",
     "sourceHash": "e4656ea333c21c40e34060317be61f01cad30d3133162b054bffc39ad3b060fb"
   },
+  "search.components.Settings.settingsSearch.accessKey": {
+    "message": "存取金鑰,存取金鑰 ID,憑證,帳號金鑰",
+    "sourceHash": "d670eb82fdb012642173c0af12c2acc73155e8c9b601029c24bd71e3708aba8e"
+  },
   "search.components.Settings.settingsSearch.account": {
     "message": "帳號,帳戶,登入",
     "sourceHash": "c34b304483774f0f448d9ece14fd08f7698327a69830af2fd16cc5cb1b12aaf4"
@@ -866,6 +870,10 @@
   "search.components.Settings.settingsSearch.avatar": {
     "message": "大頭照,頭像,個人照片",
     "sourceHash": "56bc1c48d8e7e51d06a01ec5f2fc86ae0225d5ff5176b2c75e91816803a1751e"
+  },
+  "search.components.Settings.settingsSearch.awsS3": {
+    "message": "亞馬遜雲端儲存,亞馬遜雲端,儲存桶同步,物件儲存",
+    "sourceHash": "f64913eebf95df4db8f03087f2825085ca7656c789f44189c24474492d1caa73"
   },
   "search.components.Settings.settingsSearch.background": {
     "message": "背景,背景顏色,底色",
@@ -1007,6 +1015,14 @@
     "message": "剪貼簿，複製，貼上",
     "sourceHash": "59b2d8d6656f1100cc8eca5163b144b30e8be35163816b07ade2639be844b3a1"
   },
+  "search.components.Settings.settingsSearch.cloudBackup": {
+    "message": "雲端備份,雲端同步,雲端儲存,雲端硬碟備份",
+    "sourceHash": "bf2fcddf67837242e3ccb6cafd884ea4b172a2d8ebf82c279b5e703b9ab99e03"
+  },
+  "search.components.Settings.settingsSearch.cloudflareR2": {
+    "message": "雲端儲存,儲存桶同步,物件儲存",
+    "sourceHash": "2be302a7808c1b971a5b9d266c30345fe36fab7ce4e47057349170270683c2f7"
+  },
   "search.components.Settings.settingsSearch.cmdEnter": {
     "message": "⌘，送出，快速鍵，指令鍵",
     "sourceHash": "0983506d009062017e4b67da1e9ccb882fb174e10ca54c965efdfc562b4b45cf"
@@ -1062,6 +1078,10 @@
   "search.components.Settings.settingsSearch.confirmation": {
     "message": "確認，確認提示，確認對話框",
     "sourceHash": "12cc826c6bc6f0fe88374be7678e7954bd010e044a62b7add7d3c3104abc4e6e"
+  },
+  "search.components.Settings.settingsSearch.conflictCopies": {
+    "message": "衝突副本,編輯衝突,保留本機,保留遠端,同步衝突,衝突檔案",
+    "sourceHash": "9f578b5772b19d95cd362f9fdb065522b9733db82017113e45ad6b871ecb77ab"
   },
   "search.components.Settings.settingsSearch.conflictResolution": {
     "message": "衝突解決，同步衝突，衝突處理",
@@ -1130,6 +1150,10 @@
   "search.components.Settings.settingsSearch.customProvider": {
     "message": "自訂供應商，自訂服務商，自訂提供者",
     "sourceHash": "b76230c7d2badb5302953a0bfa6ee7585da11073d6ddc46d351ef83298e51c18"
+  },
+  "search.components.Settings.settingsSearch.customS3Endpoint": {
+    "message": "自訂端點,自訂伺服器位址,相容端點,自架儲存",
+    "sourceHash": "e6d6c6c26c9bcc4e5453de057a9dab6d5a0587a252eb46489b998ec1ef18fc4d"
   },
   "search.components.Settings.settingsSearch.customStatus": {
     "message": "自訂狀態，狀態設定",
@@ -1855,6 +1879,10 @@
     "message": "未建立索引,未索引,索引,尚未索引",
     "sourceHash": "1b62e6294a4dc7a6bdf9641d3346b740c2cbe56e919e7bb41365fffc8ff950f3"
   },
+  "search.components.Settings.settingsSearch.notSyncedFolders": {
+    "message": "不同步資料夾,忽略目錄,同步排除,排除項目,同步設定檔",
+    "sourceHash": "c9c5f95ddfa814f49a2510c121d41360e5536b27d6cd7ab0e228c77de83325b2"
+  },
   "search.components.Settings.settingsSearch.noteCreation": {
     "message": "筆記建立,建立筆記,新增筆記,筆記建立方式",
     "sourceHash": "0349d98d91f8ffa0ba1486b6a991484b07be463d983c66c5f3d00242adc224b6"
@@ -2155,6 +2183,10 @@
     "message": "規則，規定，自動化",
     "sourceHash": "df218a57fb696e8ef5783216190a103e0641fee5c4c97e5b4fe2fe10769643b2"
   },
+  "search.components.Settings.settingsSearch.s3": {
+    "message": "儲存桶同步,物件儲存,雲端儲存",
+    "sourceHash": "39f64ecaa0acd8c8addd6a3da605063bdf5ee8b74f18d7bb64d850ea45f0ffc6"
+  },
   "search.components.Settings.settingsSearch.saveTo": {
     "message": "儲存到，存到，儲存位置",
     "sourceHash": "28e548a776e787b3f950adf9869fb704f5985cb44144f39fd8abc702eb32bcb2"
@@ -2174,6 +2206,10 @@
   "search.components.Settings.settingsSearch.scrollSpace": {
     "message": "捲動空間,捲動區域,捲軸空間,滾動空間",
     "sourceHash": "f3670f534ac051f8004a3c1d82cad358b8ecbd15ac127bdc270c86bc6eb6dea1"
+  },
+  "search.components.Settings.settingsSearch.secretKey": {
+    "message": "私密金鑰,秘密存取金鑰,金鑰,憑證",
+    "sourceHash": "cec4c6c18a3a5d291e8ea65b3e837012609a189ad9b522f8ea49b37dcd5c92be"
   },
   "search.components.Settings.settingsSearch.sendAiRequests": {
     "message": "傳送 AI 請求,送出 AI 要求,AI 提問,詢問 AI",
