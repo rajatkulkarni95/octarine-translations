@@ -2015,6 +2015,234 @@
     "message": "Failed to open email client: {error}",
     "description": "Native platform/mail.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
   },
+  "native.s3Sync.alreadyInitialized": {
+    "message": "This folder already contains an Octarine sync workspace",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.alreadySyncing": {
+    "message": "A sync is already running for this workspace",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.applyFailed": {
+    "message": "Could not apply {path}: {error}",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.cancelled": {
+    "message": "Sync cancelled",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.anEndpointIsRequiredForR2AndCustomProviders": {
+    "message": "An endpoint is required for R2 and custom providers",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.bucketAndRegionAreRequired": {
+    "message": "Bucket and region are required",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.couldNotConnectToTheProvider": {
+    "message": "Could not connect to the sync provider",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.couldNotCreateTheDownloadFile": {
+    "message": "Could not create the download file",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.couldNotFinishTheDownloadedFile": {
+    "message": "Could not finish the downloaded file",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.couldNotInspectTheFile": {
+    "message": "Could not inspect the file",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.couldNotReadTheFile": {
+    "message": "Could not read the file",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.couldNotSaveTheDownloadedFile": {
+    "message": "Could not save the downloaded file",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.couldNotWriteTheProbeObject": {
+    "message": "Could not write the conditional-write probe object",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.endpointHasNoHost": {
+    "message": "The sync endpoint has no host",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.endpointIsInvalid": {
+    "message": "The sync endpoint is invalid",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.endpointIsMissing": {
+    "message": "The sync endpoint is missing",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.invalidMultipartResponse": {
+    "message": "The provider returned an invalid multipart response",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.providerDoesNotSupportConditionalWrites": {
+    "message": "This provider does not support conditional writes, which are required for safe sync",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.providerReturnedAnInvalidListing": {
+    "message": "The provider returned an invalid object listing",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.client.providerReturnedStatus": {
+    "message": "The sync provider returned status {status}",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.concurrentSync": {
+    "message": "Another device keeps syncing; this run will retry later",
+    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
+  },
+  "native.s3Sync.couldNotInspectFile": {
+    "message": "Could not inspect a workspace file",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.couldNotReadFile": {
+    "message": "Could not read a workspace file",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.couldNotReadSyncFile": {
+    "message": "Could not read .octarine/sync.json",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.couldNotScanWorkspace": {
+    "message": "Could not scan the workspace",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.credentialFileIsInvalid": {
+    "message": "The stored sync credential file is invalid",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.credentialsBelongToAnotherWorkspace": {
+    "message": "These credentials belong to a different workspace",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.credentialsNotFound": {
+    "message": "Sync credentials were not found on this device",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.deviceIdFileIsInvalid": {
+    "message": "The sync device ID file is invalid",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.invalidCredentialId": {
+    "message": "The sync credential ID is invalid",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.unableToDeleteCredentials": {
+    "message": "Could not delete the stored sync credentials",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.unableToReadCredentials": {
+    "message": "Could not read the stored sync credentials",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.unableToReadDeviceId": {
+    "message": "Could not read or create the sync device ID",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.unableToStoreCredentials": {
+    "message": "Could not store the sync credentials",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentials.unknownDevice": {
+    "message": "Unknown device",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.credentialsRequired": {
+    "message": "Access key and secret key are required",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.folderNotEmpty": {
+    "message": "This folder contains objects that are not an Octarine sync workspace",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.hashMismatch": {
+    "message": "The downloaded content for {path} failed its SHA-256 verification",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.invalidNotSyncedPath": {
+    "message": "The Not synced path is invalid",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.invalidSyncFolder": {
+    "message": "The sync folder must be a safe relative path without empty, '.' or '..' segments",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.invalidWorkspaceId": {
+    "message": "The workspace identifier is invalid",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.malformedSyncFile": {
+    "message": ".octarine/sync.json is malformed",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.manifestDecodeFailed": {
+    "message": "The remote sync manifest could not be decoded",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.manifestEncodeFailed": {
+    "message": "The sync manifest could not be encoded",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.manifestMissing": {
+    "message": "The remote sync manifest is missing. Restore it before syncing again.",
+    "description": "Sync stopped because a previously synced remote lost its manifest."
+  },
+  "native.s3Sync.manifestUnsafePath": {
+    "message": "The remote sync manifest contains an unsafe path",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.manifestUnsupportedVersion": {
+    "message": "The remote sync manifest version is not supported",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.nonUtf8Path": {
+    "message": "A workspace path is not valid UTF-8 and cannot be synced safely",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.operationStateUnavailable": {
+    "message": "The sync operation state is unavailable",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.remoteIdentityMismatch": {
+    "message": "The remote manifest and sync identity belong to different workspaces",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.syncInfoDecodeFailed": {
+    "message": "The remote sync.json could not be decoded",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.syncInfoEncodeFailed": {
+    "message": "The sync.json could not be encoded",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.syncInfoUnsupportedVersion": {
+    "message": "The remote sync.json version is not supported",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.trashFailed": {
+    "message": "Could not move {path} to the trash: {error}",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.unexpectedNotModified": {
+    "message": "The provider returned an unexpected not-modified response",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.unsafePath": {
+    "message": "The remote path {path} is unsafe",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
+  "native.s3Sync.workspaceNotFound": {
+    "message": "The workspace directory does not exist",
+    "description": "Native S3/R2 sync error or status. Named placeholders preserve opaque runtime values."
+  },
   "native.sqlite.chat_history.chatHistoryOperationFailed": {
     "message": "chat history operation failed",
     "description": "Native sqlite/chat_history.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."

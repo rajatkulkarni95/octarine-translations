@@ -2985,6 +2985,10 @@
     "message": "Go to About Settings",
     "description": "commands / useWorkspaceActions: application-owned label or notification."
   },
+  "app.commands.useWorkspaceActions.goToBackupSettings": {
+    "message": "Go to Workspace Sync settings",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
+  },
   "app.commands.useWorkspaceActions.goToDailyDesk": {
     "message": "Go to Daily Desk",
     "description": "commands / useWorkspaceActions: application-owned label or notification."
@@ -8350,6 +8354,10 @@
     "message": "AI Assistant",
     "description": "Settings search results: name of the settings group a matching setting belongs to, shown beside it."
   },
+  "app.settings.settingsSearch.parentBackup": {
+    "message": "Workspace Sync",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
+  },
   "app.settings.settingsSearch.parentGitSync": {
     "message": "Git Sync",
     "description": "Settings search results: name of the settings group a matching setting belongs to, shown beside it."
@@ -11325,6 +11333,10 @@
   "app.workspace.form.cloning": {
     "message": "Cloning...",
     "description": "workspace / form: application-owned label or notification."
+  },
+  "app.workspace.form.cloudCloneTarget": {
+    "message": "Choose a folder outside cloud storage to avoid conflicts with Git Sync.",
+    "description": "Error when importing a Git repository into a cloud-synced folder."
   },
   "app.workspace.form.copyWorkspaceSettings": {
     "message": "Copy workspace settings",

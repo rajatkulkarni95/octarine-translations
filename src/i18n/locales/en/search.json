@@ -928,6 +928,11 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.accessKey": {
+    "message": "access key,access key id,AWS credentials",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.account": {
     "message": "account",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
@@ -1081,6 +1086,11 @@
   "search.components.Settings.settingsSearch.avatar": {
     "message": "avatar",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.components.Settings.settingsSearch.awsS3": {
+    "message": "AWS S3,Amazon S3,bucket sync",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values.",
     "kind": "keywords"
   },
   "search.components.Settings.settingsSearch.background": {
@@ -1258,6 +1268,16 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.cloudBackup": {
+    "message": "cloud backup,cloud sync,S3,R2",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values.",
+    "kind": "keywords"
+  },
+  "search.components.Settings.settingsSearch.cloudflareR2": {
+    "message": "Cloudflare R2,R2,bucket sync",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.cmdEnter": {
     "message": "cmd enter",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
@@ -1326,6 +1346,11 @@
   "search.components.Settings.settingsSearch.confirmation": {
     "message": "confirmation",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.components.Settings.settingsSearch.conflictCopies": {
+    "message": "conflict copies,conflicting edits,keep local,keep remote,sync conflicts",
+    "description": "Search synonyms for Backup and S3/R2 sync settings.",
     "kind": "keywords"
   },
   "search.components.Settings.settingsSearch.conflictResolution": {
@@ -1411,6 +1436,11 @@
   "search.components.Settings.settingsSearch.customProvider": {
     "message": "custom provider",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.components.Settings.settingsSearch.customS3Endpoint": {
+    "message": "custom S3 endpoint,S3 compatible,MinIO",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values.",
     "kind": "keywords"
   },
   "search.components.Settings.settingsSearch.customStatus": {
@@ -2318,6 +2348,11 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.notSyncedFolders": {
+    "message": "not synced folders,ignored directories,sync exclusions,.octarine/sync.json",
+    "description": "Search synonyms for Backup and S3/R2 sync settings.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.noteCreation": {
     "message": "note creation",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
@@ -2693,6 +2728,11 @@
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
     "kind": "keywords"
   },
+  "search.components.Settings.settingsSearch.s3": {
+    "message": "S3,R2,bucket sync",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values.",
+    "kind": "keywords"
+  },
   "search.components.Settings.settingsSearch.saveTo": {
     "message": "save to",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
@@ -2716,6 +2756,11 @@
   "search.components.Settings.settingsSearch.scrollSpace": {
     "message": "scroll space",
     "description": "Search synonyms or display labels for src/components/Settings/settingsSearch.ts. Retain useful English search terms alongside translated synonyms.",
+    "kind": "keywords"
+  },
+  "search.components.Settings.settingsSearch.secretKey": {
+    "message": "secret key,secret access key,AWS credentials",
+    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values.",
     "kind": "keywords"
   },
   "search.components.Settings.settingsSearch.sendAiRequests": {
