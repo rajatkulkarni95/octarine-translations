@@ -1,0 +1,706 @@
+{
+  "onboarding.ai.addKey": {
+    "message": "Přidat klíč",
+    "sourceHash": "434aa3b920215b6129deea3bc558f8da99aa2b4155c968c0fa25952c430b7feb"
+  },
+  "onboarding.ai.checkAgain": {
+    "message": "Zkontrolovat znovu",
+    "sourceHash": "555c75902e5abc1df1a22ce4d7ff423dcfa1045a7d8318b376728b53af5e579c"
+  },
+  "onboarding.ai.checking": {
+    "message": "Probíhá kontrola…",
+    "sourceHash": "fa946f7b6aac8fc2cb9347a1f2d606f474b7ecacd603dd3b5c4746872fe81e34"
+  },
+  "onboarding.ai.claudeDescription": {
+    "message": "Použít váš tarif Claude",
+    "sourceHash": "cef5284ddd3b8562cbafae2f65f8ae4bf155364fcb1d1fa9ce6c1b2dcce8891a"
+  },
+  "onboarding.ai.codexDescription": {
+    "message": "Použít váš tarif ChatGPT",
+    "sourceHash": "a8e40cfec50971ad2142e44c65031d14f1fc81f3208cd0186c76ceb6b817774e"
+  },
+  "onboarding.ai.connect": {
+    "message": "Připojit",
+    "sourceHash": "8ac7f96a113db5c671b180370199b289b54ca3bb8623880bc158c78265cf247a"
+  },
+  "onboarding.ai.description": {
+    "message": "Použijte, co už je v tomto počítači, nebo přidejte klíč",
+    "sourceHash": "4690198384e386be2bc1449cd85ecce0aaee6c4cb17c210db316311919f0fb4c"
+  },
+  "onboarding.ai.descriptionMac": {
+    "message": "Použijte, co už je v tomto Macu, nebo přidejte klíč",
+    "sourceHash": "7e6a11a09843a66a75b2c2b7a0582282ba1a099d8fc3f6f8d0608856d69b29a7"
+  },
+  "onboarding.ai.detected": {
+    "message": "Rozpoznáno",
+    "sourceHash": "3068aaed37830f3c05367791c7b1b8ebbc5db248fdbc83428804ba628575f218"
+  },
+  "onboarding.ai.key": {
+    "message": "Klíč API",
+    "sourceHash": "93173dfe5d75544644abebbcad80d82b6068ad8dbd95b102a28a85d9b37f594e"
+  },
+  "onboarding.ai.keyDescription": {
+    "message": "OpenAI, Anthropic nebo Gemini",
+    "sourceHash": "fe48d0ecf2422ff819b1ef2fa7b7af60255f42fbd6531a68ea39ead121b7ce83"
+  },
+  "onboarding.ai.keySaved": {
+    "message": "Klíč API přidán",
+    "sourceHash": "6fdaed7184b8b5fb444b239a38a5e80d7558c083ea4f494fc3518667dd7f26d9"
+  },
+  "onboarding.ai.lmStudioRunning": {
+    "message": "Běží místně · {model}",
+    "sourceHash": "a5b617243c9681032c1706b4522e8ca8fa9373388e65dcb127292a908617e8ef"
+  },
+  "onboarding.ai.localNotRunning": {
+    "message": "Místní modely, právě neběží",
+    "sourceHash": "d52b086836c0486c1babf56db26ce2cf34d1cd7309fc82bb75be7062afb5e263"
+  },
+  "onboarding.ai.localNote": {
+    "message": "Místní modely uchovávají každou poznámku v tomto počítači",
+    "sourceHash": "b8ef4568aade3a0585b9858eaa094696f959f95df486b98b9971a80c5932b6d2"
+  },
+  "onboarding.ai.localNoteMac": {
+    "message": "Místní modely uchovávají každou poznámku v tomto Macu",
+    "sourceHash": "26fc28de2edd65157e73365480893f70c19840f3fe4b17ee2cba370cd97dea7e"
+  },
+  "onboarding.ai.noModels": {
+    "message": "Běží, ale nejsou stažené žádné modely",
+    "sourceHash": "39f8822c9c941b2d4fc205edc4157da3bdddfff390bef4c9e96691ece3cf61f7"
+  },
+  "onboarding.ai.notInstalled": {
+    "message": "V tomto počítači není nainstalováno",
+    "sourceHash": "107fcc82fe9672748a33974a9149aed85c5a5c96c3b54070ad311f2470db86ba"
+  },
+  "onboarding.ai.ollamaMore": {
+    "message": "Běží místně · {model} a ještě {count} dalších",
+    "sourceHash": "7a1d527e9fe329bc911ac861d4d84343a444afbfe1d4905aaca9c7a3b23a779a"
+  },
+  "onboarding.ai.ollamaOne": {
+    "message": "Běží místně · {model}",
+    "sourceHash": "6414e0c172d24b6b9614a40ef284e27becf3deb597bec323489ed6d8c245e3f8"
+  },
+  "onboarding.ai.provider": {
+    "message": "Poskytovatel",
+    "sourceHash": "fe7a348d4239bc0bbc2435d8ebcc4bc078fe6108be0b9c2c7ba8d949ae51d8f4"
+  },
+  "onboarding.ai.ready": {
+    "message": "Přihlášeno · používá váš tarif",
+    "sourceHash": "8e2499cd3f2ff89d7f0305447d561b1f4df966d634b76e5c3cf3196033bd79e5"
+  },
+  "onboarding.ai.saveKey": {
+    "message": "Uložit klíč",
+    "sourceHash": "c14aa254ee537a23ba8ebfd64c3ca6d2c3f5a5a5b657d42b1096b1d1ccacb5ab"
+  },
+  "onboarding.ai.signIn": {
+    "message": "Přihlásit se",
+    "sourceHash": "13dcf39882773a74d5f129db5bf7b654590c04223f23d274ff7d094e8059d7c0"
+  },
+  "onboarding.ai.signedOut": {
+    "message": "Nainstalováno, ale nepřihlášeno",
+    "sourceHash": "9ea038e3a851e183e11ccfc882057dc20e788d4fada99d77f6275eddf682fe24"
+  },
+  "onboarding.ai.title": {
+    "message": "Připojte svou AI",
+    "sourceHash": "b36ecece194a5ea2ce81eacefc2f5377642477e36bb01962994854f25ff1db63"
+  },
+  "onboarding.ai.use": {
+    "message": "Použít {name}",
+    "sourceHash": "bb200c68b5ecfe7dcfe97e40c0fc7eee725902b0f22da3c23d9bbe55a3634dac"
+  },
+  "onboarding.back": {
+    "message": "Zpět",
+    "sourceHash": "80afc2f66ddcfed6fba9600e26ff78b36fffe49f1c9d16157e6cd3a79dc26095"
+  },
+  "onboarding.bucket.cancelledHint": {
+    "message": "Stahování bylo zrušeno. Dosavadní soubory jsou v {path}.",
+    "sourceHash": "087c298e528485daed9c3014485e46484cfbeddd8c4a78fde5073d0132e32905"
+  },
+  "onboarding.bucket.changeDetails": {
+    "message": "Upravit údaje",
+    "sourceHash": "2beaa19006e80b521d05da444a5169dec97d14ae3a15aac5239038e6bc044adf"
+  },
+  "onboarding.bucket.chooseAnother": {
+    "message": "Vybrat jinou složku",
+    "sourceHash": "642280984fb7730fb84c9ec721c44d6f8357aa91401fce5eb8f189235076a11c"
+  },
+  "onboarding.bucket.connect": {
+    "message": "Připojit",
+    "sourceHash": "72bcfed02a6ad737c760a6c5d7b42aeaf8c4f0482ead0756c745529529acc30e"
+  },
+  "onboarding.bucket.connectDescription": {
+    "message": "Použijte stejné údaje jako na vašem druhém zařízení",
+    "sourceHash": "126e2abed0c78b5897f901638a84b26c1a2981cf2ae3542b209fb2b445bd41f6"
+  },
+  "onboarding.bucket.connectTitle": {
+    "message": "Připojte svůj bucket",
+    "sourceHash": "cb31e7b0ffab1c108771fc6241d627aff42b332ff8a5bbae83efc7a2db7ac6eb"
+  },
+  "onboarding.bucket.connecting": {
+    "message": "Připojování…",
+    "sourceHash": "a307faa6b75d3460ec0ec9d109b087fc24d3bfe1361e36f5aef734d691172cff"
+  },
+  "onboarding.bucket.download": {
+    "message": "Stáhnout",
+    "sourceHash": "dc91a68d10900d6c981817e290ba509c2eb74020f217e1c2c48c0ed74a9265bd"
+  },
+  "onboarding.bucket.downloading": {
+    "message": "Stahování {name}",
+    "sourceHash": "e7eb440aa274b4fc7f9d8e1453f7454b9e536048eaa6d0bef1689787bcd36818"
+  },
+  "onboarding.bucket.downloadingButton": {
+    "message": "Stahování…",
+    "sourceHash": "c11606c9c39b368ff1564c2f17b96ecfe2c3a1a04685c75a5eb4d11437da0fbe"
+  },
+  "onboarding.bucket.downloadsTo": {
+    "message": "Stahuje se do {path}",
+    "sourceHash": "ad1ecf8a1d7b02c01e8f653ed899332eac731e7df24d1c55ac332497fc08281b"
+  },
+  "onboarding.bucket.emptyDescription": {
+    "message": "Připojení proběhlo, ale {location} neobsahuje žádný pracovní prostor.",
+    "sourceHash": "249e9d423b922f7a7f0b88708c5793cea1cd3c2f4b79069a7a90d3b25ffa1273"
+  },
+  "onboarding.bucket.emptyHint": {
+    "message": "Zkontrolujte název složky vůči druhému zařízení a ověřte, že se alespoň jednou synchronizovala.",
+    "sourceHash": "18f9150605d3996f32bf22ad298090441859d86db8d7fda0585bb02e334240db"
+  },
+  "onboarding.bucket.emptyTitle": {
+    "message": "Zatím není co stáhnout",
+    "sourceHash": "da12ba6c6d4dd9b989b5c4da6964ec3a1dcb72faaa7451b01b7d867df5f0c677"
+  },
+  "onboarding.bucket.filesDone": {
+    "message": {
+      "one": "{done} z {count} souboru",
+      "few": "{done} z {count} souborů",
+      "many": "{done} z {count} souborů",
+      "other": "{done} z {count} souborů"
+    },
+    "sourceHash": "0de67d7b875b35b3893786f3d265437a0751f005c2aac704be34059cd5223029"
+  },
+  "onboarding.bucket.finishing": {
+    "message": "Dokončování…",
+    "sourceHash": "553ecb3ef7f80c764422263976e9e7617df7d5a908985ea21dbf55c5445cc4bb"
+  },
+  "onboarding.bucket.foundDescription": {
+    "message": "Vyberte, kam ho uložit na tomto počítači",
+    "sourceHash": "c1df268c10d38d502e3bc011d60845f641bd6bd5357d4bea799f12d2b4487fe0"
+  },
+  "onboarding.bucket.foundDescriptionMac": {
+    "message": "Vyberte, kam ho uložit na tomto Macu",
+    "sourceHash": "9d386c50a0f57750b05841e04cd1aa820638dbaf88908e16df6f7de24a6674e7"
+  },
+  "onboarding.bucket.foundTitle": {
+    "message": "Pracovní prostor byl nalezen",
+    "sourceHash": "078a695b382324aca2bfa44b5b71036497f63db0dfa7baf5f39aad1fbfc2190e"
+  },
+  "onboarding.bucket.invalidDescription": {
+    "message": "Připojení proběhlo, ale v {location} se nepodařilo načíst pracovní prostor. Obsah bucketu nebyl nijak změněn.",
+    "sourceHash": "0c1d2445ad50a0c49156ecc281d78852f4dfe969ea294108799713dd18af490e"
+  },
+  "onboarding.bucket.invalidTitle": {
+    "message": "Toto není pracovní prostor Octarine",
+    "sourceHash": "eca335abbe08fe0dc07cecea1ee97dcd908a36863d73249c0a15503d8ff00128"
+  },
+  "onboarding.bucket.keepOpen": {
+    "message": "Nechte toto okno otevřené, dokud stahování neskončí",
+    "sourceHash": "bd1d2e1e76b248d17232959f3ee62a3e99ac28793144b2068267ca0fb4a7b334"
+  },
+  "onboarding.bucket.keysNote": {
+    "message": "Klíče se ukládají pouze na tomto zařízení, nikdy do pracovního prostoru.",
+    "sourceHash": "52dd2122b30eab57f272dbf5ca58483d458cb104baf210eb215bcd4002f78be2"
+  },
+  "onboarding.bucket.merge": {
+    "message": "Sloučit a stáhnout",
+    "sourceHash": "d54ef56f80dc4807cb0cf129806f8a00feb5dbf879120758400ce9e1c2d4b174"
+  },
+  "onboarding.bucket.mergeConflicts": {
+    "message": "Pokud se poznámka na obou místech liší, zachovají se obě verze.",
+    "sourceHash": "0eef961d0c38fb1926c7077acc8b8129e6b9866254cd8303af784ecb6a12bd06"
+  },
+  "onboarding.bucket.mergeDescription": {
+    "message": {
+      "one": "{path} obsahuje {count} soubor. Sloučení zachová poznámky z obou míst.",
+      "few": "{path} obsahuje {count} soubory. Sloučení zachová poznámky z obou míst.",
+      "many": "{path} obsahuje {count} souborů. Sloučení zachová poznámky z obou míst.",
+      "other": "{path} obsahuje {count} souborů. Sloučení zachová poznámky z obou míst."
+    },
+    "sourceHash": "0eb3383ea053aca9d6dd04c13f2d284f68c6340752b2e7cfda6b31d7f6d7a775"
+  },
+  "onboarding.bucket.mergeDownloads": {
+    "message": "Poznámky z bucketu se stáhnou do této složky.",
+    "sourceHash": "d516759d019137fddd7e72642e27f93cbba0fe4e51cbf24130fb5f900bc7ac39"
+  },
+  "onboarding.bucket.mergeTitle": {
+    "message": "Tato složka už obsahuje poznámky",
+    "sourceHash": "cfb540198ecb7b400b2fbf03682f62ba92e4fd375cf01c5c64c9f427b9578617"
+  },
+  "onboarding.bucket.mergeUploads": {
+    "message": "Poznámky, které jsou pouze v této složce, se nahrají do bucketu.",
+    "sourceHash": "a7928cb0b73f2e6adfb31bf4d0865cdfc1b388ff499140a465e8265cbd9dc961"
+  },
+  "onboarding.bucket.preparing": {
+    "message": "Příprava…",
+    "sourceHash": "33eee7a5c7b3d6310039fbfcf42bb55ca41e5aae98347e85581f21fdc7ca2cb2"
+  },
+  "onboarding.bucket.progress": {
+    "message": "Průběh stahování",
+    "sourceHash": "6cf7d8a6861050236d45b069a3c34fe0e298fd50c0abc167faee855eaef0d29e"
+  },
+  "onboarding.bucket.resume": {
+    "message": "Pokračovat ve stahování",
+    "sourceHash": "a32ba91ead75cfd11ca8a6927d887e5babe7e0a226eb5afa5a2528a01082e5d8"
+  },
+  "onboarding.bucket.startFresh": {
+    "message": "Místo toho vytvořit nový pracovní prostor",
+    "sourceHash": "0b8586d07a6a686e2ddcba5365b65b1a2dc9cc7bd88afdc52bb08c080da49207"
+  },
+  "onboarding.bucket.summary": {
+    "message": {
+      "one": "{count} soubor · aktualizováno {time}",
+      "few": "{count} soubory · aktualizováno {time}",
+      "many": "{count} souborů · aktualizováno {time}",
+      "other": "{count} souborů · aktualizováno {time}"
+    },
+    "sourceHash": "6816e31ede4361f3f6a9374003d8598b56873c7ad73123b14d8031f4f7bb66dc"
+  },
+  "onboarding.cancel": {
+    "message": "Zrušit",
+    "sourceHash": "adf3518065abaaae4a5b2f83472ace5cf8e996912f90a29dc8daa265c28e792d"
+  },
+  "onboarding.continue": {
+    "message": "Pokračovat",
+    "sourceHash": "989aef6e1ccfcea834261c602c2943e1976117fdbbb688631256a8a98eff1950"
+  },
+  "onboarding.copy.defaults": {
+    "message": "Výchozí nastavení Octarine",
+    "sourceHash": "a22f213e952c9ed3146f3a1843c7164e484f3293f46187d86729afb957aad168"
+  },
+  "onboarding.copy.hint": {
+    "message": "Motiv, nastavení, příkazy lomítko a dovednosti",
+    "sourceHash": "47a7616d7079b71e9e622564e0af7e735067c92bf0168eada26a7f5f7f45a843"
+  },
+  "onboarding.copy.label": {
+    "message": "Kopírovat nastavení z",
+    "sourceHash": "778afaa3602f7090e25bc1d8699c33807fbac5958d3e316d80e06cf3daf00500"
+  },
+  "onboarding.dialog.description": {
+    "message": "Začněte od začátku, nebo přineste poznámky, které už máte",
+    "sourceHash": "e810a8dea956ecac4c0a2c9840a18372eca3ff727bd4ef7fab335ba341e2439d"
+  },
+  "onboarding.dialog.title": {
+    "message": "Nový pracovní prostor",
+    "sourceHash": "abc65cdfa7cf06f7c1becd5e1c4a98c8fc0b855fec8e9f51b553023b6361d63a"
+  },
+  "onboarding.dialog.unlockPro": {
+    "message": "Odemknout Pro",
+    "sourceHash": "5e7a4d114bd09921f2cd6ad16f388432fbf5e586d5efa8b888af12cfc7a5c46b"
+  },
+  "onboarding.error.alreadyAWorkspace": {
+    "message": "Tato složka už je v Octarine pracovním prostorem.",
+    "sourceHash": "57998147f26cf2983da9deecba3b55e4cc67389695c800a62e084d424ba2ee10"
+  },
+  "onboarding.error.cloneTargetTaken": {
+    "message": "Složka s názvem {name} tu už je. Vyberte jiné umístění.",
+    "sourceHash": "f5f99799d34fd44d656dbc867e2a0b1e3240792ccdbbbf05176e1b2bd589306b"
+  },
+  "onboarding.error.cloudFolderBucket": {
+    "message": "Tuto složku už synchronizuje cloudová služba. Dvě synchronizace stejných souborů způsobují konflikty, proto vyberte jiné umístění.",
+    "sourceHash": "26386de5209421b4cca71fef81c6a1449fd7c18a3a51e6bf7d8499f64ca95cc4"
+  },
+  "onboarding.error.cloudFolderGit": {
+    "message": "Tuto složku už synchronizuje cloudová služba, což může poškodit repozitář Git. Vyberte jiné umístění.",
+    "sourceHash": "084a93e3c95c47636979028d7c4cf43076adac0ad129ce4c4cee3103ea145f6c"
+  },
+  "onboarding.error.folderMissing": {
+    "message": "Tato složka neexistuje. Vyberte jinou.",
+    "sourceHash": "a05f21ec389ea378506ebbe982f31e9bf57d9794f396c0e7616abb4e4874cb68"
+  },
+  "onboarding.error.gitMissing": {
+    "message": "Git na tomto počítači není nainstalovaný. Nainstalujte jej a zkuste to znovu.",
+    "sourceHash": "fee00ba43d61af97d1e8e803d7f32f356c87e56c0815e9957672be1e744fdccf"
+  },
+  "onboarding.error.invalidName": {
+    "message": "Tento název nelze použít pro složku. Zkuste jiný.",
+    "sourceHash": "afe13ab92db0aab50ee21fb8151afa54cc0e2135645c0768ddfc917064699b40"
+  },
+  "onboarding.error.invalidRepo": {
+    "message": "Zadejte úplnou adresu repozitáře, například https://github.com/you/notes.git.",
+    "sourceHash": "3f7e4abe75bc86da7e16349b8e8babd2f42bc6d1b6159ee0dedbd2dad293dc84"
+  },
+  "onboarding.error.nameTaken": {
+    "message": "Soubor nebo složka s tímto názvem tu už je. Zkuste jiný název.",
+    "sourceHash": "51a21753271a804ceb18dfdaf74c3fd19f59bd9ff788e4c8cdfc53ca340620b6"
+  },
+  "onboarding.finish": {
+    "message": "Dokončit",
+    "sourceHash": "04491aa71d85a547e36d1f7d7ca771b5f8a3a8202e6f66ee53e98aea849a32dd"
+  },
+  "onboarding.folder.choose": {
+    "message": "Vybrat složku",
+    "sourceHash": "5f12def9357ab1fd8d0e771d84aa19e3decd1a21e27a4ee015d421898214ac15"
+  },
+  "onboarding.folder.chooseAnother": {
+    "message": "Vybrat jinou složku…",
+    "sourceHash": "cde922875aa4a511a2d01ab30c5f6c1542da12fcc0cbfc6c9512f139fb0cd2f0"
+  },
+  "onboarding.folder.description": {
+    "message": "Vaše soubory zůstanou tam, kde jsou. Nic se nekopíruje ani nepřevádí.",
+    "sourceHash": "a56b715ae665d17ed4c91d4357a4a4fc0c1c4457e7786f61aaf9a950caf7563d"
+  },
+  "onboarding.folder.open": {
+    "message": "Otevřít {name}",
+    "sourceHash": "fae0fdf438676ab424b8cbc260c7130e9ed00a4bf712b604d5c16e20b37e525c"
+  },
+  "onboarding.folder.pick": {
+    "message": "Vyberte složku k otevření",
+    "sourceHash": "f194654c525bef896c59a5fcf8ff9419f2b9477eea9c228b2df91368ae195acd"
+  },
+  "onboarding.folder.title": {
+    "message": "Otevřít složku",
+    "sourceHash": "a82ec8ad8ec407bb651e0ce95f0454520d7e1d789f3af8d5eb484d36896135bd"
+  },
+  "onboarding.folder.vaults": {
+    "message": "Trezory Obsidian na tomto počítači",
+    "sourceHash": "dbdc3c90a5f0ea88771c5deb66b4abad72d52e7ebc3b64904f6548b8279b54ef"
+  },
+  "onboarding.folder.vaultsMac": {
+    "message": "Trezory Obsidian na tomto Macu",
+    "sourceHash": "aaf97765bc4f0c15703c41cf4349947ecb2a0f91ea150a960777c6936da3641d"
+  },
+  "onboarding.fresh.create": {
+    "message": "Vytvořit pracovní prostor",
+    "sourceHash": "abbf1f0ab576a9709661d93fdd6435841977f9e86ae8f975dce343c2d966c952"
+  },
+  "onboarding.fresh.defaultName": {
+    "message": "Poznámky",
+    "sourceHash": "f58bd3fb0c27b52dc1c68601a9325f64130af87840253a6b615aba6c9c34361d"
+  },
+  "onboarding.fresh.description": {
+    "message": "Bude to složka, kterou můžete otevřít ve správci souborů",
+    "sourceHash": "2f098ee8bb091ad77e83026749bc6cfb3d3fab1c78455d2edd131f882f82aa8e"
+  },
+  "onboarding.fresh.descriptionMac": {
+    "message": "Bude to složka, kterou můžete otevřít ve Finderu",
+    "sourceHash": "869ee9a646032ba127937acb3869c4220e3f66c271066e23cdba3eab3da16b11"
+  },
+  "onboarding.fresh.name": {
+    "message": "Název",
+    "sourceHash": "35428b8e88a8bc45a6f3d8f60850b53f8dfbc0360d030846024d6d83dd749054"
+  },
+  "onboarding.fresh.title": {
+    "message": "Pojmenujte svůj pracovní prostor",
+    "sourceHash": "b19921e05dfddd1956fd6dc81f103a821f40e1a8464620b9b60f8eacc28a408a"
+  },
+  "onboarding.git.clone": {
+    "message": "Klonovat",
+    "sourceHash": "30f4cb6ac79dfb32db620c891edfcdd155398b2a3e1935503a453be59ea4fb8a"
+  },
+  "onboarding.git.cloning": {
+    "message": "Klonování…",
+    "sourceHash": "86604e924e27a46ebd9e992b494acb72ff91f2970f7f0ae012e00c10b6429cd4"
+  },
+  "onboarding.git.description": {
+    "message": "Octarine ji poté bude udržovat synchronizovanou",
+    "sourceHash": "f15e744519023927f0e6156c412577cd78e131d4c094b5cb03752b0f702d850a"
+  },
+  "onboarding.git.title": {
+    "message": "Klonovat z Gitu",
+    "sourceHash": "f0c7608001d594ea40560b098e1d8369a1f2147e0a1ddb6f937c2a4b370c1160"
+  },
+  "onboarding.git.url": {
+    "message": "Adresa repozitáře",
+    "sourceHash": "638c4629c36fc2bc077c37b4d8713c78d6a47848e79ebb4e78fe1d18915262b6"
+  },
+  "onboarding.git.urlPlaceholder": {
+    "message": "https://github.com/uzivatel/poznamky.git",
+    "sourceHash": "69ae0db38ebad21e9c73c25ddfb13038e82702e72d2f583b5c1dbb463441a8a8"
+  },
+  "onboarding.language": {
+    "message": "Jazyk",
+    "sourceHash": "db6237109bbaabf1cac587ce5faa71bcfec1e5f8eb2bc9c2b58b1196dc89d204"
+  },
+  "onboarding.location.change": {
+    "message": "Změnit",
+    "sourceHash": "88e2b9ee3bb8b0bdd27012a66ffe2921cf2c4169b4ee0542b73facb7b5906605"
+  },
+  "onboarding.location.creates": {
+    "message": "Vytvoří {path}",
+    "sourceHash": "21412f0058a1b04e317c31c31c91c54428abcd9793bab513c6e58d8407da658d"
+  },
+  "onboarding.location.label": {
+    "message": "Uloženo v",
+    "sourceHash": "8d1789c0f8a3f3963ffecd4762773c0b59ac73d5d23f0c055e30ff78cae65a89"
+  },
+  "onboarding.location.pickClone": {
+    "message": "Vyberte, kam klonovat repozitář",
+    "sourceHash": "0f6e16758ddd6bcddb79a222154d77db84099f16035a12d8e878e68c9f9402f0"
+  },
+  "onboarding.location.pickParent": {
+    "message": "Vyberte, kam uložit pracovní prostor",
+    "sourceHash": "82c9a6f84c9ac51ff4b325dce8c337f88e6cf784d2634f9bc30d21f39baff205"
+  },
+  "onboarding.look.current": {
+    "message": "Aktuální",
+    "sourceHash": "234b89f606d14eaf6a868b2b0d7b8ed8e8323ee4b12a129c761061c0cea41b91"
+  },
+  "onboarding.look.description": {
+    "message": "Okno se mění podle vašeho výběru. Kdykoli to můžete přepnout v Nastavení.",
+    "sourceHash": "7ae55791568c93ac5dcbfa19e9f7d9bd2b2c17240512df8028e607f3d79f5787"
+  },
+  "onboarding.look.keep": {
+    "message": "Ponechat {theme}",
+    "sourceHash": "733f1cf3aafa0034f61ca0d331e341e25e9011e13b3478d1556c91dca0a60278"
+  },
+  "onboarding.look.matchHint": {
+    "message": "Používá {light} v světlém režimu a {dark} v tmavém režimu.",
+    "sourceHash": "ba0ccb1a430d80ed0e3ec73f514c09648ae4ae42b8669ac2aa29bfe1c55eec54"
+  },
+  "onboarding.look.matchMac": {
+    "message": "Přizpůsobit světlý a tmavý režim macOS",
+    "sourceHash": "cc4d08533ef55de0cba4b4a4644a88699742969f0c6db79af903033688cb7b75"
+  },
+  "onboarding.look.matchSystem": {
+    "message": "Přizpůsobit světlý a tmavý režim systému",
+    "sourceHash": "5de3efdccef4a763a06a2e217c5e931ce17fd73d191bca56b541a3eeaaf2938d"
+  },
+  "onboarding.look.preview": {
+    "message": "Náhled",
+    "sourceHash": "8e6127e648cb1c33d71cbf23ddba0d0082a5e0054fdcc0e85ab4980953ad9754"
+  },
+  "onboarding.look.pro": {
+    "message": "Motivy Pro",
+    "sourceHash": "fe7c9f54f675dff9324bdd8c81f6937c23656018b15fb64191ded23e0715f677"
+  },
+  "onboarding.look.proDaysLeft": {
+    "message": {
+      "one": "Motivy Pro, zbývá {count} den zkušební verze",
+      "few": "Motivy Pro, zbývají {count} dny zkušební verze",
+      "many": "Motivy Pro, zbývá {count} dnů zkušební verze",
+      "other": "Motivy Pro, zbývá {count} dnů zkušební verze"
+    },
+    "sourceHash": "538dab578d15e5efb4c853323b6cfa3aebf43d2a5dc6a97ff8c09ea7def2692f"
+  },
+  "onboarding.look.proInTrial": {
+    "message": "Motivy Pro, zahrnuté ve vaší zkušební verzi",
+    "sourceHash": "b9dac64c95ca4047c8c6a09de646325a46a8ebb71a9f43b862bacbba4cd3aa21"
+  },
+  "onboarding.look.proPreview": {
+    "message": "Motivy Pro, kliknutím zobrazíte náhled",
+    "sourceHash": "674f6356e93edc552ccefd1568c7fd7ce91350d18dac78c6d163aac561b6f619"
+  },
+  "onboarding.look.title": {
+    "message": "Vyberte vzhled",
+    "sourceHash": "073ff13470f39b6fc452073264c472319f48aefa94458b0269f9a69272372e1a"
+  },
+  "onboarding.look.tryPro": {
+    "message": "Vyzkoušet Pro zdarma",
+    "sourceHash": "5c6f7340066aa6f386c8372752fa7081848800e8cc30273a9a9b603a5f06a511"
+  },
+  "onboarding.pitch.description": {
+    "message": "Poznámky, vyhledávání a odkazy jsou navždy zdarma. Pro přidává tyto funkce.",
+    "sourceHash": "d6420012a0a086dfe86edd520f25ff87fbf729e461053d26800ab6650ea0acc9"
+  },
+  "onboarding.pitch.endedDescription": {
+    "message": "Všechny vaše poznámky tu stále jsou. Tohle Pro znovu zapne.",
+    "sourceHash": "dc7d44d153fbbcf3135ac5aed66aff060fc81525678058321382359689fd5756"
+  },
+  "onboarding.pitch.endedTitle": {
+    "message": "Vaše zkušební verze skončila",
+    "sourceHash": "e6e71b754d1c31972deeabe46eadd569d5d54a36fe506bb9394b381783e73298"
+  },
+  "onboarding.pitch.title": {
+    "message": "Získejte více s Pro",
+    "sourceHash": "a3c8faeb75455ce5737122a095645de1345b022880be557294bdaa4463a84377"
+  },
+  "onboarding.plan.activate": {
+    "message": "Aktivovat",
+    "sourceHash": "aa7ebe7ec6eef0864f873700b44c91dc4dad6ca0cf2d5a2f886d3bf333c69a12"
+  },
+  "onboarding.plan.activated": {
+    "message": "Pro aktivováno na tomto zařízení",
+    "sourceHash": "50b98533eff272779d85e6483ad2f34637bf8c8bd93f1f419cc3682b643eecce"
+  },
+  "onboarding.plan.activatedFor": {
+    "message": "Pro aktivováno na tomto zařízení · licence pro {email}",
+    "sourceHash": "80b65e3ec1a12015bc806b8d1dbed35915e0131dae5c0ad79019a1c8e00fcf61"
+  },
+  "onboarding.plan.buy": {
+    "message": "Koupit Pro",
+    "sourceHash": "f74c65c3770767ac748cecdfa71766109a80c4ebc2601639b2b1f9669fdb97c7"
+  },
+  "onboarding.plan.buyDescription": {
+    "message": "Zaplatíte jednou, navždy vaše. Otevře octarine.app.",
+    "sourceHash": "93c52d7210daf3cbd73fac1bf9fc54fafacefb6d92a5b0bcfe5b6ea107712412"
+  },
+  "onboarding.plan.continueDescription": {
+    "message": "Bezplatná verze nemá časové omezení. Pro je jednorázový nákup.",
+    "sourceHash": "426ed8f56e391b4d23df9a7c17fb56ec2120e7ab5156a2c61478ca98fc34559f"
+  },
+  "onboarding.plan.continueTitle": {
+    "message": "Jak chcete pokračovat?",
+    "sourceHash": "9471458e29cbeb35b725ad666d4fdbb89ed3787e47626ddc2a1ae9e6854fc8ba"
+  },
+  "onboarding.plan.free": {
+    "message": "Jen bezplatná verze",
+    "sourceHash": "2da5d903ce51f324293bc36e46121ed66247db45a09a3028ccc1a89e72c41a3b"
+  },
+  "onboarding.plan.freeDescription": {
+    "message": "Zkušební verzi můžete spustit později v Nastavení",
+    "sourceHash": "d5042f4692fa73d69d2c84077156893fa50db5677b342ec834662bf3d86458e7"
+  },
+  "onboarding.plan.keepFree": {
+    "message": "Pokračovat v bezplatné verzi",
+    "sourceHash": "12c7fb7918af42bce64efaa3a8c430af5ced69abcb9e8ce8a08e0b33f8217a68"
+  },
+  "onboarding.plan.keepFreeDescription": {
+    "message": "Vaše poznámky, hledání a odkazy bez časového omezení",
+    "sourceHash": "cae4fc44df88678d7997ab3b1b47f59e074a1181dc65d673e18abef0f602a3b8"
+  },
+  "onboarding.plan.license": {
+    "message": "Mám licenční klíč",
+    "sourceHash": "3f98ad0f17e48d8bb8a1d775dde140438a6d7dc6f7c91f758d19318774687353"
+  },
+  "onboarding.plan.licenseDescription": {
+    "message": "Vložte jej z e-mailu s potvrzením nákupu",
+    "sourceHash": "5f7fa0924818c26b1a376a1ff56efaf2f0dbe9e4b399ee7925dd9737728d19df"
+  },
+  "onboarding.plan.licenseKey": {
+    "message": "Licenční klíč",
+    "sourceHash": "d99ef6e0c8b76b018695e384071b32220d395a1cd0e73110655cd6d1be67ee6b"
+  },
+  "onboarding.plan.signIn": {
+    "message": "Přihlásit se",
+    "sourceHash": "b21512421adc6194f4f488e69b629f42e1843e9aa6c5f2a8ceb6dc8dff8adf26"
+  },
+  "onboarding.plan.startDescription": {
+    "message": "Octarine je zdarma. Pro přidává úkoly, AI chat, Rychlý záznam a více než 30 motivů.",
+    "sourceHash": "3a05e19000a8377633a3aad7bd87f050ce00bfa5d7580fe1391619537bba764b"
+  },
+  "onboarding.plan.startTitle": {
+    "message": "Jak chcete začít?",
+    "sourceHash": "88ab8838f815ff018ff2f8ead623a3f04299e030ec4cd37af9b3ddad530972ca"
+  },
+  "onboarding.plan.startTrial": {
+    "message": "Spustit bezplatnou zkušební verzi",
+    "sourceHash": "7ccb7b5ae59fe613c3eb7e47eb1fe81eb1a15723d59822fa000455fb96fa0c73"
+  },
+  "onboarding.plan.syncDescription": {
+    "message": "Synchronizace S3 a R2 je součástí Pro. Vyzkoušejte ji zdarma, nebo použijte svou licenci.",
+    "sourceHash": "dc977da461a52c96a28663f94d3fb4fc58b8b5a060bb363d7f9174a684863cc8"
+  },
+  "onboarding.plan.syncEndedDescription": {
+    "message": "Synchronizace S3 a R2 je součástí Pro. Koupit ji můžete jednorázově, nebo použít svou licenci.",
+    "sourceHash": "9d18c583beaf518617df6c58b4df4971f12be150cdb228e5a61fc7999f4606f4"
+  },
+  "onboarding.plan.syncTitle": {
+    "message": "Synchronizace vyžaduje Pro",
+    "sourceHash": "18305a6db77a87fc6f038602e7baf9078cb6709f17df581b183757e46229120f"
+  },
+  "onboarding.plan.team": {
+    "message": "Můj tým má Octarine",
+    "sourceHash": "5e1d02b00afaaed32831bc0c4e21b3491b7ade183aa4c75f777e21448553b733"
+  },
+  "onboarding.plan.teamActivatedFor": {
+    "message": "Pro aktivováno na tomto zařízení · {team}",
+    "sourceHash": "398a215466ced38c1eda0e6163d4dfabab0a71a37a839bee00a51fed51e22a4b"
+  },
+  "onboarding.plan.teamCode": {
+    "message": "Kód týmu",
+    "sourceHash": "f064e5d66d235e9b8898047ea4d07c42c4a54480953f240a7bced672d33760d9"
+  },
+  "onboarding.plan.teamCodePlaceholder": {
+    "message": "Nebo vložte kód ze stránky svého týmu",
+    "sourceHash": "696360d2758956dfd1374edc3f0f308e4559099ca1e3e0ccd827ef850ac19b3d"
+  },
+  "onboarding.plan.teamDescription": {
+    "message": "Přihlaste se e-mailem, na který vás tým pozval",
+    "sourceHash": "6076f187628950c64187cd707a2f2115aa4e79baeec8881c89a99e67eaddb79b"
+  },
+  "onboarding.plan.trial": {
+    "message": "Vyzkoušet Pro zdarma 7 dní",
+    "sourceHash": "5f50beb008eb942404c34cd394a3b40984d77a5bfa628eca81004c0fa8efd4ed"
+  },
+  "onboarding.plan.trialDescription": {
+    "message": "Všechny funkce odemčeny. Bez účtu a bez karty. Po skončení si ponecháte své poznámky a bezplatnou aplikaci.",
+    "sourceHash": "d942a3674ed73f9afe1d5c375622944d473837cd6ff38a00e8fbc9a80881a053"
+  },
+  "onboarding.plan.trialSyncDescription": {
+    "message": "Synchronizace, úkoly, Ask Octarine, Rychlý záznam a {themeCount} motivů. Bez účtu a bez karty.",
+    "sourceHash": "fc0950d7412c86716dc5508f512a20d9b5937c7cc5f1b4a157605c3356953ddd"
+  },
+  "onboarding.plan.trialUsed": {
+    "message": "Bezplatnou zkušební verzi jste na tomto zařízení již použili.",
+    "sourceHash": "e65d2341d04630e4122a2b05bc7f7f62caba7e2f63eda32fb406de11c2294d6b"
+  },
+  "onboarding.pro": {
+    "message": "Pro",
+    "sourceHash": "18f0e1fbbc090f254be1f927d5e111af55fc6b2bf2732a62c68fd734f480ff7f"
+  },
+  "onboarding.skip": {
+    "message": "Přeskočit",
+    "sourceHash": "edcf0ea58e0b0c4512a063ef2f2a8f79ea9b61a6bbd278acaf5fa29e9ad87517"
+  },
+  "onboarding.source.bucket": {
+    "message": "Bucket S3 nebo R2",
+    "sourceHash": "39f3f8fff884c598ab3f5f05123a05962e994d71989bfef7686430353e6478a0"
+  },
+  "onboarding.source.bucketDescription": {
+    "message": "Synchronizováno z jiného zařízení",
+    "sourceHash": "3f96a8d2a7d51946e93c4ffccd60259ea2784192f4742cc16ef633fd90d11f0b"
+  },
+  "onboarding.source.description": {
+    "message": "Pracovní prostor je složka souborů Markdown na tomto počítači",
+    "sourceHash": "fad3076ff0daa5d2542fa8b16999c9b0a0b53f708a48bde1cf180f0f491ff44f"
+  },
+  "onboarding.source.descriptionMac": {
+    "message": "Pracovní prostor je složka souborů Markdown na tomto Macu",
+    "sourceHash": "7377f2035c0321f6694f4d360679db0642aadb02656b8817730b3509c50b6070"
+  },
+  "onboarding.source.folder": {
+    "message": "Otevřít složku",
+    "sourceHash": "084635a7e4cc8e679f32498a67f9d93f5f599ca6b62be99242137314d3a00e2b"
+  },
+  "onboarding.source.folderDescription": {
+    "message": "Libovolná složka s poznámkami v Markdownu",
+    "sourceHash": "208c00b1c2d175ff64e111b216f7b48c8c9609eb8e697e8e2f2a76eaa8dba80f"
+  },
+  "onboarding.source.fresh": {
+    "message": "Začít od začátku",
+    "sourceHash": "c335616164baa9624854bfa1a28824011e6c8053edab0bfb759588e0f9fd1fab"
+  },
+  "onboarding.source.freshDescription": {
+    "message": "Nová složka na tomto počítači",
+    "sourceHash": "bcbba0a2f10c101a61fee36f46d0d4cdbb5bbdc30178613f8a06b772ee023985"
+  },
+  "onboarding.source.freshDescriptionMac": {
+    "message": "Nová složka na tomto Macu",
+    "sourceHash": "3a7307026f004f371837d4b73c645f31bce923b14898581bedf091a0a5ddc447"
+  },
+  "onboarding.source.git": {
+    "message": "Klonovat z Gitu",
+    "sourceHash": "15830758d8393ffe61ac3ef4e6e6250e99eee27a0429dcfa76edde63670b143f"
+  },
+  "onboarding.source.gitDescription": {
+    "message": "GitHub, GitLab nebo jakýkoli vzdálený repozitář",
+    "sourceHash": "cbb276685204b0485bd3715957498d48d46d574fa066684b2baf3c623e5aa37e"
+  },
+  "onboarding.source.title": {
+    "message": "Kde jsou vaše poznámky?",
+    "sourceHash": "0a6a0044a818264bcacb47966e56b9cdb5803b0dc2eedf0024c65d0dfea20abe"
+  },
+  "onboarding.stepOf": {
+    "message": "Krok {current} z {count}",
+    "sourceHash": "05d3686be0b540e9637ae3c80fa2901bccd3b45f035f70451cb3b9573b252f08"
+  },
+  "onboarding.welcome.description": {
+    "message": "Váš soukromý pracovní prostor pro poznámky, úkoly a přemýšlení. Prosté soubory Markdown na tomto počítači.",
+    "sourceHash": "828ff2422f684bf68cd64f979924ede2e2be644402117da5c8ff08818d911e29"
+  },
+  "onboarding.welcome.descriptionMac": {
+    "message": "Váš soukromý pracovní prostor pro poznámky, úkoly a přemýšlení. Prosté soubory Markdown na tomto Macu.",
+    "sourceHash": "d9235024e4107897766f97031a73b536dc267096289baa5c13228c8ce9852b8c"
+  },
+  "onboarding.welcomeNote": {
+    "message": "Vítejte",
+    "sourceHash": "91e126fb5b3ae0b5d19fc20ceb1047f37934ec74b6e4638a12aaa8ca74b3769b"
+  }
+}

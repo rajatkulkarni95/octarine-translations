@@ -743,6 +743,10 @@
     "message": "o aplikacji, informacje, wersja, licencja",
     "sourceHash": "e4656ea333c21c40e34060317be61f01cad30d3133162b054bffc39ad3b060fb"
   },
+  "search.components.Settings.settingsSearch.accessKey": {
+    "message": "klucz dostępu, identyfikator klucza dostępu, poświadczenia chmurowe",
+    "sourceHash": "d670eb82fdb012642173c0af12c2acc73155e8c9b601029c24bd71e3708aba8e"
+  },
   "search.components.Settings.settingsSearch.account": {
     "message": "konto, profil, logowanie",
     "sourceHash": "c34b304483774f0f448d9ece14fd08f7698327a69830af2fd16cc5cb1b12aaf4"
@@ -866,6 +870,10 @@
   "search.components.Settings.settingsSearch.avatar": {
     "message": "awatar, zdjęcie profilowe, obrazek profilu, ikona profilu",
     "sourceHash": "56bc1c48d8e7e51d06a01ec5f2fc86ae0225d5ff5176b2c75e91816803a1751e"
+  },
+  "search.components.Settings.settingsSearch.awsS3": {
+    "message": "synchronizacja z zasobnikiem, zasobnik w chmurze, magazyn w chmurze",
+    "sourceHash": "f64913eebf95df4db8f03087f2825085ca7656c789f44189c24474492d1caa73"
   },
   "search.components.Settings.settingsSearch.background": {
     "message": "tło, kolor tła, obraz tła, tapeta",
@@ -1007,6 +1015,14 @@
     "message": "schowek, kopiowanie, wklejanie, bufor",
     "sourceHash": "59b2d8d6656f1100cc8eca5163b144b30e8be35163816b07ade2639be844b3a1"
   },
+  "search.components.Settings.settingsSearch.cloudBackup": {
+    "message": "kopia zapasowa w chmurze, synchronizacja w chmurze, chmura, kopia zapasowa",
+    "sourceHash": "bf2fcddf67837242e3ccb6cafd884ea4b172a2d8ebf82c279b5e703b9ab99e03"
+  },
+  "search.components.Settings.settingsSearch.cloudflareR2": {
+    "message": "synchronizacja z zasobnikiem, zasobnik w chmurze",
+    "sourceHash": "2be302a7808c1b971a5b9d266c30345fe36fab7ce4e47057349170270683c2f7"
+  },
   "search.components.Settings.settingsSearch.cmdEnter": {
     "message": "skrót klawiszowy ⌘↵, skrót ⌘↵, zatwierdzanie klawiszem ↵",
     "sourceHash": "0983506d009062017e4b67da1e9ccb882fb174e10ca54c965efdfc562b4b45cf"
@@ -1062,6 +1078,10 @@
   "search.components.Settings.settingsSearch.confirmation": {
     "message": "potwierdzenie, potwierdzanie, pytanie, ostrzeżenie, zatwierdzenie",
     "sourceHash": "12cc826c6bc6f0fe88374be7678e7954bd010e044a62b7add7d3c3104abc4e6e"
+  },
+  "search.components.Settings.settingsSearch.conflictCopies": {
+    "message": "kopie konfliktów, konflikty edycji, zachowaj lokalne, zachowaj zdalne, konflikty synchronizacji",
+    "sourceHash": "9f578b5772b19d95cd362f9fdb065522b9733db82017113e45ad6b871ecb77ab"
   },
   "search.components.Settings.settingsSearch.conflictResolution": {
     "message": "rozwiązywanie konfliktów, konflikty synchronizacji, scalanie, konflikt wersji",
@@ -1130,6 +1150,10 @@
   "search.components.Settings.settingsSearch.customProvider": {
     "message": "własny dostawca, niestandardowy dostawca, własny usługodawca, dostawca AI, własny model",
     "sourceHash": "b76230c7d2badb5302953a0bfa6ee7585da11073d6ddc46d351ef83298e51c18"
+  },
+  "search.components.Settings.settingsSearch.customS3Endpoint": {
+    "message": "własny punkt końcowy, zgodny z S3, samodzielnie hostowany magazyn",
+    "sourceHash": "e6d6c6c26c9bcc4e5453de057a9dab6d5a0587a252eb46489b998ec1ef18fc4d"
   },
   "search.components.Settings.settingsSearch.customStatus": {
     "message": "własny status, niestandardowy status, status użytkownika, własne statusy",
@@ -1855,6 +1879,10 @@
     "message": "nieindeksowane, nie zindeksowane, bez indeksu, pominięte, wykluczone",
     "sourceHash": "1b62e6294a4dc7a6bdf9641d3346b740c2cbe56e919e7bb41365fffc8ff950f3"
   },
+  "search.components.Settings.settingsSearch.notSyncedFolders": {
+    "message": "foldery niesynchronizowane, ignorowane katalogi, wykluczenia synchronizacji, pominięte foldery, plik konfiguracji synchronizacji",
+    "sourceHash": "c9c5f95ddfa814f49a2510c121d41360e5536b27d6cd7ab0e228c77de83325b2"
+  },
   "search.components.Settings.settingsSearch.noteCreation": {
     "message": "tworzenie notatek, nowa notatka, domyślna lokalizacja, dodawanie notatek",
     "sourceHash": "0349d98d91f8ffa0ba1486b6a991484b07be463d983c66c5f3d00242adc224b6"
@@ -2155,6 +2183,10 @@
     "message": "reguły, zasady, przepisy",
     "sourceHash": "df218a57fb696e8ef5783216190a103e0641fee5c4c97e5b4fe2fe10769643b2"
   },
+  "search.components.Settings.settingsSearch.s3": {
+    "message": "zasobnik, synchronizacja z zasobnikiem, magazyn w chmurze",
+    "sourceHash": "39f64ecaa0acd8c8addd6a3da605063bdf5ee8b74f18d7bb64d850ea45f0ffc6"
+  },
   "search.components.Settings.settingsSearch.saveTo": {
     "message": "zapisz do, zapisz w, miejsce zapisu, folder docelowy",
     "sourceHash": "28e548a776e787b3f950adf9869fb704f5985cb44144f39fd8abc702eb32bcb2"
@@ -2174,6 +2206,10 @@
   "search.components.Settings.settingsSearch.scrollSpace": {
     "message": "przestrzeń przewijania, miejsce na przewijanie, przewijanie za końcem, margines przewijania",
     "sourceHash": "f3670f534ac051f8004a3c1d82cad358b8ecbd15ac127bdc270c86bc6eb6dea1"
+  },
+  "search.components.Settings.settingsSearch.secretKey": {
+    "message": "tajny klucz, klucz tajny, klucz dostępu, poświadczenia chmurowe",
+    "sourceHash": "cec4c6c18a3a5d291e8ea65b3e837012609a189ad9b522f8ea49b37dcd5c92be"
   },
   "search.components.Settings.settingsSearch.sendAiRequests": {
     "message": "wysyłanie zapytań, zapytania do AI, żądania AI, wysyłka zapytań",
