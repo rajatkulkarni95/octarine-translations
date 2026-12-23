@@ -2869,10 +2869,6 @@
     "description": "Settings search keywords for the app language setting.",
     "kind": "keywords"
   },
-  "settings.preferences.languageRestartHint": {
-    "message": "Restart Octarine to switch to {language}.",
-    "description": "Preferences: shown after picking another language; {language} is that language's own name, e.g. 简体中文."
-  },
   "settings.preferences.lastViewedTab": {
     "message": "Last viewed tab",
     "description": "Settings preferences: visible label or message."
@@ -2940,10 +2936,6 @@
   "settings.preferences.removeBordersFromPaneTabsForACleanerLook": {
     "message": "Remove borders from pane tabs for a cleaner look",
     "description": "Settings preferences: visible label or message."
-  },
-  "settings.preferences.restartNow": {
-    "message": "Restart now",
-    "description": "Preferences: button that relaunches Octarine to apply the new language."
   },
   "settings.preferences.saturday": {
     "message": "Saturday",

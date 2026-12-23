@@ -3050,5 +3050,9 @@
   "native.workspace.watcher.taskJoinError": {
     "message": "Task join error: {error}",
     "description": "Native workspace/watcher.rs: returned error or application-owned UI copy. Interpolated values are opaque and must not be translated."
+  },
+  "native.workspaceSetup.notAFolder": {
+    "message": "That path is a file, not a folder",
+    "description": "Error when the location chosen for a downloaded workspace is an existing file."
   }
 }

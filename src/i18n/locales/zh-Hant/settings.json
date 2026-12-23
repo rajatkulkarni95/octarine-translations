@@ -2617,10 +2617,6 @@
     "message": "語言, 語系, 地區, 翻譯, 中文, 英文, 繁體中文",
     "sourceHash": "5a3b0a83d8b59c576cfb5bb1662503fe9ab696bebb3a0d80c6508823a1ac1369"
   },
-  "settings.preferences.languageRestartHint": {
-    "message": "重新啟動 Octarine 以切換為 {language}。",
-    "sourceHash": "6a54e1f7ba5b112c5d3a3ace2c8017e808aca57b98ab40fc99a2cebe3dd674ff"
-  },
   "settings.preferences.lastViewedTab": {
     "message": "上次檢視的分頁",
     "sourceHash": "a895f85b772d9d6536cd2b937efbececd9facd3a8f58600a6dc0f7c067abda72"
@@ -2684,10 +2680,6 @@
   "settings.preferences.removeBordersFromPaneTabsForACleanerLook": {
     "message": "移除分割畫面分頁的邊框，讓外觀更簡潔",
     "sourceHash": "c9901ffe68c2995e53ae31db489558963766306bdcae3cb601d971fd30ae1729"
-  },
-  "settings.preferences.restartNow": {
-    "message": "立即重新啟動",
-    "sourceHash": "a29be6c39fb21cceb3808db0bf796de914a033c5280d189c08adb056d744fc1a"
   },
   "settings.preferences.saturday": {
     "message": "星期六",

@@ -2617,10 +2617,6 @@
     "message": "语言,区域,翻译,中文,英文,本地化",
     "sourceHash": "5a3b0a83d8b59c576cfb5bb1662503fe9ab696bebb3a0d80c6508823a1ac1369"
   },
-  "settings.preferences.languageRestartHint": {
-    "message": "重启 Octarine 以切换到 {language}。",
-    "sourceHash": "6a54e1f7ba5b112c5d3a3ace2c8017e808aca57b98ab40fc99a2cebe3dd674ff"
-  },
   "settings.preferences.lastViewedTab": {
     "message": "上次查看的标签页",
     "sourceHash": "a895f85b772d9d6536cd2b937efbececd9facd3a8f58600a6dc0f7c067abda72"
@@ -2684,10 +2680,6 @@
   "settings.preferences.removeBordersFromPaneTabsForACleanerLook": {
     "message": "移除分屏标签页的边框，使界面更简洁",
     "sourceHash": "c9901ffe68c2995e53ae31db489558963766306bdcae3cb601d971fd30ae1729"
-  },
-  "settings.preferences.restartNow": {
-    "message": "立即重启",
-    "sourceHash": "a29be6c39fb21cceb3808db0bf796de914a033c5280d189c08adb056d744fc1a"
   },
   "settings.preferences.saturday": {
     "message": "星期六",

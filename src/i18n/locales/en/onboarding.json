@@ -1,0 +1,698 @@
+{
+  "onboarding.ai.addKey": {
+    "message": "Add key",
+    "description": "First-run setup. Connecting an AI provider. Button that shows the key field."
+  },
+  "onboarding.ai.checkAgain": {
+    "message": "Check again",
+    "description": "First-run setup. Connecting an AI provider. Button that looks for the tool again."
+  },
+  "onboarding.ai.checking": {
+    "message": "Checking…",
+    "description": "First-run setup. Connecting an AI provider. While looking for the tool."
+  },
+  "onboarding.ai.claudeDescription": {
+    "message": "Use your Claude plan",
+    "description": "First-run setup. Connecting an AI provider. Below Claude Code."
+  },
+  "onboarding.ai.codexDescription": {
+    "message": "Use your ChatGPT plan",
+    "description": "First-run setup. Connecting an AI provider. Below Codex."
+  },
+  "onboarding.ai.connect": {
+    "message": "Connect",
+    "description": "First-run setup. Connecting an AI provider. Button that looks for the tool and its sign-in."
+  },
+  "onboarding.ai.description": {
+    "message": "Use what's already on this computer, or add a key",
+    "description": "First-run setup. Connecting an AI provider. Below Bring your AI. Windows and Linux."
+  },
+  "onboarding.ai.descriptionMac": {
+    "message": "Use what's already on this Mac, or add a key",
+    "description": "First-run setup. Connecting an AI provider. Below Bring your AI. macOS."
+  },
+  "onboarding.ai.detected": {
+    "message": "Detected",
+    "description": "First-run setup. Connecting an AI provider. Marks a local AI app that is running."
+  },
+  "onboarding.ai.key": {
+    "message": "API key",
+    "description": "First-run setup. Connecting an AI provider. Row and field for a provider's key."
+  },
+  "onboarding.ai.keyDescription": {
+    "message": "OpenAI, Anthropic or Gemini",
+    "description": "First-run setup. Connecting an AI provider. Below API key."
+  },
+  "onboarding.ai.keySaved": {
+    "message": "API key added",
+    "description": "First-run setup. Connecting an AI provider. Below the provider's name."
+  },
+  "onboarding.ai.lmStudioRunning": {
+    "message": "Running locally · {model}",
+    "description": "First-run setup. Connecting an AI provider. Below LM Studio; model is a model name."
+  },
+  "onboarding.ai.localNotRunning": {
+    "message": "Local models, not running right now",
+    "description": "First-run setup. Connecting an AI provider. Below a local AI app."
+  },
+  "onboarding.ai.localNote": {
+    "message": "Local models keep every note on this computer",
+    "description": "First-run setup. Connecting an AI provider. Privacy note. Windows and Linux."
+  },
+  "onboarding.ai.localNoteMac": {
+    "message": "Local models keep every note on this Mac",
+    "description": "First-run setup. Connecting an AI provider. Privacy note. macOS."
+  },
+  "onboarding.ai.noModels": {
+    "message": "Running, but no models are downloaded",
+    "description": "First-run setup. Connecting an AI provider. Below a local AI app."
+  },
+  "onboarding.ai.notInstalled": {
+    "message": "Not installed on this computer",
+    "description": "First-run setup. Connecting an AI provider. The tool wasn't found."
+  },
+  "onboarding.ai.ollamaMore": {
+    "message": "Running locally · {model} and {count} more",
+    "description": "First-run setup. Connecting an AI provider. Below Ollama; count is the number of other models."
+  },
+  "onboarding.ai.ollamaOne": {
+    "message": "Running locally · {model}",
+    "description": "First-run setup. Connecting an AI provider. Below Ollama; model is a model name."
+  },
+  "onboarding.ai.provider": {
+    "message": "Provider",
+    "description": "First-run setup. Connecting an AI provider. Accessible name of the AI company picker."
+  },
+  "onboarding.ai.ready": {
+    "message": "Signed in · uses your plan",
+    "description": "First-run setup. Connecting an AI provider. The tool is ready."
+  },
+  "onboarding.ai.saveKey": {
+    "message": "Save key",
+    "description": "First-run setup. Connecting an AI provider. Button that checks and keeps the key."
+  },
+  "onboarding.ai.signIn": {
+    "message": "Sign in",
+    "description": "First-run setup. Connecting an AI provider. Button that starts the tool's own sign-in."
+  },
+  "onboarding.ai.signedOut": {
+    "message": "Installed, but not signed in",
+    "description": "First-run setup. Connecting an AI provider. The tool was found without an account."
+  },
+  "onboarding.ai.title": {
+    "message": "Bring your AI",
+    "description": "First-run setup. Connecting an AI provider. Heading."
+  },
+  "onboarding.ai.use": {
+    "message": "Use {name}",
+    "description": "First-run setup. Connecting an AI provider. Button that finishes with the picked provider, such as Use Ollama."
+  },
+  "onboarding.back": {
+    "message": "Back",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Returns to the previous step."
+  },
+  "onboarding.bucket.cancelledHint": {
+    "message": "Download cancelled. The files so far are in {path}.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Below the location after cancelling."
+  },
+  "onboarding.bucket.changeDetails": {
+    "message": "Change details",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Button that returns to the connection fields."
+  },
+  "onboarding.bucket.chooseAnother": {
+    "message": "Choose another folder",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Picks a different folder instead of merging."
+  },
+  "onboarding.bucket.connect": {
+    "message": "Connect",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Button that checks the connection details."
+  },
+  "onboarding.bucket.connectDescription": {
+    "message": "Use the same details as on your other device",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Below Connect your bucket."
+  },
+  "onboarding.bucket.connectTitle": {
+    "message": "Connect your bucket",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Heading above the connection fields."
+  },
+  "onboarding.bucket.connecting": {
+    "message": "Connecting…",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Button while the details are checked."
+  },
+  "onboarding.bucket.download": {
+    "message": "Download",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Button that starts the download."
+  },
+  "onboarding.bucket.downloading": {
+    "message": "Downloading {name}",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Heading during the download; name is the workspace."
+  },
+  "onboarding.bucket.downloadingButton": {
+    "message": "Downloading…",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Disabled button during the download."
+  },
+  "onboarding.bucket.downloadsTo": {
+    "message": "Downloads to {path}",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Shows the folder the files are saved in."
+  },
+  "onboarding.bucket.emptyDescription": {
+    "message": "We connected, but {location} doesn't have a workspace in it.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. location is the bucket and folder."
+  },
+  "onboarding.bucket.emptyHint": {
+    "message": "Check the folder name against your other device, and that it has synced at least once.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Advice when the bucket folder is empty."
+  },
+  "onboarding.bucket.emptyTitle": {
+    "message": "Nothing to download yet",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Heading when the bucket folder has no workspace in it."
+  },
+  "onboarding.bucket.filesDone": {
+    "message": {
+      "one": "{done} of {count} file",
+      "other": "{done} of {count} files"
+    },
+    "description": "Downloading a workspace from an S3 or R2 bucket. Progress; done is the number downloaded so far."
+  },
+  "onboarding.bucket.finishing": {
+    "message": "Finishing up…",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Progress after the files have downloaded."
+  },
+  "onboarding.bucket.foundDescription": {
+    "message": "Choose where to keep it on this computer",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Below Found your workspace. Windows and Linux."
+  },
+  "onboarding.bucket.foundDescriptionMac": {
+    "message": "Choose where to keep it on this Mac",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Below Found your workspace. macOS."
+  },
+  "onboarding.bucket.foundTitle": {
+    "message": "Found your workspace",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Heading after connecting."
+  },
+  "onboarding.bucket.invalidDescription": {
+    "message": "We connected, but couldn't read a workspace in {location}. Nothing in the bucket was changed.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. location is the bucket and folder."
+  },
+  "onboarding.bucket.invalidTitle": {
+    "message": "This isn't an Octarine workspace",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Heading when the bucket folder holds something Octarine can't read."
+  },
+  "onboarding.bucket.keepOpen": {
+    "message": "Keep this window open until it finishes",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Below the heading during the download."
+  },
+  "onboarding.bucket.keysNote": {
+    "message": "Keys are stored only on this device, never in the workspace.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Below the access key fields."
+  },
+  "onboarding.bucket.merge": {
+    "message": "Merge and download",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Button that confirms the merge."
+  },
+  "onboarding.bucket.mergeConflicts": {
+    "message": "If a note is different in each place, both versions are kept.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. What merging does, third of three points."
+  },
+  "onboarding.bucket.mergeDescription": {
+    "message": {
+      "one": "{path} has {count} file. Merging keeps the notes from both places.",
+      "other": "{path} has {count} files. Merging keeps the notes from both places."
+    },
+    "description": "Downloading a workspace from an S3 or R2 bucket. Explains combining the local folder with the bucket."
+  },
+  "onboarding.bucket.mergeDownloads": {
+    "message": "Notes in the bucket are downloaded to this folder.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. What merging does, first of three points."
+  },
+  "onboarding.bucket.mergeTitle": {
+    "message": "This folder already has notes",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Heading when the download folder isn't empty."
+  },
+  "onboarding.bucket.mergeUploads": {
+    "message": "Notes only in this folder are uploaded to the bucket.",
+    "description": "Downloading a workspace from an S3 or R2 bucket. What merging does, second of three points."
+  },
+  "onboarding.bucket.preparing": {
+    "message": "Preparing…",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Progress before any file has downloaded."
+  },
+  "onboarding.bucket.progress": {
+    "message": "Download progress",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Accessible name of the progress bar."
+  },
+  "onboarding.bucket.resume": {
+    "message": "Resume download",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Button after a cancelled download."
+  },
+  "onboarding.bucket.startFresh": {
+    "message": "Start fresh instead",
+    "description": "Downloading a workspace from an S3 or R2 bucket. Creates a new workspace rather than downloading one."
+  },
+  "onboarding.bucket.summary": {
+    "message": {
+      "one": "{count} file · updated {time}",
+      "other": "{count} files · updated {time}"
+    },
+    "description": "Downloading a workspace from an S3 or R2 bucket. Below the workspace's name. time is relative, such as 2 hours ago."
+  },
+  "onboarding.cancel": {
+    "message": "Cancel",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Closes the dialog, or stops a running download."
+  },
+  "onboarding.continue": {
+    "message": "Continue",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Goes to the next step."
+  },
+  "onboarding.copy.defaults": {
+    "message": "Octarine defaults",
+    "description": "New workspace dialog. Picker choice for not copying any workspace."
+  },
+  "onboarding.copy.hint": {
+    "message": "Theme, settings, slash commands and skills",
+    "description": "New workspace dialog. What Copy settings from copies."
+  },
+  "onboarding.copy.label": {
+    "message": "Copy settings from",
+    "description": "New workspace dialog. Label of a picker listing other workspaces."
+  },
+  "onboarding.dialog.description": {
+    "message": "Start fresh, or bring in notes you already have",
+    "description": "New workspace dialog. Below the heading."
+  },
+  "onboarding.dialog.title": {
+    "message": "New workspace",
+    "description": "New workspace dialog. Heading."
+  },
+  "onboarding.dialog.unlockPro": {
+    "message": "Unlock Pro",
+    "description": "New workspace dialog. Button that opens the upgrade dialog."
+  },
+  "onboarding.error.alreadyAWorkspace": {
+    "message": "This folder is already a workspace in Octarine.",
+    "description": "Workspace setup error, shown below a field. "
+  },
+  "onboarding.error.cloneTargetTaken": {
+    "message": "A folder named {name} is already there. Choose another location.",
+    "description": "Workspace setup error, shown below a field. name is the repository's name."
+  },
+  "onboarding.error.cloudFolderBucket": {
+    "message": "This folder is already synced by a cloud service. Two syncs on the same files cause conflicts, so choose another location.",
+    "description": "Workspace setup error, shown below a field. Cloud services such as iCloud Drive or Dropbox."
+  },
+  "onboarding.error.cloudFolderGit": {
+    "message": "This folder is already synced by a cloud service, which can damage a Git repository. Choose another location.",
+    "description": "Workspace setup error, shown below a field. Cloud services such as iCloud Drive or Dropbox."
+  },
+  "onboarding.error.folderMissing": {
+    "message": "This folder doesn't exist. Choose another one.",
+    "description": "Workspace setup error, shown below a field. "
+  },
+  "onboarding.error.gitMissing": {
+    "message": "Git isn't installed on this computer. Install it, then try again.",
+    "description": "Workspace setup error, shown below a field. "
+  },
+  "onboarding.error.invalidName": {
+    "message": "This name can't be used for a folder. Try another one.",
+    "description": "Workspace setup error, shown below a field. "
+  },
+  "onboarding.error.invalidRepo": {
+    "message": "Enter a full repository URL, such as https://github.com/you/notes.git.",
+    "description": "Workspace setup error, shown below a field. "
+  },
+  "onboarding.error.nameTaken": {
+    "message": "A file or folder with this name is already there. Try another name.",
+    "description": "Workspace setup error, shown below a field. "
+  },
+  "onboarding.finish": {
+    "message": "Finish",
+    "description": "First-run setup. Button on the last step; opens the new workspace."
+  },
+  "onboarding.folder.choose": {
+    "message": "Choose folder",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Button that opens the system folder picker."
+  },
+  "onboarding.folder.chooseAnother": {
+    "message": "Choose another folder…",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Opens the system folder picker when the folder isn't in the list."
+  },
+  "onboarding.folder.description": {
+    "message": "Your files stay where they are. Nothing is copied or converted.",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Below Open a folder."
+  },
+  "onboarding.folder.open": {
+    "message": "Open {name}",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Button that opens the picked folder; name is the folder's name."
+  },
+  "onboarding.folder.pick": {
+    "message": "Choose a folder to open",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Title of the system folder picker."
+  },
+  "onboarding.folder.title": {
+    "message": "Open a folder",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Heading for using an existing folder of notes."
+  },
+  "onboarding.folder.vaults": {
+    "message": "Obsidian vaults on this computer",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Above a list of folders found from the Obsidian notes app; a vault is its word for a notes folder. Windows and Linux."
+  },
+  "onboarding.folder.vaultsMac": {
+    "message": "Obsidian vaults on this Mac",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Above a list of folders found from the Obsidian notes app; a vault is its word for a notes folder. macOS."
+  },
+  "onboarding.fresh.create": {
+    "message": "Create workspace",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Button that creates the workspace."
+  },
+  "onboarding.fresh.defaultName": {
+    "message": "Notes",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Prefilled workspace name, also used as the folder name."
+  },
+  "onboarding.fresh.description": {
+    "message": "This becomes a folder you can open in your file manager",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Below Name your workspace. Windows and Linux."
+  },
+  "onboarding.fresh.descriptionMac": {
+    "message": "This becomes a folder you can open in Finder",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Below Name your workspace. macOS; Finder is the macOS file manager."
+  },
+  "onboarding.fresh.name": {
+    "message": "Name",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Label of the workspace name field."
+  },
+  "onboarding.fresh.title": {
+    "message": "Name your workspace",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Heading for creating a new workspace."
+  },
+  "onboarding.git.clone": {
+    "message": "Clone",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Button that downloads the Git repository."
+  },
+  "onboarding.git.cloning": {
+    "message": "Cloning…",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Button while the Git repository downloads."
+  },
+  "onboarding.git.description": {
+    "message": "Octarine keeps it in sync after this",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Below Clone from Git."
+  },
+  "onboarding.git.title": {
+    "message": "Clone from Git",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Heading for downloading a Git repository."
+  },
+  "onboarding.git.url": {
+    "message": "Repository URL",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Label of the Git repository address field."
+  },
+  "onboarding.git.urlPlaceholder": {
+    "message": "https://github.com/you/notes.git",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Example address in the empty repository field."
+  },
+  "onboarding.language": {
+    "message": "Language",
+    "description": "First-run setup. Accessible name of the app language picker."
+  },
+  "onboarding.location.change": {
+    "message": "Change",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Button that opens the folder picker for Saved in."
+  },
+  "onboarding.location.creates": {
+    "message": "Creates {path}",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Shows the folder that will be created."
+  },
+  "onboarding.location.label": {
+    "message": "Saved in",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Label of the parent folder the workspace is saved in."
+  },
+  "onboarding.location.pickClone": {
+    "message": "Choose where to clone the repository",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Title of the system folder picker."
+  },
+  "onboarding.location.pickParent": {
+    "message": "Choose where to save the workspace",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Title of the system folder picker."
+  },
+  "onboarding.look.current": {
+    "message": "Current",
+    "description": "First-run setup. Choosing a color theme. Marks the theme in use."
+  },
+  "onboarding.look.description": {
+    "message": "The window changes as you pick. Switch any time in Settings.",
+    "description": "First-run setup. Choosing a color theme. Below Pick a look."
+  },
+  "onboarding.look.keep": {
+    "message": "Keep {theme}",
+    "description": "First-run setup. Choosing a color theme. Goes back to the free theme and continues; theme is its name, such as Dark."
+  },
+  "onboarding.look.matchHint": {
+    "message": "Uses {light} in light mode and {dark} in dark mode.",
+    "description": "First-run setup. Choosing a color theme. Below the match switch; light and dark are theme names."
+  },
+  "onboarding.look.matchMac": {
+    "message": "Match macOS light and dark",
+    "description": "First-run setup. Choosing a color theme. Switch that follows the system appearance. macOS."
+  },
+  "onboarding.look.matchSystem": {
+    "message": "Match system light and dark",
+    "description": "First-run setup. Choosing a color theme. Switch that follows the system appearance. Windows and Linux."
+  },
+  "onboarding.look.preview": {
+    "message": "Preview",
+    "description": "First-run setup. Choosing a color theme. Marks a Pro theme shown on the window but not unlocked."
+  },
+  "onboarding.look.pro": {
+    "message": "Pro themes",
+    "description": "First-run setup. Choosing a color theme. Above themes included in the paid plan."
+  },
+  "onboarding.look.proDaysLeft": {
+    "message": {
+      "one": "Pro themes, {count} day left in your trial",
+      "other": "Pro themes, {count} days left in your trial"
+    },
+    "description": "First-run setup. Choosing a color theme. During the trial."
+  },
+  "onboarding.look.proInTrial": {
+    "message": "Pro themes, included in your trial",
+    "description": "First-run setup. Choosing a color theme. At the start of the trial."
+  },
+  "onboarding.look.proPreview": {
+    "message": "Pro themes, click to preview",
+    "description": "First-run setup. Choosing a color theme. Without Pro."
+  },
+  "onboarding.look.title": {
+    "message": "Pick a look",
+    "description": "First-run setup. Choosing a color theme. Heading."
+  },
+  "onboarding.look.tryPro": {
+    "message": "Try Pro free",
+    "description": "First-run setup. Choosing a color theme. Button that starts the free trial while previewing a Pro theme."
+  },
+  "onboarding.pitch.description": {
+    "message": "Notes, search and links are free for good. Pro adds these.",
+    "description": "First-run setup. What Pro adds. Above a list of Pro features."
+  },
+  "onboarding.pitch.endedDescription": {
+    "message": "Your notes are all still here. This is what Pro turns back on.",
+    "description": "First-run setup. What Pro adds. Above a list of Pro features, after the trial."
+  },
+  "onboarding.pitch.endedTitle": {
+    "message": "Your trial has ended",
+    "description": "First-run setup. What Pro adds. Heading for someone whose Pro trial is over."
+  },
+  "onboarding.pitch.title": {
+    "message": "Do more with Pro",
+    "description": "First-run setup. What Pro adds. Heading; Pro is the paid plan."
+  },
+  "onboarding.plan.activate": {
+    "message": "Activate",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Button that checks the license key or team code."
+  },
+  "onboarding.plan.activated": {
+    "message": "Pro activated on this device",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Shown once a key or team is accepted."
+  },
+  "onboarding.plan.activatedFor": {
+    "message": "Pro activated on this device · licensed to {email}",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Shown once a key is accepted."
+  },
+  "onboarding.plan.buy": {
+    "message": "Buy Pro",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Opens the pricing page in the browser."
+  },
+  "onboarding.plan.buyDescription": {
+    "message": "Pay once, yours forever. Opens octarine.app.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below Buy Pro."
+  },
+  "onboarding.plan.continueDescription": {
+    "message": "The free version has no time limit. Pro is a one-time purchase.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. After the trial has ended."
+  },
+  "onboarding.plan.continueTitle": {
+    "message": "How do you want to continue?",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Heading after the trial has ended."
+  },
+  "onboarding.plan.free": {
+    "message": "Just the free version",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Choice for a new user."
+  },
+  "onboarding.plan.freeDescription": {
+    "message": "You can start the trial later from Settings",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below Just the free version."
+  },
+  "onboarding.plan.keepFree": {
+    "message": "Keep using the free version",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Choice after the trial has ended."
+  },
+  "onboarding.plan.keepFreeDescription": {
+    "message": "Your notes, search and links, with no time limit",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below Keep using the free version."
+  },
+  "onboarding.plan.license": {
+    "message": "I have a license key",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Choice; opens a field for the key."
+  },
+  "onboarding.plan.licenseDescription": {
+    "message": "Paste it from your purchase email",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below I have a license key."
+  },
+  "onboarding.plan.licenseKey": {
+    "message": "License key",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Accessible name of the key field."
+  },
+  "onboarding.plan.signIn": {
+    "message": "Sign in",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Button that opens the team sign-in page in the browser."
+  },
+  "onboarding.plan.startDescription": {
+    "message": "Octarine is free. Pro adds tasks, AI chat, capture and 30+ themes.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Capture means Quick Capture, saving a note from any app."
+  },
+  "onboarding.plan.startTitle": {
+    "message": "How do you want to start?",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Heading for a new user."
+  },
+  "onboarding.plan.startTrial": {
+    "message": "Start free trial",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Button."
+  },
+  "onboarding.plan.syncDescription": {
+    "message": "S3 and R2 sync is part of Pro. Try it free, or use your license.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below Sync needs Pro."
+  },
+  "onboarding.plan.syncEndedDescription": {
+    "message": "S3 and R2 sync is part of Pro. Buy it once, or use your license.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below Sync needs Pro, after the trial has ended."
+  },
+  "onboarding.plan.syncTitle": {
+    "message": "Sync needs Pro",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Heading after choosing an S3 or R2 bucket."
+  },
+  "onboarding.plan.team": {
+    "message": "My team has Octarine",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Choice for people whose company pays."
+  },
+  "onboarding.plan.teamActivatedFor": {
+    "message": "Pro activated on this device · {team}",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Shown once a team is accepted; team is its name."
+  },
+  "onboarding.plan.teamCode": {
+    "message": "Team code",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Accessible name of the field for a code from the team website."
+  },
+  "onboarding.plan.teamCodePlaceholder": {
+    "message": "Or paste a code from your team page",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Placeholder; the alternative is signing in with the browser."
+  },
+  "onboarding.plan.teamDescription": {
+    "message": "Sign in with the email your team invited",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below My team has Octarine."
+  },
+  "onboarding.plan.trial": {
+    "message": "Try Pro free for 7 days",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Choice."
+  },
+  "onboarding.plan.trialDescription": {
+    "message": "Every feature unlocked. No account, no card. When it ends you keep your notes and the free app.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below Try Pro free for 7 days."
+  },
+  "onboarding.plan.trialSyncDescription": {
+    "message": "Sync, tasks, Ask Octarine, capture and {themeCount} themes. No account, no card.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Below Try Pro free for 7 days when sync needs Pro. Ask Octarine is the AI chat."
+  },
+  "onboarding.plan.trialUsed": {
+    "message": "The free trial has already been used on this device.",
+    "description": "First-run setup. Choosing between the Pro trial, a license, a team or the free version. Error after trying to start the trial."
+  },
+  "onboarding.pro": {
+    "message": "Pro",
+    "description": "Workspace setup, used in first-run setup and the New workspace dialog. Small label marking a choice that needs Octarine Pro, the paid plan."
+  },
+  "onboarding.skip": {
+    "message": "Skip",
+    "description": "First-run setup. Leaves this optional step without choosing anything."
+  },
+  "onboarding.source.bucket": {
+    "message": "S3 or R2 bucket",
+    "description": "Where a workspace's notes come from. Downloads a workspace from Amazon S3 or Cloudflare R2 storage."
+  },
+  "onboarding.source.bucketDescription": {
+    "message": "Synced from another device",
+    "description": "Where a workspace's notes come from. Below S3 or R2 bucket."
+  },
+  "onboarding.source.description": {
+    "message": "A workspace is a folder of Markdown files on this computer",
+    "description": "First-run setup. Below the heading Where are your notes? Windows and Linux."
+  },
+  "onboarding.source.descriptionMac": {
+    "message": "A workspace is a folder of Markdown files on this Mac",
+    "description": "First-run setup. Below the heading Where are your notes? macOS."
+  },
+  "onboarding.source.folder": {
+    "message": "Open a folder",
+    "description": "Where a workspace's notes come from. Uses a folder of notes that already exists."
+  },
+  "onboarding.source.folderDescription": {
+    "message": "Any folder of Markdown notes",
+    "description": "Where a workspace's notes come from. Below Open a folder."
+  },
+  "onboarding.source.fresh": {
+    "message": "Start fresh",
+    "description": "Where a workspace's notes come from. Creates a new empty workspace."
+  },
+  "onboarding.source.freshDescription": {
+    "message": "A new folder on this computer",
+    "description": "Where a workspace's notes come from. Below Start fresh. Windows and Linux."
+  },
+  "onboarding.source.freshDescriptionMac": {
+    "message": "A new folder on this Mac",
+    "description": "Where a workspace's notes come from. Below Start fresh. macOS."
+  },
+  "onboarding.source.git": {
+    "message": "Clone from Git",
+    "description": "Where a workspace's notes come from. Downloads a Git repository."
+  },
+  "onboarding.source.gitDescription": {
+    "message": "GitHub, GitLab or any remote",
+    "description": "Where a workspace's notes come from. Below Clone from Git. A remote is a hosted Git repository."
+  },
+  "onboarding.source.title": {
+    "message": "Where are your notes?",
+    "description": "First-run setup. Heading above four choices: start fresh, open a folder, clone from Git, S3 or R2 bucket."
+  },
+  "onboarding.stepOf": {
+    "message": "Step {current} of {count}",
+    "description": "First-run setup. Accessible name of the progress dots."
+  },
+  "onboarding.welcome.description": {
+    "message": "Your private workspace for notes, tasks and thinking. Plain Markdown files, on this computer.",
+    "description": "First-run setup. Welcome screen, below the tagline. Windows and Linux."
+  },
+  "onboarding.welcome.descriptionMac": {
+    "message": "Your private workspace for notes, tasks and thinking. Plain Markdown files, on this Mac.",
+    "description": "First-run setup. Welcome screen, below the tagline. macOS."
+  },
+  "onboarding.welcomeNote": {
+    "message": "Welcome",
+    "description": "Tab title of the sample welcome note in a new workspace."
+  }
+}

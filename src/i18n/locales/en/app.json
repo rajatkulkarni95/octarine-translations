@@ -5762,10 +5762,6 @@
     "message": "Get started",
     "description": "index: application-owned label or notification."
   },
-  "app.index.octarineLanding": {
-    "message": "Octarine landing",
-    "description": "index: application-owned label or notification."
-  },
   "app.index.octarineLogo": {
     "message": "Octarine logo",
     "description": "index: application-owned label or notification."
@@ -5782,13 +5778,17 @@
     "message": "Writing without friction.",
     "description": "index: application-owned label or notification."
   },
-  "app.index.yourPrivateWorkspaceForWritingAndThinkingLocal": {
-    "message": "Your private workspace for writing and thinking.{value}Local-first. Markdown-native. Always yours.",
-    "description": "index: application-owned explanatory message."
+  "app.language.couldNotSwitch": {
+    "message": "Couldn't save your latest changes, so this window stays in its current language. It switches the next time you open it.",
+    "description": "Error toast after picking another app language, in a window where saving pending changes failed. The window stays open in the previous language."
   },
   "app.language.plainText": {
     "message": "Plain Text",
     "description": "language: application-owned label or notification."
+  },
+  "app.language.waitingToSwitch": {
+    "message": "This window switches to {language} once running work finishes and unsaved text is saved or cleared.",
+    "description": "Toast after picking another app language, in a window that is still busy, e.g. an AI answer is running or a comment is half written. {language} is that language's own name, e.g. Deutsch."
   },
   "app.licenses.activateDialog.browseThemes": {
     "message": "Browse themes",
@@ -6784,34 +6784,6 @@
     "message": "Undo",
     "description": "Button in the calendar popover toast: restore the previous calendar placement."
   },
-  "app.notifications.languages.appLanguage": {
-    "message": "App language",
-    "description": "Accessible name of the language picker in the languages toast."
-  },
-  "app.notifications.languages.description": {
-    "message": "Deutsch, Français, 日本語, 简体中文 and more. Pick yours now.",
-    "description": "Body of the languages toast. Keep the language names exactly as written, in their own scripts."
-  },
-  "app.notifications.languages.later": {
-    "message": "Later",
-    "description": "Button in the languages toast after a language is picked: close it and switch on the next launch."
-  },
-  "app.notifications.languages.notNow": {
-    "message": "Not now",
-    "description": "Button in the languages toast: close it without changing the language."
-  },
-  "app.notifications.languages.restartNow": {
-    "message": "Restart now",
-    "description": "Button in the languages toast: relaunch Octarine in the picked language."
-  },
-  "app.notifications.languages.restartToSwitch": {
-    "message": "Octarine switches to {language} the next time it starts. Restart now or whenever suits you.",
-    "description": "Body of the languages toast once a language is picked. {language} is that language's own name, e.g. Deutsch."
-  },
-  "app.notifications.languages.title": {
-    "message": "Octarine now speaks more languages",
-    "description": "Title of the languages toast."
-  },
   "app.notifications.update.downloadingUpdate": {
     "message": "Downloading update…",
     "description": "notifications / update: application-owned label or notification."
@@ -6979,57 +6951,6 @@
   "app.ollama.failedToFetchModels": {
     "message": "Failed to fetch models",
     "description": "ollama: application-owned label or notification."
-  },
-  "app.onboarding.about.alreadyHaveALicenseOrATeamSeat": {
-    "message": "Already have a license or a team seat? Activate it",
-    "description": "onboarding / about: application-owned label or notification."
-  },
-  "app.onboarding.about.heyThanksForGivingOctarineAShot": {
-    "message": "Hey, thanks for giving Octarine a shot.",
-    "description": "onboarding / about: application-owned label or notification."
-  },
-  "app.onboarding.about.letSDiveIn": {
-    "message": "Let's dive in",
-    "description": "onboarding / about: application-owned label or notification."
-  },
-  "app.onboarding.about.octarineIsANoteTakingAppThatStays": {
-    "message": "Octarine is a note-taking app that stays out of the way — fast, private, and entirely on your machine. No accounts, no cloud lock-in, no tracking. Just your thoughts, organized the way you think.",
-    "description": "onboarding / about: application-owned explanatory message."
-  },
-  "app.onboarding.about.proIsAlreadyActiveOnThisDeviceThanks": {
-    "message": "Pro is already active on this device. Thanks for supporting Octarine.",
-    "description": "onboarding / about: application-owned label or notification."
-  },
-  "app.onboarding.about.writingLinkingAndSearchingYourNotesAreFree": {
-    "message": "Writing, linking and searching your notes are free. The Pro trial on this device has already been used, so Pro features like Ask Octarine and the writing assistant need a license.",
-    "description": "onboarding / about: application-owned explanatory message."
-  },
-  "app.onboarding.about.youHaveA7DayTrialWithEverything": {
-    "message": "You have a 7-day trial with everything unlocked. Write, link, search, ask, customize — take it for a spin. When you're ready, activate a license for lifetime access.",
-    "description": "onboarding / about: application-owned explanatory message."
-  },
-  "app.onboarding.about.youReOnSTeamSoEveryPro": {
-    "message": "You're on {teamOrganizationName}'s team, so every Pro feature is unlocked on this device.",
-    "description": "onboarding / about: application-owned explanatory message."
-  },
-  "app.onboarding.about.youStillHaveLeftOnYourProTrial": {
-    "message": {
-      "one": "You still have {count} day left on your Pro trial. Write, link, search, ask, customize, and activate a license when you're ready.",
-      "other": "You still have {count} days left on your Pro trial. Write, link, search, ask, customize, and activate a license when you're ready."
-    },
-    "description": "onboarding / about: application-owned explanatory message."
-  },
-  "app.onboarding.about.yourNotesNeverLeaveYourDeviceUnlessYou": {
-    "message": "Your notes never leave your device unless you choose to sync. No sign-ups, no telemetry.",
-    "description": "onboarding / about: application-owned explanatory message."
-  },
-  "app.onboarding.about.yourTeamSeatUnlocksEveryProFeatureOn": {
-    "message": "Your team seat unlocks every Pro feature on this device.",
-    "description": "onboarding / about: application-owned label or notification."
-  },
-  "app.onboarding.devNotes.welcomeToOctarine": {
-    "message": "Welcome to Octarine",
-    "description": "onboarding / devNotes: application-owned label or notification."
   },
   "app.pdf.pDFExportMissingChunkViewportNodes": {
     "message": "PDF export: missing chunk viewport nodes",
@@ -11301,166 +11222,6 @@
   "app.workspace.chat.whereShouldWeBegin": {
     "message": "Where should we begin?",
     "description": "workspace / chat: application-owned label or notification."
-  },
-  "app.workspace.create.back": {
-    "message": "Back",
-    "description": "workspace / create: application-owned label or notification."
-  },
-  "app.workspace.create.createYourWorkspace": {
-    "message": "Create your workspace",
-    "description": "workspace / create: application-owned label or notification."
-  },
-  "app.workspace.create.returnToWorkspace": {
-    "message": "Return to workspace",
-    "description": "workspace / create: application-owned label or notification."
-  },
-  "app.workspace.create.workspacesAreFoldersOnYourSystemWhereAll": {
-    "message": "Workspaces are folders on your system where all your notes are stored.",
-    "description": "workspace / create: application-owned explanatory message."
-  },
-  "app.workspace.form.almostThere": {
-    "message": "Almost there...",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.chooseParentDirectoryWhereNewWorkspaceFolderWill": {
-    "message": "Choose parent directory where new workspace folder will be created",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.chooseParentDirectoryWhereRepositoryWillBeCloned": {
-    "message": "Choose parent directory where repository will be cloned",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.chooseTheFolderContainingYourMarkdownFiles": {
-    "message": "Choose the folder containing your markdown files",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.cloneCreateWorkspace": {
-    "message": "Clone & Create Workspace",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.cloneLocation": {
-    "message": "Clone Location",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.cloning": {
-    "message": "Cloning...",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.cloudCloneTarget": {
-    "message": "Choose a folder outside cloud storage to avoid conflicts with Git Sync.",
-    "description": "Error when importing a Git repository into a cloud-synced folder."
-  },
-  "app.workspace.form.copyWorkspaceSettings": {
-    "message": "Copy workspace settings",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.createFresh": {
-    "message": "Create Fresh",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.createWorkspace": {
-    "message": "Create Workspace",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.directoryAlreadyExistsAtThisLocation": {
-    "message": "Directory \"{repoName}\" already exists at this location",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.enteredPathDoesnTExistPleaseSelectA": {
-    "message": "Entered path doesn't exist, please select a valid path",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.finalFewChecks": {
-    "message": "Final few checks...",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.gitIsNotInstalledOnYourSystem": {
-    "message": "Git is not installed on your system",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.gitRepositoryURL": {
-    "message": "Git Repository URL",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.importFromGit": {
-    "message": "Import from Git",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.importSettingsThemesAndSlashCommandsFromAnother": {
-    "message": "Import settings, themes, and slash commands from another workspace",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.invalidGitRepositoryURL": {
-    "message": "Invalid Git repository URL",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.nameCanTContainSpecialCharacters": {
-    "message": "Name can't contain special characters",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.openExisting": {
-    "message": "Open Existing",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.repositoryClonedAndWorkspaceCreatedSuccessfully": {
-    "message": "Repository cloned and workspace created successfully",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.selectDirectoryWhereRepositoryWillBeCloned": {
-    "message": "Select directory where repository will be cloned",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.selectExistingFolder": {
-    "message": "Select Existing Folder",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.selectExistingFolderWithMarkdownFiles": {
-    "message": "Select existing folder with markdown files",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.selectParentDirectoryForNewWorkspace": {
-    "message": "Select parent directory for new workspace",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.settingThingsUp": {
-    "message": "Setting things up...",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.settingsCopiedSuccessfully": {
-    "message": "Settings copied successfully",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.settingsSlashCommandsAndThemesCopiedSuccessfully": {
-    "message": "Settings, slash commands, and themes copied successfully",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.thisFolderIsAlreadyAWorkspace": {
-    "message": "This folder is already a workspace",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.useDefaultSettings": {
-    "message": "Use default settings",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.welcome": {
-    "message": "Welcome",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.workspaceCreatedWithDefaultSettings": {
-    "message": "Workspace created with default settings",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.workspaceLocation": {
-    "message": "Workspace Location",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.workspaceName": {
-    "message": "Workspace Name",
-    "description": "workspace / form: application-owned label or notification."
-  },
-  "app.workspace.form.workspaceWithThisNameAlreadyExists": {
-    "message": "Workspace with this name already exists",
-    "description": "workspace / form: application-owned label or notification."
   },
   "app.workspace.gitSyncNotification.goToSettings": {
     "message": "Go to Settings",

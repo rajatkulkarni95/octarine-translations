@@ -5641,10 +5641,6 @@
     "message": "Rozpocznij",
     "sourceHash": "94eafa3f3a3f358009620bdedb8c5e7b5d5c56b223128ff87b666c81ffca4ef1"
   },
-  "app.index.octarineLanding": {
-    "message": "Strona główna Octarine",
-    "sourceHash": "eef412b1f9b26096632d184c90181c95ef2500dd9f39f630ea40800f8c3d304e"
-  },
   "app.index.octarineLogo": {
     "message": "Logo Octarine",
     "sourceHash": "c56b5a10ffbee0b0e3755259fcb4085e061db4b04d694afc16fceed8ca5465ae"
@@ -5660,10 +5656,6 @@
   "app.index.writingWithoutFriction": {
     "message": "Pisanie bez przeszkód.",
     "sourceHash": "2842eb19042a3163c6c090e153c4d3f8bc3757bc338198b1ba505f3d400d428a"
-  },
-  "app.index.yourPrivateWorkspaceForWritingAndThinkingLocal": {
-    "message": "Prywatna przestrzeń robocza do pisania i myślenia.{value}Lokalnie w pierwszej kolejności. Natywnie dla Markdown. Zawsze pod kontrolą użytkownika.",
-    "sourceHash": "15887651ec43309083f6078f8790d5612bc3935daf7e18fcadfdc34dd2b46466"
   },
   "app.language.plainText": {
     "message": "Zwykły tekst",
@@ -6675,34 +6667,6 @@
     "message": "Cofnij",
     "sourceHash": "108048fe6056f2c1c32fa33af1103ff0f17ce9653ccb56aac206c5a6dd2631b4"
   },
-  "app.notifications.languages.appLanguage": {
-    "message": "Język aplikacji",
-    "sourceHash": "ba95dfdb5050859e2d60e60e83db648a216f9cfb80a3974850f576c83f2eecb9"
-  },
-  "app.notifications.languages.description": {
-    "message": "Deutsch, Français, 日本語, 简体中文 i inne. Wybierz swój język już teraz.",
-    "sourceHash": "1721a8da224dce292600733897a603c4aafb359fc9c37d0487295dc64320f435"
-  },
-  "app.notifications.languages.later": {
-    "message": "Później",
-    "sourceHash": "91f9bb5f3df414723c511ae41157a2c8cebf541b1ef1b6fe7175f2e6bf5c3751"
-  },
-  "app.notifications.languages.notNow": {
-    "message": "Nie teraz",
-    "sourceHash": "7bde8c533421b4bd1aacafce9f29bf8a49b3629896603252e87a80f49caab08a"
-  },
-  "app.notifications.languages.restartNow": {
-    "message": "Uruchom ponownie teraz",
-    "sourceHash": "8cdbce6bd92a96c5f74f276a692d3933875fb9fdbf87eeac468522d966b36429"
-  },
-  "app.notifications.languages.restartToSwitch": {
-    "message": "Octarine przełączy się na język {language} przy następnym uruchomieniu. Uruchom ponownie teraz lub kiedy zechcesz.",
-    "sourceHash": "969cd7fd4d3fe2bc42e99737d4efcc57f915515527e9d84e170a0922e50cefb6"
-  },
-  "app.notifications.languages.title": {
-    "message": "Octarine obsługuje teraz więcej języków",
-    "sourceHash": "ef979c48bc8b4d637a5b2a411afc8b795248eafa5209cb7a97da2655d560c8e3"
-  },
   "app.notifications.update.downloadingUpdate": {
     "message": "Pobieranie aktualizacji…",
     "sourceHash": "a707339de4fec44bbfdf5fb220b37c086f4a478e8607ab321f69cad3a37a2405"
@@ -6870,59 +6834,6 @@
   "app.ollama.failedToFetchModels": {
     "message": "Nie udało się pobrać modeli",
     "sourceHash": "b97bf8ac4d9353569bd23d3e9b25cb31995faf915dd15e31ec4e86b0c5fe1627"
-  },
-  "app.onboarding.about.alreadyHaveALicenseOrATeamSeat": {
-    "message": "Masz już licencję lub stanowisko w zespole? Aktywuj je",
-    "sourceHash": "44df3c99dd82a347e2fcc3a42caae23c51679d0d6a5fb4d3bfb4f2efbacefdc3"
-  },
-  "app.onboarding.about.heyThanksForGivingOctarineAShot": {
-    "message": "Dziękujemy za wypróbowanie Octarine.",
-    "sourceHash": "03c7e9e67b5f38e8631e1b2aaa6505187e7aa231b6b80759c2157caf46fe8d8c"
-  },
-  "app.onboarding.about.letSDiveIn": {
-    "message": "Zaczynajmy",
-    "sourceHash": "c18e29ff3903dace6733c68b3ef15ba15376ad8449ea149038d1eb8cf32b2580"
-  },
-  "app.onboarding.about.octarineIsANoteTakingAppThatStays": {
-    "message": "Octarine to aplikacja do notatek, która nie wchodzi w drogę: szybka, prywatna i działająca w całości na tym komputerze. Bez kont, bez uzależnienia od chmury i bez śledzenia. Same myśli, uporządkowane w sposób naturalny.",
-    "sourceHash": "ab3d32652dc387172de5621dabac83ae73038d55abaa175cd5f9487a4d232be9"
-  },
-  "app.onboarding.about.proIsAlreadyActiveOnThisDeviceThanks": {
-    "message": "Pro jest już aktywne na tym urządzeniu. Dziękujemy za wspieranie Octarine.",
-    "sourceHash": "99e9acb284729267196ab348e803082dcfd7795d83fa1bcabd3c1923754a6589"
-  },
-  "app.onboarding.about.writingLinkingAndSearchingYourNotesAreFree": {
-    "message": "Pisanie, łączenie i wyszukiwanie notatek jest bezpłatne. Okres próbny Pro na tym urządzeniu został już wykorzystany, dlatego funkcje Pro, takie jak Ask Octarine i asystent pisania, wymagają licencji.",
-    "sourceHash": "9817fb3ff158b269b85a74c0a1cc313b526322ee8e4c66d2bf7b67d1b2d22dfd"
-  },
-  "app.onboarding.about.youHaveA7DayTrialWithEverything": {
-    "message": "Masz 7-dniowy okres próbny ze wszystkimi odblokowanymi funkcjami. Pisanie, łączenie, wyszukiwanie, zadawanie pytań i dostosowywanie: wypróbuj wszystko. Gdy będziesz gotowy, aktywuj licencję, aby uzyskać dostęp dożywotni.",
-    "sourceHash": "2490da822c81ad6955f780b8f2c6d3cd9bfa24c0b01060db219edefebedb1e74"
-  },
-  "app.onboarding.about.youReOnSTeamSoEveryPro": {
-    "message": "Członkostwo w zespole: {teamOrganizationName}. Wszystkie funkcje Pro są na tym urządzeniu odblokowane.",
-    "sourceHash": "46202bb3fa8f39af629d73f52f8853172c14870a601cc985bd0644c693e60018"
-  },
-  "app.onboarding.about.youStillHaveLeftOnYourProTrial": {
-    "message": {
-      "few": "Pozostały {count} dni okresu próbnego Pro. Pisanie, łączenie, wyszukiwanie, zadawanie pytań i dostosowywanie oraz aktywacja licencji, gdy będziesz gotowy.",
-      "many": "Pozostało {count} dni okresu próbnego Pro. Pisanie, łączenie, wyszukiwanie, zadawanie pytań i dostosowywanie oraz aktywacja licencji, gdy będziesz gotowy.",
-      "one": "Pozostał {count} dzień okresu próbnego Pro. Pisanie, łączenie, wyszukiwanie, zadawanie pytań i dostosowywanie oraz aktywacja licencji, gdy będziesz gotowy.",
-      "other": "Pozostało {count} dni okresu próbnego Pro. Pisanie, łączenie, wyszukiwanie, zadawanie pytań i dostosowywanie oraz aktywacja licencji, gdy będziesz gotowy."
-    },
-    "sourceHash": "d1a784b81ee700b360d6ec92c2007a1e216d92f7b67d27eb241463ca0c1469d6"
-  },
-  "app.onboarding.about.yourNotesNeverLeaveYourDeviceUnlessYou": {
-    "message": "Notatki nie opuszczają tego urządzenia, dopóki nie zostanie włączona synchronizacja. Bez rejestracji i bez telemetrii.",
-    "sourceHash": "6a79e55ea0cb82b35c81c82b5c1a9ca30b15e38dd72da5d135d165fbb30a0b85"
-  },
-  "app.onboarding.about.yourTeamSeatUnlocksEveryProFeatureOn": {
-    "message": "Stanowisko w zespole odblokowuje wszystkie funkcje Pro na tym urządzeniu.",
-    "sourceHash": "eeb892828a82dc1525d2154200ceeb8a7568c60a0af2d3944515bb98d9af6b1b"
-  },
-  "app.onboarding.devNotes.welcomeToOctarine": {
-    "message": "Witamy w Octarine",
-    "sourceHash": "9491bb056ee0c98388101d68a7b3348a68a2a9c56639dea855580fdfc6962011"
   },
   "app.pdf.pDFExportMissingChunkViewportNodes": {
     "message": "Eksport PDF: brakujące węzły widoku fragmentu",
@@ -11025,162 +10936,6 @@
   "app.workspace.chat.whereShouldWeBegin": {
     "message": "Od czego zaczniemy?",
     "sourceHash": "1c59b6c949333086c3e3ee822c094abaaf46833b3ecb38756ef3d247f73a2d66"
-  },
-  "app.workspace.create.back": {
-    "message": "Wstecz",
-    "sourceHash": "04faf684ee51173ed205fac13013c4e5463103b45e5c4dda17ec00431789f505"
-  },
-  "app.workspace.create.createYourWorkspace": {
-    "message": "Utwórz przestrzeń roboczą",
-    "sourceHash": "7f980fac2dd0fbcf6cb8d7c0323f25c972b7bd28ce0dfb99e180052e801d487d"
-  },
-  "app.workspace.create.returnToWorkspace": {
-    "message": "Wróć do przestrzeni roboczej",
-    "sourceHash": "815553a32a33767fdded72c2166e812d890dde4a169f6501e6400da5f24f120f"
-  },
-  "app.workspace.create.workspacesAreFoldersOnYourSystemWhereAll": {
-    "message": "Przestrzenie robocze to foldery w systemie, w których przechowywane są wszystkie notatki.",
-    "sourceHash": "f28ca9bd7b74742f82b6794bef394aea6c2450a12d51156b43d063cdfa3612ff"
-  },
-  "app.workspace.form.almostThere": {
-    "message": "Prawie gotowe...",
-    "sourceHash": "972facdca96840d24f3aa1f125d778e60cb77039cf80e387c305ce0395c05e49"
-  },
-  "app.workspace.form.chooseParentDirectoryWhereNewWorkspaceFolderWill": {
-    "message": "Wybierz katalog nadrzędny, w którym zostanie utworzony folder nowej przestrzeni roboczej",
-    "sourceHash": "d8c235d53c1525537b7645c76de80e331f53d9b83db5f5d72dd3f15f553e5719"
-  },
-  "app.workspace.form.chooseParentDirectoryWhereRepositoryWillBeCloned": {
-    "message": "Wybierz katalog nadrzędny, w którym zostanie sklonowane repozytorium",
-    "sourceHash": "2ed0b3d199f1af342b4f6ed766f8f94647ea713e3d82c58d73b08698b0db4434"
-  },
-  "app.workspace.form.chooseTheFolderContainingYourMarkdownFiles": {
-    "message": "Wybierz folder zawierający pliki Markdown",
-    "sourceHash": "3e413ef8abcece62047f70b60d261596fd387ed784a3b1b40420b6487f8831c8"
-  },
-  "app.workspace.form.cloneCreateWorkspace": {
-    "message": "Klonuj i utwórz przestrzeń roboczą",
-    "sourceHash": "b29e4612b597c1949d54d39070e9ed9ea7ec778c5af82b8526f31e6de0973642"
-  },
-  "app.workspace.form.cloneLocation": {
-    "message": "Lokalizacja klonowania",
-    "sourceHash": "173bbf271dbe84f291e08964e7a0e25a5262142727722c99927587ab3d644f7c"
-  },
-  "app.workspace.form.cloning": {
-    "message": "Klonowanie...",
-    "sourceHash": "cda09bf918c801c607928c64e1d9324792ae3c582975d75dca6dac204924a213"
-  },
-  "app.workspace.form.copyWorkspaceSettings": {
-    "message": "Kopiuj ustawienia przestrzeni roboczej",
-    "sourceHash": "b8aa303670474aa11c5689f815ab66006b0e3f07a444ee55d9ffd2c20ba57874"
-  },
-  "app.workspace.form.createFresh": {
-    "message": "Utwórz nową",
-    "sourceHash": "4a0f761e12fa8a0c466329aa4c79a8d7d9c4132a6dbd22e15899674255039411"
-  },
-  "app.workspace.form.createWorkspace": {
-    "message": "Utwórz przestrzeń roboczą",
-    "sourceHash": "accc51f09e6eb9c30dc1aa36d4393588a945a272abe8c3659fa87de8f1b9f191"
-  },
-  "app.workspace.form.directoryAlreadyExistsAtThisLocation": {
-    "message": "Katalog „{repoName}” już istnieje w tej lokalizacji",
-    "sourceHash": "d078195a2e9f3e4ab8a917f14c34a658fd9a356adb11150f8e960bc084ace009"
-  },
-  "app.workspace.form.enteredPathDoesnTExistPleaseSelectA": {
-    "message": "Podana ścieżka nie istnieje, wybierz prawidłową ścieżkę",
-    "sourceHash": "6e7f9814546238e63cfbeea10faf365bdc640b334b4e4c4a7efb15113f493af2"
-  },
-  "app.workspace.form.finalFewChecks": {
-    "message": "Ostatnie sprawdzenia...",
-    "sourceHash": "15ffa3971370e7fc7bbc41807210568c29af0f129fff021640ec02a639ed7355"
-  },
-  "app.workspace.form.gitIsNotInstalledOnYourSystem": {
-    "message": "Git nie jest zainstalowany w systemie",
-    "sourceHash": "57205d670dfa8df722326cf2d4456464968a6166a0df244e80f6e49fb6189462"
-  },
-  "app.workspace.form.gitRepositoryURL": {
-    "message": "Adres URL repozytorium Git",
-    "sourceHash": "3a0db2b173105d0644c90c069e9e35189b8cb9910ea62a87298bd17e67dd406a"
-  },
-  "app.workspace.form.importFromGit": {
-    "message": "Importuj z Git",
-    "sourceHash": "29219e5a72d18826ffc9fa2e76fa1dbf619e3abcc73a67619031cd06690e96d4"
-  },
-  "app.workspace.form.importSettingsThemesAndSlashCommandsFromAnother": {
-    "message": "Importuj ustawienia, motywy i polecenia ukośnikowe z innej przestrzeni roboczej",
-    "sourceHash": "e7c18d26664a178b5bac8389d974076ef3f3353d98de3790ad9bee8aea3d1146"
-  },
-  "app.workspace.form.invalidGitRepositoryURL": {
-    "message": "Nieprawidłowy adres URL repozytorium Git",
-    "sourceHash": "e790a08542aed3a53196f6215e01011cb687ceb6e4d3f80d7582348b13d9f7e3"
-  },
-  "app.workspace.form.nameCanTContainSpecialCharacters": {
-    "message": "Nazwa nie może zawierać znaków specjalnych",
-    "sourceHash": "7dd7d9f69a28f49225486322e1831d30a2fc1b0b2ac10799ac5f0f43336734e7"
-  },
-  "app.workspace.form.openExisting": {
-    "message": "Otwórz istniejącą",
-    "sourceHash": "9cf7284d15ac246fc53171ce480f05aaee3a4b0947c742f1a32a11f042d228e7"
-  },
-  "app.workspace.form.repositoryClonedAndWorkspaceCreatedSuccessfully": {
-    "message": "Repozytorium sklonowano, a przestrzeń roboczą utworzono pomyślnie",
-    "sourceHash": "c54248acebe2f9f99fdec8e8e2ce86d128b0cb3a0576a340f30d7a64be1a3e32"
-  },
-  "app.workspace.form.selectDirectoryWhereRepositoryWillBeCloned": {
-    "message": "Wybierz katalog, w którym zostanie sklonowane repozytorium",
-    "sourceHash": "55d01e0568014d09ec9265a8c1eb0115288da2e1772bbdee7252be8a19c330c6"
-  },
-  "app.workspace.form.selectExistingFolder": {
-    "message": "Wybierz istniejący folder",
-    "sourceHash": "7e4c07024f3775812ed0f40bc91058fa1edfa10c839f8788a9ce887c1577ea2d"
-  },
-  "app.workspace.form.selectExistingFolderWithMarkdownFiles": {
-    "message": "Wybierz istniejący folder z plikami Markdown",
-    "sourceHash": "f44d11fabc832b9a65732bbd452081cb141e0d441e7cefdb48f36c1e4e2a02e3"
-  },
-  "app.workspace.form.selectParentDirectoryForNewWorkspace": {
-    "message": "Wybierz katalog nadrzędny dla nowej przestrzeni roboczej",
-    "sourceHash": "454150d379b1fc89638671358c2c91cd25d984d2cac7df8cf7761a78011be34c"
-  },
-  "app.workspace.form.settingThingsUp": {
-    "message": "Konfigurowanie...",
-    "sourceHash": "a07961e8faf1b8c2dce1b6f6c7f1e33ccd461897e93882025603a65dfa8635c5"
-  },
-  "app.workspace.form.settingsCopiedSuccessfully": {
-    "message": "Ustawienia skopiowano pomyślnie",
-    "sourceHash": "afdc1d3398e2af988d983dba41c072c55f2cf31793f52835e14aefd570ceef57"
-  },
-  "app.workspace.form.settingsSlashCommandsAndThemesCopiedSuccessfully": {
-    "message": "Ustawienia, polecenia ukośnika i motywy zostały skopiowane",
-    "sourceHash": "abeb4ae860de8b2b783c054554601bc3731e6176c2d95ee0fcc589e9824b32b8"
-  },
-  "app.workspace.form.thisFolderIsAlreadyAWorkspace": {
-    "message": "Ten folder jest już przestrzenią roboczą",
-    "sourceHash": "4d4aeb84f0df4d4c3295778f7caf9d2c2bb0b87ee238300fa8d8f60a0eaee8d7"
-  },
-  "app.workspace.form.useDefaultSettings": {
-    "message": "Użyj ustawień domyślnych",
-    "sourceHash": "34a4510b827927be8c8be7a76f45f68f785e2ade54877c0e1810908fd0666d43"
-  },
-  "app.workspace.form.welcome": {
-    "message": "Witaj",
-    "sourceHash": "2bd746fe043f63377f5262f9f64e58d5cda1e14c0b3fa95224ca03571631cddc"
-  },
-  "app.workspace.form.workspaceCreatedWithDefaultSettings": {
-    "message": "Przestrzeń robocza została utworzona z ustawieniami domyślnymi",
-    "sourceHash": "cc26ae68aedb2af5df7789d15149fb1437a4e26d44f662b60e08482d251518d8"
-  },
-  "app.workspace.form.workspaceLocation": {
-    "message": "Lokalizacja przestrzeni roboczej",
-    "sourceHash": "db78c8ebb99688379b45b4059a04fbdbcb72273d661cc0500c1376714b3f6edf"
-  },
-  "app.workspace.form.workspaceName": {
-    "message": "Nazwa przestrzeni roboczej",
-    "sourceHash": "341c1686104256c246692bdbc0b9bfc44da823f64ed17a789eda0ef2b753ada8"
-  },
-  "app.workspace.form.workspaceWithThisNameAlreadyExists": {
-    "message": "Przestrzeń robocza o tej nazwie już istnieje",
-    "sourceHash": "32b3dab92018f1bffb61f944c6b5bbf451c850f9ec1eb5096a6bc7292209d91b"
   },
   "app.workspace.gitSyncNotification.goToSettings": {
     "message": "Przejdź do ustawień",
