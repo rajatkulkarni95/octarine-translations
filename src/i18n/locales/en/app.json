@@ -4758,6 +4758,10 @@
     "message": "Indexing workspace",
     "description": "globalBreadcrumb: application-owned label or notification."
   },
+  "app.globalBreadcrumb.lastSynced": {
+    "message": "Last synced on {date} at {time}",
+    "description": "Title bar sync status with the last successful local sync date and time."
+  },
   "app.globalBreadcrumb.leftUpgrade": {
     "message": "{minsLeft} {value} left — Upgrade",
     "description": "globalBreadcrumb: application-owned label or notification."
@@ -4781,6 +4785,10 @@
     "message": "No Forward History in Focused Split",
     "description": "globalBreadcrumb: application-owned label or notification."
   },
+  "app.globalBreadcrumb.notSynced": {
+    "message": "Not synced yet",
+    "description": "Title bar status before the workspace has synced for the first time."
+  },
   "app.globalBreadcrumb.resetZoom": {
     "message": "Reset Zoom",
     "description": "globalBreadcrumb: application-owned label or notification."
@@ -4792,6 +4800,10 @@
   "app.globalBreadcrumb.startProTrial": {
     "message": "Start Pro Trial",
     "description": "globalBreadcrumb: application-owned label or notification."
+  },
+  "app.globalBreadcrumb.syncFailed": {
+    "message": "Sync failed. Open Workspace Sync to check.",
+    "description": "Title bar sync error button."
   },
   "app.globalBreadcrumb.syncing": {
     "message": "Syncing",

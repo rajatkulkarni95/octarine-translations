@@ -2003,10 +2003,6 @@
     "message": "Verzeichnisse",
     "sourceHash": "e2592a6bfe569ecf0929731356de85dde76ab8d176becd1d1f3b45f56792fdc7"
   },
-  "settings.gitSync.ignoredFiles.everyDirectoryListedHereIsAlreadyIgnored": {
-    "message": "Jedes hier aufgeführte Verzeichnis wird bereits ignoriert.",
-    "sourceHash": "6afea1fa7d89f8a1254714ad3ffb368b612d5d320306c24f52d88b2571a382b5"
-  },
   "settings.gitSync.ignoredFiles.files": {
     "message": "Dateien",
     "sourceHash": "2a8a7c6f75889c11496708ea5968b764f662727576520eae7c41cc953e2514ca"
@@ -2019,61 +2015,9 @@
     "message": "Von Git-Sync ignoriert",
     "sourceHash": "ad1230aaf7cbb43a1027dac1eedac5337d73fca10daf36b9b6c84cacc35ea8b7"
   },
-  "settings.gitSync.ignoredFiles.noDirectoriesAreIgnoredYet": {
-    "message": "Noch keine Verzeichnisse ignoriert.",
-    "sourceHash": "eb1c3deb110a868af2e27e654062e2d4887df8142f4c75f4a83977f8a7e2f382"
-  },
-  "settings.gitSync.ignoredFiles.noMatchingDirectories": {
-    "message": "Keine passenden Verzeichnisse.",
-    "sourceHash": "da9259a7974f1bc84eb1b959accb3cd6cd2c8366a0e21b9bc63df83d5d7cdd68"
-  },
-  "settings.gitSync.ignoredFiles.remove": {
-    "message": "{id} entfernen",
-    "sourceHash": "78f90df85465b598db4dfbfa3cc0fe751b1cc1b849bcfd408ebea09004b9c150"
-  },
-  "settings.gitSync.ignoredFiles.searchDirectories": {
-    "message": "Verzeichnisse durchsuchen",
-    "sourceHash": "9ebfa71e0d1da9385993fc0bb2b3d54f5868c49b1a52e43f6e9ed0f30e4adfad"
-  },
   "settings.gitSync.ignoredFiles.templates": {
     "message": "Vorlagen",
     "sourceHash": "43832081f29bbfe7351ad52ebe39a4c4fdf9c01c72eac6c1d390790890b320bc"
-  },
-  "settings.gitSync.preferences.10Minutes": {
-    "message": "10 Minuten",
-    "sourceHash": "05e4a2988062eca0b217dbb0cd7e7854779c7531056b11861f1ad9587555fd9d"
-  },
-  "settings.gitSync.preferences.15Minutes": {
-    "message": "15 Minuten",
-    "sourceHash": "3b6ca35bcea66315acfe66b999bd6ed08c9b6b1e2292f369cd558ec1961deb66"
-  },
-  "settings.gitSync.preferences.1Hour": {
-    "message": "1 Stunde",
-    "sourceHash": "9c899b2022d410e80fa3d93c029b69f9babb3601b57b189f5b35bec1ac7436ac"
-  },
-  "settings.gitSync.preferences.1Minute": {
-    "message": "1 Minute",
-    "sourceHash": "b90d2822ece4f9bbe6f434aea809c090488be79a02ba2298899426baeed4037e"
-  },
-  "settings.gitSync.preferences.2Minutes": {
-    "message": "2 Minuten",
-    "sourceHash": "12be4bdd111f5d7749d965fc4bb23159f403bf3375280721c247aa80501d4055"
-  },
-  "settings.gitSync.preferences.30Minutes": {
-    "message": "30 Minuten",
-    "sourceHash": "0b4f3b705d0372b4f0a3edcf0393b74a9c2e6b4e84368286780c17d3bf203811"
-  },
-  "settings.gitSync.preferences.3Minutes": {
-    "message": "3 Minuten",
-    "sourceHash": "d44dc2d55db86e21a7198d6733d0738b36a4f5955a060ffbeeb952f3f1642828"
-  },
-  "settings.gitSync.preferences.5Minutes": {
-    "message": "5 Minuten",
-    "sourceHash": "1ca45880548231bdae264ff7180185f0ce3985d4b73724f94e992ac387db06c7"
-  },
-  "settings.gitSync.preferences.autoSync": {
-    "message": "Automatische Synchronisierung",
-    "sourceHash": "a113de827bc186dbaac8b20c3ba77e716fda9d7ea61725cf4ad1f36cc0ad8ad8"
   },
   "settings.gitSync.preferences.automaticallySyncYourWorkspaceWithGit": {
     "message": "Arbeitsbereich automatisch mit Git synchronisieren",
@@ -2107,10 +2051,6 @@
     "message": "Zuletzt synchronisiert",
     "sourceHash": "3e0018c0102ea1d396e559e5a433bf4eb5db318b47000eb6690a295f04c23123"
   },
-  "settings.gitSync.preferences.never": {
-    "message": "Nie",
-    "sourceHash": "0cf5b01cebff27b26dc6954b608a80459ee44e05d56a42dcc94a5059ea1b9f6e"
-  },
   "settings.gitSync.preferences.noChanges": {
     "message": "Keine Änderungen zum Synchronisieren",
     "sourceHash": "7cf35bd43dc090f89430cbfc8525b359bb1eea2a388c9299708461d3f3fce23b"
@@ -2139,10 +2079,6 @@
     "message": "Repository",
     "sourceHash": "5076bb2691e3b6ec734c1a61a59edea9715b30d6a0a530bb4b05226dc29fa23f"
   },
-  "settings.gitSync.preferences.syncError": {
-    "message": "Sync-Fehler: {error}",
-    "sourceHash": "58456a9ce3f3e7a25d706b94bb53da5dee2abef195052d313e6e95f652b1a6f1"
-  },
   "settings.gitSync.preferences.syncNow": {
     "message": "Jetzt synchronisieren",
     "sourceHash": "c02f59dfd43d6099310b9fdd9d2c1ddac5de613dd7c74ab00f0965cd342891bc"
@@ -2150,10 +2086,6 @@
   "settings.gitSync.preferences.syncPreferences": {
     "message": "Synchronisierungseinstellungen",
     "sourceHash": "ba5ba1ddd913fceffb11cd7e57c65f76734e0725a5a19886da8ef4c9fbee12a6"
-  },
-  "settings.gitSync.preferences.syncedAt": {
-    "message": "{date} um {time}",
-    "sourceHash": "0c78917a7d894b901b51757257c5bad8d35880a4bc4eedb87f1a13bef8e608a5"
   },
   "settings.gitSync.preferences.syncing": {
     "message": "Wird synchronisiert...",
@@ -2198,14 +2130,6 @@
   "settings.gitsync.ignored.setUpGitSync": {
     "message": "Git-Sync einrichten",
     "sourceHash": "396822fa6a7d2f45013264719540465f712f8b50ef19547e9c06966439448799"
-  },
-  "settings.gitsync.manageGitInOctarine": {
-    "message": "Git in Octarine verwalten",
-    "sourceHash": "b83118c67750cbb2f280f4fcd146942f0fcb60095d76d8707012fd7a1bb30fef"
-  },
-  "settings.gitsync.message": {
-    "message": "Git bleibt in diesem Arbeitsbereich unverändert, aber Octarine zeigt keine Git-Sync-Steuerelemente mehr an und verwaltet keine Commits, Pulls oder Pushes, bis du dies wieder einschaltest.",
-    "sourceHash": "de886a984eadf9eeee174c813e69f68f7124a424da07fa841494b14ae31a92e9"
   },
   "settings.gitsync.needOctarineToStopManagingGitWithoutTouchingYour": {
     "message": "Soll Octarine Git nicht mehr verwalten, ohne dein Repository anzufassen? Deaktiviere oben „Git in Octarine verwalten“. Wenn du die Integration hier entfernst, werden die lokalen Git-Metadaten in diesem Arbeitsbereich gelöscht und du musst Git-Sync erneut einrichten.",

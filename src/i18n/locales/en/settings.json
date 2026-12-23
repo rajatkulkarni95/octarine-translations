@@ -979,28 +979,56 @@
     "message": "Show API key",
     "description": "Settings assistant.providerSettingsCard: visible label or message."
   },
+  "settings.backup.alwaysShowSyncStatus": {
+    "message": "Show status in title bar",
+    "description": "Workspace Sync preference shared by Git and S3/R2."
+  },
+  "settings.backup.alwaysShowSyncStatusDescription": {
+    "message": "Keep the sync icon visible between syncs.",
+    "description": "Explains the persistent workspace sync indicator."
+  },
   "settings.backup.backUpWith": {
-    "message": "Sync with",
-    "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
+    "message": "Synced by",
+    "description": "Heading above the list of sync methods, one of which is selected."
   },
   "settings.backup.chooseMethod": {
     "message": "Choose how this workspace syncs across your devices.",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
-  "settings.backup.cloudFolderWarning": {
-    "message": "This workspace is in {provider}. Git Sync and S3 / R2 are unavailable here because running two sync services can cause conflicts. Move the workspace outside {provider} to use either method.",
-    "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
+  "settings.backup.cloud.description": {
+    "message": "This folder is in {provider}, which syncs it.",
+    "description": "Selected sync method for a workspace in a cloud folder. provider is a brand such as iCloud Drive."
   },
-  "settings.backup.description": {
-    "message": "Keep this workspace in step across devices with Git Sync or S3 / R2.",
-    "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
+  "settings.backup.cloud.paused": {
+    "message": "Paused while the folder is in {provider}. Your connection is saved.",
+    "description": "Sync method that was set up before the workspace moved to a cloud folder."
+  },
+  "settings.backup.cloud.unavailable": {
+    "message": "Not available while the folder is in {provider}.",
+    "description": "Sync method that cannot be used in a cloud folder. provider is a brand such as iCloud Drive."
+  },
+  "settings.backup.cloudFolderWarning": {
+    "message": "Two services syncing one folder can cause conflicts. To use Git Sync or S3 / R2, move the folder out of {provider}, then open it again in Octarine.",
+    "description": "Note under the sync methods when the workspace is in a cloud folder. provider is a brand such as iCloud Drive."
+  },
+  "settings.backup.conflict.keepLocal": {
+    "message": "Keep local",
+    "description": "Option of If both sides changed: this device wins."
+  },
+  "settings.backup.conflict.keepRemote": {
+    "message": "Keep remote",
+    "description": "Option of If both sides changed: the synced version wins."
+  },
+  "settings.backup.conflict.label": {
+    "message": "If both sides changed",
+    "description": "Workspace Sync: which version to keep when a file changed here and remotely."
   },
   "settings.backup.dialog.switchConfirm": {
     "message": "Switch",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
   "settings.backup.dialog.switchToGitDescription": {
-    "message": "Only one sync method runs at a time. Your S3 / R2 connection is kept on this device.",
+    "message": "S3 / R2 stops syncing on this device. Your bucket stays saved so you can switch back, and no files are deleted.",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
   "settings.backup.dialog.switchToGitTitle": {
@@ -1008,28 +1036,165 @@
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
   "settings.backup.dialog.switchToS3Description": {
-    "message": "Only one sync method runs at a time. Git Sync will stop running on this device.",
+    "message": "Git Sync stops on this device. Your repository stays as it is, and no files are deleted.",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
   "settings.backup.dialog.switchToS3Title": {
     "message": "Switch to S3 / R2?",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
+  "settings.backup.dialog.turnOffConfirm": {
+    "message": "Turn off",
+    "description": "Confirms turning Workspace Sync off."
+  },
+  "settings.backup.dialog.turnOffDescription": {
+    "message": "This device stops syncing this workspace. Your files and the connection are kept.",
+    "description": "Confirmation before turning Workspace Sync off."
+  },
+  "settings.backup.dialog.turnOffTitle": {
+    "message": "Turn off sync?",
+    "description": "Title of the confirmation before turning Workspace Sync off."
+  },
+  "settings.backup.folders.allAdded": {
+    "message": "Every folder is ignored.",
+    "description": "No folders are left to add."
+  },
+  "settings.backup.folders.choose": {
+    "message": "Choose folders",
+    "description": "Button that opens the list of folders to keep on this device."
+  },
+  "settings.backup.folders.ignore": {
+    "message": "Ignore {id}",
+    "description": "Accessible label of the button that stops syncing a folder. id is the folder path."
+  },
+  "settings.backup.folders.ignored": {
+    "message": {
+      "one": "{count} ignored",
+      "other": "{count} ignored"
+    },
+    "description": "Number of folders that are not synced."
+  },
+  "settings.backup.folders.ignoredHeader": {
+    "message": "Ignored",
+    "description": "Header above the folders that are not synced, in the folder list."
+  },
+  "settings.backup.folders.label": {
+    "message": "Folders kept on this device",
+    "description": "Workspace Sync: folders that are not synced."
+  },
+  "settings.backup.folders.noMatch": {
+    "message": "No matching folders.",
+    "description": "The folder search found nothing."
+  },
+  "settings.backup.folders.none": {
+    "message": "Everything syncs.",
+    "description": "No folders are kept on this device only."
+  },
+  "settings.backup.folders.remove": {
+    "message": "Sync {id}",
+    "description": "Accessible label of the button that syncs a folder again. id is the folder path."
+  },
+  "settings.backup.folders.search": {
+    "message": "Search folders…",
+    "description": "Search field in the list of folders to keep on this device."
+  },
+  "settings.backup.folders.syncedHeader": {
+    "message": "Synced",
+    "description": "Header above the folders that are synced, in the folder list."
+  },
   "settings.backup.method.git.description": {
-    "message": "Use a Git repository you control.",
+    "message": "Sync with a repository on GitHub, GitLab or another Git host.",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
   "settings.backup.method.git.label": {
     "message": "Git Sync",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
+  "settings.backup.method.git.saved": {
+    "message": "Your repository is saved. Switch back any time.",
+    "description": "Git Sync is set up but another sync method, or none, is selected."
+  },
+  "settings.backup.method.git.short": {
+    "message": "Git",
+    "description": "Settings sidebar: the workspace syncs with Git. Shown beside Workspace Sync."
+  },
+  "settings.backup.method.off.description": {
+    "message": "Octarine doesn't sync this workspace.",
+    "description": "Describes the Off sync method."
+  },
+  "settings.backup.method.off.label": {
+    "message": "Off",
+    "description": "Sync method: Octarine does not sync this workspace. Also shown in the settings sidebar."
+  },
+  "settings.backup.method.off.withRepository": {
+    "message": "Octarine leaves the Git repository in this folder alone.",
+    "description": "Off is selected and the workspace folder has a Git repository."
+  },
   "settings.backup.method.s3.description": {
-    "message": "Sync without Git, including attachments, using your own bucket.",
+    "message": "Sync notes and attachments to a storage bucket you own.",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
   },
   "settings.backup.method.s3.label": {
     "message": "S3 / R2",
     "description": "Settings Backup method picker and shared sync UI. Named placeholders preserve runtime values."
+  },
+  "settings.backup.method.s3.saved": {
+    "message": "Your bucket is saved. Switch back any time.",
+    "description": "S3 / R2 is set up but another sync method, or none, is selected."
+  },
+  "settings.backup.offNote": {
+    "message": "Already using a sync app on this folder? Leave this off.",
+    "description": "Note under the sync methods while sync is off."
+  },
+  "settings.backup.schedule.description": {
+    "message": "At startup, on reconnect, and on this schedule.",
+    "description": "Explains the Sync automatically setting."
+  },
+  "settings.backup.schedule.everyHour": {
+    "message": "Every hour",
+    "description": "Option of Sync automatically."
+  },
+  "settings.backup.schedule.everyMinutes": {
+    "message": {
+      "one": "Every {count} minute",
+      "other": "Every {count} minutes"
+    },
+    "description": "Option of Sync automatically."
+  },
+  "settings.backup.schedule.label": {
+    "message": "Sync automatically",
+    "description": "Workspace Sync: how often to sync."
+  },
+  "settings.backup.schedule.off": {
+    "message": "Off",
+    "description": "Option of Sync automatically: only sync by hand."
+  },
+  "settings.backup.settingsFor": {
+    "message": "{method} settings",
+    "description": "Heading above the settings of the selected sync method. method is Git Sync or S3 / R2."
+  },
+  "settings.backup.status.autoSyncOff": {
+    "message": "Synced {time} to {location}. Automatic sync is off.",
+    "description": "Status of the selected sync method while it only syncs by hand."
+  },
+  "settings.backup.status.failed": {
+    "message": "Last sync failed. {error}",
+    "description": "Status of the selected sync method. error is the reason, as a sentence."
+  },
+  "settings.backup.status.reviewConflicts": {
+    "message": {
+      "one": "Review {count} conflict",
+      "other": "Review {count} conflicts"
+    },
+    "description": "Button that lists the conflict copies made by the latest sync."
+  },
+  "settings.backup.status.synced": {
+    "message": "Synced {time} to {location}",
+    "description": "Status of the selected sync method. time is relative, such as \"5 minutes ago\"; location is a bucket or repository."
+  },
+  "settings.backup.status.tryAgain": {
+    "message": "Try again",
+    "description": "Button that syncs again after a failure."
   },
   "settings.backup.title": {
     "message": "Workspace Sync",
@@ -2048,10 +2213,6 @@
     "message": "Git Sync",
     "description": "Git synchronization settings; keep Git unchanged."
   },
-  "settings.gitSync.ignoredFiles.addFolder": {
-    "message": "Add folder",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitSync.ignoredFiles.attachments": {
     "message": "Attachments",
     "description": "Settings gitSync.ignoredFiles: visible label or message."
@@ -2062,10 +2223,6 @@
   },
   "settings.gitSync.ignoredFiles.directories": {
     "message": "Directories",
-    "description": "Settings gitSync.ignoredFiles: visible label or message."
-  },
-  "settings.gitSync.ignoredFiles.everyDirectoryListedHereIsAlreadyIgnored": {
-    "message": "Every directory listed here is already ignored.",
     "description": "Settings gitSync.ignoredFiles: visible label or message."
   },
   "settings.gitSync.ignoredFiles.files": {
@@ -2080,73 +2237,9 @@
     "message": "Ignored by Git Sync",
     "description": "Settings gitSync.ignoredFiles: visible label or message."
   },
-  "settings.gitSync.ignoredFiles.noDirectoriesAreIgnoredYet": {
-    "message": "No directories are ignored yet.",
-    "description": "Settings gitSync.ignoredFiles: visible label or message."
-  },
-  "settings.gitSync.ignoredFiles.noMatchingDirectories": {
-    "message": "No matching directories.",
-    "description": "Settings gitSync.ignoredFiles: visible label or message."
-  },
-  "settings.gitSync.ignoredFiles.notSynced": {
-    "message": "Not synced",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitSync.ignoredFiles.notSyncedNote": {
-    "message": "These stay on this device and are not uploaded by Git Sync.",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitSync.ignoredFiles.remove": {
-    "message": "Remove {id}",
-    "description": "Settings gitSync.ignoredFiles: visible UI message; named slots retain their inline content."
-  },
-  "settings.gitSync.ignoredFiles.searchDirectories": {
-    "message": "Search directories",
-    "description": "Settings gitSync.ignoredFiles: visible label or message."
-  },
   "settings.gitSync.ignoredFiles.templates": {
     "message": "Templates",
     "description": "Settings gitSync.ignoredFiles: visible label or message."
-  },
-  "settings.gitSync.preferences.10Minutes": {
-    "message": "10 minutes",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.15Minutes": {
-    "message": "15 minutes",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.1Hour": {
-    "message": "1 hour",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.1Minute": {
-    "message": "1 minute",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.2Minutes": {
-    "message": "2 minutes",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.30Minutes": {
-    "message": "30 minutes",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.3Minutes": {
-    "message": "3 minutes",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.5Minutes": {
-    "message": "5 minutes",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.autoSync": {
-    "message": "Auto Sync",
-    "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.autoSyncDescription": {
-    "message": "Sync at startup, on reconnect, and at the chosen interval.",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
   },
   "settings.gitSync.preferences.automaticallySyncYourWorkspaceWithGit": {
     "message": "Automatically sync your workspace with git",
@@ -2164,14 +2257,6 @@
     "message": "Conflict Resolution",
     "description": "Settings gitSync.preferences: visible label or message."
   },
-  "settings.gitSync.preferences.every": {
-    "message": "Every",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitSync.preferences.everyDescription": {
-    "message": "Choose how often this device checks the remote repository.",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitSync.preferences.howOftenToBackupYourWorkspaceInMinutes": {
     "message": "How often to sync your workspace (in minutes)",
     "description": "Settings gitSync.preferences: visible label or message."
@@ -2180,25 +2265,13 @@
     "message": "Immediately sync changes to the repository.",
     "description": "Settings gitSync.preferences: visible label or message."
   },
-  "settings.gitSync.preferences.keepLocal": {
-    "message": "Keep local",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitSync.preferences.keepLocalChanges": {
     "message": "Keep Local Changes",
     "description": "Settings gitSync.preferences: visible label or message."
   },
-  "settings.gitSync.preferences.keepRemote": {
-    "message": "Keep remote",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitSync.preferences.lastSynced": {
     "message": "Last synced",
     "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.never": {
-    "message": "Never",
-    "description": "Settings UI: gitSync / preferences. Named placeholders preserve user or inline content; count selects plural form."
   },
   "settings.gitSync.preferences.noChanges": {
     "message": "No changes to sync",
@@ -2212,12 +2285,8 @@
     "message": "Not synced yet",
     "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
   },
-  "settings.gitSync.preferences.onConflict": {
-    "message": "On conflict",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitSync.preferences.onConflictDescription": {
-    "message": "Choose which version wins when both sides changed.",
+    "message": "Choose which version wins.",
     "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
   },
   "settings.gitSync.preferences.openRemote": {
@@ -2240,10 +2309,6 @@
     "message": "Pulling...",
     "description": "Settings UI: gitSync / preferences. Named placeholders preserve user or inline content; count selects plural form."
   },
-  "settings.gitSync.preferences.remoteOnHost": {
-    "message": "{repo} on {host} · {branch}",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitSync.preferences.remoteURL": {
     "message": "Remote URL",
     "description": "Settings gitSync.preferences: visible label or message."
@@ -2252,18 +2317,6 @@
     "message": "Repository",
     "description": "Settings gitSync.preferences: visible label or message."
   },
-  "settings.gitSync.preferences.sync": {
-    "message": "Sync",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitSync.preferences.syncError": {
-    "message": "Sync error: {error}",
-    "description": "Settings UI: gitSync / preferences. Named placeholders preserve user or inline content; count selects plural form."
-  },
-  "settings.gitSync.preferences.syncFailed": {
-    "message": "Sync failed",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitSync.preferences.syncNow": {
     "message": "Sync now",
     "description": "Settings UI: gitSync / preferences. Named placeholders preserve user or inline content; count selects plural form."
@@ -2271,14 +2324,6 @@
   "settings.gitSync.preferences.syncPreferences": {
     "message": "Sync Preferences",
     "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitSync.preferences.syncedAgo": {
-    "message": "Synced {time}",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitSync.preferences.syncedAt": {
-    "message": "{date} at {time}",
-    "description": "Exact Git synchronization timestamp tooltip; date and time preserve the configured date-fns formatting."
   },
   "settings.gitSync.preferences.syncing": {
     "message": "Syncing...",
@@ -2291,10 +2336,6 @@
   "settings.gitSync.preferences.view": {
     "message": "View",
     "description": "Settings gitSync.preferences: visible label or message."
-  },
-  "settings.gitsync.advanced": {
-    "message": "Advanced",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
   },
   "settings.gitsync.backUpAndSyncThisWorkspaceThroughAGit": {
     "message": "Back up and sync this workspace through a Git repository.",
@@ -2332,18 +2373,6 @@
     "message": "Set up Git Sync",
     "description": "Settings gitsync.ignored: visible label or message."
   },
-  "settings.gitsync.manageGitInOctarine": {
-    "message": "Manage Git in Octarine",
-    "description": "Settings gitsync: visible label or message."
-  },
-  "settings.gitsync.manageGitInOctarineDescription": {
-    "message": "Allow Octarine to commit, pull, and push this workspace through Git.",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitsync.message": {
-    "message": "Git stays untouched in this workspace, but Octarine will stop showing Git Sync controls and won't manage commits, pulls, or pushes until you turn this back on.",
-    "description": "Settings UI message. Preserve named placeholders and technical tokens."
-  },
   "settings.gitsync.needOctarineToStopManagingGitWithoutTouchingYour": {
     "message": "Need Octarine to stop managing Git without touching your repository? Turn off \"Manage Git in Octarine\" above. Removing the integration here deletes the local Git metadata inside this workspace and you will have to set Git Sync up again.",
     "description": "Settings gitsync: description or explanatory message."
@@ -2368,14 +2397,6 @@
     "message": "Remove",
     "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
   },
-  "settings.gitsync.removeGitSync": {
-    "message": "Remove Git Sync",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitsync.removeGitSyncDescription": {
-    "message": "Remove the local Git metadata from this workspace.",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
   "settings.gitsync.removeGitSyncIntegration": {
     "message": "Remove GitSync Integration",
     "description": "Settings gitsync: visible label or message."
@@ -2395,18 +2416,6 @@
   "settings.gitsync.showGitSyncControlsAndLetOctarineCommitPull": {
     "message": "Show Git Sync controls and let Octarine commit, pull, and push changes for this workspace.",
     "description": "Settings gitsync: visible label or message."
-  },
-  "settings.gitsync.switch": {
-    "message": "Switch",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitsync.switchToS3": {
-    "message": "Switch to S3 / R2",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
-  },
-  "settings.gitsync.switchToS3Description": {
-    "message": "Use your own S3-compatible bucket instead of Git.",
-    "description": "Backup and Git/S3 sync settings copy. Named placeholders preserve runtime values."
   },
   "settings.gitsync.syncError": {
     "message": "Sync error: {error}",
@@ -3430,8 +3439,8 @@
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
   "settings.s3Sync.connectionDescription": {
-    "message": "{location} · Keys saved on this device",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
+    "message": "{provider}. Keys are saved on this device.",
+    "description": "Workspace Sync connection row. provider is a brand such as Cloudflare R2."
   },
   "settings.s3Sync.dialog.mergeConfirm": {
     "message": "Merge",
@@ -3459,6 +3468,10 @@
   "settings.s3Sync.dialog.removeTitle": {
     "message": "Remove S3 / R2 sync?",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
+  },
+  "settings.s3Sync.edit": {
+    "message": "Edit",
+    "description": "Button that edits the S3 / R2 connection."
   },
   "settings.s3Sync.editConnection": {
     "message": "Edit connection",
@@ -3626,34 +3639,6 @@
     "message": "Keys are saved on this device. Enter both keys only when replacing them.",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
-  "settings.s3Sync.notSynced.addFolder": {
-    "message": "Add folder",
-    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.notSynced.description": {
-    "message": "Choose folders that should not sync to other devices.",
-    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.notSynced.empty": {
-    "message": "No folders to show.",
-    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.notSynced.footnote": {
-    "message": "These stay on this device.",
-    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.notSynced.removeFolder": {
-    "message": "Remove {id} from Not synced",
-    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.notSynced.searchPlaceholder": {
-    "message": "Search folders…",
-    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.notSynced.title": {
-    "message": "Not synced",
-    "description": "S3/R2 sync settings or native status. Named placeholders preserve runtime values."
-  },
   "settings.s3Sync.pro.description": {
     "message": "S3 / R2 sync is available with Pro. Your configuration and local files are kept if your license lapses.",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
@@ -3698,106 +3683,28 @@
     "message": "Cancel",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
-  "settings.s3Sync.status.conflicts": {
-    "message": {
-      "one": "{count} conflict",
-      "other": "{count} conflicts"
-    },
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.status.failed": {
-    "message": "Sync failed",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.status.location": {
-    "message": "{provider} · {location}",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
   "settings.s3Sync.status.notSyncedYet": {
     "message": "Not synced yet",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
   "settings.s3Sync.status.progress": {
-    "message": "{done} of {total}",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
+    "message": "Syncing {done} of {total}",
+    "description": "S3 / R2 sync progress as counts of files."
   },
   "settings.s3Sync.status.pull": {
     "message": "Pull",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.status.pulling": {
-    "message": "Pulling…",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
   "settings.s3Sync.status.syncNow": {
     "message": "Sync now",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
-  "settings.s3Sync.status.syncedAgo": {
-    "message": "Synced {time}",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
   "settings.s3Sync.status.syncing": {
     "message": "Syncing…",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
-  "settings.s3Sync.switch": {
-    "message": "Switch",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.switchToGit": {
-    "message": "Switch to Git Sync",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.switchToGitDescription": {
-    "message": "Keep this connection and use a Git repository instead.",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.autoSync": {
-    "message": "Auto sync",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.autoSyncDescription": {
-    "message": "Sync at startup, on reconnect, and at the chosen interval.",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.every": {
-    "message": "Every",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.everyDescription": {
-    "message": "Choose how often this device checks the remote manifest.",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.hour": {
-    "message": "1 hour",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.keepLocal": {
-    "message": "Keep local",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.keepRemote": {
-    "message": "Keep remote",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.minutes": {
-    "message": {
-      "one": "{count} minute",
-      "other": "{count} minutes"
-    },
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.onConflict": {
-    "message": "On conflict",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
   "settings.s3Sync.sync.onConflictDescription": {
     "message": "The other version is kept as a conflict copy.",
-    "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
-  },
-  "settings.s3Sync.sync.title": {
-    "message": "Sync",
     "description": "Settings S3/R2 sync UI. Named placeholders preserve runtime values."
   },
   "settings.s3Sync.testNote": {
