@@ -2909,6 +2909,10 @@
     "message": "Open new tab",
     "description": "Settings preferences: visible label or message."
   },
+  "settings.preferences.openProject": {
+    "message": "Open Project",
+    "description": "Settings preferences: On App Start option that opens a chosen Tasks project."
+  },
   "settings.preferences.openViews": {
     "message": "Open Views",
     "description": "Settings preferences: visible label or message."
@@ -2945,6 +2949,10 @@
     "message": "Save format",
     "description": "Settings preferences: visible label or message."
   },
+  "settings.preferences.selectAProject": {
+    "message": "Select a project",
+    "description": "Settings preferences: placeholder of the startup project select when none is chosen or the chosen one is gone."
+  },
   "settings.preferences.selectFontForAllOfOctarineApartFromEditor": {
     "message": "Select font for all of Octarine (apart from Editor)",
     "description": "Settings preferences: visible label or message."
@@ -2972,6 +2980,14 @@
   "settings.preferences.startup": {
     "message": "Startup",
     "description": "Settings preferences: visible label or message."
+  },
+  "settings.preferences.startupProject": {
+    "message": "Project",
+    "description": "Settings preferences: label of the select choosing which project opens on app start."
+  },
+  "settings.preferences.startupProjectDescription": {
+    "message": "If none is selected, or it's archived or deleted, your last viewed tab opens instead",
+    "description": "Settings preferences: description of the select choosing which project opens on app start."
   },
   "settings.preferences.storageWillRemainToBeYyyyMMDd": {
     "message": "Storage will remain to be yyyy-MM-dd.",
