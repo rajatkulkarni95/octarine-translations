@@ -1452,6 +1452,14 @@
     "message": "Overscroll",
     "description": "Settings editor: visible label or message."
   },
+  "settings.editor.paper": {
+    "message": "Paper",
+    "description": "Editor settings: title of the section where the pattern behind notes is picked."
+  },
+  "settings.editor.paperDescription": {
+    "message": "Shown behind every note. A note can use its own from Note appearance.",
+    "description": "Editor settings: description of the Paper section. Note appearance is the panel opened from a note's header."
+  },
   "settings.editor.paperType": {
     "message": "Paper Type",
     "description": "Settings editor: visible label or message."
@@ -1490,10 +1498,6 @@
   },
   "settings.editor.selectFontForYourEditor": {
     "message": "Select font for your editor.",
-    "description": "Settings editor: visible label or message."
-  },
-  "settings.editor.selectThePaperTypeForYourEditor": {
-    "message": "Select the paper type for your editor.",
     "description": "Settings editor: visible label or message."
   },
   "settings.editor.selectTheWeightForYourEditorFont": {

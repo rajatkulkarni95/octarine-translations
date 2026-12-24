@@ -1498,10 +1498,6 @@
     "message": "Wybierz czcionkę edytora.",
     "sourceHash": "59ab90743fb74270ad99d5ae35b6f9ba90a4b5684082173f680a4191784055ba"
   },
-  "settings.editor.selectThePaperTypeForYourEditor": {
-    "message": "Wybierz typ papieru dla edytora.",
-    "sourceHash": "10903ebc266ad6a1e8c46252e30e0ca6c32e545e058d9a052128257f5cbc212a"
-  },
   "settings.editor.selectTheWeightForYourEditorFont": {
     "message": "Wybierz grubość czcionki edytora.",
     "sourceHash": "d362f142316bde4476e7a030ca328a18ee02b65175a29c545549abae905487e4"

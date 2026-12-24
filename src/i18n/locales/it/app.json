@@ -1663,53 +1663,17 @@
     "message": "Vai alla cartella",
     "sourceHash": "a6baa00acc5cbaa2c72e93b48dfbd817fd030ac0c7d528a862e734bff8288011"
   },
-  "app.breadcrumb.noteAppearancePopover.customPx": {
-    "message": "Personalizzato ({customWidth}px)",
-    "sourceHash": "2201b9d27828b7e22687ded9e382d197dffc819e0c9fb36c3b97a315b0e05cf3"
-  },
   "app.breadcrumb.noteAppearancePopover.customizeThisNoteSWidthFontsAndTypography": {
     "message": "Personalizza larghezza, caratteri e tipografia di questa nota.",
     "sourceHash": "54c00b67e15b5a4a7e8545aa8905ce27f9436ac9bab9cf25290a0057f6fe2857"
-  },
-  "app.breadcrumb.noteAppearancePopover.font": {
-    "message": "Carattere",
-    "sourceHash": "6276749c80519a0e104316209c8d60279ca929c38ea6571f65e8baf876803ae4"
-  },
-  "app.breadcrumb.noteAppearancePopover.fontSize": {
-    "message": "Dimensione carattere",
-    "sourceHash": "a46fc29d7f78da2a3921bca91c67ae84e9bc8504059f7c288168b2a1f3b6e83c"
   },
   "app.breadcrumb.noteAppearancePopover.headingFont": {
     "message": "Carattere dei titoli",
     "sourceHash": "9ebe66d9c36457dbb72ab94a67540ea986159be790ebe72f3ac10a473b457131"
   },
-  "app.breadcrumb.noteAppearancePopover.letterSpacing": {
-    "message": "Spaziatura lettere",
-    "sourceHash": "face3cca2ff3cdf5b909b4eb2d67baa4bb284a3a78ab0b61e60a569e2ad2b21e"
-  },
-  "app.breadcrumb.noteAppearancePopover.lineHeight": {
-    "message": "Interlinea",
-    "sourceHash": "4e8967d164b638021a6d07f1d554b3c8005d474d7bd6adc4375fb0b6789ed3e3"
-  },
   "app.breadcrumb.noteAppearancePopover.noteAppearance": {
     "message": "Aspetto della nota",
     "sourceHash": "de1283bea6058815731a189a27a370d184ac6241e4f085cbca401cf227754e02"
-  },
-  "app.breadcrumb.noteAppearancePopover.overrideTheFontUsedForThisNoteS": {
-    "message": "Sostituisci il carattere usato per i titoli di questa nota.",
-    "sourceHash": "12cdacb94b65c7f9b7fdbc5d48e3c2d2780e825bc0dea2f9bd005bb59fb5c628"
-  },
-  "app.breadcrumb.noteAppearancePopover.overrideThisNoteSEditorFont": {
-    "message": "Sostituisci il carattere dell’editor di questa nota.",
-    "sourceHash": "af94971c3a3834343af792822d7befdebed62594e4aec31e7bb3e9d6b88f766f"
-  },
-  "app.breadcrumb.noteAppearancePopover.overrideThisNoteSEditorWidth": {
-    "message": "Sostituisci la larghezza dell’editor per questa nota.",
-    "sourceHash": "f31a51d000e9c788afddcad4fcaaa9632d07ee95a018ce54f06d5656ae35814c"
-  },
-  "app.breadcrumb.noteAppearancePopover.resetToWorkspaceDefaults": {
-    "message": "Ripristina i valori predefiniti dello spazio di lavoro",
-    "sourceHash": "37afaba5c7507e36fcf1ff5c876e0321d78b0b0b02a8014740baa77d3fad8c87"
   },
   "app.breadcrumb.noteAppearancePopover.sameAsEditorFont": {
     "message": "Uguale al carattere dell’editor",
@@ -1719,33 +1683,9 @@
     "message": "Caratteri di sistema",
     "sourceHash": "2e968201aa75b51236ae12d7703fccbd7ef9dd9364b5e731e861fe73742a9fc0"
   },
-  "app.breadcrumb.noteAppearancePopover.typography": {
-    "message": "Tipografia",
-    "sourceHash": "ad7260ef0fee64949f9f5fe191df570a8440be4d09878817c1c398e276716e67"
-  },
   "app.breadcrumb.noteAppearancePopover.upgradeToPro": {
     "message": "Passa a Pro",
     "sourceHash": "69160dd730731ce7e3cc5d2339c46ac1f81e264683137daf8c973c8ad4e20971"
-  },
-  "app.breadcrumb.noteAppearancePopover.width": {
-    "message": "Larghezza",
-    "sourceHash": "0375f6946bda4653060ac121ed5944c0cb1cce7d22e5e783cd1d54ff1dc8cdb8"
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefault": {
-    "message": "Predefinito dello spazio di lavoro",
-    "sourceHash": "e4ba80a786f16c0b27c8d2bcc73992cbcf291889c7e6f8c9f779a5f57f084dd3"
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefaultPx": {
-    "message": "Predefinito dello spazio di lavoro: {workspaceFontSize}px",
-    "sourceHash": "b036e7b1384cb1a6d83baaa69077c4e79ca4f1d87290f7c6ed81664214846fdc"
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefaultPx2": {
-    "message": "Predefinito dello spazio di lavoro: {workspaceLineHeight}px",
-    "sourceHash": "4467575f8174fada249a310abb8b01555bf186bc99f975c77c487017a749f939"
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefaultPx3": {
-    "message": "Predefinito dello spazio di lavoro: {workspaceLetterSpacing}px",
-    "sourceHash": "da349a306a8dc80daeca70509af116caebd8707f217b865a2f06aec66459492e"
   },
   "app.breadcrumb.sharePopover.aIIsNotConfigured": {
     "message": "L’AI non è configurata",

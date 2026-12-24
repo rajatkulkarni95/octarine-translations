@@ -1661,88 +1661,59 @@
     "message": "Go to folder",
     "description": "backup: application-owned label or notification."
   },
-  "app.breadcrumb.noteAppearancePopover.customPx": {
-    "message": "Custom ({customWidth}px)",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
   "app.breadcrumb.noteAppearancePopover.customizeThisNoteSWidthFontsAndTypography": {
     "message": "Customize this note’s width, fonts, and typography.",
     "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
   },
-  "app.breadcrumb.noteAppearancePopover.font": {
-    "message": "Font",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
+  "app.breadcrumb.noteAppearancePopover.editorSetting": {
+    "message": "Editor setting",
+    "description": "Note appearance dropdown option that makes this note follow the workspace's editor setting; the current value is shown after it."
   },
-  "app.breadcrumb.noteAppearancePopover.fontSize": {
-    "message": "Font Size",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
+  "app.breadcrumb.noteAppearancePopover.followsEditorSettings": {
+    "message": "Follows your editor settings",
+    "description": "Note appearance subtitle when the note has no appearance changes of its own."
   },
   "app.breadcrumb.noteAppearancePopover.headingFont": {
     "message": "Heading Font",
     "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
   },
-  "app.breadcrumb.noteAppearancePopover.letterSpacing": {
-    "message": "Letter Spacing",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.noteAppearancePopover.lineHeight": {
-    "message": "Line Height",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
+  "app.breadcrumb.noteAppearancePopover.notUsedAtFullWidth": {
+    "message": "Not used at full width",
+    "description": "Note appearance hint under Content Alignment, which has no effect when the editor width is Full."
   },
   "app.breadcrumb.noteAppearancePopover.noteAppearance": {
     "message": "Note appearance",
     "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
   },
-  "app.breadcrumb.noteAppearancePopover.overrideTheFontUsedForThisNoteS": {
-    "message": "Override the font used for this note’s headings.",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
+  "app.breadcrumb.noteAppearancePopover.resetAll": {
+    "message": "Reset all",
+    "description": "Note appearance button that returns every setting to the workspace's editor settings."
   },
-  "app.breadcrumb.noteAppearancePopover.overrideThisNoteSEditorFont": {
-    "message": "Override this note’s editor font.",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
+  "app.breadcrumb.noteAppearancePopover.resetSetting": {
+    "message": "Reset {setting}",
+    "description": "Note appearance button that returns one setting to the editor setting. {setting} is its label, such as Font Size."
   },
-  "app.breadcrumb.noteAppearancePopover.overrideThisNoteSEditorWidth": {
-    "message": "Override this note’s editor width.",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.noteAppearancePopover.resetToWorkspaceDefaults": {
-    "message": "Reset to workspace defaults",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
+  "app.breadcrumb.noteAppearancePopover.sameAsEditor": {
+    "message": "Same as editor",
+    "description": "Short closed-dropdown label for a heading font that matches the editor font; must fit a narrow control."
   },
   "app.breadcrumb.noteAppearancePopover.sameAsEditorFont": {
     "message": "Same as editor font",
     "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
   },
+  "app.breadcrumb.noteAppearancePopover.settingsChanged": {
+    "message": {
+      "one": "{count} setting changed for this note",
+      "other": "{count} settings changed for this note"
+    },
+    "description": "Note appearance subtitle counting the settings this note changes from the editor settings."
+  },
   "app.breadcrumb.noteAppearancePopover.systemFonts": {
     "message": "System Fonts",
     "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
   },
-  "app.breadcrumb.noteAppearancePopover.typography": {
-    "message": "Typography",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
   "app.breadcrumb.noteAppearancePopover.upgradeToPro": {
     "message": "Upgrade to Pro",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.noteAppearancePopover.width": {
-    "message": "Width",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefault": {
-    "message": "Workspace Default",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefaultPx": {
-    "message": "Workspace default: {workspaceFontSize}px",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefaultPx2": {
-    "message": "Workspace default: {workspaceLineHeight}px",
-    "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
-  },
-  "app.breadcrumb.noteAppearancePopover.workspaceDefaultPx3": {
-    "message": "Workspace default: {workspaceLetterSpacing}px",
     "description": "breadcrumb / noteAppearancePopover: application-owned label or notification."
   },
   "app.breadcrumb.sharePopover.aIIsNotConfigured": {
@@ -8234,6 +8205,26 @@
   "app.settings.openingSingleQuote": {
     "message": "Opening Single Quote",
     "description": "settings: application-owned label or notification."
+  },
+  "app.settings.paperCrosses": {
+    "message": "Crosses",
+    "description": "settings (constants/settings.tsx): name of a paper pattern drawn behind a note."
+  },
+  "app.settings.paperDottedLines": {
+    "message": "Dotted lines",
+    "description": "settings (constants/settings.tsx): name of a paper pattern drawn behind a note."
+  },
+  "app.settings.paperIsometric": {
+    "message": "Isometric",
+    "description": "settings (constants/settings.tsx): name of a paper pattern drawn behind a note."
+  },
+  "app.settings.paperLedger": {
+    "message": "Ledger",
+    "description": "settings (constants/settings.tsx): name of a paper pattern drawn behind a note."
+  },
+  "app.settings.paperMargin": {
+    "message": "Margin",
+    "description": "settings (constants/settings.tsx): name of a paper pattern drawn behind a note."
   },
   "app.settings.plusMinus": {
     "message": "Plus/Minus",
