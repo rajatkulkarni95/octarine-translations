@@ -1382,6 +1382,98 @@
     "message": "YouTube video progress",
     "description": "Editor components/Editor/extensions/youtubeEmbed.tsx: YouTube video progress"
   },
+  "editor.footnotes.backToText": {
+    "message": "Back to text",
+    "description": "Button or key hint that returns from a footnote to where it is cited"
+  },
+  "editor.footnotes.cite": {
+    "message": "Cite",
+    "description": "Button that cites an unused footnote at the last cursor position"
+  },
+  "editor.footnotes.citeAgain": {
+    "message": "Cite again",
+    "description": "Heading above a note's existing footnotes in the menu opened by typing [^"
+  },
+  "editor.footnotes.delete": {
+    "message": "Delete",
+    "description": "Button that deletes an unused footnote from the note"
+  },
+  "editor.footnotes.done": {
+    "message": "Done",
+    "description": "Key hint in the footnote editor: finishes editing"
+  },
+  "editor.footnotes.edit": {
+    "message": "Edit footnote",
+    "description": "Menu item and button that opens a footnote for editing"
+  },
+  "editor.footnotes.empty": {
+    "message": "Empty footnote",
+    "description": "Shown in place of a footnote that has no text"
+  },
+  "editor.footnotes.footnote": {
+    "message": "Footnote",
+    "description": "Slash command and toolbar button that adds a footnote at the cursor"
+  },
+  "editor.footnotes.footnotes": {
+    "message": "Footnotes",
+    "description": "Accessible name of the list of footnotes at the end of a note"
+  },
+  "editor.footnotes.goTo": {
+    "message": "Go to footnote",
+    "description": "Menu item and button that scrolls to a footnote's text"
+  },
+  "editor.footnotes.label": {
+    "message": "Label",
+    "description": "Field for the name a footnote has in the Markdown file"
+  },
+  "editor.footnotes.labelInvalid": {
+    "message": "Labels can't be empty or contain spaces or brackets",
+    "description": "Error when renaming a footnote's label"
+  },
+  "editor.footnotes.labelTaken": {
+    "message": "Another footnote already uses this label",
+    "description": "Error when renaming a footnote's label"
+  },
+  "editor.footnotes.linksAndTagsWork": {
+    "message": "[[ links and #tags work here",
+    "description": "Hint in the footnote editor; [[ and # are typed as shown"
+  },
+  "editor.footnotes.missing": {
+    "message": "is cited but has no definition",
+    "description": "Follows a footnote's raw label, such as [^schema], when the note has no text for it"
+  },
+  "editor.footnotes.newFootnote": {
+    "message": "New footnote",
+    "description": "First option in the menu opened by typing [^ in a note"
+  },
+  "editor.footnotes.newLine": {
+    "message": "New line",
+    "description": "Key hint in the footnote editor: starts a new line"
+  },
+  "editor.footnotes.notCited": {
+    "message": "Not cited",
+    "description": "Heading above footnotes that nothing in the note cites"
+  },
+  "editor.footnotes.placeholder": {
+    "message": "Write a footnote…",
+    "description": "Placeholder in the small editor for a footnote's text"
+  },
+  "editor.footnotes.remove": {
+    "message": "Remove footnote",
+    "description": "Menu item that deletes a citation, and its footnote once nothing else cites it"
+  },
+  "editor.footnotes.renameLabel": {
+    "message": "Rename label…",
+    "description": "Menu item that changes the name a footnote has in the Markdown file"
+  },
+  "editor.footnotes.title": {
+    "message": "Footnote {number}",
+    "description": "Heading of the card showing one footnote; {number} is its position in the note"
+  },
+  "editor.footnotes.writeIt": {
+    "message": "Write it",
+    "description": "Button that starts writing a footnote that is cited but has no text"
+  },
   "editor.inlinewritingassistantpopover.applyingChanges": {
     "message": "Applying changes…",
     "description": "Writing Assistant progress while applying a rewrite."
@@ -1571,6 +1663,14 @@
     "message": "Change {property} to {type}",
     "description": "Editor raw frontmatter (YAML properties) box at the top of a note: button that changes the property’s type for the whole workspace so the current value fits. property is the property name, type is a type label such as Text."
   },
+  "editor.rawfrontmattereditor.copiedToClipboard": {
+    "message": "Copied to clipboard",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: toast shown after the copy button copies the YAML properties."
+  },
+  "editor.rawfrontmattereditor.copyProperties": {
+    "message": "Copy properties",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: tooltip of the button that copies the YAML properties to the clipboard."
+  },
   "editor.rawfrontmattereditor.couldNotSaveFrontmatter": {
     "message": "Could not save frontmatter.",
     "description": "Editor components/Editor/RawFrontmatterEditor.tsx: Could not save frontmatter."
@@ -1578,6 +1678,10 @@
   "editor.rawfrontmattereditor.duplicateKey": {
     "message": "This property appears more than once",
     "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error description: the same property name is written twice."
+  },
+  "editor.rawfrontmattereditor.editingRequiresPro": {
+    "message": "Read-only — editing properties requires Pro.",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: notice shown to unlicensed users beside the copy and upgrade buttons; the YAML is visible and copyable but editing opens the upgrade dialog."
   },
   "editor.rawfrontmattereditor.escToDismiss": {
     "message": "Esc to dismiss",
@@ -1666,6 +1770,10 @@
   "editor.rawfrontmattereditor.unclosedQuote": {
     "message": "The quote that opens on line {line} is never closed",
     "description": "Editor raw frontmatter (YAML properties) box at the top of a note: YAML error description: a quoted value is missing its closing quote. line is one-based."
+  },
+  "editor.rawfrontmattereditor.upgradeToPro": {
+    "message": "Upgrade to Pro",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: button in the notice shown to unlicensed users that opens the license activation dialog."
   },
   "editor.rawfrontmattereditor.usingLastSavedProperties": {
     "message": "Using last saved properties",
@@ -1830,6 +1938,10 @@
     "description": "Editor slash-command search synonym. Translated text remains searchable; not a node name or persisted value.",
     "kind": "keywords"
   },
+  "editor.slash.search.citation": {
+    "message": "citation",
+    "description": "Lowercase search term for the Footnote slash command"
+  },
   "editor.slash.search.clearColor": {
     "message": "clear color",
     "description": "Editor slash-command search synonym. Translated text remains searchable; not a node name or persisted value.",
@@ -1934,6 +2046,10 @@
     "message": "font color",
     "description": "Editor slash-command search synonym. Translated text remains searchable; not a node name or persisted value.",
     "kind": "keywords"
+  },
+  "editor.slash.search.footnote": {
+    "message": "footnote",
+    "description": "Lowercase search term for the Footnote slash command"
   },
   "editor.slash.search.formula": {
     "message": "formula",
@@ -2209,6 +2325,10 @@
     "message": "red",
     "description": "Editor slash-command search synonym. Translated text remains searchable; not a node name or persisted value.",
     "kind": "keywords"
+  },
+  "editor.slash.search.reference": {
+    "message": "reference",
+    "description": "Lowercase search term for the Footnote slash command"
   },
   "editor.slash.search.references": {
     "message": "references",

@@ -1357,7 +1357,7 @@
     "description": "Settings editor: visible label or message."
   },
   "settings.editor.frontmatter.editANoteSYAMLPropertiesDirectlyAtThe": {
-    "message": "Edit a note's YAML properties directly at the top of the editor. Invalid YAML is kept as a draft until corrected.",
+    "message": "Show a note's YAML properties at the top of the editor. Editing them is a Pro feature; invalid YAML is kept as a draft until corrected.",
     "description": "Settings editor.frontmatter: description or explanatory message."
   },
   "settings.editor.frontmatter.showRawFrontmatterInEditor": {

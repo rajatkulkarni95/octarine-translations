@@ -8680,6 +8680,10 @@
     "message": "Focus Properties Panel",
     "description": "shortcuts: application-owned label or notification."
   },
+  "app.shortcuts.footnote": {
+    "message": "Footnote",
+    "description": "Keyboard shortcut list: adds a footnote at the cursor"
+  },
   "app.shortcuts.general": {
     "message": "General",
     "description": "shortcuts: application-owned label or notification."
