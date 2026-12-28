@@ -39,6 +39,14 @@
     "message": "a deleted status",
     "description": "Complete presentation message. Parameters are literal user or display values; do not translate their contents."
   },
+  "tasks.activity.movedOnce": {
+    "message": "Moved this occurrence only from {from} to {to}",
+    "description": "Activity entry of a repeating task; both are short dates. The schedule stayed as it was."
+  },
+  "tasks.activity.movedSeries": {
+    "message": "Moved this and future occurrences from {from} to {to}: {rule}",
+    "description": "Activity entry of a repeating task; from and to are short dates, rule is a phrase like \"Every month\"."
+  },
   "tasks.activity.noChangesDays": {
     "message": {
       "one": "No changes in the last {count} days",
@@ -1443,7 +1451,7 @@
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.due": {
-    "message": "overdue, today, <7d",
+    "message": "overdue, today, this-week, <7d",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.has": {
@@ -4491,6 +4499,14 @@
     "message": "Subtask",
     "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:subtask`: tasks that sit under another task. The query itself keeps the English keyword."
   },
+  "tasks.taskssearch.valueNextMonth": {
+    "message": "Next month",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `due:next-month` and `start:next-month`: the date falls in that calendar month. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueNextWeek": {
+    "message": "Next week",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `due:next-week` and `start:next-week`: the date falls in that calendar week. The query itself keeps the English keyword."
+  },
   "tasks.taskssearch.valueOpen": {
     "message": "Open",
     "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:open`: tasks not yet completed or cancelled. An adjective (the task is open), not the verb. The query itself keeps the English keyword."
@@ -4517,6 +4533,14 @@
   "tasks.taskssearch.valueStarted": {
     "message": "Started",
     "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `start:started`: the start date has passed. An adjective. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueThisMonth": {
+    "message": "This month",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `due:this-month` and `start:this-month`: the date falls in that calendar month. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueThisWeek": {
+    "message": "This week",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `due:this-week` and `start:this-week`: the date falls in that calendar week. The query itself keeps the English keyword."
   },
   "tasks.taskssearch.valueToday": {
     "message": "Today",
