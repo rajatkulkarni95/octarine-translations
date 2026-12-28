@@ -171,6 +171,14 @@
     "description": "Editor page: the font used for note text.",
     "message": "Font"
   },
+  "settings.editor.headingFont": {
+    "description": "Editor page: the font used for headings in notes.",
+    "message": "Heading font"
+  },
+  "settings.editor.headingFontSame": {
+    "description": "Editor page: heading font choice that makes headings use the same font as the note text.",
+    "message": "Same as editor font"
+  },
   "settings.editor.inYourNotes": {
     "description": "Editor page: heading above settings for how notes are shown.",
     "message": "In your notes"
@@ -340,6 +348,18 @@
   "settings.feedback.validationError": {
     "description": "Send feedback page: error shown when the server rejects the message.",
     "message": "Please check your message and try again."
+  },
+  "settings.fontPicker.noResults": {
+    "description": "Font picker: shown when no font matches the search. {query} is what the person typed.",
+    "message": "No fonts found matching \"{query}\""
+  },
+  "settings.fontPicker.search": {
+    "description": "Font picker: placeholder of the search field.",
+    "message": "Search fonts"
+  },
+  "settings.fontPicker.systemFonts": {
+    "description": "Font picker: heading above the fonts that come with iOS.",
+    "message": "System fonts"
   },
   "settings.home.clearSearch": {
     "description": "Accessibility label for the button that clears the Settings search field.",
@@ -871,6 +891,15 @@
   "settings.search.hapticsKeywords": {
     "description": "Search keywords for the \"Haptics\" setting in Settings search. Space-separated terms people might type; never shown.",
     "message": "vibration vibrate feedback taptic",
+    "kind": "keywords"
+  },
+  "settings.search.headingFont": {
+    "description": "Settings search result for a setting on the Editor page. Shown when the search matches it.",
+    "message": "Heading font"
+  },
+  "settings.search.headingFontKeywords": {
+    "description": "Search keywords for the \"Heading font\" setting in Settings search. Space-separated terms people might type; never shown.",
+    "message": "typeface title",
     "kind": "keywords"
   },
   "settings.search.inboxBadge": {
