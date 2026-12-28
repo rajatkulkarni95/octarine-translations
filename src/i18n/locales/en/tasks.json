@@ -82,6 +82,26 @@
     "message": "{name} unchecked",
     "description": "Task activity timeline: a checkbox property was unticked. name is the property's name."
   },
+  "tasks.activity.repeatChanged": {
+    "message": "Repeat changed: {rule}",
+    "description": "Activity entry with the new rule."
+  },
+  "tasks.activity.repeatSet": {
+    "message": "Set to repeat: {rule}",
+    "description": "Activity entry. rule is a phrase like \"Every Friday\"."
+  },
+  "tasks.activity.repeatStopped": {
+    "message": "Stopped repeating",
+    "description": "Activity entry."
+  },
+  "tasks.activity.skippedLast": {
+    "message": "Skipped {from}, the last occurrence",
+    "description": "Activity entry; the series ended."
+  },
+  "tasks.activity.skippedTo": {
+    "message": "Skipped {from}, now due {to}",
+    "description": "Activity entry; both are short dates."
+  },
   "tasks.activity.statusChanged": {
     "message": "Status changed from {from} to {to}",
     "description": "Task activity timeline; from and to are status labels with glyphs."
@@ -1431,7 +1451,7 @@
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.is": {
-    "message": "open, closed, overdue, parent, subtask",
+    "message": "open, closed, overdue, repeating, subtask",
     "description": "Tasks search syntax help. Query keywords and examples are literal syntax, not stored translated values."
   },
   "tasks.queryHelp.label": {
@@ -1477,6 +1497,249 @@
   "tasks.quickcreatetask.taskCreated": {
     "message": "Task created",
     "description": "Tasks QuickCreateTask: presentation text. Placeholders are literal display values, not persisted identifiers."
+  },
+  "tasks.repeat.afterCompletion": {
+    "message": "After completion",
+    "description": "Repeat mode: counts from the day the task is done."
+  },
+  "tasks.repeat.cancel": {
+    "message": "Cancel",
+    "description": "Button that closes the editor without saving."
+  },
+  "tasks.repeat.completed": {
+    "message": "{title} completed",
+    "description": "Toast title after finishing a repeating task; the next due date follows below."
+  },
+  "tasks.repeat.dayAfterDone": {
+    "message": "The day after completion",
+    "description": "Repeat rule: one day after the task is done."
+  },
+  "tasks.repeat.daysAfterDone": {
+    "message": {
+      "one": "{count} day after completion",
+      "other": "{count} days after completion"
+    },
+    "description": "Repeat rule; count is 2 or more."
+  },
+  "tasks.repeat.due": {
+    "message": "Due",
+    "description": "Label for the due date of a task that already repeats."
+  },
+  "tasks.repeat.ends": {
+    "message": "Ends",
+    "description": "Label for when a task stops repeating."
+  },
+  "tasks.repeat.every": {
+    "message": "Every",
+    "description": "Label before a number and a unit, as in \"Every 3 days\"."
+  },
+  "tasks.repeat.everyDay": {
+    "message": "Every day",
+    "description": "Repeat rule."
+  },
+  "tasks.repeat.everyDays": {
+    "message": {
+      "one": "Every {count} day",
+      "other": "Every {count} days"
+    },
+    "description": "Repeat rule; count is 2 or more."
+  },
+  "tasks.repeat.everyMonth": {
+    "message": "Every month",
+    "description": "Repeat rule."
+  },
+  "tasks.repeat.everyMonths": {
+    "message": {
+      "one": "Every {count} month",
+      "other": "Every {count} months"
+    },
+    "description": "Repeat rule; count is 2 or more."
+  },
+  "tasks.repeat.everyNamedDay": {
+    "message": "Every {day}",
+    "description": "Repeat rule; day is a full weekday name."
+  },
+  "tasks.repeat.everyWeekOn": {
+    "message": "Every week on {days}",
+    "description": "Repeat rule; days is a list of short weekday names."
+  },
+  "tasks.repeat.everyWeekday": {
+    "message": "Every weekday",
+    "description": "Repeat rule for Monday to Friday."
+  },
+  "tasks.repeat.everyWeeksOn": {
+    "message": {
+      "one": "Every {count} week on {days}",
+      "other": "Every {count} weeks on {days}"
+    },
+    "description": "Repeat rule; count is 2 or more, days is a list of weekday names."
+  },
+  "tasks.repeat.firstDue": {
+    "message": "First due",
+    "description": "Label for the due date a repeating task starts from."
+  },
+  "tasks.repeat.ifFinishedToday": {
+    "message": "If you finish it today, next due {date}",
+    "description": "Preview under a repeat that counts from completion."
+  },
+  "tasks.repeat.keepsRuleNext": {
+    "message": "Keeps the schedule: {rule}. Next due {date}.",
+    "description": "Under \"This occurrence only\"."
+  },
+  "tasks.repeat.lastDay": {
+    "message": "Last day",
+    "description": "Accessible name of the date a repeat ends on."
+  },
+  "tasks.repeat.monthAfterDone": {
+    "message": "1 month after completion",
+    "description": "Repeat rule."
+  },
+  "tasks.repeat.monthsAfterDone": {
+    "message": {
+      "one": "{count} month after completion",
+      "other": "{count} months after completion"
+    },
+    "description": "Repeat rule; count is 2 or more."
+  },
+  "tasks.repeat.moveDate": {
+    "message": "Move date",
+    "description": "Button."
+  },
+  "tasks.repeat.moveTo": {
+    "message": "Move to {date}?",
+    "description": "Dialog title when a repeating task's due date changes."
+  },
+  "tasks.repeat.never": {
+    "message": "Never",
+    "description": "The repeat has no end."
+  },
+  "tasks.repeat.nextDueDates": {
+    "message": "Next due {dates}",
+    "description": "Preview under a scheduled repeat; dates is a list of short dates."
+  },
+  "tasks.repeat.nextKept": {
+    "message": "The next task was kept because it has changes.",
+    "description": "Shown after undoing a completion when the following task was already edited."
+  },
+  "tasks.repeat.noMoreDates": {
+    "message": "This is the last one",
+    "description": "The repeat ends before another date."
+  },
+  "tasks.repeat.onASchedule": {
+    "message": "On a schedule",
+    "description": "Repeat mode: follows the calendar however late the task is done."
+  },
+  "tasks.repeat.onDate": {
+    "message": "On a date",
+    "description": "Choice that ends the repeat on a picked date."
+  },
+  "tasks.repeat.remove": {
+    "message": "Remove repeat",
+    "description": "Button that stops a task repeating."
+  },
+  "tasks.repeat.removeDate": {
+    "message": "Remove",
+    "description": "Button that removes the due date."
+  },
+  "tasks.repeat.removeDueDate": {
+    "message": "Remove due date?",
+    "description": "Dialog title for a repeating task."
+  },
+  "tasks.repeat.removingStopsRepeat": {
+    "message": "A repeating task needs a due date. Removing it also stops the repeat.",
+    "description": "Dialog text."
+  },
+  "tasks.repeat.repeat": {
+    "message": "Repeat",
+    "description": "Title and row label for how a task repeats."
+  },
+  "tasks.repeat.repeatMenu": {
+    "message": "Repeat…",
+    "description": "Menu item that opens the repeat editor."
+  },
+  "tasks.repeat.repeats": {
+    "message": "Repeats",
+    "description": "Accessible name of the choice of how a task repeats, and of the arrow marking a repeating task."
+  },
+  "tasks.repeat.repeatsLabel": {
+    "message": "Repeats: {rule}. Edit repeat",
+    "description": "Accessible name of a task's repeat arrow. rule is a phrase like \"Every Friday\"."
+  },
+  "tasks.repeat.ruleFrom": {
+    "message": "{rule}, from {date}",
+    "description": "Under \"This and future occurrences\"."
+  },
+  "tasks.repeat.save": {
+    "message": "Save",
+    "description": "Button."
+  },
+  "tasks.repeat.seriesHistory": {
+    "message": "Series history",
+    "description": "Section listing a repeating task's other occurrences."
+  },
+  "tasks.repeat.skip": {
+    "message": "Skip occurrence",
+    "description": "Button that moves a repeating task to its next date without finishing it."
+  },
+  "tasks.repeat.startsFromACopy": {
+    "message": "This task is finished, so repeating starts from a new copy.",
+    "description": "Note in the repeat editor for a finished task."
+  },
+  "tasks.repeat.stop": {
+    "message": "Stop repeating",
+    "description": "Button."
+  },
+  "tasks.repeat.thisAndFuture": {
+    "message": "This and future occurrences",
+    "description": "Moves the schedule itself."
+  },
+  "tasks.repeat.thisOnly": {
+    "message": "This occurrence only",
+    "description": "Moves one occurrence and leaves the schedule."
+  },
+  "tasks.repeat.unit": {
+    "message": "Unit",
+    "description": "Accessible name of the day, week or month picker."
+  },
+  "tasks.repeat.unitDays": {
+    "message": {
+      "one": "day",
+      "other": "days"
+    },
+    "description": "Unit after a separate number field; count is that number and isn't shown here."
+  },
+  "tasks.repeat.unitMonths": {
+    "message": {
+      "one": "month",
+      "other": "months"
+    },
+    "description": "Unit after a separate number field; count is that number and isn't shown here."
+  },
+  "tasks.repeat.unitWeeks": {
+    "message": {
+      "one": "week",
+      "other": "weeks"
+    },
+    "description": "Unit after a separate number field; count is that number and isn't shown here."
+  },
+  "tasks.repeat.until": {
+    "message": "{rule}, until {date}",
+    "description": "A repeat rule with its last day."
+  },
+  "tasks.repeat.weekAfterDone": {
+    "message": "1 week after completion",
+    "description": "Repeat rule."
+  },
+  "tasks.repeat.weekdays": {
+    "message": "Days of the week",
+    "description": "Accessible name of the weekday buttons."
+  },
+  "tasks.repeat.weeksAfterDone": {
+    "message": {
+      "one": "{count} week after completion",
+      "other": "{count} weeks after completion"
+    },
+    "description": "Repeat rule; count is 2 or more."
   },
   "tasks.resources.addNoteFileOrLink": {
     "message": "Add note, file or link",
@@ -4246,6 +4509,10 @@
   "tasks.taskssearch.valuePreviousCycle": {
     "message": "Previous",
     "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, after Cycle: the cycle before the current one. The query itself keeps the English keyword."
+  },
+  "tasks.taskssearch.valueRepeating": {
+    "message": "Repeating",
+    "description": "Tasks search: a filter value shown in a filter chip and the suggestion list, for `is:repeating`: open tasks that repeat. The query itself keeps the English keyword."
   },
   "tasks.taskssearch.valueStarted": {
     "message": "Started",

@@ -919,6 +919,10 @@
     "message": "a bucket named {name} already exists",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
+  "native.core.tasks.aFinishedTaskCannotRepeat": {
+    "message": "a finished task cannot repeat: reopen it first",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
   "native.core.tasks.aLabelNamedAlreadyExists": {
     "message": "a label named {name} already exists",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
@@ -958,6 +962,10 @@
   "native.core.tasks.aSubtaskCannotHaveSubtasks": {
     "message": "a subtask cannot have subtasks",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.aSubtaskCannotRepeat": {
+    "message": "a subtask cannot repeat on its own: stop repeating first, or repeat its parent",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
   },
   "native.core.tasks.aTaskCannotBeItsOwnParent": {
     "message": "a task cannot be its own parent",
@@ -1383,6 +1391,46 @@
     "message": "recovery record after document failed verification; preserved",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
   },
+  "native.core.tasks.repeatCannotEndBeforeTheDueDate": {
+    "message": "repeat cannot end before the due date",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatEndMustBeADate": {
+    "message": "repeat end must be YYYY-MM-DD",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatIntervalMustBe1To999": {
+    "message": "repeat interval must be a whole number from 1 to 999",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatIsFromANewerVersion": {
+    "message": "this repeat was made by a newer version of Octarine: update the app, or remove the repeat, before finishing the task",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatModeMustBeFixedOrCompletion": {
+    "message": "repeat mode must be fixed or completion",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatMustBeARule": {
+    "message": "this task's repeat cannot be read: set it again or remove it",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatNeedsADueDate": {
+    "message": "repeat needs a due date",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatNeedsAWeekday": {
+    "message": "a weekly schedule needs at least one weekday",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatUnitMustBeDayWeekOrMonth": {
+    "message": "repeat unit must be day, week or month",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
+  "native.core.tasks.repeatWeekdaysMustBeMoToSu": {
+    "message": "repeat weekdays must be MO, TU, WE, TH, FR, SA or SU",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
+  },
   "native.core.tasks.replace": {
     "message": "replace {value}: {e}",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
@@ -1482,6 +1530,10 @@
   "native.core.tasks.theKeyIsAlreadyUsedByAProject": {
     "message": "the key {key} is already used by a project",
     "description": "Shared native tasks.rs: user-facing error. Named values preserve opaque paths, identifiers, field names, user content or library errors."
+  },
+  "native.core.tasks.theTaskDoesNotRepeat": {
+    "message": "the task does not repeat, or is already finished",
+    "description": "Shared native tasks.rs: user-facing error about recurring tasks."
   },
   "native.core.tasks.typeDoesNotExist": {
     "message": "type {kind} does not exist",
