@@ -86,6 +86,10 @@
     "description": "Dictation settings: explanation at the top. Minutes is the recordings feature; Whisper is the speech-to-text model's name.",
     "message": "Dictation and Minutes recordings are transcribed on this device with Whisper. Your audio never leaves it."
   },
+  "recordings.dictation.language.ar": {
+    "description": "Dictation settings language menu: the Arabic language.",
+    "message": "Arabic"
+  },
   "recordings.dictation.language.auto": {
     "description": "Dictation settings language menu: detect the spoken language automatically.",
     "message": "Auto detect"
@@ -101,6 +105,10 @@
   "recordings.dictation.language.de": {
     "description": "Dictation settings language menu: the German language.",
     "message": "German"
+  },
+  "recordings.dictation.language.el": {
+    "description": "Dictation settings language menu: the Greek language.",
+    "message": "Greek"
   },
   "recordings.dictation.language.en": {
     "description": "Dictation settings language menu: the English language.",
@@ -118,13 +126,37 @@
     "description": "Dictation settings language menu: the French language.",
     "message": "French"
   },
+  "recordings.dictation.language.he": {
+    "description": "Dictation settings language menu: the Hebrew language.",
+    "message": "Hebrew"
+  },
+  "recordings.dictation.language.hu": {
+    "description": "Dictation settings language menu: the Hungarian language.",
+    "message": "Hungarian"
+  },
+  "recordings.dictation.language.id": {
+    "description": "Dictation settings language menu: the Indonesian language.",
+    "message": "Indonesian"
+  },
   "recordings.dictation.language.it": {
     "description": "Dictation settings language menu: the Italian language.",
     "message": "Italian"
   },
+  "recordings.dictation.language.ja": {
+    "description": "Dictation settings language menu: the Japanese language.",
+    "message": "Japanese"
+  },
+  "recordings.dictation.language.ko": {
+    "description": "Dictation settings language menu: the Korean language.",
+    "message": "Korean"
+  },
   "recordings.dictation.language.nl": {
     "description": "Dictation settings language menu: the Dutch language.",
     "message": "Dutch"
+  },
+  "recordings.dictation.language.no": {
+    "description": "Dictation settings language menu: the Norwegian language.",
+    "message": "Norwegian"
   },
   "recordings.dictation.language.pl": {
     "description": "Dictation settings language menu: the Polish language.",
@@ -134,6 +166,10 @@
     "description": "Dictation settings language menu: the Portuguese language.",
     "message": "Portuguese"
   },
+  "recordings.dictation.language.ro": {
+    "description": "Dictation settings language menu: the Romanian language.",
+    "message": "Romanian"
+  },
   "recordings.dictation.language.ru": {
     "description": "Dictation settings language menu: the Russian language.",
     "message": "Russian"
@@ -142,9 +178,25 @@
     "description": "Dictation settings language menu: the Swedish language.",
     "message": "Swedish"
   },
+  "recordings.dictation.language.tr": {
+    "description": "Dictation settings language menu: the Turkish language.",
+    "message": "Turkish"
+  },
   "recordings.dictation.language.uk": {
     "description": "Dictation settings language menu: the Ukrainian language.",
     "message": "Ukrainian"
+  },
+  "recordings.dictation.language.vi": {
+    "description": "Dictation settings language menu: the Vietnamese language.",
+    "message": "Vietnamese"
+  },
+  "recordings.dictation.language.zhHans": {
+    "description": "Dictation settings language menu: the Chinese language, written in Simplified characters.",
+    "message": "Chinese (Simplified)"
+  },
+  "recordings.dictation.language.zhHant": {
+    "description": "Dictation settings language menu: the Chinese language, written in Traditional characters.",
+    "message": "Chinese (Traditional)"
   },
   "recordings.dictation.languageHint": {
     "description": "Dictation settings: hint when a non-English language is chosen with a smaller model. \"Small\" is the model name.",
@@ -487,6 +539,10 @@
     "description": "Recording screen: error toast when the new name has characters file names can't use. Keep the characters as they are.",
     "message": "Name can't contain < > : \" / \\ | ? *"
   },
+  "recordings.page.marks": {
+    "description": "Recording page: accessibility label for the row of chips listing the moments marked while recording.",
+    "message": "Marked moments"
+  },
   "recordings.page.moreActions": {
     "description": "Recording screen: accessibility label for the ••• button.",
     "message": "More actions"
@@ -518,6 +574,10 @@
   "recordings.page.openInEditor": {
     "description": "Recording screen: accessibility label for the header button that opens the recording's note in the editor.",
     "message": "Open in editor"
+  },
+  "recordings.page.playMark": {
+    "description": "Recording page: accessibility label for a marked-moment chip. {time} is its position, e.g. 9:05; {excerpt} is what was said then, possibly empty.",
+    "message": "Play from {time}. {excerpt}"
   },
   "recordings.page.recordedAt": {
     "description": "Recording screen: when it was recorded, above the title. {date} is e.g. Mon, Mar 4; {time} is e.g. 9:30 AM.",
@@ -597,6 +657,10 @@
     "description": "Recording player: accessibility label for the row of dots marking moments flagged while recording.",
     "message": "Marked moments"
   },
+  "recordings.player.nextMark": {
+    "description": "Recording player: accessibility label for the button that jumps to the next moment marked while recording.",
+    "message": "Next mark"
+  },
   "recordings.player.pause": {
     "description": "Recording player: accessibility label for the button that pauses playback.",
     "message": "Pause"
@@ -608,6 +672,10 @@
   "recordings.player.position": {
     "description": "Recording player: accessibility label for the waveform that works as a seek bar.",
     "message": "Playback position"
+  },
+  "recordings.player.previousMark": {
+    "description": "Recording player: accessibility label for the button that jumps to the previous moment marked while recording.",
+    "message": "Previous mark"
   },
   "recordings.player.speed": {
     "description": "Recording player: accessibility label for the speed button. {rate} is the speed multiplier, e.g. 1.5.",
