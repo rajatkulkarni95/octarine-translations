@@ -171,6 +171,14 @@
     "message": "Fuente",
     "sourceHash": "9f53debe6f085fc262ac31892ebd946fee8d0717d444e33c0549e8d461b28b36"
   },
+  "settings.editor.headingFont": {
+    "message": "Fuente de los encabezados",
+    "sourceHash": "bb3483aacee8a6fd84db1292f37b91ba743d621f92e1a93757751d09073973b0"
+  },
+  "settings.editor.headingFontSame": {
+    "message": "Igual que la fuente del editor",
+    "sourceHash": "a57eccbb6b7388609ba81d4a9f8938dde629050a766a80524286fe3e4dae4ad6"
+  },
   "settings.editor.inYourNotes": {
     "message": "En tus notas",
     "sourceHash": "c86d52cfdf2cb164554649f6074a3cc7b2f46169c0c4de9f4a9a2304ee3424f8"
@@ -342,6 +350,18 @@
   "settings.feedback.validationError": {
     "message": "Revisa tu mensaje e inténtalo de nuevo.",
     "sourceHash": "7c9cbeed5356be502f95888278169f9d07a7f8a9be87e976fd70fc029e9c131e"
+  },
+  "settings.fontPicker.noResults": {
+    "message": "No se encontraron fuentes que coincidan con “{query}”",
+    "sourceHash": "1ad4ade97cef877db3db9953cf1b3370a8a51912746731b27a5e97ac5bda7f9c"
+  },
+  "settings.fontPicker.search": {
+    "message": "Buscar fuentes",
+    "sourceHash": "9097255a1232fa9313fb799e99a72bc9f6c3f31be69c33ca3425d365e0d89789"
+  },
+  "settings.fontPicker.systemFonts": {
+    "message": "Fuentes del sistema",
+    "sourceHash": "ec6038593b6c5aaec04edf3383eda4acbbee36a37f86d4b0a3b074df3b0c5501"
   },
   "settings.home.clearSearch": {
     "message": "Borrar búsqueda",
@@ -862,6 +882,14 @@
   "settings.search.hapticsKeywords": {
     "message": "vibración, vibrar, respuesta táctil, retroalimentación, tacto",
     "sourceHash": "4287ab37f21f882786bdc410b0a243c304b44978d30016b87310b7a909c5b678"
+  },
+  "settings.search.headingFont": {
+    "message": "Fuente de los encabezados",
+    "sourceHash": "3cd84b517a5279e11c30d92ad9bd2198e3da4f22683a050cf1455b6784aa7d4c"
+  },
+  "settings.search.headingFontKeywords": {
+    "message": "tipografía, fuente, encabezado, letra, estilo de título",
+    "sourceHash": "8a92587ed79e50d88a05ec8806725fd4f91f9be30ecd9f6aa0415139762c1077"
   },
   "settings.search.inboxBadge": {
     "message": "Contador de Bandeja de entrada",
