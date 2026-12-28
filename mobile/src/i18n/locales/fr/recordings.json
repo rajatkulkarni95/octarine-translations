@@ -87,6 +87,10 @@
     "message": "La dictée et les enregistrements Minutes sont transcrits sur cet appareil avec Whisper. Votre audio ne le quitte jamais.",
     "sourceHash": "42d2aab28f1de5963cb28edd37711146c6e7801f3f02628e1d27ffb11b559ef4"
   },
+  "recordings.dictation.language.ar": {
+    "message": "Arabe",
+    "sourceHash": "a769523ae6bc59f3b8bbe29ae44e93b3906a49a19f5ab4994c4ba1ecb91cdfb6"
+  },
   "recordings.dictation.language.auto": {
     "message": "Détection automatique",
     "sourceHash": "e4022b03e6a3eb57e056865508c9a6837cdb8d5bed51d8b3ad490479ceec79ff"
@@ -102,6 +106,10 @@
   "recordings.dictation.language.de": {
     "message": "Allemand",
     "sourceHash": "7550076517f5c8f06f3cb0b0634ed1ec78a0de43f48bb046dfc4203adae216fc"
+  },
+  "recordings.dictation.language.el": {
+    "message": "Grec",
+    "sourceHash": "a480b9500468ed170c2e13e2e5be8cf2ad9a9b24292827f5d7d198fbc54519bf"
   },
   "recordings.dictation.language.en": {
     "message": "Anglais",
@@ -119,13 +127,37 @@
     "message": "Français",
     "sourceHash": "84a7b3aca3163b1ba0ebaa681f0ef6fd37544abd6a5fedd5695bdaddbc7a1118"
   },
+  "recordings.dictation.language.he": {
+    "message": "Hébreu",
+    "sourceHash": "de6a561273d11b75f22313842eac7747f41ffb0fdde83e80633cb7b601db4827"
+  },
+  "recordings.dictation.language.hu": {
+    "message": "Hongrois",
+    "sourceHash": "0d80122f6af767331498cfeb7faf74832cc45a58b0b8a7224465a2639f6ec710"
+  },
+  "recordings.dictation.language.id": {
+    "message": "Indonésien",
+    "sourceHash": "eb76565ec92978aa80c3dd142ea0caf633ed34786e60b6e1fb9279724b1c267c"
+  },
   "recordings.dictation.language.it": {
     "message": "Italien",
     "sourceHash": "4bc3907c4b45fbddb818ee4425716ae5e63c04623a0248dc1b5ccaa39946dd50"
   },
+  "recordings.dictation.language.ja": {
+    "message": "Japonais",
+    "sourceHash": "0b0329fad2ecde351d986f34bc67faff94925a931449ec95227761b51fb205eb"
+  },
+  "recordings.dictation.language.ko": {
+    "message": "Coréen",
+    "sourceHash": "34cd7718c41e898f94123b1f96e331e8c74fa13b584570719e7288d6e9007ec4"
+  },
   "recordings.dictation.language.nl": {
     "message": "Néerlandais",
     "sourceHash": "8e6ef97f3f4aa170c3ea4eac0f227b2789ddc931f51a808cc2b9060404a42c0f"
+  },
+  "recordings.dictation.language.no": {
+    "message": "Norvégien",
+    "sourceHash": "0d3128c61ebcc3ebc4141749ace57747247bc9fe1dff6bf69609baa40587da4e"
   },
   "recordings.dictation.language.pl": {
     "message": "Polonais",
@@ -135,6 +167,10 @@
     "message": "Portugais",
     "sourceHash": "45ce829a0ab976e08587200988c291eb1c507e83d25a564534e45100a8110a09"
   },
+  "recordings.dictation.language.ro": {
+    "message": "Roumain",
+    "sourceHash": "dc4ba2a400a7e59f7cab9e4aef512ee26e15ee3e7cfad6d5f312596ce16cbdcb"
+  },
   "recordings.dictation.language.ru": {
     "message": "Russe",
     "sourceHash": "9042b7c8b0faa819a6d7c19495641805a3321e50649f94a0d140337afdc0eb4f"
@@ -143,9 +179,25 @@
     "message": "Suédois",
     "sourceHash": "a6c9762b6fae5fc58f0dd11acf2c5f6c0e56f1fac1a64ca2c7059842442713a8"
   },
+  "recordings.dictation.language.tr": {
+    "message": "Turc",
+    "sourceHash": "b47b1a80250572c6e203f10735a2e8d1ad7be3f79f7d6af98498b2804116e6f7"
+  },
   "recordings.dictation.language.uk": {
     "message": "Ukrainien",
     "sourceHash": "9ff774c9b45c639a298108c8e76f95fbe679ddf48861ecf2e93c71bcd2574685"
+  },
+  "recordings.dictation.language.vi": {
+    "message": "Vietnamien",
+    "sourceHash": "5012607208befa80918fcff04c4723212fdb2592f55fa0e40e71f4dc243b1335"
+  },
+  "recordings.dictation.language.zhHans": {
+    "message": "Chinois (simplifié)",
+    "sourceHash": "a592d9c5fb6e6bf7f633b7f56b91977efc58808b8c65d315203040d4587c0102"
+  },
+  "recordings.dictation.language.zhHant": {
+    "message": "Chinois (traditionnel)",
+    "sourceHash": "26645e5e1b6cd209f4804d73ab7ff95b6855c3871541f21c03036f7f0657796a"
   },
   "recordings.dictation.languageHint": {
     "message": "Small est recommandé pour les langues autres que l’anglais.",
@@ -491,6 +543,10 @@
     "message": "Le nom ne peut pas contenir < >  : \" / \\ |  ? *",
     "sourceHash": "0e1ef5c9312253233d6a0a7b1bdeb528c27972c8e6a488854493acf9216c223d"
   },
+  "recordings.page.marks": {
+    "message": "Moments marqués",
+    "sourceHash": "e6c6bb66821564056048b487033607d0f8757e2e511e81599104772db4a9b2c6"
+  },
   "recordings.page.moreActions": {
     "message": "Plus d’actions",
     "sourceHash": "0a124f47f44f945a42769b464dc1e36d8ef1ec79464d314bbdc00bde0f225d56"
@@ -522,6 +578,10 @@
   "recordings.page.openInEditor": {
     "message": "Ouvrir dans l’éditeur",
     "sourceHash": "6fe0fc6cb751cfec7bb7ee1cb1f6d536b54b22cd5ef5bfcb565c91d13db92fda"
+  },
+  "recordings.page.playMark": {
+    "message": "Lire à partir de {time}. {excerpt}",
+    "sourceHash": "9ca2183f38cba8d29c4594dfe4ac23c3c0f25332bf1d61e7248e2c5356fb5c68"
   },
   "recordings.page.recordedAt": {
     "message": "{date} · {time}",
@@ -603,6 +663,10 @@
     "message": "Moments marqués",
     "sourceHash": "f23abf24fa113db4d8a57fdb1c9990b785d94d018c46c003b00a25d6f43e7b6f"
   },
+  "recordings.player.nextMark": {
+    "message": "Marque suivante",
+    "sourceHash": "43501b6dd03d98f4e9e06dee3563aedb65946ceb927b3e03a0aa746130d37b5c"
+  },
   "recordings.player.pause": {
     "message": "Mettre en pause",
     "sourceHash": "4f75079f7b4f29631f94ef5edcecf5217ad9cbb463c426df00cead8a109f22e4"
@@ -614,6 +678,10 @@
   "recordings.player.position": {
     "message": "Position de lecture",
     "sourceHash": "d8aa68e4c085e924e52bbc3449ec38547c4b07f829265fe99a1e2ed87741f066"
+  },
+  "recordings.player.previousMark": {
+    "message": "Marque précédente",
+    "sourceHash": "63cb209878158d14f7162d1e3d280c0bd4c0147d207e3b64da1de7a54a94b48c"
   },
   "recordings.player.speed": {
     "message": "Vitesse de lecture {rate}×",
