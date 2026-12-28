@@ -84,6 +84,26 @@
     "message": "{name} odškrtnuto",
     "sourceHash": "01b3287fca2d58430f506f355948f94ede634ea971c3d81de1894acf8139fe0a"
   },
+  "tasks.activity.repeatChanged": {
+    "message": "Opakování změněno: {rule}",
+    "sourceHash": "8e848d8359c2e5b1d103e8de9590850d0513ac447bc2802cb5ae72e964027a83"
+  },
+  "tasks.activity.repeatSet": {
+    "message": "Nastaveno opakování: {rule}",
+    "sourceHash": "8c1139165a8224966c734428d966a1430df126f32ce8ce09a5a01a437cc484c3"
+  },
+  "tasks.activity.repeatStopped": {
+    "message": "Opakování zastaveno",
+    "sourceHash": "7bf913cef85608b09889e1a0b831af5388df2281aad814fe850783dc50e8864e"
+  },
+  "tasks.activity.skippedLast": {
+    "message": "Přeskočeno {from}, poslední výskyt",
+    "sourceHash": "481c8882fb7546e56e81169c3f537aa424e6d2ba506bbaf3b0e25a54748a6a98"
+  },
+  "tasks.activity.skippedTo": {
+    "message": "Přeskočeno {from}, nyní termín {to}",
+    "sourceHash": "fabaa284b385147ad2a8e647b07e1a7f14382c10169ee4c5de58eb44491fdff9"
+  },
   "tasks.activity.statusChanged": {
     "message": "Stav změněn z {from} na {to}",
     "sourceHash": "8298920d1e78499a6f5995704bec5b2deb5fd54100dd84ef656b44286b2dc004"
@@ -1513,8 +1533,8 @@
     "sourceHash": "90a2d934b85800f4314d455b2a928224dcb1ea5d896d6f69821a126bb27c7f38"
   },
   "tasks.queryHelp.is": {
-    "message": "open, closed, overdue, parent, subtask",
-    "sourceHash": "b19a2ef910217b8755da5a5cc27e24269b885c2f5a67c81b2879696f9f9bf1dc"
+    "message": "open, closed, overdue, repeating, subtask",
+    "sourceHash": "f76250359138a6a7af7d04622cb63c9bdb68c0748ab6a9beaf50863d7dfe8a27"
   },
   "tasks.queryHelp.label": {
     "message": "Název označení",
@@ -1559,6 +1579,267 @@
   "tasks.quickcreatetask.taskCreated": {
     "message": "Úkol byl vytvořen",
     "sourceHash": "323a6792629e2fa4111ac9ad3cd81cc863d5142b769ee0ceb4135741753d3cd6"
+  },
+  "tasks.repeat.afterCompletion": {
+    "message": "Po dokončení",
+    "sourceHash": "9edfe22abec82f60390e67e1afb0cae7ca03d2e787c692f94baa2c8c547d2cb9"
+  },
+  "tasks.repeat.cancel": {
+    "message": "Zrušit",
+    "sourceHash": "004d3e0364c218997885ba6fe6069a92aedd5f8e66aebe280e0ef0a03ab55c40"
+  },
+  "tasks.repeat.completed": {
+    "message": "{title} dokončeno",
+    "sourceHash": "16a50c64af5cd50e34a686cdfeeed7b4edd36df874c393b4f3b5a629b2a7368f"
+  },
+  "tasks.repeat.dayAfterDone": {
+    "message": "Den po dokončení",
+    "sourceHash": "0978c7ed048357c53e8b6d3537d40b475736aaca3493a16ff32741174859fd00"
+  },
+  "tasks.repeat.daysAfterDone": {
+    "message": {
+      "one": "{count} den po dokončení",
+      "few": "{count} dny po dokončení",
+      "many": "{count} dní po dokončení",
+      "other": "{count} dní po dokončení"
+    },
+    "sourceHash": "1f73dd4efba8704d3214389dfdd11d9cf42cd5758f533dc67218370d46c29a01"
+  },
+  "tasks.repeat.due": {
+    "message": "Termín",
+    "sourceHash": "191fee05e27abdbfe3c7a4ad776119138438d6b0f9845805b9498decda7dc83f"
+  },
+  "tasks.repeat.ends": {
+    "message": "Konec",
+    "sourceHash": "2cebc51ceaa35786c810634d2701c7e60dda0827e809366d21ce318c99b32df9"
+  },
+  "tasks.repeat.every": {
+    "message": "Každých",
+    "sourceHash": "5698095fd6ff2ddcdc65baa03c9293f5c9084c0445fa3f64d2b5e0468c0d06f0"
+  },
+  "tasks.repeat.everyDay": {
+    "message": "Každý den",
+    "sourceHash": "ab9363f7bcc5e6a80de89f0b91930c037bbba94bfca87d9092713d349fc28e5f"
+  },
+  "tasks.repeat.everyDays": {
+    "message": {
+      "one": "Každý {count}. den",
+      "few": "Každé {count} dny",
+      "many": "Každých {count} dní",
+      "other": "Každých {count} dní"
+    },
+    "sourceHash": "bbc1317eb0a592f49106b3880f42831613b309933d25144a633b25d9a66738ed"
+  },
+  "tasks.repeat.everyMonth": {
+    "message": "Každý měsíc",
+    "sourceHash": "b8b29d64e9a9e1a4023b9bc8f19036fc0d16846175d7142fdbc7003fe52dc6b8"
+  },
+  "tasks.repeat.everyMonths": {
+    "message": {
+      "one": "Každý {count}. měsíc",
+      "few": "Každé {count} měsíce",
+      "many": "Každých {count} měsíců",
+      "other": "Každých {count} měsíců"
+    },
+    "sourceHash": "7a721d6812e395822f08bae36436df53f8004dc398e1beb307841540796daf33"
+  },
+  "tasks.repeat.everyNamedDay": {
+    "message": "{day} každý týden",
+    "sourceHash": "9747461341ef0599be1e22eb787f6f06e2419bce484264c069e05a4e307f6887"
+  },
+  "tasks.repeat.everyWeekOn": {
+    "message": "Každý týden: {days}",
+    "sourceHash": "b512aaf70ce22f3cba2a128eccd63ff977f2d3d84accfa1d3f7ab0d34d721eee"
+  },
+  "tasks.repeat.everyWeekday": {
+    "message": "Každý pracovní den",
+    "sourceHash": "ca5affb2521b5249aeb6101a1f93b1c339a102f9f1e73c8701a96290cb4e3983"
+  },
+  "tasks.repeat.everyWeeksOn": {
+    "message": {
+      "one": "Každý {count}. týden: {days}",
+      "few": "Každé {count} týdny: {days}",
+      "many": "Každých {count} týdnů: {days}",
+      "other": "Každých {count} týdnů: {days}"
+    },
+    "sourceHash": "d6713a6e733be6656698e9ecaa89a63eaa61837df24f750ab81ae3de11145fae"
+  },
+  "tasks.repeat.firstDue": {
+    "message": "První termín",
+    "sourceHash": "5d65eea65d359ccce068316c6b72cf588cf48cd237584caa8c25d24dcc587aac"
+  },
+  "tasks.repeat.ifFinishedToday": {
+    "message": "Pokud ji dokončíte dnes, další termín {date}",
+    "sourceHash": "a71f4c078e3d37f87e806cd67259f62fa4f4c2faa65ea1bee4855ea7faa0e1d3"
+  },
+  "tasks.repeat.keepsRuleNext": {
+    "message": "Zachovává rozvrh: {rule}. Další termín {date}.",
+    "sourceHash": "583823f30cc4ef716926c9b8ab014c39821be2edd805d8ba29e169ae1be19c1f"
+  },
+  "tasks.repeat.lastDay": {
+    "message": "Poslední den",
+    "sourceHash": "1aaaf1b33c5dba7695144a0f101826f97f709669231f97e5487674425808e3b5"
+  },
+  "tasks.repeat.monthAfterDone": {
+    "message": "1 měsíc po dokončení",
+    "sourceHash": "92da06882a700d396c397b2c41d516d95bf0a6ae84b0b77643a6b2a6990bada2"
+  },
+  "tasks.repeat.monthsAfterDone": {
+    "message": {
+      "one": "{count} měsíc po dokončení",
+      "few": "{count} měsíce po dokončení",
+      "many": "{count} měsíců po dokončení",
+      "other": "{count} měsíců po dokončení"
+    },
+    "sourceHash": "f86ea310737808727dd565f8ba81cb26cee099259e0347422f11fc94a884382b"
+  },
+  "tasks.repeat.moveDate": {
+    "message": "Přesunout termín",
+    "sourceHash": "df8564f78238099ebc2310b1de54b95cb5127ea295292f000b00be69ebe5a875"
+  },
+  "tasks.repeat.moveTo": {
+    "message": "Přesunout na {date}?",
+    "sourceHash": "b0a795d9621ed88b5e64e0cb1f94f794035fff1c4bd588d3b5c0b8b8dfed3cfc"
+  },
+  "tasks.repeat.never": {
+    "message": "Nikdy",
+    "sourceHash": "18c4f75b7616e8914c58d9d6325ccd3cf21299402cdf5d55eec85eaf3021e5e2"
+  },
+  "tasks.repeat.nextDueDates": {
+    "message": "Další termíny: {dates}",
+    "sourceHash": "146ad189c39ebb9c92341e7760cbc8d836d0ca7ccd9bdcbd456de4ea1e8c65ac"
+  },
+  "tasks.repeat.nextKept": {
+    "message": "Další úkol byl ponechán, protože obsahuje změny.",
+    "sourceHash": "779c1dcbaab69cecbe53e800d38fb5046c27f07e5f7614825d6e18893a473daa"
+  },
+  "tasks.repeat.noMoreDates": {
+    "message": "Toto je poslední",
+    "sourceHash": "ceb7e65828ffea6a00b9cab1bef4347918c9d9f3f2de0be44bc0761483af545e"
+  },
+  "tasks.repeat.onASchedule": {
+    "message": "Podle rozvrhu",
+    "sourceHash": "dbe0a2f30542520912a17199d3a7bf503f83239e708047947af7eca13d9094ff"
+  },
+  "tasks.repeat.onDate": {
+    "message": "K datu",
+    "sourceHash": "d886846d26d15282d47083cf8721f6c45a0e0a1d780689592b60c088b1da16d3"
+  },
+  "tasks.repeat.remove": {
+    "message": "Odebrat opakování",
+    "sourceHash": "29775c8dc23ecd97c198a1efc3bfec4804c5c7edbb87ba1322221accf9cc4fa6"
+  },
+  "tasks.repeat.removeDate": {
+    "message": "Odebrat",
+    "sourceHash": "5447ecd6848d5ee5bed5f958d5199c5dad98083f7c7314232bd906befc1158d9"
+  },
+  "tasks.repeat.removeDueDate": {
+    "message": "Odebrat termín?",
+    "sourceHash": "1c46e9814b14906530d78a80af46a7070afefdbc0bdab275fce9495004e5b525"
+  },
+  "tasks.repeat.removingStopsRepeat": {
+    "message": "Opakující se úkol potřebuje termín. Odebráním termínu se zastaví i opakování.",
+    "sourceHash": "65a5eadad1ade66992ecdae1f7c4f99939d7a71e148911a17ce2200a13d85884"
+  },
+  "tasks.repeat.repeat": {
+    "message": "Opakování",
+    "sourceHash": "d18aa5fa49c130848a64a096e1cfdffbba4e8a10c31f1c57709fb6d3ffa5c8c6"
+  },
+  "tasks.repeat.repeatMenu": {
+    "message": "Opakovat…",
+    "sourceHash": "bea70ee6395439445f035bdfadd58b34405cb94324efa24bf885a2bb53468d79"
+  },
+  "tasks.repeat.repeats": {
+    "message": "Opakuje se",
+    "sourceHash": "2c0595cf67f455300d449330cd3aa06854cb49818d32a5a7696f812bc024b88b"
+  },
+  "tasks.repeat.repeatsLabel": {
+    "message": "Opakuje se: {rule}. Upravit opakování",
+    "sourceHash": "9e7486e8425020103b8058a1253152ecaa1641c99080a5fe79882f5f94a3626f"
+  },
+  "tasks.repeat.ruleFrom": {
+    "message": "{rule}, od {date}",
+    "sourceHash": "bfe72882ef903e8e770d884de59d1250da4822a722b7a2fee29e071a23746c1f"
+  },
+  "tasks.repeat.save": {
+    "message": "Uložit",
+    "sourceHash": "6a0155de15bd87757c94360e084d72b1428f49130cbd150e9740f3d9e9008ed0"
+  },
+  "tasks.repeat.seriesHistory": {
+    "message": "Historie série",
+    "sourceHash": "5c38c478897a1d026dd3cc25226da873294e34b7e2648e3914e60f30258e2750"
+  },
+  "tasks.repeat.skip": {
+    "message": "Přeskočit výskyt",
+    "sourceHash": "7410fb67242bf2b69cfd544d3ce7ec78e840e679d2662f4194b4763f93fc2076"
+  },
+  "tasks.repeat.startsFromACopy": {
+    "message": "Úkol je dokončen, takže opakování začne od nové kopie.",
+    "sourceHash": "405749a4ffc8e4203403ab8547ca8f2f5e4dcf81d5699fbfb3cf352f37bbbc59"
+  },
+  "tasks.repeat.stop": {
+    "message": "Zastavit opakování",
+    "sourceHash": "289ed3dda101e718a9ed015beca4459830972f9d6dfbb986088053a1db221f91"
+  },
+  "tasks.repeat.thisAndFuture": {
+    "message": "Tento a budoucí výskyty",
+    "sourceHash": "5f46f9211cd76de9543b5190799e6ef627c407e52b323983695f7f68eaf895ab"
+  },
+  "tasks.repeat.thisOnly": {
+    "message": "Pouze tento výskyt",
+    "sourceHash": "8acaaf64a28d360472969409b48e02c57a13614a2181579cba3646e4fe3fab17"
+  },
+  "tasks.repeat.unit": {
+    "message": "Jednotka",
+    "sourceHash": "2ae4531a72f9bdc7ae0362c910c8d4e6c847e77b7ad809cd2897e6cada9b8df1"
+  },
+  "tasks.repeat.unitDays": {
+    "message": {
+      "one": "den",
+      "few": "dny",
+      "many": "dní",
+      "other": "dní"
+    },
+    "sourceHash": "5e4d799d2c89ddf2913ff7f7fac8966e2a575e720fa1b42f226510ca61309be4"
+  },
+  "tasks.repeat.unitMonths": {
+    "message": {
+      "one": "měsíc",
+      "few": "měsíce",
+      "many": "měsíců",
+      "other": "měsíců"
+    },
+    "sourceHash": "059b8b9018adc4513c5aff4f2535c82644a96e9d9b03430c03558db713dffab8"
+  },
+  "tasks.repeat.unitWeeks": {
+    "message": {
+      "one": "týden",
+      "few": "týdny",
+      "many": "týdnů",
+      "other": "týdnů"
+    },
+    "sourceHash": "7d756d0a2e98fb2e2ddbf96ac629c57da630ed87f5c1fe426b5d9685fc8ee281"
+  },
+  "tasks.repeat.until": {
+    "message": "{rule}, do {date}",
+    "sourceHash": "01c19cd72d3ed57d3952b4d6fd64a9dc51af0587fc524d6509b928d26afc9ebd"
+  },
+  "tasks.repeat.weekAfterDone": {
+    "message": "1 týden po dokončení",
+    "sourceHash": "9664416d9b36ca837dd87d9183305cc3c2e1c6285d19ddc9398c2297db63c0a5"
+  },
+  "tasks.repeat.weekdays": {
+    "message": "Dny v týdnu",
+    "sourceHash": "7e527d7429443f9c9e2aee781b2b9658a4f6de78238a9baf9b9720447908bc65"
+  },
+  "tasks.repeat.weeksAfterDone": {
+    "message": {
+      "one": "{count} týden po dokončení",
+      "few": "{count} týdny po dokončení",
+      "many": "{count} týdnů po dokončení",
+      "other": "{count} týdnů po dokončení"
+    },
+    "sourceHash": "a9016f03a821423224b484ee4e92cd0c132e6fdaa096b5f8f239ae627fa856b8"
   },
   "tasks.resources.addNoteFileOrLink": {
     "message": "Přidat poznámku, soubor nebo odkaz",
@@ -4386,6 +4667,10 @@
   "tasks.taskssearch.valuePreviousCycle": {
     "message": "Předchozí",
     "sourceHash": "20690d89e6c5ee3ff349691dba1b390fe651599d20ec1b93debd6bd88449616b"
+  },
+  "tasks.taskssearch.valueRepeating": {
+    "message": "Opakující se",
+    "sourceHash": "62607689a4d61ac04eff9407bd05e69116d1bb9ae2e69ff76a8a6d230c47d62e"
   },
   "tasks.taskssearch.valueStarted": {
     "message": "Zahájené",

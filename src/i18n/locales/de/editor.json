@@ -1382,6 +1382,98 @@
     "message": "Fortschritt des YouTube-Videos",
     "sourceHash": "b210f387b3c3836aee1eaf5be197cb0f1429d92e6a5e81cfa09c2ce46cada6f4"
   },
+  "editor.footnotes.backToText": {
+    "message": "Zurück zum Text",
+    "sourceHash": "3b25a89b9f78667fe54eef493cf5158a3dccac1d6a061586bebc5d4662381997"
+  },
+  "editor.footnotes.cite": {
+    "message": "Zitieren",
+    "sourceHash": "0ab68aec24fd33b27ca906e9a540f2a0560423f55fb1b986e2ed5690b03e39bb"
+  },
+  "editor.footnotes.citeAgain": {
+    "message": "Erneut zitieren",
+    "sourceHash": "d87362e4bef737b4f53285b38455cef473904e6fd041dd273d8b76f86a3872a5"
+  },
+  "editor.footnotes.delete": {
+    "message": "Löschen",
+    "sourceHash": "6b73f0542d827792bad622cf00b2e67fa88602e29d775e5c90faff9dac6e7160"
+  },
+  "editor.footnotes.done": {
+    "message": "Fertig",
+    "sourceHash": "8ed956acf90b1d7c47d50ec36a4231e1077706776721e6a33270675b4108f95a"
+  },
+  "editor.footnotes.edit": {
+    "message": "Fußnote bearbeiten",
+    "sourceHash": "7910de6a4658ebcf09014908ff2a234d6655da3da13f29670d3ba65a99752cf2"
+  },
+  "editor.footnotes.empty": {
+    "message": "Leere Fußnote",
+    "sourceHash": "8d18259c834359d66b3da7b5de15efc84d3d4a7a743032d8217052b0c4bd9e25"
+  },
+  "editor.footnotes.footnote": {
+    "message": "Fußnote",
+    "sourceHash": "515b682d5d871fcbc3830ff9fec739c8c0041654de20fa0b7a9d85bd53356ee7"
+  },
+  "editor.footnotes.footnotes": {
+    "message": "Fußnoten",
+    "sourceHash": "5bbc577ccafb7e1474990c572967cf5ee263d9b129090516d164497aa183a198"
+  },
+  "editor.footnotes.goTo": {
+    "message": "Zur Fußnote springen",
+    "sourceHash": "8e65c0976f94bedb8a077feeb4abe87a8cb84562715393062c6d719c035828cb"
+  },
+  "editor.footnotes.label": {
+    "message": "Bezeichnung",
+    "sourceHash": "cf2a4e0681bf89e60f9e9f375958ea418335611031328d3e0f8adb293acfa7ad"
+  },
+  "editor.footnotes.labelInvalid": {
+    "message": "Bezeichnungen dürfen nicht leer sein oder Leerzeichen bzw. Klammern enthalten",
+    "sourceHash": "aafe77a6cb4935700e4db3dab5327fe98a80bb9bb333fa59c4e6f75582164871"
+  },
+  "editor.footnotes.labelTaken": {
+    "message": "Eine andere Fußnote verwendet diese Bezeichnung bereits",
+    "sourceHash": "5e39b077a337a1b687788caa5916aaa417a29b0699b04c13dc7a1687272d8dde"
+  },
+  "editor.footnotes.linksAndTagsWork": {
+    "message": "[[-Links und #Tags funktionieren hier",
+    "sourceHash": "d37c6a7b14f376a14750bbadb5f9af584148a0e2a2fbb35c963ef91507176089"
+  },
+  "editor.footnotes.missing": {
+    "message": "wird zitiert, hat aber keine Definition",
+    "sourceHash": "01045b5057cb49c37c16c9b1eb738364a282e81debc76b1a4c3e4a9063e56b09"
+  },
+  "editor.footnotes.newFootnote": {
+    "message": "Neue Fußnote",
+    "sourceHash": "901e307064481ac0c0698a19b60c56940bb8b9b7dda5bf17744d1a78c7a976f0"
+  },
+  "editor.footnotes.newLine": {
+    "message": "Neue Zeile",
+    "sourceHash": "78ec17f5baac5ffd4fb985194a02ff719bd2d3c3e6c61e6ccfef39e9bcc0092f"
+  },
+  "editor.footnotes.notCited": {
+    "message": "Nicht zitiert",
+    "sourceHash": "053f2b311c7daa49f3ba4d0791ccc914b63db9d099c81d0fc43eb34dcac49507"
+  },
+  "editor.footnotes.placeholder": {
+    "message": "Fußnote schreiben…",
+    "sourceHash": "f49569947af66cd3b8462f660c0d9bdac1ace60d08acc1d1713b1862e31128a3"
+  },
+  "editor.footnotes.remove": {
+    "message": "Fußnote entfernen",
+    "sourceHash": "3907a0aa70536c1e29c897d2496b3427f403406f5619f82798821678af2e35bd"
+  },
+  "editor.footnotes.renameLabel": {
+    "message": "Bezeichnung umbenennen…",
+    "sourceHash": "ff0ebb7f7add8f534385dc31867aa6b4a08d65ecd0e1969ec221edfab0e8ea90"
+  },
+  "editor.footnotes.title": {
+    "message": "Fußnote {number}",
+    "sourceHash": "79e8c57cdc86fb7332b15889a86aff17e11741a8b101a474fb1c0193986f1cee"
+  },
+  "editor.footnotes.writeIt": {
+    "message": "Jetzt schreiben",
+    "sourceHash": "e4d789b3836a3c1cd0a17c1ef0a66f11c7f9eb025914142cf497e00353103fc0"
+  },
   "editor.inlinewritingassistantpopover.applyingChanges": {
     "message": "Änderungen werden angewendet…",
     "sourceHash": "04773a4406d54f283f80880722e60e20a87297e2b0dc980dab2a39ee15dca5e0"
@@ -1571,6 +1663,14 @@
     "message": "{property} auf {type} ändern",
     "sourceHash": "df06cfed0b983dce60a34c918fd81d766db547693b9250ca643466b6cde7399f"
   },
+  "editor.rawfrontmattereditor.copiedToClipboard": {
+    "message": "In die Zwischenablage kopiert",
+    "sourceHash": "decc0287b052fc836419a69d81ff4bbf31349cdab55dbf031fce50d0d2c00971"
+  },
+  "editor.rawfrontmattereditor.copyProperties": {
+    "message": "Eigenschaften kopieren",
+    "sourceHash": "897e4186c3ffbc6c757b446f59f89c5a21c2c567478bae234fe92354fdd975b6"
+  },
   "editor.rawfrontmattereditor.couldNotSaveFrontmatter": {
     "message": "Frontmatter konnte nicht gespeichert werden.",
     "sourceHash": "53f59d284f8b816e565e0e2692ec082172fa51430464af1b797fae58c8e505ba"
@@ -1578,6 +1678,10 @@
   "editor.rawfrontmattereditor.duplicateKey": {
     "message": "Diese Eigenschaft kommt mehrfach vor",
     "sourceHash": "23a5b3e48c894e50686703735bfbc21e2b7dc2d61e188cc97912ec738f7b6b66"
+  },
+  "editor.rawfrontmattereditor.editingRequiresPro": {
+    "message": "Nur lesbar — Bearbeiten der Eigenschaften erfordert Pro.",
+    "sourceHash": "42666238de852396ef17a61cd2a71cc81e11baedff8ffee5d672efc64ab82aed"
   },
   "editor.rawfrontmattereditor.escToDismiss": {
     "message": "Esc zum Schließen",
@@ -1666,6 +1770,10 @@
   "editor.rawfrontmattereditor.unclosedQuote": {
     "message": "Das Anführungszeichen in Zeile {line} wird nie geschlossen",
     "sourceHash": "bd8ec8b31f80f4545fe122c44193d1b457146b1edd43c6f335366201da8a9432"
+  },
+  "editor.rawfrontmattereditor.upgradeToPro": {
+    "message": "Auf Pro umsteigen",
+    "sourceHash": "3160986319c8c7252d2133dc9d677518906b9bdb0a062ed3e83131bd807eefcc"
   },
   "editor.rawfrontmattereditor.usingLastSavedProperties": {
     "message": "Letzte gespeicherte Eigenschaften werden verwendet",
@@ -1818,6 +1926,10 @@
     "message": "Kontrollkästchen, Häkchen, Aufgabenliste",
     "sourceHash": "a6ba067fbe4047a742068199d044b1627b9b8d7a24be6c2b1c7625496b9d10f3"
   },
+  "editor.slash.search.citation": {
+    "message": "zitat",
+    "sourceHash": "ee31624f47255affcd64c82ea205296f3eeb52ed3a2338c77c955e2706f4cf07"
+  },
   "editor.slash.search.clearColor": {
     "message": "Farbe entfernen, Farbe zurücksetzen, Farbe löschen",
     "sourceHash": "d95504d90ae23095d3320bf5aea3332e79d5478ccf62a329dbb54761fcdbda1f"
@@ -1901,6 +2013,10 @@
   "editor.slash.search.fontColor": {
     "message": "Schriftfarbe, Textfarbe, Schriftfarbe ändern",
     "sourceHash": "53417b6b3bdb5bd3dab41e190ba2e67ff9b9d79454f113cee951dd808c0ee7db"
+  },
+  "editor.slash.search.footnote": {
+    "message": "fußnote",
+    "sourceHash": "6823ecf788ebda84297d7cc1a3af62185baa0e34234b2208cddf72d06e2be886"
   },
   "editor.slash.search.formula": {
     "message": "Formel, Gleichung, Mathe",
@@ -2121,6 +2237,10 @@
   "editor.slash.search.red": {
     "message": "rot, Rot",
     "sourceHash": "e2e6ba83a09c563659d9b2adfaccff39f48f6a13e76c551b93eeda4d520f7771"
+  },
+  "editor.slash.search.reference": {
+    "message": "verweis",
+    "sourceHash": "11f8016d5ad08b58ab28c607a894c05d914e1a9e238e3c91e00ced97c08d4470"
   },
   "editor.slash.search.references": {
     "message": "Verweise, Referenzen, Quellen, Literatur",

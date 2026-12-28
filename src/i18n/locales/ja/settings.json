@@ -1354,8 +1354,8 @@
     "sourceHash": "7a13b013e1af2aa88f6e6aa2b5b4e4969f9a225cf0d09d3c74bb0bc8218e0ad8"
   },
   "settings.editor.frontmatter.editANoteSYAMLPropertiesDirectlyAtThe": {
-    "message": "ノートの YAML プロパティをエディタの先頭で直接編集できます。無効な YAML は、修正されるまで下書きとして保持されます。",
-    "sourceHash": "a8592993857d526465bd0075c41e82c46f2fcddb12e5c3f9cee18f243c3a6a23"
+    "message": "ノートの YAML プロパティをエディタの上部に表示します。編集は Pro の機能です。無効な YAML は、修正されるまで下書きとして保持されます。",
+    "sourceHash": "a767500b18fc2b3605ae43d15f578b8f120b5532eebbd6a567801685c6088a6d"
   },
   "settings.editor.frontmatter.showRawFrontmatterInEditor": {
     "message": "エディタで Raw Frontmatter を表示{value}",
@@ -1448,6 +1448,14 @@
   "settings.editor.overscroll": {
     "message": "オーバースクロール",
     "sourceHash": "00f26c4eb59d4965da08d728b3fe9dfd138c74854b8b5ee470131c320c60d97a"
+  },
+  "settings.editor.paper": {
+    "message": "用紙",
+    "sourceHash": "0508f52f2b6d87e5ccb83591105d7b2c49eee6351a4ba447be6fd2f55edefe98"
+  },
+  "settings.editor.paperDescription": {
+    "message": "すべてのノートの背景に表示されます。ノートごとの設定は、ノートヘッダーから開く「ノートの外観」で変更できます。",
+    "sourceHash": "8fcae6dd7f85b06cbf54e899ea6fba96afd4bef04c33d16fba8d7b3f5eeb5ab5"
   },
   "settings.editor.paperType": {
     "message": "用紙の種類",
@@ -2895,6 +2903,10 @@
     "message": "新しいタブを開く",
     "sourceHash": "1cb4703c65030b905ee10b75e72f7bb8d1a83297b0c196a0d748583c1c291f2b"
   },
+  "settings.preferences.openProject": {
+    "message": "プロジェクトを開く",
+    "sourceHash": "293cbb61ed29f4706daa058119dc004cadcbc5511cec44cd927513b654fef3f9"
+  },
   "settings.preferences.openViews": {
     "message": "ビューを開く",
     "sourceHash": "47f9a94d57206a7fee6dbfc8653c8e4faaa0dc932c2d3be55d0780be2ed76dee"
@@ -2931,6 +2943,10 @@
     "message": "保存形式",
     "sourceHash": "c291116e72841a755dbf59a4c14cc61056451c5f6737430ab58a20f534740afa"
   },
+  "settings.preferences.selectAProject": {
+    "message": "プロジェクトを選択",
+    "sourceHash": "c4314b6c0d902311fbaef967ced8102bfa8561d3e9c2a5bccfa6653a27a87a64"
+  },
   "settings.preferences.selectFontForAllOfOctarineApartFromEditor": {
     "message": "Octarine 全体のフォントを選択（エディタを除く）",
     "sourceHash": "3011fb01498a00d60d22ad94540ebb1e60799bb62a020f7632ac0b7062cad666"
@@ -2958,6 +2974,14 @@
   "settings.preferences.startup": {
     "message": "起動",
     "sourceHash": "ded001598a7a9130edfe0fb3630e97750c260a05b474669aa192318fa29164b7"
+  },
+  "settings.preferences.startupProject": {
+    "message": "プロジェクト",
+    "sourceHash": "18b487db41d469b8b47d5dca888105dd67d639546f6e06fd1b51c1edd345ac0e"
+  },
+  "settings.preferences.startupProjectDescription": {
+    "message": "未選択、またはアーカイブ・削除されている場合は、代わりに最後に表示していたタブが開きます",
+    "sourceHash": "17055a7e2ca0cf20bbfedc93391b9adc15873e4ae094ed85a569daf3c9b156d7"
   },
   "settings.preferences.storageWillRemainToBeYyyyMMDd": {
     "message": "保存時の形式は yyyy-MM-dd のままです。",

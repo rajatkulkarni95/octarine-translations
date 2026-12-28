@@ -919,6 +919,10 @@
     "message": "已存在名为 {name} 的分栏",
     "sourceHash": "4afcf9d64b480feef1cea074b275107cb9fe7839dede381e01963c54c29763fa"
   },
+  "native.core.tasks.aFinishedTaskCannotRepeat": {
+    "message": "已完成的任务不能重复：请先重新打开它",
+    "sourceHash": "ecdfde6284dcbf82fcfb89d08e43208916c8dc8ce83b1957c57a9cbfeca11b16"
+  },
   "native.core.tasks.aLabelNamedAlreadyExists": {
     "message": "已存在名为 {name} 的标记",
     "sourceHash": "27fcc24d2d4a5d22e14929183146114c7cea0ab6a9fc2fcd4ac07081aa2cf349"
@@ -958,6 +962,10 @@
   "native.core.tasks.aSubtaskCannotHaveSubtasks": {
     "message": "子任务不能再包含子任务",
     "sourceHash": "1361a3625accfa4669c970a117c2475d3a7eae8fa6707b3e393124e9c1be213a"
+  },
+  "native.core.tasks.aSubtaskCannotRepeat": {
+    "message": "子任务不能单独重复：请先停止重复，或设置其父任务重复",
+    "sourceHash": "089af36d1b1c200a9d97b968f490dadbc21c236695bc110b7fc6064118a7e905"
   },
   "native.core.tasks.aTaskCannotBeItsOwnParent": {
     "message": "任务不能作为自己的父任务",
@@ -1383,6 +1391,46 @@
     "message": "文档未通过校验，恢复记录已保留",
     "sourceHash": "c997ecdce090e5d8723f596c09380aec594e86a063f21c5c90958fe5ab0a039d"
   },
+  "native.core.tasks.repeatCannotEndBeforeTheDueDate": {
+    "message": "重复结束日期不能早于截止日期",
+    "sourceHash": "c7ad0cacbcfb241c31cbec3c91aa8a1704f548be3d7a3bc1958c9946a85afc96"
+  },
+  "native.core.tasks.repeatEndMustBeADate": {
+    "message": "重复结束日期必须为 YYYY-MM-DD 格式",
+    "sourceHash": "5b04669aea4bb90ac0dc65818564a20c7f69195a10de6b58a938534e6b00faf7"
+  },
+  "native.core.tasks.repeatIntervalMustBe1To999": {
+    "message": "重复间隔必须是 1 到 999 之间的整数",
+    "sourceHash": "4c36b3a1892ec577e8b127c38b12cb9f3037d7c0e9c65d2c93f4f0983fa2e90a"
+  },
+  "native.core.tasks.repeatIsFromANewerVersion": {
+    "message": "此重复由更新版本的 Octarine 创建：请更新应用，或在完成任务前移除该重复",
+    "sourceHash": "84856933f0cbc50cd963a568826969d77fd38420e2d96a92cf499c35098b53ab"
+  },
+  "native.core.tasks.repeatModeMustBeFixedOrCompletion": {
+    "message": "重复模式必须是 fixed 或 completion",
+    "sourceHash": "ce33d47d48ebcc6bb05a41a652e05324f50f697e5d503f0977679c2df9ee3af5"
+  },
+  "native.core.tasks.repeatMustBeARule": {
+    "message": "无法读取此任务的重复设置：请重新设置或移除",
+    "sourceHash": "9d02ca9a61850b8ab6cf04cf6f856b062e580dab13b065d8d6db6f9b2040481b"
+  },
+  "native.core.tasks.repeatNeedsADueDate": {
+    "message": "重复需要截止日期",
+    "sourceHash": "62e99b5d4989465c0fec65ab6dbdd7c652407253e9e2fefb2104e6294b0dce89"
+  },
+  "native.core.tasks.repeatNeedsAWeekday": {
+    "message": "每周计划至少需要选择一个星期",
+    "sourceHash": "b7dd0180def6b3048f1187c039dd48a29bd7639901d2fac49e081da25fdb1c5a"
+  },
+  "native.core.tasks.repeatUnitMustBeDayWeekOrMonth": {
+    "message": "重复单位必须是日、周或月",
+    "sourceHash": "c574937b6333c1cedd0cc65ffb998ec173d327b886ee1290a7f363c24edf136e"
+  },
+  "native.core.tasks.repeatWeekdaysMustBeMoToSu": {
+    "message": "重复星期必须是 MO、TU、WE、TH、FR、SA 或 SU",
+    "sourceHash": "3bc696da63fe068ba9d796b46943a27c43ece6742ccf7839b1d629ca0f174f20"
+  },
   "native.core.tasks.replace": {
     "message": "替换 {value}：{e}",
     "sourceHash": "08ed55cb3179b20de3b370f4ca587dcab4a4ab110bf9d4434ddbf164396f6be4"
@@ -1482,6 +1530,10 @@
   "native.core.tasks.theKeyIsAlreadyUsedByAProject": {
     "message": "键 {key} 已被某个项目使用",
     "sourceHash": "7ea84ba2a7a8cb9314f611705c7755b8e091ff55fbcd59e638dcff897f857110"
+  },
+  "native.core.tasks.theTaskDoesNotRepeat": {
+    "message": "此任务未设置重复，或已完成",
+    "sourceHash": "8ba3a8ebd2d933fa52b14c7a0546716fc6507eb5f2796b02e29f5b53cc55381e"
   },
   "native.core.tasks.typeDoesNotExist": {
     "message": "类型 {kind} 不存在",

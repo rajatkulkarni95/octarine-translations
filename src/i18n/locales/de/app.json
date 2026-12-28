@@ -1665,17 +1665,48 @@
     "message": "Passe Breite, Schriftarten und Typografie dieser Notiz an.",
     "sourceHash": "54c00b67e15b5a4a7e8545aa8905ce27f9436ac9bab9cf25290a0057f6fe2857"
   },
+  "app.breadcrumb.noteAppearancePopover.editorSetting": {
+    "message": "Editor-Einstellung",
+    "sourceHash": "c4220f68fac263d88ed48f3f3a9ad0ef7a84cdbc75681812aa76a14245408bda"
+  },
+  "app.breadcrumb.noteAppearancePopover.followsEditorSettings": {
+    "message": "Folgt deinen Editor-Einstellungen",
+    "sourceHash": "f5ad5f34e158c6050958d81da1dca23386ae9f71e7ec3581f5e16ada640d5ca3"
+  },
   "app.breadcrumb.noteAppearancePopover.headingFont": {
     "message": "Überschriften-Schrift",
     "sourceHash": "9ebe66d9c36457dbb72ab94a67540ea986159be790ebe72f3ac10a473b457131"
+  },
+  "app.breadcrumb.noteAppearancePopover.notUsedAtFullWidth": {
+    "message": "Wird bei voller Breite nicht verwendet",
+    "sourceHash": "ca6d04a1604f6f3431c5b707121e7a61c283692b8b8897c2677f99338f4feef3"
   },
   "app.breadcrumb.noteAppearancePopover.noteAppearance": {
     "message": "Notiz-Darstellung",
     "sourceHash": "de1283bea6058815731a189a27a370d184ac6241e4f085cbca401cf227754e02"
   },
+  "app.breadcrumb.noteAppearancePopover.resetAll": {
+    "message": "Alle zurücksetzen",
+    "sourceHash": "2d89ad7fc1da9d565d3a5f18d38045ba4c9b5e20b403d91e9662628ce366571a"
+  },
+  "app.breadcrumb.noteAppearancePopover.resetSetting": {
+    "message": "{setting} zurücksetzen",
+    "sourceHash": "a020091d708521cb21a240fb8c14de3aad954bcbe1282ef71bc8d42981e5fbc2"
+  },
+  "app.breadcrumb.noteAppearancePopover.sameAsEditor": {
+    "message": "Wie Editor",
+    "sourceHash": "8584a471ea45ce66d4aef7752850c96b866789d50f98ed00641093fd00938417"
+  },
   "app.breadcrumb.noteAppearancePopover.sameAsEditorFont": {
     "message": "Wie Editor-Schrift",
     "sourceHash": "56baec0b34d9140508b137e740ffa6b71816bb20f6a23f6209e846564d94eec4"
+  },
+  "app.breadcrumb.noteAppearancePopover.settingsChanged": {
+    "message": {
+      "one": "{count} Einstellung für diese Notiz geändert",
+      "other": "{count} Einstellungen für diese Notiz geändert"
+    },
+    "sourceHash": "b93c2fdfb06c67d34231fec32b5738246bfc5d4495d29c3a41b115ab9ab3acd2"
   },
   "app.breadcrumb.noteAppearancePopover.systemFonts": {
     "message": "Systemschriften",
@@ -8178,6 +8209,26 @@
     "message": "Öffnendes einfaches Anführungszeichen",
     "sourceHash": "81d3a6a378e47bf0a20f7195ff1ba5b9d2b3c36335674af38b6529870f928c79"
   },
+  "app.settings.paperCrosses": {
+    "message": "Kreuze",
+    "sourceHash": "fc8c34326cc135b394b7e5cb9352fcf1e25fb33aecd7ddc84e5ed32de81a3611"
+  },
+  "app.settings.paperDottedLines": {
+    "message": "Punktlinien",
+    "sourceHash": "d76a2fd348879691be2794fee9d0de5ef3c41fcd16fd1836819818c3bad9d470"
+  },
+  "app.settings.paperIsometric": {
+    "message": "Isometrisch",
+    "sourceHash": "d516ca3d7b47db80043da6ac7a0ad87f9c22bd2695648b089f3df4b10f1fb508"
+  },
+  "app.settings.paperLedger": {
+    "message": "Kontoblatt",
+    "sourceHash": "bb54ad1917e60b21d01002f882d9ca84bad2b2f5ed86fc200edca2a2281eecd4"
+  },
+  "app.settings.paperMargin": {
+    "message": "Rand",
+    "sourceHash": "db920f109378cef4e0c628d5cfbad99a713ad1e36601e2037bf6d9a6eca4edf3"
+  },
   "app.settings.plusMinus": {
     "message": "Plus/Minus",
     "sourceHash": "ef716595336400ae8fcce8ba316d39d4398266c1d87ad251b457c3aac06e3397"
@@ -8621,6 +8672,10 @@
   "app.shortcuts.focusPropertiesPanel": {
     "message": "Eigenschaftenbereich fokussieren",
     "sourceHash": "e8a3cb85cedf2a04378014e1c30dec6cc32fd3eda4736c1cc41718a31a2a3221"
+  },
+  "app.shortcuts.footnote": {
+    "message": "Fußnote",
+    "sourceHash": "c204b71f1486d8a0a848e843cf2a2651496459a1740502eb1afa4d928194013d"
   },
   "app.shortcuts.general": {
     "message": "Allgemein",

@@ -1360,8 +1360,8 @@
     "sourceHash": "7a13b013e1af2aa88f6e6aa2b5b4e4969f9a225cf0d09d3c74bb0bc8218e0ad8"
   },
   "settings.editor.frontmatter.editANoteSYAMLPropertiesDirectlyAtThe": {
-    "message": "Edite as propriedades YAML de uma nota diretamente no topo do editor. YAML inválido é mantido como rascunho até ser corrigido.",
-    "sourceHash": "a8592993857d526465bd0075c41e82c46f2fcddb12e5c3f9cee18f243c3a6a23"
+    "message": "Mostre as propriedades YAML de uma nota no topo do editor. Editá-las é um recurso do Pro; YAML inválido é mantido como rascunho até ser corrigido.",
+    "sourceHash": "a767500b18fc2b3605ae43d15f578b8f120b5532eebbd6a567801685c6088a6d"
   },
   "settings.editor.frontmatter.showRawFrontmatterInEditor": {
     "message": "Mostrar frontmatter bruto no editor{value}",
@@ -1454,6 +1454,14 @@
   "settings.editor.overscroll": {
     "message": "Rolagem extra",
     "sourceHash": "00f26c4eb59d4965da08d728b3fe9dfd138c74854b8b5ee470131c320c60d97a"
+  },
+  "settings.editor.paper": {
+    "message": "Papel",
+    "sourceHash": "0508f52f2b6d87e5ccb83591105d7b2c49eee6351a4ba447be6fd2f55edefe98"
+  },
+  "settings.editor.paperDescription": {
+    "message": "Exibido atrás de todas as notas. Uma nota pode usar o seu próprio em Aparência da nota.",
+    "sourceHash": "8fcae6dd7f85b06cbf54e899ea6fba96afd4bef04c33d16fba8d7b3f5eeb5ab5"
   },
   "settings.editor.paperType": {
     "message": "Tipo de papel",
@@ -2911,6 +2919,10 @@
     "message": "Abrir nova aba",
     "sourceHash": "1cb4703c65030b905ee10b75e72f7bb8d1a83297b0c196a0d748583c1c291f2b"
   },
+  "settings.preferences.openProject": {
+    "message": "Abrir projeto",
+    "sourceHash": "293cbb61ed29f4706daa058119dc004cadcbc5511cec44cd927513b654fef3f9"
+  },
   "settings.preferences.openViews": {
     "message": "Abrir visualizações",
     "sourceHash": "47f9a94d57206a7fee6dbfc8653c8e4faaa0dc932c2d3be55d0780be2ed76dee"
@@ -2947,6 +2959,10 @@
     "message": "Formato de salvamento",
     "sourceHash": "c291116e72841a755dbf59a4c14cc61056451c5f6737430ab58a20f534740afa"
   },
+  "settings.preferences.selectAProject": {
+    "message": "Selecionar um projeto",
+    "sourceHash": "c4314b6c0d902311fbaef967ced8102bfa8561d3e9c2a5bccfa6653a27a87a64"
+  },
   "settings.preferences.selectFontForAllOfOctarineApartFromEditor": {
     "message": "Selecionar a fonte para todo o Octarine (exceto o Editor)",
     "sourceHash": "3011fb01498a00d60d22ad94540ebb1e60799bb62a020f7632ac0b7062cad666"
@@ -2974,6 +2990,14 @@
   "settings.preferences.startup": {
     "message": "Inicialização",
     "sourceHash": "ded001598a7a9130edfe0fb3630e97750c260a05b474669aa192318fa29164b7"
+  },
+  "settings.preferences.startupProject": {
+    "message": "Projeto",
+    "sourceHash": "18b487db41d469b8b47d5dca888105dd67d639546f6e06fd1b51c1edd345ac0e"
+  },
+  "settings.preferences.startupProjectDescription": {
+    "message": "Se nenhum for selecionado, ou se ele estiver arquivado ou excluído, será aberta sua última aba visualizada",
+    "sourceHash": "17055a7e2ca0cf20bbfedc93391b9adc15873e4ae094ed85a569daf3c9b156d7"
   },
   "settings.preferences.storageWillRemainToBeYyyyMMDd": {
     "message": "O armazenamento continuará sendo yyyy-MM-dd.",
