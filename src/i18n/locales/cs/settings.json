@@ -107,6 +107,10 @@
     "message": "Příchozí",
     "sourceHash": "4aa73b608ae38eff43665553286a365c3c3885bf5b6a4e8734e0d88dc3d049fc"
   },
+  "settings.ai.ignored.monthly": {
+    "message": "Měsíční",
+    "sourceHash": "c428d49b0968c0b4282c92ee0ce754b4fc7a8cce98a6588a7c594d008f5df932"
+  },
   "settings.ai.ignored.noMatchingFoldersOrNotes": {
     "message": "Nenalezeny žádné odpovídající složky ani poznámky.",
     "sourceHash": "1ec07348f3b620e0b19bdeacbe1cc4c0a97f9d1795de7393560b98a209b77404"
@@ -114,6 +118,10 @@
   "settings.ai.ignored.nothingIsIgnoredYet": {
     "message": "Zatím není nic ignorováno.",
     "sourceHash": "eb304208a783f7b20ceab00cf9417ed39b5b184b15f9efa0ca3838942e3d77a3"
+  },
+  "settings.ai.ignored.quarterly": {
+    "message": "Čtvrtletní",
+    "sourceHash": "265c1f4c28ddce2513dd62043fbeeb117606b13a968a1f607ef8249c7d5ad913"
   },
   "settings.ai.ignored.remove": {
     "message": "Odebrat {id}",

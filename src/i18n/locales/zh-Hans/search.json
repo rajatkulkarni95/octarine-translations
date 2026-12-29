@@ -2395,6 +2395,10 @@
     "message": "启动行为，启动时，启动设置，开机行为，启动选项",
     "sourceHash": "0b3162d64a8dcdf0b563acacc01ef8e33625f30c81e69f5a7d3d6c6179c3a859"
   },
+  "search.components.Settings.settingsSearch.startupProject": {
+    "message": "启动时打开项目, 启动, 自动打开, 开机, 项目, open project on startup",
+    "sourceHash": "d836682b8f64c0afc01a1e70cfbfd84e710e336c01b06da57c65370a1ee894e9"
+  },
   "search.components.Settings.settingsSearch.status": {
     "message": "状态，任务状态，笔记状态，进度，状态栏",
     "sourceHash": "cd70a755e6832b7cc8ba27f753c726df7dfa2574c8e4219403d2152b1cc88a5e"

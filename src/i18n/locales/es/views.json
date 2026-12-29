@@ -147,9 +147,17 @@
     "message": "Bandeja de entrada",
     "sourceHash": "b178de362e06c1e67d15ce609f506c915f5c1e20f9885e869e594b47e13b965f"
   },
+  "views.filterOptions.location.Monthly": {
+    "message": "Mensual",
+    "sourceHash": "0173704dc76aeea41459065907cc6b794181c3224ce3034405b22c2cffdd67a9"
+  },
   "views.filterOptions.location.Notes": {
     "message": "Notas",
     "sourceHash": "a26dee2d02a09ff751f72f3671d8be83446b8724d0c7d4f9f1301c0c77fa2dda"
+  },
+  "views.filterOptions.location.Quarterly": {
+    "message": "Trimestral",
+    "sourceHash": "1febb1ef43f2a448b464638d15b0a2d8bb278b9b2a2aa686e36f56bdec3f3dbd"
   },
   "views.filterOptions.location.Templates": {
     "message": "Plantillas",

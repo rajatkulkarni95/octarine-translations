@@ -1655,6 +1655,10 @@
     "message": "Immagine SVG",
     "sourceHash": "d75992d5faf744ff89bef5a66a9e0c51fea47bb006505503daaa968bab1411eb"
   },
+  "editor.rawfrontmattereditor.addProperties": {
+    "message": "Aggiungi proprietà",
+    "sourceHash": "3b0c91a62b49272a079b8a041ec12c2fb51f709caa625e6a69a73b2d85929c91"
+  },
   "editor.rawfrontmattereditor.addValue": {
     "message": "Aggiungi “{value}” come nuovo valore",
     "sourceHash": "ecbfe528618aa0220d099c4a6d0785a2ec3899192fee90777778e63f2a67646a"

@@ -39,6 +39,14 @@
     "message": "削除されたステータス",
     "sourceHash": "bb067e80648a0ea592d1f11ad439290a07255c4cc0abe40e4c9a9dcc76f238c5"
   },
+  "tasks.activity.movedOnce": {
+    "message": "この回のみ {from} から {to} に移動",
+    "sourceHash": "fd6ee7195831a8a72d6a984369c9694bdcddee043fc74880018e924c35b4a6d5"
+  },
+  "tasks.activity.movedSeries": {
+    "message": "この回以降を {from} から {to} に移動: {rule}",
+    "sourceHash": "70244c47abe23d38c1a1597594e59acc466922980a24dc5c1079a38960f4e4f2"
+  },
   "tasks.activity.noChangesDays": {
     "message": {
       "other": "過去{count}日間に変更はありません"
@@ -1402,8 +1410,8 @@
     "sourceHash": "a6c1f76f28026dfb2e9e3b786e9d1a011c4b7e1be5c118161b2bba6a13203be3"
   },
   "tasks.queryHelp.due": {
-    "message": "overdue, today, <7d",
-    "sourceHash": "252cb385c1bb32e77f82a535ca6f2667834b9ca151b2642024badf83c52564ff"
+    "message": "overdue, today, this-week, <7d",
+    "sourceHash": "dfb63c196528df24e5800020c37727b2e8e79c9c0e225f7c3eae85349e0ae35e"
   },
   "tasks.queryHelp.has": {
     "message": "due, labels, comments, プロパティ…",
@@ -4419,6 +4427,14 @@
     "message": "サブタスク",
     "sourceHash": "9ea6f0c26f7b4522a5a96833145ec28f9385c2bb5d30d7159af9f7527b526a69"
   },
+  "tasks.taskssearch.valueNextMonth": {
+    "message": "来月",
+    "sourceHash": "a9d382abd9c327db730a23bdc162afe63af780119682eae2c6b965f6cb110f5a"
+  },
+  "tasks.taskssearch.valueNextWeek": {
+    "message": "来週",
+    "sourceHash": "0509c6cedfc4424c8bb3d11ed09179f907056f6ea1c1eaca223f50cfd41e6372"
+  },
   "tasks.taskssearch.valueOpen": {
     "message": "未完了",
     "sourceHash": "0a8463be8f83abb8035f140e387020b6dbf1da94bb0d61d053f849e49b130138"
@@ -4444,6 +4460,14 @@
   "tasks.taskssearch.valueStarted": {
     "message": "開始済み",
     "sourceHash": "0a484c6dac9e494ec458e487b95f64c018f6fcc0ffd5c91abdb1576b0fc6e60c"
+  },
+  "tasks.taskssearch.valueThisMonth": {
+    "message": "今月",
+    "sourceHash": "ad9e50e1f49a500fd404efa9774aef67ef7f60bd3d6afed7ccab36972193b56b"
+  },
+  "tasks.taskssearch.valueThisWeek": {
+    "message": "今週",
+    "sourceHash": "6faff661ccb64977f387c882668d68d7629e6321234c3a51b0ed77cdd14ee9fc"
   },
   "tasks.taskssearch.valueToday": {
     "message": "今日",
