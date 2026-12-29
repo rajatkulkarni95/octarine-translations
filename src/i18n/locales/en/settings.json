@@ -107,6 +107,10 @@
     "message": "Inbox",
     "description": "Settings ai.ignored: visible label or message."
   },
+  "settings.ai.ignored.monthly": {
+    "message": "Monthly",
+    "description": "Settings ai.ignored: root item covering the workspace's monthly notes folder."
+  },
   "settings.ai.ignored.noMatchingFoldersOrNotes": {
     "message": "No matching folders or notes.",
     "description": "Settings ai.ignored: visible label or message."
@@ -114,6 +118,10 @@
   "settings.ai.ignored.nothingIsIgnoredYet": {
     "message": "Nothing is ignored yet.",
     "description": "Settings ai.ignored: visible label or message."
+  },
+  "settings.ai.ignored.quarterly": {
+    "message": "Quarterly",
+    "description": "Settings ai.ignored: root item covering the workspace's quarterly notes folder."
   },
   "settings.ai.ignored.remove": {
     "message": "Remove {id}",

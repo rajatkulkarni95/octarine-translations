@@ -19,6 +19,14 @@
     "message": "Delete Daily Note",
     "description": "User-facing display text in src/components/Calendar/index.tsx. Preserve identifiers and user values."
   },
+  "copy.components.Calendar.index.deleteMonthlyNote": {
+    "message": "Delete Monthly Note",
+    "description": "Calendar context menu: deletes the monthly note."
+  },
+  "copy.components.Calendar.index.deleteQuarterlyNote": {
+    "message": "Delete Quarterly Note",
+    "description": "Calendar context menu: deletes the quarterly note."
+  },
   "copy.components.Calendar.index.deleteWeeklyNote": {
     "message": "Delete Weekly Note",
     "description": "User-facing display text in src/components/Calendar/index.tsx. Preserve identifiers and user values."

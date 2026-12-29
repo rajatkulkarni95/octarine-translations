@@ -1651,6 +1651,10 @@
     "message": "SVG Image",
     "description": "Mermaid download native save-dialog format filter. Keep SVG unchanged."
   },
+  "editor.rawfrontmattereditor.addProperties": {
+    "message": "Add properties",
+    "description": "Editor raw frontmatter (YAML properties) box at the top of a note: quiet one-line prompt shown when the note has no properties; clicking it opens the YAML editor."
+  },
   "editor.rawfrontmattereditor.addValue": {
     "message": "Add “{value}” as a new value",
     "description": "Editor raw frontmatter (YAML properties) box at the top of a note: autocomplete option that keeps a typed list or tag value that no other note uses yet. value is the typed text."

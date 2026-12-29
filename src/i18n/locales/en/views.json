@@ -145,9 +145,17 @@
     "message": "Inbox",
     "description": "Display label for canonical LOCATION filter option Inbox. Never change the underlying value or translate custom property values."
   },
+  "views.filterOptions.location.Monthly": {
+    "message": "Monthly",
+    "description": "Display label for canonical LOCATION filter option Monthly. Never change the underlying value or translate custom property values."
+  },
   "views.filterOptions.location.Notes": {
     "message": "Notes",
     "description": "Display label for canonical LOCATION filter option Notes. Never change the underlying value or translate custom property values."
+  },
+  "views.filterOptions.location.Quarterly": {
+    "message": "Quarterly",
+    "description": "Display label for canonical LOCATION filter option Quarterly. Never change the underlying value or translate custom property values."
   },
   "views.filterOptions.location.Templates": {
     "message": "Templates",

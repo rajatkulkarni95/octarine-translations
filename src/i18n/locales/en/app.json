@@ -255,6 +255,10 @@
     "message": "Backlinks for",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.calendarNotes": {
+    "message": "Calendar notes",
+    "description": "Ask Octarine step label: the agent listed daily, weekly, monthly or quarterly notes."
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.checkboxes": {
     "message": "Checkboxes",
     "description": "askOctarine / chatMessage / agentTraceFormat: application-owned label or notification."
@@ -2112,6 +2116,10 @@
     "message": "Open in New Tab",
     "description": "calendar / calendarNoteCell: application-owned label or notification."
   },
+  "app.calendar.chooseMonth": {
+    "message": "Choose month and year",
+    "description": "Accessible name of the calendar button that shows the year and opens the month picker."
+  },
   "app.calendar.collapseCalendar": {
     "message": "Collapse Calendar",
     "description": "calendar: application-owned label or notification."
@@ -2204,6 +2212,14 @@
     "message": "Next Month",
     "description": "calendar: application-owned label or notification."
   },
+  "app.calendar.openMonth": {
+    "message": "Open month",
+    "description": "Calendar keyboard shortcut: opens the monthly note for the month on screen."
+  },
+  "app.calendar.openQuarter": {
+    "message": "Open quarter",
+    "description": "Calendar keyboard shortcut: opens the quarterly note for the month on screen."
+  },
   "app.calendar.pinToSidebar": {
     "message": "Move to sidebar",
     "description": "Calendar popover: button that docks the calendar in the sidebar instead of the titlebar popover."
@@ -2219,6 +2235,10 @@
   "app.calendar.previousMonth": {
     "message": "Previous Month",
     "description": "calendar: application-owned label or notification."
+  },
+  "app.calendar.quarters": {
+    "message": "Quarters",
+    "description": "Accessible name of the calendar's row of four quarter buttons."
   },
   "app.calendar.selectFocusedDate": {
     "message": "Select Focused Date",
@@ -2440,6 +2460,10 @@
     "message": "Go to Date",
     "description": "commands / useGotoDateActions: application-owned label or notification."
   },
+  "app.commands.useGotoDateActions.monthlyNote": {
+    "message": "Monthly note",
+    "description": "Command palette subtitle beside a month, such as October 2026."
+  },
   "app.commands.useGotoDateActions.nextMonday": {
     "message": "Next Monday",
     "description": "commands / useGotoDateActions: application-owned label or notification."
@@ -2447,6 +2471,18 @@
   "app.commands.useGotoDateActions.openDailyNote": {
     "message": "Open daily note",
     "description": "Command palette result for a typed date, which is shown beside it."
+  },
+  "app.commands.useGotoDateActions.quarterlyNote": {
+    "message": "Quarterly note",
+    "description": "Command palette subtitle beside a quarter, such as Q3 2026."
+  },
+  "app.commands.useGotoDateActions.thisMonth": {
+    "message": "This Month",
+    "description": "Command palette result that opens the current monthly note."
+  },
+  "app.commands.useGotoDateActions.thisQuarter": {
+    "message": "This Quarter",
+    "description": "Command palette result that opens the current quarterly note."
   },
   "app.commands.useGotoDateActions.thisWeek": {
     "message": "This Week",
@@ -4057,6 +4093,13 @@
     "message": "Delete {value} {value1}?",
     "description": "fileTree / commands / deleteEntityDialog: application-owned label or notification."
   },
+  "app.fileTree.commands.deleteEntityDialog.includesCalendarNotes": {
+    "message": {
+      "one": "This also deletes {count} monthly or quarterly note that isn't shown in the file tree.",
+      "other": "This also deletes {count} monthly or quarterly notes that aren't shown in the file tree."
+    },
+    "description": "Extra warning when deleting a folder that holds calendar notes, which the file tree hides."
+  },
   "app.fileTree.commands.deleteEntityDialog.yesDelete": {
     "message": "Yes, Delete",
     "description": "fileTree / commands / deleteEntityDialog: application-owned label or notification."
@@ -4873,8 +4916,8 @@
     "description": "graph: application-owned label or notification."
   },
   "app.graph.toggleDailyWeekly": {
-    "message": "Toggle Daily / Weekly",
-    "description": "graph: application-owned label or notification."
+    "message": "Toggle Calendar Notes",
+    "description": "Graph toolbar tooltip: shows or hides daily, weekly, monthly and quarterly notes."
   },
   "app.graph.toggleInbox": {
     "message": "Toggle Inbox",
@@ -6505,8 +6548,8 @@
     "description": "notes / references / referenceFiltersPopover: application-owned label or notification."
   },
   "app.notes.references.referenceFiltersPopover.dailyNotes": {
-    "message": "Daily notes",
-    "description": "References sheet filter menu and filter chips: folder filter value for the daily notes folder"
+    "message": "Calendar notes",
+    "description": "References sheet filter menu and filter chips: folder filter bucket covering daily, weekly, monthly and quarterly notes"
   },
   "app.notes.references.referenceFiltersPopover.filter": {
     "message": "Filter",
@@ -6926,6 +6969,14 @@
   "app.pdf.pDFExportMissingChunkViewportNodes": {
     "message": "PDF export: missing chunk viewport nodes",
     "description": "pdf: application-owned label or notification."
+  },
+  "app.periodNotes.quarter": {
+    "message": "Q{quarter}",
+    "description": "Short name of a calendar quarter on a button, such as Q4."
+  },
+  "app.periodNotes.quarterAndYear": {
+    "message": "Q{quarter} {year}",
+    "description": "Title of a quarterly note, such as Q4 2026."
   },
   "app.popout.askOctarinePopoutPage.loading": {
     "message": "Loading…",
@@ -7866,8 +7917,8 @@
     "description": "search / workspace: application-owned label or notification."
   },
   "app.search.workspace.dailyDesk": {
-    "message": "Daily Desk",
-    "description": "search / workspace: application-owned label or notification."
+    "message": "Calendar",
+    "description": "search / workspace: scope covering daily, weekly, monthly and quarterly notes."
   },
   "app.search.workspace.filters": {
     "message": "Filters",
@@ -10783,7 +10834,7 @@
     "description": "useAskOctarine: application-owned label or notification."
   },
   "app.useAskOctarine.focusContextsSoftHintsNotFiltersAContext": {
-    "message": "\n\nFocus contexts (soft hints, not filters): {value}. A context may be a note, folder, tag, or date filter. Only pass paths returned as notes by a tool to read_note; use list_folder for folders and list_daily_notes for date ranges.",
+    "message": "\n\nFocus contexts (soft hints, not filters): {value}. A context may be a note, folder, tag, or date filter. Only pass paths returned as notes by a tool to read_note; use list_folder for folders and list_calendar_notes for date ranges.",
     "description": "useAskOctarine: application-owned explanatory message."
   },
   "app.useAskOctarine.moveHistoryIsIncomplete": {
