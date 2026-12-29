@@ -255,6 +255,10 @@
     "message": "Enlaces entrantes de",
     "sourceHash": "1c661fe06f305c32209130dafb9680ca7933173875a182ebe30b993dbb8507ff"
   },
+  "app.askOctarine.chatMessage.agentTraceFormat.calendarNotes": {
+    "message": "Notas de calendario",
+    "sourceHash": "8f0c51d87e391272f8b7bb8098ba5fe3e9d7e31ae6dd2735367f9f1cdcdd27c8"
+  },
   "app.askOctarine.chatMessage.agentTraceFormat.checkboxes": {
     "message": "Casillas",
     "sourceHash": "324d0b1b2b8e98c4fe05f82763baf9b9e3867d0586d1dc865f7c1315c64a281c"
@@ -2115,6 +2119,10 @@
     "message": "Abrir en nueva pestaña",
     "sourceHash": "3951fe983bc3bd51080618d2a35cebb2157b201387ac249de3a92c010b8586a9"
   },
+  "app.calendar.chooseMonth": {
+    "message": "Elegir mes y año",
+    "sourceHash": "95f1a2e841ccaa2ce4937396a863ceaf42c5e8c19fec4cf7d1867a4003b6432d"
+  },
   "app.calendar.collapseCalendar": {
     "message": "Contraer calendario",
     "sourceHash": "1b9f485d24a5a9995f7d2c4f625171524b0809a42221fd9184e416dfaf5798a6"
@@ -2207,6 +2215,14 @@
     "message": "Mes siguiente",
     "sourceHash": "c94a7ecca2fc726a5db82a84429fe0bc606744432bf08002ca6ffa668f4685e9"
   },
+  "app.calendar.openMonth": {
+    "message": "Abrir mes",
+    "sourceHash": "8428f56c59c8f63e28b339d6371852999f185e8e17056db48ce656b8780d1a03"
+  },
+  "app.calendar.openQuarter": {
+    "message": "Abrir trimestre",
+    "sourceHash": "f9c7d8906aa35d65abf026186db0a96b051e7eaa74fab87802c1fdd39df4c31c"
+  },
   "app.calendar.pinToSidebar": {
     "message": "Mover a la barra lateral",
     "sourceHash": "fe302c28e6f32ad65a4f01aab09ed87f9b14dbfb01f75c35982e79133fb53295"
@@ -2222,6 +2238,10 @@
   "app.calendar.previousMonth": {
     "message": "Mes anterior",
     "sourceHash": "0d0004a42d5b5afb624fa037ed044256035a89e300cb28327f17ff896bc50e67"
+  },
+  "app.calendar.quarters": {
+    "message": "Trimestres",
+    "sourceHash": "8a727906b24bee010054a7a7fbabe090aad41f1e7461c17e4743e909452e7889"
   },
   "app.calendar.selectFocusedDate": {
     "message": "Seleccionar fecha enfocada",
@@ -2443,6 +2463,10 @@
     "message": "Ir a fecha",
     "sourceHash": "25e66ffea77bc4ac2b4f6be147879e19b37bcae3800f4c1bfd844b3390ca41ab"
   },
+  "app.commands.useGotoDateActions.monthlyNote": {
+    "message": "Nota mensual",
+    "sourceHash": "8361b57335f3859a608044bae1bdbe187e8159a256779a0a9dedaf1567a9f5f3"
+  },
   "app.commands.useGotoDateActions.nextMonday": {
     "message": "Próximo lunes",
     "sourceHash": "4eff20381f10a46ce98ff2dec04d3b47358fc0d81c3e2728289625437173eb83"
@@ -2450,6 +2474,18 @@
   "app.commands.useGotoDateActions.openDailyNote": {
     "message": "Abrir nota diaria",
     "sourceHash": "a98fcc8842520df2901ba5ebe084103dae74b0d93855ddd732cc6f4507e3c925"
+  },
+  "app.commands.useGotoDateActions.quarterlyNote": {
+    "message": "Nota trimestral",
+    "sourceHash": "8efcaa8e081b222680faf4014416ea4ec5008c4d2cc7370aa6d5d30aab53e6b4"
+  },
+  "app.commands.useGotoDateActions.thisMonth": {
+    "message": "Este mes",
+    "sourceHash": "b601609a85011cc7f748a7f9d4c55e8ae4f6ebfec049be5cf76897f010910b81"
+  },
+  "app.commands.useGotoDateActions.thisQuarter": {
+    "message": "Este trimestre",
+    "sourceHash": "d383737304522201a79229a34589a2ddedd23b33c5be996f8c07db396387870f"
   },
   "app.commands.useGotoDateActions.thisWeek": {
     "message": "Esta semana",
@@ -4059,6 +4095,14 @@
     "message": "¿Eliminar {value} {value1}?",
     "sourceHash": "465de620d2cfad72c35966c97d275973c23aa6838aa9ae4c5742d72aa6b87238"
   },
+  "app.fileTree.commands.deleteEntityDialog.includesCalendarNotes": {
+    "message": {
+      "one": "Esto también elimina {count} nota mensual o trimestral que no se muestra en el árbol de archivos.",
+      "many": "Esto también elimina {count} notas mensuales o trimestrales que no se muestran en el árbol de archivos.",
+      "other": "Esto también elimina {count} notas mensuales o trimestrales que no se muestran en el árbol de archivos."
+    },
+    "sourceHash": "e91649f07f59eb277bf0da531906d275fa78628a40d67c7ca4958aa517247c00"
+  },
   "app.fileTree.commands.deleteEntityDialog.yesDelete": {
     "message": "Sí, eliminar",
     "sourceHash": "2b9e0251d4a7071c911d6522706816208d803d69abf97b7bbf41847c52b09335"
@@ -4876,8 +4920,8 @@
     "sourceHash": "13d5e94635f6c4bbaa1875ed546f8adff36683eb2aedc8c5804364094046a609"
   },
   "app.graph.toggleDailyWeekly": {
-    "message": "Alternar nota diaria / semanal",
-    "sourceHash": "b55c5ae1c4c54e91779cb4e0897868067b1fdec212e5b78649390e288ea7bd3f"
+    "message": "Alternar notas de calendario",
+    "sourceHash": "a7f2b527ca043b2a381df21c493a0f492399cabf8af66ee9a620a6392e06206b"
   },
   "app.graph.toggleInbox": {
     "message": "Alternar Bandeja de entrada",
@@ -6516,8 +6560,8 @@
     "sourceHash": "a0f0cd56659d60fe87a9b4112da2f49729ed718f6fc2b0147742d576e62cc4b4"
   },
   "app.notes.references.referenceFiltersPopover.dailyNotes": {
-    "message": "Notas diarias",
-    "sourceHash": "44a9abda226077027f6adeb1da59fd43c7bcee5b0810fd32dba171821b151cbf"
+    "message": "Notas de calendario",
+    "sourceHash": "77d29f808ddbdfb65dc30642e7ab131115fd803b3767c74e80f675a2733f6e38"
   },
   "app.notes.references.referenceFiltersPopover.filter": {
     "message": "Filtrar",
@@ -6938,6 +6982,14 @@
   "app.pdf.pDFExportMissingChunkViewportNodes": {
     "message": "Exportación de PDF: faltan los nodos de la zona visible del fragmento",
     "sourceHash": "bcf020b303c5238b0db41a7d76a10777d79ccd139ae6de98ffde383565d5af1f"
+  },
+  "app.periodNotes.quarter": {
+    "message": "T{quarter}",
+    "sourceHash": "99b866ee1200ed2fd05a449fa337f9b925f1e3c66210402a98a0443165dca18a"
+  },
+  "app.periodNotes.quarterAndYear": {
+    "message": "T{quarter} {year}",
+    "sourceHash": "81e61e7fd7625ea1568bd2e8465157e0bb1e9388fcb479eaba512d4f108ba7a8"
   },
   "app.popout.askOctarinePopoutPage.loading": {
     "message": "Cargando…",
@@ -7888,8 +7940,8 @@
     "sourceHash": "d96e9a7ddb6b8ef09e5c5a9855acbb924a5ca09e6dcc2f8ea542629413741817"
   },
   "app.search.workspace.dailyDesk": {
-    "message": "Escritorio del día",
-    "sourceHash": "2cf3c728f7f16d9af2d2270553f6e84b9c1749ade60158ee5254afbba61133ce"
+    "message": "Calendario",
+    "sourceHash": "6e0cca2c4af6c7f4f5ca69a7cf5400f6eba1ff4d2c1b8709686de99d44d1d1b4"
   },
   "app.search.workspace.filters": {
     "message": "Filtros",
@@ -10808,8 +10860,8 @@
     "sourceHash": "3cbcaf40a27913e0079aff5035d5fb8e13120135839dcd33b55b4c3b3cce80c9"
   },
   "app.useAskOctarine.focusContextsSoftHintsNotFiltersAContext": {
-    "message": "\n\nContextos de enfoque (sugerencias, no filtros): {value}. Un contexto puede ser una nota, una carpeta, una etiqueta o un filtro por fecha. Pasa a read_note solo las rutas que una herramienta haya devuelto como notas; usa list_folder para carpetas y list_daily_notes para rangos de fechas.",
-    "sourceHash": "8249af781d4418db123c18619c83916f98637e94b32e18df2153972c306d52c4"
+    "message": "\n\nContextos de enfoque (sugerencias, no filtros): {value}. Un contexto puede ser una nota, una carpeta, una etiqueta o un filtro por fecha. Pasa a read_note solo las rutas que una herramienta haya devuelto como notas; usa list_folder para carpetas y list_calendar_notes para rangos de fechas.",
+    "sourceHash": "c46bd962cce20e8b6202903a934fb1e34696b0441d5a353a50f02f09526dd09c"
   },
   "app.useAskOctarine.moveHistoryIsIncomplete": {
     "message": "El historial de movimientos está incompleto",

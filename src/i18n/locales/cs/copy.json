@@ -19,6 +19,14 @@
     "message": "Smazat denní poznámku",
     "sourceHash": "8dbf87bb111a9954046dd66a0d322e4964af9401c7615e2f60c1c3e37a2f52a0"
   },
+  "copy.components.Calendar.index.deleteMonthlyNote": {
+    "message": "Smazat měsíční poznámku",
+    "sourceHash": "527e6248ecdacdee13b34a770c89b07c6d82410ab9e141d5b73864977a815068"
+  },
+  "copy.components.Calendar.index.deleteQuarterlyNote": {
+    "message": "Smazat čtvrtletní poznámku",
+    "sourceHash": "852260463ff7e17a368363da4ed900de6a44d7bff6784ba2dc5a6210cc0c1f36"
+  },
   "copy.components.Calendar.index.deleteWeeklyNote": {
     "message": "Smazat týdenní poznámku",
     "sourceHash": "c399e591161c75a5ba4d8e37091ea16787a200db2e40f5346e90547a6d17b0d6"
