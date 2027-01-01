@@ -309,7 +309,7 @@
     "description": "Workspace setup error, shown below a field. "
   },
   "onboarding.error.gitMissing": {
-    "message": "Git isn't installed on this computer. Install it, then try again.",
+    "message": "Octarine can't find Git on this computer. Install it, or if you already have, quit and reopen Octarine, then try again.",
     "description": "Workspace setup error, shown below a field. "
   },
   "onboarding.error.invalidName": {

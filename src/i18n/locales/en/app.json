@@ -4748,6 +4748,10 @@
     "message": "Repository cloned successfully",
     "description": "gitsync: application-owned label or notification."
   },
+  "app.gitsync.signInRequired": {
+    "message": "Git couldn't sign in to this repository. Use its SSH URL, or save an HTTPS login in Git and try again.",
+    "description": "gitsync: error shown when Git has no working HTTPS credentials for the remote repository."
+  },
   "app.gitsync.updatedFromOctarine": {
     "message": "Updated from Octarine",
     "description": "gitsync: application-owned label or notification."
