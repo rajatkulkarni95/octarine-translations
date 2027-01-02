@@ -3,33 +3,13 @@
     "message": "another project",
     "description": "Complete presentation message. Parameters are literal user or display values; do not translate their contents."
   },
-  "tasks.activity.changedVerb": {
-    "message": "changed",
-    "description": "Complete presentation message. Parameters are literal user or display values; do not translate their contents."
-  },
-  "tasks.activity.changesPerDay": {
-    "message": "Changes per day",
-    "description": "Accessible activity chart table caption."
-  },
-  "tasks.activity.changesPerWeek": {
-    "message": "Changes per week",
-    "description": "Accessible activity chart table caption."
-  },
   "tasks.activity.cliWriter": {
     "message": "CLI",
     "description": "Who wrote a task comment or change made with the Octarine command-line tool. Shown in place of \"Comment\" in a comment's header, and after the time on other activity. CLI means command-line interface."
   },
-  "tasks.activity.commentedOn": {
-    "message": "commented on",
-    "description": "Complete presentation message. Parameters are literal user or display values; do not translate their contents."
-  },
   "tasks.activity.createdAt": {
     "message": "Created {date}",
     "description": "Task creation date in activity timeline."
-  },
-  "tasks.activity.createdVerb": {
-    "message": "created",
-    "description": "Complete presentation message. Parameters are literal user or display values; do not translate their contents."
   },
   "tasks.activity.deletedOption": {
     "message": "a deleted option",
@@ -46,17 +26,6 @@
   "tasks.activity.movedSeries": {
     "message": "Moved this and future occurrences from {from} to {to}: {rule}",
     "description": "Activity entry of a repeating task; from and to are short dates, rule is a phrase like \"Every month\"."
-  },
-  "tasks.activity.noChangesDays": {
-    "message": {
-      "one": "No changes in the last {count} days",
-      "other": "No changes in the last {count} days"
-    },
-    "description": "Activity chart empty state for a range counted in days. Preserve existing invariant English wording."
-  },
-  "tasks.activity.noChangesYear": {
-    "message": "No changes in the last 1 year",
-    "description": "Activity chart empty state for the one-year range."
   },
   "tasks.activity.noProject": {
     "message": "no project",
@@ -114,128 +83,16 @@
     "message": "Status changed from {from} to {to}",
     "description": "Task activity timeline; from and to are status labels with glyphs."
   },
-  "tasks.activity.summary.daysOneTask": {
-    "message": {
-      "one": "{changes} change across {tasks} task in the last {days} days",
-      "other": "{changes} changes across {tasks} task in the last {days} days"
-    },
-    "description": "Activity chart complete summary. count selects changes; changes and tasks are styled numeric React slots. The key distinguishes a single task from multiple tasks and yearly from daily ranges."
-  },
-  "tasks.activity.summary.daysTasks": {
-    "message": {
-      "one": "{changes} change across {tasks} tasks in the last {days} days",
-      "other": "{changes} changes across {tasks} tasks in the last {days} days"
-    },
-    "description": "Activity chart complete summary. count selects changes; changes and tasks are styled numeric React slots. The key distinguishes a single task from multiple tasks and yearly from daily ranges."
-  },
-  "tasks.activity.summary.yearOneTask": {
-    "message": {
-      "one": "{changes} change across {tasks} task in the last 1 year",
-      "other": "{changes} changes across {tasks} task in the last 1 year"
-    },
-    "description": "Activity chart complete summary. count selects changes; changes and tasks are styled numeric React slots. The key distinguishes a single task from multiple tasks and yearly from daily ranges."
-  },
-  "tasks.activity.summary.yearTasks": {
-    "message": {
-      "one": "{changes} change across {tasks} tasks in the last 1 year",
-      "other": "{changes} changes across {tasks} tasks in the last 1 year"
-    },
-    "description": "Activity chart complete summary. count selects changes; changes and tasks are styled numeric React slots. The key distinguishes a single task from multiple tasks and yearly from daily ranges."
-  },
-  "tasks.activityChart.options.1Year": {
-    "message": "1 year",
-    "description": "ActivityChart option display label. Stored option values are not translated."
-  },
-  "tasks.activityChart.options.30Days": {
-    "message": "30 days",
-    "description": "ActivityChart option display label. Stored option values are not translated."
-  },
-  "tasks.activityChart.options.7Days": {
-    "message": "7 days",
-    "description": "ActivityChart option display label. Stored option values are not translated."
-  },
-  "tasks.activityChart.options.90Days": {
-    "message": "90 days",
-    "description": "ActivityChart option display label. Stored option values are not translated."
-  },
-  "tasks.activityChart.options.byLabel": {
-    "message": "By label",
-    "description": "ActivityChart option display label. Stored option values are not translated."
-  },
-  "tasks.activitychart.activity": {
-    "message": "Activity",
-    "description": "Tasks ActivityChart: label. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.byProject": {
-    "message": "By project",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.byStatus": {
-    "message": "By status",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.comments": {
-    "message": "Comments",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
   "tasks.activitychart.couldNotReadHistoryQueryerror": {
     "message": "Could not read history: {queryError}",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.created": {
-    "message": "Created",
     "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.activitychart.day": {
     "message": "Day",
     "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
-  "tasks.activitychart.noChanges": {
-    "message": "No changes",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.noLabel": {
-    "message": "No label",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.noProject": {
-    "message": "No project",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.other": {
-    "message": "Other",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.range": {
-    "message": "Range",
-    "description": "Tasks ActivityChart: aria-label. Placeholders are literal display values, not persisted identifiers."
-  },
   "tasks.activitychart.readingHistory": {
     "message": "Reading history…",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.recentActivity": {
-    "message": "Recent activity",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.removedProject": {
-    "message": "Removed project",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.stackBy": {
-    "message": "Stack by",
-    "description": "Tasks ActivityChart: aria-label. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.total": {
-    "message": "Total",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.week": {
-    "message": "Week",
-    "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.activitychart.weekOfBucketstarttolocaledatestringundefinedoptions": {
-    "message": "Week of {bucketStartTolocaledatestringUndefinedOptions}",
     "description": "Tasks ActivityChart: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.age.days": {
@@ -1002,6 +859,230 @@
     "message": "Resources {value}",
     "description": "ProjectOverview inline presentation sentence. Named slots preserve the existing React elements or literal display values and may be reordered; no HTML in translations."
   },
+  "tasks.projectProgress.addedCount": {
+    "message": {
+      "one": "{count} added",
+      "other": "{count} added"
+    },
+    "description": "Project Progress section. Expands the tasks added in the range."
+  },
+  "tasks.projectProgress.addedSentence": {
+    "message": {
+      "one": "{count} task added.",
+      "other": "{count} tasks added."
+    },
+    "description": "Project Progress section. Sentence under the progress headline, when nothing was finished in the range."
+  },
+  "tasks.projectProgress.ahead": {
+    "message": {
+      "one": "Done {count} day ahead of target.",
+      "other": "Done {count} days ahead of target."
+    },
+    "description": "Project Progress section. Under the progress headline of a finished project: days between its last finished task and its target date."
+  },
+  "tasks.projectProgress.allFinished": {
+    "message": {
+      "one": "{count} task, finished.",
+      "other": "All {count} tasks finished."
+    },
+    "description": "Project Progress section. Progress headline of a project at 100%."
+  },
+  "tasks.projectProgress.average": {
+    "message": {
+      "one": "You average {count}.",
+      "other": "You average {count}."
+    },
+    "description": "Project Progress section. Tasks finished per week over the last four weeks; follows how many a week are needed."
+  },
+  "tasks.projectProgress.averageLow": {
+    "message": "You average less than 1.",
+    "description": "Project Progress section. Fewer than one task finished per week lately; follows how many a week are needed."
+  },
+  "tasks.projectProgress.averageNone": {
+    "message": "None finished lately.",
+    "description": "Project Progress section. No task finished in the last four weeks; follows how many a week are needed."
+  },
+  "tasks.projectProgress.daysToGo": {
+    "message": {
+      "one": "{count} day to go",
+      "other": "{count} days to go"
+    },
+    "description": "Project Progress section. Time until a project's target date."
+  },
+  "tasks.projectProgress.down": {
+    "message": {
+      "one": "Down {count} point in {days} days.",
+      "other": "Down {count} points in {days} days."
+    },
+    "description": "Project Progress section. Progress headline: percentage points lost over the range, as when tasks are added; days is 7, 30, 90 or 365."
+  },
+  "tasks.projectProgress.finished": {
+    "message": {
+      "one": "{count} task finished.",
+      "other": "{count} tasks finished."
+    },
+    "description": "Project Progress section. Sentence under the progress headline: tasks finished in the range. The waiting sentence may follow it."
+  },
+  "tasks.projectProgress.finishedTitle": {
+    "message": "Finished",
+    "description": "Project Progress section. Heading of the tasks finished in the range."
+  },
+  "tasks.projectProgress.gainThisWeek": {
+    "message": "+{points} this week",
+    "description": "Project Progress section. Chip in a project's header: percentage points gained in the last 7 days."
+  },
+  "tasks.projectProgress.historySoon": {
+    "message": "Progress over time appears after the first week.",
+    "description": "Project Progress section. Under the progress headline of a project less than a week old."
+  },
+  "tasks.projectProgress.last30Days": {
+    "message": "Last 30 days",
+    "description": "Project Progress section. Range menu of a project's Progress section."
+  },
+  "tasks.projectProgress.last7Days": {
+    "message": "Last 7 days",
+    "description": "Project Progress section. Range menu of a project's Progress section."
+  },
+  "tasks.projectProgress.last90Days": {
+    "message": "Last 90 days",
+    "description": "Project Progress section. Range menu of a project's Progress section."
+  },
+  "tasks.projectProgress.lastFinished": {
+    "message": "Last finished: {task}, {when}.",
+    "description": "Project Progress section. Under the progress headline; task is its identifier such as EML-33, when is a short age such as 9d ago."
+  },
+  "tasks.projectProgress.lastYear": {
+    "message": "Last year",
+    "description": "Project Progress section. Range menu of a project's Progress section; the last 365 days."
+  },
+  "tasks.projectProgress.level": {
+    "message": {
+      "one": "No overall change in {count} day.",
+      "other": "No overall change in {count} days."
+    },
+    "description": "Project Progress section. Progress headline: tasks moved but the percentage is the same as when the range began."
+  },
+  "tasks.projectProgress.markCompleted": {
+    "message": "Mark the project completed",
+    "description": "Project Progress section. Button shown once every task in a project is finished."
+  },
+  "tasks.projectProgress.movedBackCount": {
+    "message": {
+      "one": "{count} moved back",
+      "other": "{count} moved back"
+    },
+    "description": "Project Progress section. Expands the tasks sent back or reopened in the range, such as from in review to in progress."
+  },
+  "tasks.projectProgress.needs": {
+    "message": {
+      "one": "Needs about {count} a week.",
+      "other": "Needs about {count} a week."
+    },
+    "description": "Project Progress section. Tasks to finish each week to reach the project's target date. A sentence on the recent average follows."
+  },
+  "tasks.projectProgress.noneStarted": {
+    "message": {
+      "one": "{count} task, not started.",
+      "other": "{count} tasks, none started."
+    },
+    "description": "Project Progress section. Progress headline of a project at 0%."
+  },
+  "tasks.projectProgress.notStarted": {
+    "message": "Not started",
+    "description": "Project Progress section. Progress chart legend: tasks in a to-do or backlog status."
+  },
+  "tasks.projectProgress.percent": {
+    "message": "{percent}%",
+    "description": "Project Progress section. A project's progress as a whole percentage."
+  },
+  "tasks.projectProgress.quiet": {
+    "message": {
+      "one": "Nothing moved in {count} day.",
+      "other": "Nothing moved in {count} days."
+    },
+    "description": "Project Progress section. Progress headline: no task changed status or arrived in the range."
+  },
+  "tasks.projectProgress.showFewer": {
+    "message": "Show fewer",
+    "description": "Project Progress section. Folds a list of tasks back to its first few."
+  },
+  "tasks.projectProgress.showMore": {
+    "message": {
+      "one": "Show {count} more",
+      "other": "Show {count} more"
+    },
+    "description": "Project Progress section. Shows the rest of a list of tasks."
+  },
+  "tasks.projectProgress.startedCount": {
+    "message": {
+      "one": "{count} started",
+      "other": "{count} started"
+    },
+    "description": "Project Progress section. Expands the tasks started in the range."
+  },
+  "tasks.projectProgress.tableCaption": {
+    "message": "Tasks by status over time",
+    "description": "Project Progress section. Caption of the progress chart's table for screen readers."
+  },
+  "tasks.projectProgress.target": {
+    "message": "Target {date}",
+    "description": "Project Progress section. Progress chart axis: the project's target date, as a short date."
+  },
+  "tasks.projectProgress.targetLater": {
+    "message": "Target {date} →",
+    "description": "Project Progress section. Progress chart axis: the target date, which lies beyond the chart's right edge."
+  },
+  "tasks.projectProgress.targetPassed": {
+    "message": {
+      "one": "{count} day past target",
+      "other": "{count} days past target"
+    },
+    "description": "Project Progress section. Follows the number of tasks left: how long ago the project's target date was."
+  },
+  "tasks.projectProgress.targetToday": {
+    "message": "target is today",
+    "description": "Project Progress section. Follows the number of tasks left: the project's target date is today."
+  },
+  "tasks.projectProgress.tasksLeft": {
+    "message": {
+      "one": "{count} task left",
+      "other": "{count} tasks left"
+    },
+    "description": "Project Progress section. Unfinished tasks before a project's target date; the time to go follows after a dot."
+  },
+  "tasks.projectProgress.today": {
+    "message": "Today",
+    "description": "Project Progress section. Progress chart axis."
+  },
+  "tasks.projectProgress.up": {
+    "message": {
+      "one": "Up {count} point in {days} days.",
+      "other": "Up {count} points in {days} days."
+    },
+    "description": "Project Progress section. Progress headline: percentage points gained over the range; days is 7, 30, 90 or 365."
+  },
+  "tasks.projectProgress.upNext": {
+    "message": "Up next",
+    "description": "Project Progress section. Heading of the one task to pick up next, when nothing moved."
+  },
+  "tasks.projectProgress.waiting": {
+    "message": "Waiting on your review",
+    "description": "Project Progress section. Heading of the tasks in review in a project's Progress section."
+  },
+  "tasks.projectProgress.waitingCount": {
+    "message": {
+      "one": "{count} is waiting on your review.",
+      "other": "{count} are waiting on your review."
+    },
+    "description": "Project Progress section. Sentence under the progress headline: tasks in review now. May follow the finished sentence."
+  },
+  "tasks.projectProgress.weeksToGo": {
+    "message": {
+      "one": "{count} week to go",
+      "other": "{count} weeks to go"
+    },
+    "description": "Project Progress section. Time until a project's target date."
+  },
   "tasks.projectTaskFields.addField": {
     "message": "Add field",
     "description": "Tasks ProjectSettings Task fields: button that opens a menu of hidden fields and properties to add."
@@ -1077,10 +1158,6 @@
   "tasks.projectdescription.projectDescription": {
     "message": "Project description",
     "description": "Tasks ProjectDescription: aria-label. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.projectoverview.activity": {
-    "message": "Activity",
-    "description": "Tasks ProjectOverview: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.projectoverview.addResource": {
     "message": "Add resource",
@@ -1851,6 +1928,63 @@
     },
     "description": "SpaceOverview inline presentation sentence. Named slots preserve the existing React elements or literal display values and may be reordered; no HTML in translations."
   },
+  "tasks.spaceProgress.finishedAcross": {
+    "message": {
+      "one": "{count} task finished across {projects} projects.",
+      "other": "{count} tasks finished across {projects} projects."
+    },
+    "description": "Space overview, projects section. Sentence under the headline; projects is always 2 or more."
+  },
+  "tasks.spaceProgress.gained": {
+    "message": "+{points}",
+    "description": "Space overview, projects section. Percentage points a project gained in the range."
+  },
+  "tasks.spaceProgress.inReview": {
+    "message": {
+      "one": "{count} in review",
+      "other": "{count} in review"
+    },
+    "description": "Space overview, projects section. Part of a project row's line of facts, after a dot."
+  },
+  "tasks.spaceProgress.lost": {
+    "message": "−{points}",
+    "description": "Space overview, projects section. Percentage points a project lost in the range."
+  },
+  "tasks.spaceProgress.manyQuiet": {
+    "message": {
+      "one": "{count} project has been quiet.",
+      "other": "{count} projects have been quiet."
+    },
+    "description": "Space overview, projects section. Sentence under the headline: how many projects had nothing move in the range."
+  },
+  "tasks.spaceProgress.movedMost": {
+    "message": {
+      "one": "{project} moved most, up {count} point.",
+      "other": "{project} moved most, up {count} points."
+    },
+    "description": "Space overview, projects section. Headline naming the project that gained the most percentage points in the range."
+  },
+  "tasks.spaceProgress.oneQuiet": {
+    "message": {
+      "one": "{project} has been quiet for {count} day.",
+      "other": "{project} has been quiet for {count} days."
+    },
+    "description": "Space overview, projects section. Sentence under the headline: the one project where nothing moved."
+  },
+  "tasks.spaceProgress.pointsChanged": {
+    "message": {
+      "one": "{count} percentage point in this range",
+      "other": "{count} percentage points in this range"
+    },
+    "description": "Space overview, projects section. Tooltip of the change beside a project's percentage; count can be negative."
+  },
+  "tasks.spaceProgress.quietFor": {
+    "message": {
+      "one": "quiet for {count} day",
+      "other": "quiet for {count} days"
+    },
+    "description": "Space overview, projects section. Part of a project row's line of facts, after a dot."
+  },
   "tasks.spaceactions.cancel": {
     "message": "Cancel",
     "description": "Tasks spaceActions: cancelText. Placeholders are literal display values, not persisted identifiers."
@@ -1900,10 +2034,6 @@
       "one": "{count} active",
       "other": "{count} active"
     },
-    "description": "Tasks SpaceOverview: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "tasks.spaceoverview.activity": {
-    "message": "Activity",
     "description": "Tasks SpaceOverview: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
   "tasks.spaceoverview.addATaskToThisSpace": {

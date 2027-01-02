@@ -3,33 +3,13 @@
     "message": "jiný projekt",
     "sourceHash": "04f17bd137ee2f095c222d0f3b68b6e63626205a838cd4e67c077db3eb9a9961"
   },
-  "tasks.activity.changedVerb": {
-    "message": "změnil",
-    "sourceHash": "8744ef638add9983c070a1607cb728f6cf0837300195d497b07b092392daa7cb"
-  },
-  "tasks.activity.changesPerDay": {
-    "message": "Změny za den",
-    "sourceHash": "b84f60fd77a3481d5ab406122831947780202a314206db09c1914465878f2acd"
-  },
-  "tasks.activity.changesPerWeek": {
-    "message": "Změny za týden",
-    "sourceHash": "f8e943b3ee22f350f2deac36951bf084214401560064da928fa9b9d2c6a81b5c"
-  },
   "tasks.activity.cliWriter": {
     "message": "CLI",
     "sourceHash": "51b41f30d808138eee73bc7d2700557b0c6af130506f4ec204780c65826b97dc"
   },
-  "tasks.activity.commentedOn": {
-    "message": "okomentoval",
-    "sourceHash": "510ef261042b4f459e3bf40913b4c3efa9a9ab044fada410e15ba447a452b7b9"
-  },
   "tasks.activity.createdAt": {
     "message": "Vytvořeno {date}",
     "sourceHash": "b808671ed226ba8dd621c232910d1ee3f0ec70e717af6afc013e45e2401c7540"
-  },
-  "tasks.activity.createdVerb": {
-    "message": "vytvořil",
-    "sourceHash": "ae1bfa45c241c86542a097200462024307d3d801a54c62741cb103b445408c37"
   },
   "tasks.activity.deletedOption": {
     "message": "smazaná možnost",
@@ -46,19 +26,6 @@
   "tasks.activity.movedSeries": {
     "message": "Tento a budoucí výskyty přesunuty z {from} na {to}: {rule}",
     "sourceHash": "70244c47abe23d38c1a1597594e59acc466922980a24dc5c1079a38960f4e4f2"
-  },
-  "tasks.activity.noChangesDays": {
-    "message": {
-      "few": "Žádné změny za poslední {count} dny",
-      "many": "Žádné změny za posledních {count} dnů",
-      "one": "Žádné změny za poslední {count} den",
-      "other": "Žádné změny za posledních {count} dne"
-    },
-    "sourceHash": "e5d591f8052bec29be4dcd867df9da7938b7ac31c5c6f54136e3a368a383a49e"
-  },
-  "tasks.activity.noChangesYear": {
-    "message": "Žádné změny za poslední rok",
-    "sourceHash": "13b1ce681f14902a8689d442d5c78a75b40d0a2d549fd166a4a66f8430aa2a14"
   },
   "tasks.activity.noProject": {
     "message": "bez projektu",
@@ -116,137 +83,17 @@
     "message": "Stav změněn z {from} na {to}",
     "sourceHash": "8298920d1e78499a6f5995704bec5b2deb5fd54100dd84ef656b44286b2dc004"
   },
-  "tasks.activity.summary.daysOneTask": {
-    "message": {
-      "few": "{changes} změny napříč {tasks} úkolem za posledních {days} dnů",
-      "many": "{changes} změn napříč {tasks} úkolem za posledních {days} dnů",
-      "one": "{changes} změna napříč {tasks} úkolem za posledních {days} dnů",
-      "other": "{changes} změny napříč {tasks} úkolem za posledních {days} dnů"
-    },
-    "sourceHash": "8af4c7d4544fa47ffef641961fa3b7e82688c8e0e722c5a2168057bfb8d86166"
-  },
-  "tasks.activity.summary.daysTasks": {
-    "message": {
-      "few": "{changes} změny napříč {tasks} úkoly za posledních {days} dnů",
-      "many": "{changes} změn napříč {tasks} úkoly za posledních {days} dnů",
-      "one": "{changes} změna napříč {tasks} úkoly za posledních {days} dnů",
-      "other": "{changes} změny napříč {tasks} úkoly za posledních {days} dnů"
-    },
-    "sourceHash": "0e483ac1275deb09354cc33c7c27cdf7ee2e56751e12cdab8d7ae2bb5ac542f6"
-  },
-  "tasks.activity.summary.yearOneTask": {
-    "message": {
-      "few": "{changes} změny napříč {tasks} úkolem za poslední rok",
-      "many": "{changes} změn napříč {tasks} úkolem za poslední rok",
-      "one": "{changes} změna napříč {tasks} úkolem za poslední rok",
-      "other": "{changes} změny napříč {tasks} úkolem za poslední rok"
-    },
-    "sourceHash": "49b216661906a48a2529e36b10d8dc2580b8a1a906566f899245811b8b5f84f7"
-  },
-  "tasks.activity.summary.yearTasks": {
-    "message": {
-      "few": "{changes} změny napříč {tasks} úkoly za poslední rok",
-      "many": "{changes} změn napříč {tasks} úkoly za poslední rok",
-      "one": "{changes} změna napříč {tasks} úkoly za poslední rok",
-      "other": "{changes} změny napříč {tasks} úkoly za poslední rok"
-    },
-    "sourceHash": "b848a541e60794e11c4f7f243684502c4e069c8fa62e38bfe35059dfdae218c8"
-  },
-  "tasks.activityChart.options.1Year": {
-    "message": "1 rok",
-    "sourceHash": "97b1bc8487730f417b28556a42ba340ed2504cf97c267b86e5626bc5321991b0"
-  },
-  "tasks.activityChart.options.30Days": {
-    "message": "30 dní",
-    "sourceHash": "99bada879bec19c27e5b8379cc5b6133eb92f707b7c2a5194a8f51e94e56b25c"
-  },
-  "tasks.activityChart.options.7Days": {
-    "message": "7 dní",
-    "sourceHash": "d64f8dae2efef93e0f51cc32967d2904435c0a687d77304445b4878b4dfce3e2"
-  },
-  "tasks.activityChart.options.90Days": {
-    "message": "90 dní",
-    "sourceHash": "b46fe64785d266ea1f4dfd5cdb69e768a4fda6932c5c355e9298b02528869e47"
-  },
-  "tasks.activityChart.options.byLabel": {
-    "message": "Podle označení",
-    "sourceHash": "ffc631b2bcf37097a944a481d163ec1a1b83be4642c03c25f83a7457fc49948f"
-  },
-  "tasks.activitychart.activity": {
-    "message": "Aktivita",
-    "sourceHash": "7da8ba8faab68a28acf0508235d5f4409ba2c738921f3f1d713c0919d4e9de39"
-  },
-  "tasks.activitychart.byProject": {
-    "message": "Podle projektu",
-    "sourceHash": "97a0c21651929238c53c28fb8f9a52c51dd5bcf29c7d034472b7720a132fc14c"
-  },
-  "tasks.activitychart.byStatus": {
-    "message": "Podle stavu",
-    "sourceHash": "16235de2a43bd7ff0710d1d83c87865d236d3b5c23027c44b4878ad2d5c87c86"
-  },
-  "tasks.activitychart.comments": {
-    "message": "Komentáře",
-    "sourceHash": "58b26108fbbde963febf3fbcefe2114c813d86c9ffbe7defda895ff89d2a7247"
-  },
   "tasks.activitychart.couldNotReadHistoryQueryerror": {
     "message": "Historii se nepodařilo načíst: {queryError}",
     "sourceHash": "b88527e8d9e03e0cfdd1bc28e1126c6c919222d18af95a4423502a4b94b24734"
-  },
-  "tasks.activitychart.created": {
-    "message": "Vytvořeno",
-    "sourceHash": "396fed47e8c7c7b52fd82c41c1be2409d2f1442e7d28d9438ac2191f7b4eeff0"
   },
   "tasks.activitychart.day": {
     "message": "Den",
     "sourceHash": "888c931e3216f87e5f233e7d93a58631e538c3256c09edffb7ef352d0ca9ac92"
   },
-  "tasks.activitychart.noChanges": {
-    "message": "Žádné změny",
-    "sourceHash": "20853ed4b0192faa04cb2bfd9a14aa9446f1969ed0c8d6297ad51628b7645bbb"
-  },
-  "tasks.activitychart.noLabel": {
-    "message": "Bez označení",
-    "sourceHash": "5ed6434226af3fb9e0826223efbd75fda0ef9fe808f86a099795cfdd61185d56"
-  },
-  "tasks.activitychart.noProject": {
-    "message": "Bez projektu",
-    "sourceHash": "d26ba4f81486366df7fd9a0ed671189a975f52aeda94ab49c2ce750c9c863a7b"
-  },
-  "tasks.activitychart.other": {
-    "message": "Ostatní",
-    "sourceHash": "3f8e52c2eb4f1587ed34a370b196c2aad4057e2b5d8942fe2652e2c50229c4ac"
-  },
-  "tasks.activitychart.range": {
-    "message": "Rozsah",
-    "sourceHash": "79ebef46fb247837ed1e2ef6b5170423e8e9f59ab39e3cac4295d490532fe21c"
-  },
   "tasks.activitychart.readingHistory": {
     "message": "Načítání historie…",
     "sourceHash": "49b1679484c2ab864e1c3d736e615fe23a4fb70853b000d6f362418274765b52"
-  },
-  "tasks.activitychart.recentActivity": {
-    "message": "Nedávná aktivita",
-    "sourceHash": "03e6ebe125d6c02044d79258ec442fbf3962bc71790001f50451cbd330d80d23"
-  },
-  "tasks.activitychart.removedProject": {
-    "message": "Odstraněný projekt",
-    "sourceHash": "f075ab90c01f048c526734229dacfab0b99e1a6b3701cfc00bd8fa28347bf6d8"
-  },
-  "tasks.activitychart.stackBy": {
-    "message": "Seskupit podle",
-    "sourceHash": "fef60e6f901cbf24cba04afd104ddf7914503532ff91066f35236e3d4d32db83"
-  },
-  "tasks.activitychart.total": {
-    "message": "Celkem",
-    "sourceHash": "d0259cededf737e132dc20379c21ab345ca00ba417c9b20b711504b942a69085"
-  },
-  "tasks.activitychart.week": {
-    "message": "Týden",
-    "sourceHash": "ab8994c666c43d80ab1c2e518c208eef9c12c55105e7e7b00f0372e524c40dfe"
-  },
-  "tasks.activitychart.weekOfBucketstarttolocaledatestringundefinedoptions": {
-    "message": "Týden od {bucketStartTolocaledatestringUndefinedOptions}",
-    "sourceHash": "2dc04e03f980713366840ac2fde1b93bf0db89326361b82a1859b89c13f3f83a"
   },
   "tasks.age.days": {
     "message": {
@@ -1152,10 +999,6 @@
     "message": "Popis projektu",
     "sourceHash": "0aaa19998d67ae9c2700e6470854a99f2d7c640ebbc494db89074c5ad6aeac22"
   },
-  "tasks.projectoverview.activity": {
-    "message": "Aktivita",
-    "sourceHash": "76799013880b66fb838bec2dbf8e34ece1b85bdc5d859cc2f1e2a9acc7f87976"
-  },
   "tasks.projectoverview.addResource": {
     "message": "Přidat zdroj",
     "sourceHash": "d3fa5df8aa344173e5e4352f9f68683a996b16fa6af5abf10845ccc625c237ba"
@@ -2007,10 +1850,6 @@
       "other": "{count} aktivních"
     },
     "sourceHash": "d0818443f5595628e3e74cd5ec089b5145c7143604d600d15049ded3856db96e"
-  },
-  "tasks.spaceoverview.activity": {
-    "message": "Aktivita",
-    "sourceHash": "96155a6e271d365bd60564cb55ad471f960f0702a4fec5de722b983b43491510"
   },
   "tasks.spaceoverview.addATaskToThisSpace": {
     "message": "Přidat úkol do této oblasti",
