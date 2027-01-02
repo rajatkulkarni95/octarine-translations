@@ -422,6 +422,10 @@
     "description": "Tasks: name of the Priority property, used as a row label, chip label or picker title.",
     "message": "Priority"
   },
+  "tasks.field.progress": {
+    "description": "Project overview: label of the row with how much of the project is done: a pie, a percentage and a count such as 236/280.",
+    "message": "Progress"
+  },
   "tasks.field.project": {
     "description": "Tasks: name of the Project property, used as a row label, picker title or fallback sheet title.",
     "message": "Project"
@@ -865,10 +869,6 @@
   "tasks.project.overview": {
     "description": "Project page tab (and Tasks home chip) showing a summary rather than the task list.",
     "message": "Overview"
-  },
-  "tasks.project.progressAccessibility": {
-    "description": "Project page: accessibility label of the progress pie beside the project's name; tapping it opens the Overview tab. {percent} is a whole number from 0 to 100.",
-    "message": "{percent}% done. Show overview"
   },
   "tasks.project.tasks": {
     "description": "Project overview: heading above the project's tasks counted by status.",

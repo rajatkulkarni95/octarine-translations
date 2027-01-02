@@ -884,10 +884,6 @@
     "message": "Przegląd",
     "sourceHash": "f0a4518cdeec0a85374cc6fab30307a16d4edb16ad5cf563f98f3add32d7f2ec"
   },
-  "tasks.project.progressAccessibility": {
-    "message": "{percent}% ukończone. Pokaż przegląd",
-    "sourceHash": "12528835155fea383f0936b8b1c502d8d7779568c808b271553192f4448b6140"
-  },
   "tasks.project.tasks": {
     "message": "Zadania",
     "sourceHash": "ff79c30636765f644598df26d11d1874fe52f8ac435aae9c8291a324348356f3"
