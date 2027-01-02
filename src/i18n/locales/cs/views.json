@@ -447,14 +447,6 @@
     "message": "Zobrazení nelze dotazovat bez pracovního prostoru a zobrazení",
     "sourceHash": "5a1fb0742fd48cdeb57963567ee5becba0364a5753db7adea7ce41ddbaed021f"
   },
-  "views.useviewquery.excelExportNotYetImplemented": {
-    "message": "Export do Excelu zatím není implementován",
-    "sourceHash": "a2380aa33609f204f30eb8db141035b68fcdd47fca1657b715535033ddf3f9ae"
-  },
-  "views.useviewquery.unsupportedFormatFormat": {
-    "message": "Nepodporovaný formát: {format}",
-    "sourceHash": "ae47c413c70ff6981f1de14ce6306464c3e4f0fc0b965e1f8dee52817139c3af"
-  },
   "views.viewHeader.rich.search": {
     "message": "Hledat {shortcut}",
     "sourceHash": "edf8d6695326f8224dcd2eea0cbfb3cb75ba02a6d8ee5198ba928b75757ed893"

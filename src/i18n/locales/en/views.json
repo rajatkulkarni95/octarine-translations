@@ -439,14 +439,6 @@
     "message": "Cannot query a view without a workspace and view",
     "description": "Views useViewQuery: presentation text. Placeholders are literal display values, not persisted identifiers."
   },
-  "views.useviewquery.excelExportNotYetImplemented": {
-    "message": "Excel export not yet implemented",
-    "description": "Views useViewQuery: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
-  "views.useviewquery.unsupportedFormatFormat": {
-    "message": "Unsupported format: {format}",
-    "description": "Views useViewQuery: presentation text. Placeholders are literal display values, not persisted identifiers."
-  },
   "views.viewHeader.rich.search": {
     "message": "Search {shortcut}",
     "description": "ViewHeader inline presentation sentence. Named slots preserve the existing React elements or literal display values and may be reordered; no HTML in translations."
